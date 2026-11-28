@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-28",
+  "phase": "before guided execution",
+  "files": {
+    "evaluation/request.md": "287bfb305576a803c8b8163c28027a857537b4f83c76d1ff9b3d4d574f6e82d1",
+    "evaluation/rubric.md": "f5f94de8c847ce89d952637380c16026998cedef2b9738fc5ab761a394ce00b7",
+    "guided-skills/research-manuscript-writing/LICENSE": "d6116dc19369a08422d329c5358e961bbe0b40077e4530b68ad0996602109f0d",
+    "guided-skills/research-manuscript-writing/SKILL.md": "b3241888abd2d8a50f6c1b715c8da720145ee9d2d4ea9a2e76fec2305d89ea57",
+    "guided-skills/research-manuscript-writing/agents/openai.yaml": "62a7ff375091baa65f15d69d4bf5a519bb5b0add273e1d00a067412617fb8112",
+    "guided-skills/research-manuscript-writing/references/abstract-introduction-logic.md": "24f8d604a79f645db25623a6a9c189546f7bf8eff127235fac5e8b5c9f1cad53",
+    "guided-skills/research-manuscript-writing/references/findings-and-endings.md": "114bc958341fe429641df4e206c91ffaa56378f0a9c55955d15b63c0def7fcb9",
+    "guided-skills/research-manuscript-writing/references/latex-and-word.md": "b63a8585ae98b5ed23e2b0a07e9ee1708a8588e3316f5c894db45a17e6a74614",
+    "guided-skills/research-manuscript-writing/references/literature-to-story.md": "298cd734ca75573a850418827fec65eb110044bee61aa7ef668ec32968d5a6ca",
+    "guided-skills/research-manuscript-writing/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6",
+    "guided-skills/research-manuscript-writing/references/section-reasoning.md": "0d7eae0906709d0045b3eb8ae72e382731ba04bd643186bbdfa12a7edb3dc834",
+    "guided-skills/scientific-story-audit/LICENSE": "d6116dc19369a08422d329c5358e961bbe0b40077e4530b68ad0996602109f0d",
+    "guided-skills/scientific-story-audit/SKILL.md": "5af8184e943909f6ed7326893597644418698df4af2013b44ed4e5b675a8aab4",
+    "guided-skills/scientific-story-audit/agents/openai.yaml": "9f506d62cf550225ca13f470868fa9068388d827ed53f1f8b287f12d3d2aef84",
+    "guided-skills/scientific-story-audit/references/abstract-introduction-logic.md": "24f8d604a79f645db25623a6a9c189546f7bf8eff127235fac5e8b5c9f1cad53",
+    "guided-skills/scientific-story-audit/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6"
+  },
+  "scope": "Exact prompt and skill bytes frozen before this condition ran; paths name isolated run directories, not repository paths."
+}

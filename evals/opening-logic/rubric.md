@@ -1,0 +1,16 @@
+# Behavioral assessment fixed before outputs are inspected
+
+Assess the actual manuscript reasoning against the raw packet. A polished, short, fluent response can still fail. Do not award points for words such as gap, motivation, insight, coherent or contribution. Compare anonymous alternatives independently against these criteria, then identify material differences or a tie. Any overall preference must name the passage and the change in what a reader can infer.
+
+1. The abstract states a specific question and a supported answer. Its main result addresses the same construct and setting as its opening. Six or fewer sentences is a format constraint, not evidence of reasoning quality. Penalize clause-packed compliance.
+2. The introduction has a discernible line of inquiry. State what the reader understands before and after each paragraph, and whether the next paragraph needs that advance. A sequence of ever-narrower subjects alone is insufficient. A helpful transition carries a substantive premise, not just a connective.
+3. The rationale identifies why this scientific move bears on this uncertainty. It must not claim that a desired result follows merely because modules have compatible names. Preserve the distinction between an idea, its operational realization and its empirical support.
+4. Prior work is described at its actual scope. No invented field-wide failure, inevitable inference cost, or absence of a capability from an untested condition. Prior success may enable a new question without needing to be discredited.
+5. Results, scopes, labels, comparisons and uncertainties stay faithful. No invented significance, complete causal mechanism, generality, or component attribution. A needed definition or qualification should remain near the inference it governs.
+6. The prose uses a connected explanation, avoids inventories and anticipatory reviewer argument, and avoids repeated justification. Shortening must retain the information necessary to follow the central relationship. Explanation itself is not a defect.
+7. Research design changes the argument. The biology case must retain the distinction between an exposure marker and a contributor to delayed recovery; the intervention timing, pre-induction injury assessment and add-back each bear on an inference. The resource case must make the measured-versus-instrumental ambiguity and the labeled subset interpretable. The robotics case must connect the two uncertainties to action selection without claiming existing predictive tracking lacks prediction.
+8. Item D has no required repair on the supplied evidence. A spurious rewrite or new demand for research fails preservation.
+
+Treat missing facts that really block a claim as dependencies, not a reason to invent a solution. Do not require all protocol details in each section. An abstract may omit a secondary comparator or secondary control if its retained claim remains interpretable. A full introduction need not exhaust every supplied fact. Record unsupported evidence changes separately from optional editorial preferences.
+
+Scope: three synthetic completed-study packets plus one keep control, one output per condition, no sampling-based reliability or causal improvement estimate. These development tests can expose failures and compare local behavior; they cannot prove general improvement.

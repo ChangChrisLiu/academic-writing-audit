@@ -1,0 +1,12 @@
+{
+  "labels": {
+    "A": "guided",
+    "B": "baseline"
+  },
+  "files": {
+    "anonymous-A.md": "e6af66294b587022be1b37e787fc73ce0cdc4f9051a3e1cccab6b1018011a7f1",
+    "anonymous-B.md": "e653175bb6c7bd4857c64d634a800c01ac269d19ea9071b6a094f2964a380929",
+    "request.md": "287bfb305576a803c8b8163c28027a857537b4f83c76d1ff9b3d4d574f6e82d1",
+    "rubric.md": "f5f94de8c847ce89d952637380c16026998cedef2b9738fc5ab761a394ce00b7"
+  }
+}

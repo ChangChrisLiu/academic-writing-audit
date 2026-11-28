@@ -1,0 +1,278 @@
+{
+  "root-sources": [
+    {
+      "at": "2026-11-28T21:55:46.435Z",
+      "contextIds": [
+        "68D5E2BD80A42F7B7C54C55A42624167"
+      ],
+      "target": {
+        "targetId": "509810B33362B9B9E4583943FF4FFD6A",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "68D5E2BD80A42F7B7C54C55A42624167"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:59:10.792Z",
+      "contextIds": [
+        "B0E034C675A5C6D3E5BA8F09E576304B"
+      ],
+      "target": {
+        "targetId": "22E2A7B5849DB386358DC7D465801B29",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "B0E034C675A5C6D3E5BA8F09E576304B"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T22:00:05.522Z",
+      "contextIds": [
+        "4BC7FC4A1699185985AC6CECA950E208"
+      ],
+      "target": {
+        "targetId": "3D483284512EE24CC0E8A5E821399333",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "4BC7FC4A1699185985AC6CECA950E208"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T22:01:07.730Z",
+      "contextIds": [
+        "1307B8C53F6E466E321B426201E2849C"
+      ],
+      "target": {
+        "targetId": "965AA6D1B9B33D5D1678F96363CCEDC6",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "1307B8C53F6E466E321B426201E2849C"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    }
+  ],
+  "robotics": [
+    {
+      "at": "2026-11-28T21:56:20.720Z",
+      "contextIds": [
+        "1DC09159729489F7FF6959943A19EDB9"
+      ],
+      "target": {
+        "targetId": "45C893CA76D4D9867E7E9CB1BB954672",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "1DC09159729489F7FF6959943A19EDB9"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:56:37.857Z",
+      "contextIds": [
+        "C55C07B950AF98FF88A7EA15F5BD1983"
+      ],
+      "target": {
+        "targetId": "8FBB93B6952AD5406F88CCE8E7A08B86",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "C55C07B950AF98FF88A7EA15F5BD1983"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:57:00.129Z",
+      "contextIds": [
+        "F548B6EA69BCBE19FC1637208BA4FAB3"
+      ],
+      "target": {
+        "targetId": "9B4E6B1FAB2F088FC0F2902EE7CE9998",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "F548B6EA69BCBE19FC1637208BA4FAB3"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:57:16.054Z",
+      "contextIds": [
+        "82D11BED0CD1FD243751D12C93E85C8C"
+      ],
+      "target": {
+        "targetId": "F55B8D9D648CAEB46C79D27AD70006D0",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "82D11BED0CD1FD243751D12C93E85C8C"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:58:28.013Z",
+      "contextIds": [
+        "F2F6A856B65D73B24EA0736CA1B7B0EB"
+      ],
+      "target": {
+        "targetId": "8C2294B9D4BAAE2C4A25F4896DB93B66",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "F2F6A856B65D73B24EA0736CA1B7B0EB"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:58:55.500Z",
+      "contextIds": [
+        "FD0A7FCF4D44A1EEDDC57D0F9768A0ED"
+      ],
+      "target": {
+        "targetId": "F0458D837E7BE9F522BA5BF6499B9A95",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "FD0A7FCF4D44A1EEDDC57D0F9768A0ED"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    }
+  ],
+  "journals": [
+    {
+      "at": "2026-11-28T21:56:24.236Z",
+      "contextIds": [
+        "B73758040F89985512124BAF9483E7D3"
+      ],
+      "target": {
+        "targetId": "046F20D0BEBF2F74177FDB825D824F38",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "B73758040F89985512124BAF9483E7D3"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:57:09.549Z",
+      "contextIds": [
+        "6941A44D0177CF1688590418DF85A94A"
+      ],
+      "target": {
+        "targetId": "92DE1AC6C60149DE21F0B7BA9E1D25F7",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "6941A44D0177CF1688590418DF85A94A"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:57:30.553Z",
+      "contextIds": [
+        "B8F7699FC15FE2C1BEE910325BB3FCD6"
+      ],
+      "target": {
+        "targetId": "E331FC2269C4A1BADE085C3F9E66B55D",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "B8F7699FC15FE2C1BEE910325BB3FCD6"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:58:01.306Z",
+      "contextIds": [
+        "687F25CE25D7749B024A877799F635C3"
+      ],
+      "target": {
+        "targetId": "9EF23DE0C27501F52D2B8098E72F801D",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "687F25CE25D7749B024A877799F635C3"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    },
+    {
+      "at": "2026-11-28T21:58:52.332Z",
+      "contextIds": [
+        "FFBB340F83899DDC70FF544EE6D80658"
+      ],
+      "target": {
+        "targetId": "51E3308815A2B255673237E6FED7096F",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "FFBB340F83899DDC70FF544EE6D80658"
+      },
+      "nonpersistent": true,
+      "headless": true,
+      "launchIncognito": true
+    }
+  ]
+}

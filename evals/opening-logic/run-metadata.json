@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-28",
+  "baseline_commit": "77b1029e106faf148739f65eb42fb5261d746c08",
+  "conditions": {
+    "baseline": {
+      "agent": "draft_baseline",
+      "fork_context": "none",
+      "skills": [
+        "research-manuscript-writing",
+        "scientific-story-audit"
+      ],
+      "output": "runs/baseline.md"
+    },
+    "guided": {
+      "agent": "draft_guided",
+      "fork_context": "none",
+      "skills": [
+        "research-manuscript-writing",
+        "scientific-story-audit"
+      ],
+      "output": "runs/guided.md"
+    }
+  },
+  "anonymous_mapping": {
+    "A": "guided",
+    "B": "baseline"
+  },
+  "assessors": [
+    {
+      "agent": "blind_logic_review",
+      "fork_context": "none",
+      "presentation_order": [
+        "A",
+        "B"
+      ],
+      "inputs": [
+        "request.md",
+        "rubric.md",
+        "anonymous-A.md",
+        "anonymous-B.md"
+      ]
+    },
+    {
+      "agent": "blind_integrity_review",
+      "fork_context": "none",
+      "presentation_order": [
+        "B",
+        "A"
+      ],
+      "inputs": [
+        "request.md",
+        "rubric.md",
+        "anonymous-B.md",
+        "anonymous-A.md"
+      ]
+    }
+  ],
+  "model_override": null,
+  "limits": "Same inherited runtime/model family, one generation per condition, synthetic supplied evidence, development evaluation not a general reliability or causal-improvement estimate. Anonymous files are exact copies of the mapped retained outputs; comparison-freeze.json records their hashes."
+}

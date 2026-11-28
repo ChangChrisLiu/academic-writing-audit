@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-28",
+  "scope": "Purposive reading of complete abstracts and introductions or explicitly bounded journal opening Main sections. This is rhetorical analysis, not a Scholar/BibTeX authenticity audit or representative venue survey.",
+  "unique_papers": 18,
+  "records": [
+    {
+      "id": "diffusion-policy",
+      "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "venue": "RSS 2023",
+      "url": "https://www.roboticsproceedings.org/rss19/p026.pdf",
+      "version": "official proceedings PDF",
+      "location": "Abstract p.1; Introduction pp.1–2, ending before II. Diffusion Policy Formulation",
+      "read": "Complete abstract and introduction; formulation pp.2–3; evaluation and conclusion inspected for scope",
+      "access_date": "2026-11-28"
+    },
+    {
+      "id": "act",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "venue": "RSS 2023",
+      "url": "https://www.roboticsproceedings.org/rss19/p016.pdf",
+      "version": "official proceedings PDF",
+      "location": "Abstract p.1; Introduction pp.1–2, ending before II. Related Work",
+      "read": "Complete abstract and introduction; algorithm; section VI action-chunking/temporal-ensemble ablations; limitations inspected",
+      "access_date": "2026-11-28"
+    },
+    {
+      "id": "rt2",
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "venue": "CoRL 2023",
+      "url": "https://proceedings.mlr.press/v229/zitkovich23a/zitkovich23a.pdf",
+      "version": "official proceedings PDF",
+      "location": "Abstract p.1; Introduction pp.1–2, four prose paragraphs excluding Figure 1 caption",
+      "read": "Complete abstract and introduction; action tokenization and limitations section 5",
+      "access_date": "2026-11-28"
+    },
+    {
+      "id": "openvla",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "venue": "CoRL 2024; PMLR 270 published 2025",
+      "url": "https://proceedings.mlr.press/v270/kim25c.html",
+      "version": "official proceedings PDF linked by PMLR",
+      "location": "Abstract pp.1–2; Introduction pp.2–3, three prose paragraphs",
+      "read": "Complete abstract and introduction; VLM/action-tokenization description; fine-tuning and conclusion/limitations",
+      "access_date": "2026-11-28"
+    },
+    {
+      "id": "octo",
+      "title": "Octo: An Open-Source Generalist Robot Policy",
+      "venue": "RSS 2024",
+      "url": "https://www.roboticsproceedings.org/rss20/p090.pdf",
+      "version": "arXiv v2 read first; official RSS PDF subsequently checked",
+      "location": "Abstract; Introduction I, six prose paragraphs in arXiv HTML (excluding Figure 1)",
+      "read": "Complete abstract and introduction; architecture/adapters and discussion; official-version check recorded separately",
+      "access_date": "2026-11-28"
+    },
+    {
+      "id": "pi0",
+      "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+      "venue": "RSS 2025",
+      "url": "https://www.roboticsproceedings.org/rss21/p010.pdf",
+      "version": "official proceedings PDF visually inspected pp.1–3; matching arXiv v3 text used for reading/search",
+      "location": "Abstract p.1; Introduction pp.2–3, six prose paragraphs plus literary epigraph",
+      "read": "Complete official abstract/introduction visually inspected; arXiv overview/model and training-recipe sections",
+      "access_date": "2026-11-28"
+    },
+    {
+      "id": "vpp",
+      "title": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
+      "venue": "ICML 2025",
+      "url": "https://proceedings.mlr.press/v267/hu25g.html",
+      "version": "official proceedings PDF linked by PMLR",
+      "location": "Abstract p.1; Introduction pp.1–2, six prose paragraphs",
+      "read": "Complete abstract/introduction; method single-forward-pass feature extraction; Table 1 and representation ablation discussion",
+      "access_date": "2026-11-28"
+    },
+    {
+      "id": "dreamer3",
+      "title": "Mastering diverse control tasks through world models",
+      "venue": "Nature 640, 647–653 (2025)",
+      "url": "https://www.nature.com/articles/s41586-025-08744-2",
+      "version": "published open-access article, 2 April 2025",
+      "location": "Abstract; Main opening three prose paragraphs, before Learning algorithm; figure captions excluded",
+      "read": "Complete abstract and opening; learning algorithm, Evaluation, Ablations and Conclusion",
+      "access_date": "2026-11-28",
+      "independent_overlap": "Independently retrieved and read by both investigators before exchange."
+    },
+    {
+      "id": "alphafold",
+      "title": "Highly accurate protein structure prediction with AlphaFold",
+      "url": "https://www.nature.com/articles/s41586-021-03819-2",
+      "version": "publisher HTML",
+      "read_extent": "Complete abstract, complete introductory prose within stated boundary, selected method/results",
+      "intro_boundary": "Main, 4 prose paragraphs before The AlphaFold network",
+      "retrieved_at": "2026-11-28T21:56:26.596Z",
+      "sha256": "253a22778436894d10d9bdef7a8f8b1028addeedbc57998472a24ccfbc2e15dd"
+    },
+    {
+      "id": "alphafold3",
+      "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+      "url": "https://www.nature.com/articles/s41586-024-07487-w",
+      "version": "publisher HTML with addendum notice",
+      "read_extent": "Complete abstract, complete introductory prose within stated boundary, selected method/results",
+      "intro_boundary": "Main, 4 prose paragraphs before Network architecture and training",
+      "retrieved_at": "2026-11-28T21:56:27.217Z",
+      "sha256": "109b8ca64a5a40c2c52f07a5c8de6ead010464e4f69dca0202545166b4261fcb"
+    },
+    {
+      "id": "graphcast",
+      "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+      "url": "https://arxiv.org/html/2212.12794v2",
+      "version": "arXiv:2212.12794v2, 2023-08-04; not final Science wording",
+      "read_extent": "Complete abstract, complete introductory prose within stated boundary, selected method/results",
+      "intro_boundary": "Introduction, 5 prose paragraphs before GraphCast",
+      "retrieved_at": "2026-11-28T21:56:27.849Z",
+      "sha256": "c0a5bf8fbac6b6fdc56003f6675c7788d8deffe1c30e2d7ef4469924663d9d62"
+    },
+    {
+      "id": "hybrid",
+      "title": "Hybrid working from home improves retention without damaging performance",
+      "url": "https://www.nature.com/articles/s41586-024-07500-2",
+      "version": "publisher HTML",
+      "read_extent": "Complete abstract, complete introductory prose within stated boundary, selected method/results",
+      "intro_boundary": "Main, 5 prose paragraphs before The experiment",
+      "retrieved_at": "2026-11-28T21:56:28.654Z",
+      "sha256": "c1e5160405b7e77a6cbce9231cf112872a125ac4709092924534bcd45618928b"
+    },
+    {
+      "id": "scvi",
+      "title": "Deep generative modeling for single-cell transcriptomics",
+      "url": "https://www.nature.com/articles/s41592-018-0229-2",
+      "version": "publisher HTML",
+      "read_extent": "Complete abstract, complete introductory prose within stated boundary, selected method/results",
+      "intro_boundary": "Main, 4 prose paragraphs before Results",
+      "retrieved_at": "2026-11-28T21:56:29.433Z",
+      "sha256": "47c8775586028ff22b41519708824e3649bbc8c5d65d917a99eef1b58db054de"
+    },
+    {
+      "id": "dexa-fulltext",
+      "title": "Dexamethasone in Hospitalized Patients with Covid-19 — Preliminary Report",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7383595/fullTextXML",
+      "version": "Europe PMC primary article XML, preliminary report 2020-07-17; not final 2021 version",
+      "read_extent": "Complete abstract, complete introductory prose within stated boundary, selected method/results",
+      "intro_boundary": "body, 3 opening paragraphs before Methods",
+      "retrieved_at": "2026-11-28T21:58:56.175Z",
+      "sha256": "cefac7dbebe995bb7e5fc240d1efe8dcc766acba8995c2316db47172293da1bf"
+    },
+    {
+      "id": "transformer",
+      "title": "Attention Is All You Need",
+      "venue": "NeurIPS 2017",
+      "url": "https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf",
+      "version": "Official proceedings PDF",
+      "read_extent": "Abstract and complete Introduction pp. 1–2; Background and architecture opening p. 2",
+      "access_date": "2026-11-28",
+      "sha256": "0d9a4093673215203145ac8b44ed88b567c96225b2c679e5d18227fb5b13f713"
+    },
+    {
+      "id": "resnet",
+      "title": "Deep Residual Learning for Image Recognition",
+      "venue": "CVPR 2016",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf",
+      "version": "Official proceedings PDF",
+      "read_extent": "Abstract and complete Introduction pp. 1–2",
+      "access_date": "2026-11-28",
+      "sha256": "ffa2756a991d936bd9160b067d5278e285fa3529600ccef4c4170ab7393332c7"
+    },
+    {
+      "id": "mae",
+      "title": "Masked Autoencoders Are Scalable Vision Learners",
+      "venue": "CVPR 2022",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf",
+      "version": "Official proceedings PDF",
+      "read_extent": "Abstract and complete Introduction pp. 1–2; corrected paragraph locator in synthesis",
+      "access_date": "2026-11-28",
+      "sha256": "d774b36412658a7d3a1e61c8035151b18da7d13f830a1253e63718e9b80f5c06"
+    },
+    {
+      "id": "dinov2",
+      "title": "DINOv2: Learning Robust Visual Features without Supervision",
+      "venue": "Supplementary author manuscript; reviewed link not accessible",
+      "url": "https://arxiv.org/html/2304.07193v2",
+      "version": "arXiv v2, 2024-02-02",
+      "read_extent": "Abstract and complete Introduction; data-processing section",
+      "access_date": "2026-11-28",
+      "sha256": "405e747c385f91b8440fd1d3ce065ec17562d6dea0d8c894558bb0179e5b671d"
+    }
+  ],
+  "limits": [
+    "GraphCast is arXiv v2, not inspected final Science wording.",
+    "Dexamethasone is the 2020 preliminary report, not inspected final 2021 version.",
+    "DINOv2 is an explicitly identified author v2; OpenReview returned a browser challenge.",
+    "Nature Main openings can include results.",
+    "Dreamer overlap counts as one paper."
+  ]
+}

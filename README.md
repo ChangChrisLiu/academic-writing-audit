@@ -13,6 +13,8 @@ Reconstruct the argument, check the evidence, and change only what needs changin
 
 [中文使用说明](README.zh-CN.md) · [完整指南与 skill 目录](docs/README.md) · [安装方法](#install)
 
+[摘要与引言逻辑指南](docs/manuscript-guide.md)结合 18 篇原始论文的逐句、逐段分析，帮助 agent 从研究答案组织问题与动机，避免把写作变成结构填空。
+
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-943D32"></a>
   <a href="https://agentskills.io/specification"><img alt="Format: Agent Skills" src="https://img.shields.io/badge/format-Agent_Skills-444444"></a>

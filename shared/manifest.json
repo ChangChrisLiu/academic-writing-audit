@@ -26,6 +26,14 @@
         "skills/latex-bibliography-audit/references/reference-ledger.md",
         "skills/word-citation-audit/references/reference-ledger.md"
       ]
+    },
+    {
+      "source": "shared/abstract-introduction-logic.md",
+      "targets": [
+        "skills/research-manuscript-writing/references/abstract-introduction-logic.md",
+        "skills/scientific-story-audit/references/abstract-introduction-logic.md",
+        "skills/academic-writing-audit/references/abstract-introduction-logic.md"
+      ]
     }
   ]
 }

@@ -22,14 +22,14 @@ If a missing fact determines the scientific story, ask only for that fact or ide
 
 ## Build one connected argument
 
-Form a short internal account of why the problem matters, what existing work enables, what remains unresolved, why the proposed scientific move addresses it, and what this study establishes. Test the strongest supported account against consequential alternatives at the study's actual stage. An unknown outcome may motivate investigation; an unsupported asserted result needs narrowing or withholding. A weakness in one claim does not automatically defeat the study.
+Start with the answer the study supports and the question it resolves. Form a short internal account of why existing knowledge does not already settle that question, what relationship or condition the proposed move changes, and how the evidence answers it. Topic labels and method names cannot supply this connection. Test the strongest supported account against consequential alternatives at the study's actual stage. An unknown outcome may motivate investigation; an unsupported asserted result needs narrowing or withholding. A weakness in one claim does not automatically defeat the study.
 
 Let the evidence revise the initial idea. Keep exploratory debate, search diligence, agent disagreements, and unresolved research choices in preparation notes. The manuscript presents the supported reasoning and consequential qualifications, not an investigation diary or anticipated rebuttal.
 
 Read [section reasoning](references/section-reasoning.md) for any abstract, introduction, literature-review, or method work. Use it to develop each requested section's distinct job:
 
-- **Abstract:** Normally use at most six sentences, connecting task need, unresolved difficulty and contribution, then ending in the principal supported result. Preserve the reasoning while removing secondary detail; author and required venue formats take precedence.
-- **Introduction:** Choose the opening perspective and its path to the research question before drafting. Develop one narrowing argument from relevant progress through gap and motivation to the supported contribution.
+- **Abstract:** Normally use at most six sentences, making the scientific move intelligible and closing with the principal supported answer. Preserve the reasoning while removing secondary detail; author and required venue formats take precedence.
+- **Introduction:** Choose the opening perspective and its path to the research question before drafting. Narrow the scientific question through supported inferences; preserve subordinate problems and complementary roles that explain the contribution.
 - **Literature review:** Continue that question through a connected account of prior work in its own settings. Do not prescribe a number of directions, list method families, or default to comparisons with the present paper.
 - **Method:** Follow dependencies from objects and assumptions through operations to their outputs and use; do not repeat every representation verbatim.
 

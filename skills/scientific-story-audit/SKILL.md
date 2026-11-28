@@ -33,21 +33,11 @@ For an apparently obvious gap, check prior attempts, constraints, and solutions 
 
 ## Check the section logic
 
-Before repairing a section, identify the concrete question, audience, supported gap, contribution, and principal finding. Ask only for a missing fact that determines the story, or leave that connection unresolved. A method name cannot supply it.
+For an abstract or introduction, read [abstract and introduction logic](references/abstract-introduction-logic.md). Use its answer-to-question check, concrete scientific connection, paragraph progression and compression checks. Judge the inferences the reader can make, not whether a draft contains background, gap, motivation and contribution sentences. The source-based examples distinguish different study purposes without imposing their prose or layout.
 
-For an introduction, establish the venue, track or article type, readers, and submission priorities. Distinguish official or supplied criteria from inference. If the destination is unknown, continue general logic checks and ask before tailoring; do not invent venue expectations.
+Before repairing a section, establish the concrete question, audience, contribution and principal supported finding. Locate the actual unresolved relationship and the operation or design that bears on it. A resource, intervention or theoretical argument need not inherit an algorithm-development pitch. An early contribution preview, a nested problem or converging constraints can remain coherent when they develop the same question.
 
-An ordinary abstract should normally use at most six sentences, connect task need, unresolved difficulty and contribution, and end in the principal supported result with its necessary scope. Check actual sentence boundaries without rewarding overloaded clauses. Follow explicit author or required venue formats, and keep an abstract provisional if results are absent. A module catalogue or a shortened method inventory cannot replace the reasoning.
-
-For an introduction, check whether the chosen opening leads these readers to the actual problem. Trace that path through relevant progress, gap and motivation to contribution. Explain a competing route's relevant requirements and their consequence in this setting, retaining their precise scope; avoid repeated disadvantage lists or objections that interrupt the narrowing line. Motivation explains why the proposed move follows.
-
-Trace one narrowing line across paragraphs and flag unrelated applications, reopened surveys, and method catalogues that interrupt it. A conference introduction may integrate gap and motivation compactly; a journal introduction should make the unresolved issue, consequence, and rationale explicit. Actual venue requirements govern, without a fixed length or heading rule.
-
-Remove repeated background, rationale, and imagined-reviewer defenses that serve no distinct function. Retain the smallest definition, premise, or scope condition needed for the next inference. Name that connection before cutting or restoring it; explanation is not automatically defensive.
-
-Prefer connected prose, including contributions, unless the requested format requires otherwise. Test generic importance language for a real premise before deleting it. Preserve a coherent author narrative and adapt these functions to structured abstracts, theoretical arguments, and interpretive studies.
-
-Check what the reader learns, why each next step follows, and which distinction deserves emphasis. Restore supported rationale or qualification without inventing author deliberation or research history. Neither uniform paragraph templates nor forced variation create coherence.
+Preserve a coherent author narrative. A missing premise, an unsupported premise and an unnecessary repetition require different repairs. Remove imagined-reviewer defenses while keeping the shortest definition or condition needed for the next inference. Do not invent evidence or author deliberation to make the account smoother.
 
 ## Compare the expected and current argument
 
