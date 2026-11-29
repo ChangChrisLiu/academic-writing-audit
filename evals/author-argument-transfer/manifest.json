@@ -1,0 +1,20 @@
+{
+  "record": "Author argument transfer manual maintenance check, 2026-11-28",
+  "files": {
+    "evals/author-argument-transfer/README.md": "66b2969ff9fd94c45a457d1e709dce564979ce03379974d54c58dc1d29a4bad3",
+    "evals/author-argument-transfer/freeze.json": "1e373b2f714bca5ea3c4bafc78b0269d6905b2caa4d07fb9e26a9d41653e2543",
+    "evals/author-argument-transfer/output.md": "825e1f8c2c8a5fd24037591dcd87326bc51700ea261078c277a6d7faea8a691a",
+    "evals/author-argument-transfer/request.md": "607ae88a447cd422ba1ebed0050897013d01f7d3e27917c2449997495b6f2538"
+  },
+  "skill_versions": {
+    "reviewed": {
+      "files": {
+        "shared/abstract-introduction-logic.md": "139c8fad5805c4213112c3fb835fbdd72e9a6737fa6b9459f3e426c5e0496c82",
+        "skills/research-manuscript-writing/SKILL.md": "ece428472287e947facce390debe54f644bfa1f0aa4fe483f730b9ae25e04e46",
+        "skills/research-manuscript-writing/references/section-reasoning.md": "0d7eae0906709d0045b3eb8ae72e382731ba04bd643186bbdfa12a7edb3dc834",
+        "skills/research-manuscript-writing/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6"
+      }
+    }
+  },
+  "scope": "Same-editor semantic decisions; no independent or causal effectiveness evidence."
+}

@@ -119,7 +119,8 @@
         "skills/scientific-story-audit/references/abstract-introduction-logic.md": "2507ef3e15f70c9b5948c1d424b662760f88924ec52dd6dde56a995dcd25d319",
         "skills/scientific-story-audit/references/figure-argument.md": "af7c9dc5833684ed721bec3ad77e6311537cd3636fd9fabd892966a206f881c3",
         "skills/scientific-story-audit/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6"
-      }
+      },
+      "git_commit": "a4cc614e6fc71c43ac02043348cb775188f82736"
     }
   },
   "scope": "Saved artifacts and tested versions; no claim of general effectiveness."

@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-28",
+  "procedure": "Same-editor manual semantic review; inputs and guidance recorded before output. No separate agent, control or blinded assessment.",
+  "sha256": {
+    "shared/abstract-introduction-logic.md": "139c8fad5805c4213112c3fb835fbdd72e9a6737fa6b9459f3e426c5e0496c82",
+    "skills/research-manuscript-writing/SKILL.md": "ece428472287e947facce390debe54f644bfa1f0aa4fe483f730b9ae25e04e46",
+    "skills/research-manuscript-writing/references/section-reasoning.md": "0d7eae0906709d0045b3eb8ae72e382731ba04bd643186bbdfa12a7edb3dc834",
+    "skills/research-manuscript-writing/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6",
+    "evals/author-argument-transfer/request.md": "607ae88a447cd422ba1ebed0050897013d01f7d3e27917c2449997495b6f2538"
+  }
+}

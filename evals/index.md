@@ -10,6 +10,7 @@ The linked records preserve their original procedures, complete public outputs, 
 
 | Record | What to inspect | Evidence boundary |
 | --- | --- | --- |
+| [Author argument transfer](author-argument-transfer/README.md) | Transfer a reasoning relationship, retain a sound theoretical opening and preserve necessary explanation. | Three fictional cases reviewed by the same editor; no separate agent, control or general effectiveness claim. |
 | [Recent-year oral papers](oral-study/README.md) | Official six-conference inventory, 835 complete opening and selected-visual readings, source versions and original synthesis. | 851 entries, 16 unresolved full-text sources; most have one assigned reader. No full-paper replication or Scholar authentication. |
 | [Figure and text argument](figure-argument/README.md) | Five fictional cases, frozen old/new skills, complete outputs and two assessments with reversed blind labels. | Case-informed development, one generation per condition, no rendered figures or general improvement estimate. |
 | [Abstract and introduction reasoning](opening-logic/README.md) | Eighteen primary-paper readings, reciprocal source checks, paired old/new drafts and blinded assessments. | Purposive sample, explicit version limits and one generation per condition; no general improvement estimate. |
