@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-050",
+  "title": "KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction",
+  "pdf_sha256": "d0488b72e41b370d8298dc34e6aecff3197de53340a9264c9d2ff4dbdfdcded5",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Growing KV storage creates memory and attention costs; query-agnostic eviction uses reconstruction to retain reusable information. Results, model scope and prior-method failure follow. The seven-sentence abstract could center reuse earlier and combine scope with its result.",
+  "introduction_argument": "A concrete cache-memory example establishes the cost. Query-aware eviction works per question but fails when reused, producing a precise deployment mismatch. Reconstruction-based importance addresses unknown future queries; compression variants and qualified performance close the introduction.",
+  "decisive_connection": "Retaining information needed to reconstruct the context can serve as a proxy for answering diverse future queries without repeated prefill.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which work repeats and which cache can be reused?",
+      "visual_design": "Three side-by-side dataflows keep context, query, cache and answer symbols consistent.",
+      "text_relationship": "Defines the deployment comparison before presenting the algorithm.",
+      "scope_or_issue": "Checkmarks summarize a claim; the figure alone does not establish zero performance loss."
+    },
+    {
+      "id": "Figures 2–4",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Is query-specific reuse a real failure and how is reconstruction used?",
+      "visual_design": "Accuracy-versus-budget diagnostic sits above encoder-decoder intuition and the actual scoring pipeline.",
+      "text_relationship": "Moves from observed limitation to proxy and implementation.",
+      "scope_or_issue": "Scoring uses teacher-forced context in a forward pass; it is not full free-running reconstruction at every query, and the universal-query equation is an objective rather than a proven guarantee."
+    },
+    {
+      "id": "Figure 8",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What is saved during reuse and paid during compression?",
+      "visual_design": "Separate latency/cache-memory and compression-time/peak-memory panels expose both costs.",
+      "text_relationship": "Aligns the efficiency claim with its amortization setting.",
+      "scope_or_issue": "Attention latency is per layer, not end-to-end response latency; the favorable 2K-chunk memory comparison is conditional. PDF inspection confirms 3–4x, while text extraction corrupts it to 394x."
+    }
+  ],
+  "transferable_lesson": "A clear figure can define the comparison regime and reveal an amortized tradeoff. Verify rendered symbols before auditing numerical claims and distinguish scoring proxies from guaranteed information preservation.",
+  "limits": "Complete abstract/introduction pp.1–2 and related analysis/method/efficiency pp.3–4,6 read; Figures 1–4,8 and rendered abstract viewed. Full multi-query benchmarks and every model not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f4eaa4b8f2d08edb3f0af990d56134ea-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction",
+  "source_kind": "official proceedings PDF"
+}

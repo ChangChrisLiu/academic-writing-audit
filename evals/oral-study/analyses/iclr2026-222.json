@@ -1,0 +1,81 @@
+{
+  "id": "iclr2026-222",
+  "title": "Why Low-Precision Transformer Training Fails: An Analysis on Flash Attention",
+  "pdf_sha256": "4b5a3040fa117ac1a5e8f39500448a4830c25089627c60c29e562a0a2d7e5db7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames a persistent loss explosion as an explanatory problem, proposes interacting structural and rounding causes, and uses a minimal stabilizing intervention as validation.",
+  "introduction_argument": "The Introduction narrows the broad efficiency problem to a reproducible BF16 flash-attention failure. Similar low-rank updates make directional numerical errors accumulate, connecting arithmetic to weight growth rather than treating instability as unexplained noise.",
+  "decisive_connection": "The proposed fix is persuasive because it targets the arithmetic condition diagnosed upstream, while preserving exact-arithmetic attention.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does the investigation connect numerical error to training collapse?",
+      "visual_design": "A section-indexed diagnostic sequence expands into two causes converging on biased gradients, spectral growth, and loss explosion.",
+      "text_relationship": "The caption distinguishes reverse investigation from forward causation; Section 3 supplies targeted precision substitutions.",
+      "scope_or_issue": "Arrows summarize the proposed mechanism; evidence for individual links lies in the experiments and derivations."
+    },
+    {
+      "id": "7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the targeted arithmetic change prevent the observed failure?",
+      "visual_design": "Three paired loss trajectories compare classical and stabilized attention across optimizers and model sizes on logarithmic axes.",
+      "text_relationship": "Section 4 describes dynamic maximum adjustment and longer stable training; the curves answer the opening failure directly.",
+      "scope_or_issue": "No uncertainty bands or across-seed distribution are shown; the panels test specified configurations, not every low-precision regime."
+    }
+  ],
+  "transferable_lesson": "Organize a mechanism paper around a traceable causal chain, then make the intervention test the link the analysis identifies.",
+  "limits": "June 2026 author version postdates the conference. Deterministic diagnosis reuses a failing batch sequence. Scope is GPT-2/BF16; FP8 and broader architectures remain open. Figure 2 also inspected on page three; intermediate diagnostic figures were caption/text-consulted only.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=0jHyEKHDyx",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.04212v4",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.04212v4",
+  "author_version_updated": "2026-06-14T08:42:26Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      3,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.04212v4",
+  "inventory_title": "Why Low-Precision Transformer Training Fails: An Analysis on Flash Attention",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-128",
+  "title": "The SA-FARI Dataset: Segment Anything in Footage of Animals for Recognition and Identification",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      3
+    ],
+    "end": "Page 3 before Section 2 Related Work; page 2 is an intervening full-page figure."
+  },
+  "abstract_progression": "Conservation needs general animal tracking; dataset shortcomings motivate broad camera-trap coverage, dense identity masks, metadata, and prompt-specific versus generic benchmarks.",
+  "introduction_argument": "Tracking supplies spatial and temporal evidence needed downstream. Existing datasets lack joint scale, species diversity, ecological coverage, and verified masks. SA-FARI addresses these dimensions together and tests whether domain data improves strong general models.",
+  "decisive_connection": "The generalization claim depends on collection diversity and camera-disjoint evaluation, not annotation count alone. Split distributions reveal both shared classes and test-only species, making the intended deployment shift concrete.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does each dataset example contain and how is it created?",
+      "visual_design": "Numbered collection, species verification, and tracking stages connect a map/camera to time-stacked animal masks with persistent colors and metadata tags.",
+      "text_relationship": "Combines geographic provenance with the annotation unit promised in the abstract.",
+      "scope_or_issue": "Displayed 938k boxes differs from the abstract/Table 2 total 942,702."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How broad and balanced is coverage across splits?",
+      "visual_design": "Two ranked log-count bar panels stack training/test colors, label species and totals, and expose single-video categories.",
+      "text_relationship": "Supports the long-tail discussion and shows test-only categories directly.",
+      "scope_or_issue": "Log-height segment proportions are not linear fractions; diversity remains uneven."
+    }
+  ],
+  "transferable_lesson": "For a dataset contribution, pair the annotation workflow with a split-aware distribution that makes the generalization setting inspectable.",
+  "limits": "Figures 2–4 caption/text only. Dataset/benchmark sections read. Masks are AI-assisted and human-verified at 6 fps, excluding unsegmentable animals; IDs are masklets, not established cross-video identities. Common-name categories need not be species-level taxa. Unresolved cross-references and Table 5 model-label ambiguity remain in source.",
+  "pdf_sha256": "dc9f0dc6d4befa2945987f691b8a1f82c3a6c7b348e05d6df136ad25a5358262",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wasmuht_The_SA-FARI_Dataset_Segment_Anything_in_Footage_of_Animals_for_CVPR_2026_paper.pdf",
+  "inventory_title": "The SA-FARI Dataset: Segment Anything in Footage of Animals for Recognition and Identification",
+  "source_kind": "official proceedings PDF"
+}

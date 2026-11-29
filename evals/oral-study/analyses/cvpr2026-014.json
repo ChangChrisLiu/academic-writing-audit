@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-014",
+  "title": "Breaking Semantic Boundaries: Distribution-Guided Semantic Exploration for Creative Generation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Known-concept confinement motivates distribution-conditioned novelty; an encoder–decoder, evolving concept pool and consistency objective explain controlled exploration before efficiency and preference claims.",
+  "introduction_argument": "Reproduction of known concepts opens the problem. Pairwise fusion and unconditional exploration expose a control/novelty tension. Soft classifier outputs supply the key analogy: invert a class distribution into a concept. Architecture, iterative training and evaluation then follow from that representation choice.",
+  "decisive_connection": "A distribution over familiar categories provides a condition for an unfamiliar concept without requiring a single existing label.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What can distribution conditioning express?",
+      "visual_design": "Class-pair, multi-class and random inputs feed shared modules beside grouped hybrid-creature galleries.",
+      "text_relationship": "Makes conditional and unconditional uses concrete before training details.",
+      "scope_or_issue": "Gallery illustrates possibilities, not calibrated adherence to proportions."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does explicit distribution encoding improve fusion?",
+      "visual_design": "Aligned model rows share eight category-mixture columns with pictograms and weights.",
+      "text_relationship": "Body interprets disconnected or omitted baseline features versus integrated hybrids.",
+      "scope_or_issue": "Different visual styles can affect perceived quality; weights are not visually measurable fractions."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does the same mechanism handle pairs?",
+      "visual_design": "Matched hybrid pairs and timing labels compare three methods.",
+      "text_relationship": "Supports generalization to the simpler conditioning case.",
+      "scope_or_issue": "Selected examples and displayed times are illustrative."
+    }
+  ],
+  "transferable_lesson": "Explain a new conditioning variable through input-output examples, then align comparisons around that exact variable.",
+  "limits": "Complete abstract/Introduction and selected result references read. Figures 2,5–8 caption starts only; supplementary figures uninspected. Novelty and proportion fidelity remain evaluation-dependent.",
+  "pdf_sha256": "743357b3fce06d7d8710abf6060c5f3bfa35fba76a9c1bc5812528d85435af84",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Feng_Breaking_Semantic_Boundaries_Distribution-Guided_Semantic_Exploration_for_Creative_Generation_CVPR_2026_paper.pdf",
+  "inventory_title": "Breaking Semantic Boundaries: Distribution-Guided Semantic Exploration for Creative Generation",
+  "source_kind": "official proceedings PDF"
+}

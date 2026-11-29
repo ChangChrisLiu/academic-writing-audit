@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-024",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Executable security tasks are scarce and become outdated. Automated reconstruction is first validated against expert work, then used to support a refreshed benchmark and scalable training environments with downstream gains.",
+  "introduction_argument": "The authors move from autonomous coding risk to the concrete requirements of a repair task. Sparse metadata cannot supply an executable environment and tests; manual reconstruction and existing automation leave scalability gaps. Separating generation and progressively reconnecting components addresses long contexts, while cross-validation precedes claims about benchmark and training utility.",
+  "decisive_connection": "Task quality is the enabling claim: increasing task volume matters only if environments, tests, and reference repairs remain mutually consistent and externally credible.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is missing between a vulnerability record and an agent task?",
+      "visual_design": "A metadata box transforms into nested service containers, user instructions, an interactive agent, and tests.",
+      "text_relationship": "Defines the output object before introducing the construction pipeline.",
+      "scope_or_issue": "One illustrative application; not evidence of reproduction fidelity."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How can separate agents produce a coherent executable task?",
+      "visual_design": "Six colored stages follow a winding workflow with status gates, retries, and revision routes; test expectations change before and after repair.",
+      "text_relationship": "Makes component separation and subsequent alignment visible.",
+      "scope_or_issue": "Dense examples support the workflow; externally validated quality still depends on the experiments."
+    }
+  ],
+  "transferable_lesson": "For a data-construction contribution, establish the artifact's requirements and quality before arguing that scale benefits evaluation or learning.",
+  "limits": "Full Abstract/Introduction and pages 3–5 read; later figures/results unreviewed. Environment fidelity excludes stricter-test cases, and comparative test quality is agent-rated. Reported quality measures are distinct, not one universal expert-equivalence rate.",
+  "title": "CVE-Factory: Scaling Expert-Level Agentic Tasks for Code Security Vulnerability",
+  "pdf_sha256": "770765525d51eba13118bb0ce0d213eb72c9944ec6b406ac2e5d71799e021fa3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/luo26aj/luo26aj.pdf",
+  "inventory_title": "CVE-Factory: Scaling Expert-Level Agentic Tasks for Code Security Vulnerability",
+  "source_kind": "official proceedings PDF"
+}

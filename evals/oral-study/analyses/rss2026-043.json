@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-043",
+  "title": "Time-Aggregated Connectivity Maintenance for Multi-Robot Networks",
+  "pdf_sha256": "7eefce6be50dfd972e568574fd16f737b5de04dbc72b026da70e6f6fd2b92272",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Persistent connectivity restricts task motion; temporally aggregated edges permit separation, while scheduling and adaptive deadline control restore communication with limited deviation.",
+  "introduction_argument": "The Introduction separates choosing which pairs reconnect from making reconnection physically achievable on time. Fixed schedules and fixed deadlines obstruct nominal plans for different reasons. A planning overlay therefore combines a temporal spanning-tree choice with adaptive prescribed-time barriers.",
+  "decisive_connection": "A useful reconnection schedule must exploit planned proximity and remain feasible for the motion controller.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What motion changes are caused by connectivity requirements?",
+      "visual_design": "A shared floorplan compares nominal paths and alternatives; arc styles distinguish past, active, pending, and successful links.",
+      "text_relationship": "Body fixes start/goal conditions and identifies deadline failure and persistent-connectivity deadlock.",
+      "scope_or_issue": "Different snapshot times require reading timestamps, not comparing endpoints as simultaneous states."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does adaptive timing balance reconnection and task progress?",
+      "visual_design": "Distance, progress, control deviation, and one pairwise-distance trace expose complementary costs.",
+      "text_relationship": "The body explains why the short fixed deadline fails and the long one delays reconnection.",
+      "scope_or_issue": "Low travel distance alone can reflect failure; the progress panel prevents that interpretation."
+    }
+  ],
+  "transferable_lesson": "When relaxing a constraint over time, visualize its temporal bookkeeping and retain a separate measure of task completion.",
+  "limits": "Full abstract/Introduction read. Short-range connectivity is relaxed, but a long-range coordination graph remains persistently connected. Figures 3–5 also viewed on page 8; proofs and later sensitivity figures not comprehensively reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      7,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3",
+    "4",
+    "5"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p043.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p043.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p043.pdf",
+  "inventory_title": "Time-Aggregated Connectivity Maintenance for Multi-Robot Networks",
+  "source_kind": "official proceedings PDF"
+}

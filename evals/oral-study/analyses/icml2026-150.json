@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-150",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Pixel-space weather modeling is framed as smooth, subset-specific, and costly. A latent autoencoder addresses reconstruction, variable unification, and storage, followed by a compressed ERA5 release and downstream evaluation.",
+  "introduction_argument": "Three numbered limitations receive three corresponding design responses. Domain-specific variable examples motivate metadata-conditioned mappings, while the dataset converts a representation method into reusable research infrastructure.",
+  "decisive_connection": "The same compact latent representation supports both storage reduction and direct downstream modeling. Reconstruction quality alone cannot establish forecast quality, so extreme-event and ordinary-error evaluations provide the necessary second link.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes when tasks move into latent space?",
+      "visual_design": "Weather-volume examples feed parallel pixel and latent workflows separated by encoder/decoder blocks.",
+      "text_relationship": "The layout maps each introductory limitation to the proposed workflow.",
+      "scope_or_issue": "Sharpness is asserted schematically rather than demonstrated by this diagram."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are heterogeneous inputs compressed and reconstructed?",
+      "visual_design": "Metadata-driven linear maps surround an encoder/decoder and spherical binary quantization loop.",
+      "text_relationship": "The architecture explains both fixed representation shape and bitwise storage.",
+      "scope_or_issue": "Diagram says altitude-variable where the text defines pressure-variable subsets."
+    },
+    {
+      "id": "Figures 6–7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does compression preserve useful forecast behavior?",
+      "visual_design": "Threshold-wise SEDI bars, seven-day RMSE curves, and transformed quantile-error bars separate endpoints.",
+      "text_relationship": "Extreme metrics improve while ordinary accuracy remains comparable.",
+      "scope_or_issue": "RQE is transformed toward an optimum of one; no uncertainty is displayed."
+    }
+  ],
+  "transferable_lesson": "Make an efficiency claim pass through reconstruction and task-level evidence, rather than treating compression alone as success.",
+  "limits": "Complete opening and main pages 4–8 read. Figures 3–5 and 8 caption/body only; appendix unverified. Decoupling does not prove forecast uncertainty cannot affect decoded outputs; precipitation remains below operational IFS.",
+  "title": "Transforming Weather Data from Pixel to Latent Space",
+  "pdf_sha256": "66ed097c7608e833c4a74878e1ecd8782ae63911e5c1d5c1ed1ca57e4964066d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26ad/zhao26ad.pdf",
+  "inventory_title": "Transforming Weather Data from Pixel to Latent Space",
+  "source_kind": "official proceedings PDF"
+}

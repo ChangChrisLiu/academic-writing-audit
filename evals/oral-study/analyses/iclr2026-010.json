@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-010",
+  "title": "AnyUp: Universal Feature Upsampling",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p3 begins Section 2 Related Work after Figure 2"
+  },
+  "abstract_progression": "Encoder-specific retraining limits learned feature upsampling. An inference-time feature-agnostic architecture promises reuse across encoders and resolutions while improving quality and preserving semantics.",
+  "introduction_argument": "Dense downstream tasks need finer features than transformer tokens supply. Existing learned upsamplers solve resolution but retain encoder dependence. The introduction locates that dependence in feature processing, then adds locality and crop supervision as complementary quality improvements.",
+  "decisive_connection": "Channel-independent filtering and aggregation produce fixed-dimensional structural information, while attention values retain the original features. This separates the learned spatial assignment from the feature coordinates that must transfer to unseen encoders.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does one reusable upsampler serve?",
+      "visual_design": "Five radial encoder sectors show coarse-to-sharp colored feature maps of the same parrot around a single AnyUp label.",
+      "text_relationship": "Makes encoder breadth the first visual claim, matching the abstract's central distinction.",
+      "scope_or_issue": "Selected projected feature maps demonstrate appearance, not universal generalization or quantitative semantic fidelity."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can training supervise detail without a huge reference feature map?",
+      "visual_design": "A crop-to-feature training diagram aligns a sampled region with the output; the architecture separates RGB queries, combined keys and untouched feature values.",
+      "text_relationship": "Explains crop-based supervision and how feature-agnostic processing enters the attention pipeline.",
+      "scope_or_issue": "Crop features are encoder-derived targets, not independent pixel-level semantic ground truth; consistency regularization is omitted."
+    }
+  ],
+  "transferable_lesson": "Make the claimed axis of generality visible first, then expose the architectural boundary that makes it plausible.",
+  "limits": "Figures 2 and 4–12 caption-only. Figure text extraction contains glyph codes; inspected renders are legible despite font warning. February 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "9e9399a057444b7c45fcd69c3578d7e7a0c6c2bb0026e10bb85c129b445934a3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.12764",
+  "inventory_title": "AnyUp: Universal Feature Upsampling",
+  "source_kind": "author version; accepted final text not verified"
+}

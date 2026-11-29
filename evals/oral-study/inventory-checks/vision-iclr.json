@@ -1,0 +1,75 @@
+{
+  "CVPR": {
+    "oral_list_header_count": 141,
+    "unique_cards": 141,
+    "printed_program_count": 141,
+    "program_count_page": 3,
+    "program_url": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf",
+    "matched_proceedings_papers": 141,
+    "full_index_count": 4042,
+    "oral_list_pagination": "No next page; complete 141 cards present in single response",
+    "papers_page_issue": "The official cached JSON contains count 5163 but only 200 results and non-null next, rendering 198 distinct papers. It was not used as a complete inventory. The public API next route returned HTTP 403 and was not retried."
+  },
+  "ICLR": {
+    "metadata_reported_count": 5691,
+    "metadata_actual_records": 5691,
+    "metadata_next": null,
+    "unique_oral_cards": 223,
+    "metadata_oral_events": 223,
+    "same_oral_event_id_set_as_schedule": true,
+    "accept_oral_event_records": 447,
+    "unique_accept_oral_papers": 224,
+    "scheduled_oral_papers": 223,
+    "unscheduled_exception": [
+      {
+        "conference": "ICLR",
+        "edition": 2026,
+        "track": "main conference",
+        "official_category": "Accept (Oral)",
+        "paper_id": "m04JJNeRK6",
+        "paper_id_type": "OpenReview forum id",
+        "submission_id": 3889,
+        "poster_event_id": 10007627,
+        "oral_event_id": null,
+        "title": "Premise Selection for a Lean Hammer",
+        "authors": [
+          "Thomas Zhu",
+          "Joshua Clune",
+          "Jeremy Avigad",
+          "Qiaochu Jiang",
+          "Sean Welleck"
+        ],
+        "paper_url": "https://openreview.net/forum?id=m04JJNeRK6",
+        "pdf_url": null,
+        "official_oral_evidence_url": "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
+        "official_paper_page_url": "https://iclr.cc/virtual/2026/poster/10007627",
+        "official_oral_list_url": "https://iclr.cc/virtual/2026/events/oral",
+        "oral_status": "accepted_oral_unscheduled_metadata_exception",
+        "abstract": null,
+        "displayed_schedule": null,
+        "paper_link_verification": "Primary link observed in official conference metadata; OpenReview presented a browser verification challenge and was not inspected",
+        "evidence_metadata_event_id": 10007627,
+        "metadata_source_url": "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
+        "raw_oral_sourceid": null,
+        "raw_oral_paper_url": null,
+        "notes": [
+          "Official Accept (Oral) decision but no oral event, session, start time or end time in full official metadata; retained in accepted-oral corpus."
+        ]
+      }
+    ],
+    "event_type_counts": {
+      "Poster": 5353,
+      "Oral": 223,
+      "Blog Track Poster": 58,
+      "Journal Track Poster": 57
+    },
+    "main_conference_filter": "Poster records with decision exactly Accept (Oral), joined to Oral related_events; excludes Blog Track Poster and Journal Track Poster.",
+    "link_reconciliation": "223 oral records have negative synthetic source IDs; 222 have placeholder paper_url values. True positive submission IDs and forum URLs were taken from the related original Poster records and agree with the additional OpenReview eventmedia URLs.",
+    "oral_list_pagination": "No next page; complete 223 cards present in single response"
+  },
+  "access_limits": [
+    "CVPR public miniconf events API: HTTP 403, no retry or bypass.",
+    "OpenReview forum and venue pages: Verifying your browser challenge. All further OpenReview inspection stopped; no API/PDF workaround."
+  ],
+  "privacy": "Every online batch logged CDP nonpersistent browserContextId membership and about:blank initial target before first request; Chromium launched with --incognito; no persistent profile, ordinary logged-in browser, or default web tool used."
+}

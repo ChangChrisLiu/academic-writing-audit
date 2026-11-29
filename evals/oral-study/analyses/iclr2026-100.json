@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-100",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract contrasts conversational use with single-turn evaluation, reports degradation under gradual specification, and separates reduced best-case performance from increased variability before proposing behavioral explanations.",
+  "introduction_argument": "Episodic multi-turn tests can miss the need to revise a shared solution as requirements emerge. Sharding existing tasks permits paired comparisons, repeated simulations, and tests of premature assumptions and reliance on previous answers.",
+  "decisive_connection": "The concatenated-shards control preserves rewording while removing gradual revelation, helping distinguish information loss from interaction effects. Aptitude is the per-instruction 90th percentile; unreliability is its gap from the 10th percentile over ten runs. These are operational variation measures, not intrinsic capabilities independent of the simulator.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes when requirements arrive gradually?",
+      "visual_design": "Contrasting dialogues flank paired model movements across aptitude and unreliability axes, with annotated premature answers and assumptions.",
+      "text_relationship": "The graphic combines the observed degradation with a proposed behavioral explanation.",
+      "scope_or_issue": "Illustrative dialogue does not independently establish the cause; caption's 35% differs from the abstract's 39%."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Is the loss mainly lower potential or wider variability?",
+      "visual_design": "Metric cartoons precede aligned full/concatenated/sharded model summaries and gradual-sharding panels.",
+      "text_relationship": "The repeated layout makes preserved upper performance and widening ranges directly comparable.",
+      "scope_or_issue": "Percentile ranges are outcome variability, not confidence intervals; gradual sharding covers two models and 31 instructions."
+    }
+  ],
+  "transferable_lesson": "Design a control that removes the proposed difficulty while retaining incidental changes introduced by the evaluation transformation.",
+  "limits": "Complete opening and main body read; Figures 2–5 caption/body only. Appendix causal analyses unverified. May 2025 preprint uses simulated English analytical tasks; translation showed no degradation, and current-model behavior is untested.",
+  "title": "LLMs Get Lost In Multi-Turn Conversation",
+  "pdf_sha256": "d77f8955d696beabde2a6ed85b43d64fb81b2b496e76474d6f97607e5a164cbc",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2505.06120v1",
+    "author_version_url": "https://arxiv.org/abs/2505.06120v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2505.06120v1",
+  "inventory_title": "LLMs Get Lost In Multi-Turn Conversation",
+  "source_kind": "author version; accepted final text not verified"
+}

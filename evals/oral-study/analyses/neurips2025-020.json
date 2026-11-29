@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-020",
+  "title": "Boosting Knowledge Utilization in Multimodal Large Language Models via Adaptive Logits Fusion and Attention Reallocation",
+  "pdf_sha256": "54c51b7665f1ed5afd1dc132f969e5f7aac587345d217759178cb6419d2787eb",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Knowledge-intensive failures motivate retrieval, but retrieval alone leaves utilization errors. Two proposed causes map to attention reallocation and logits fusion, followed by broad performance claims. Repeated training-free/superiority phrases replace a concrete closing result.",
+  "introduction_argument": "Parametric knowledge limits lead to external context. Even accurate retrieval leaves errors; visual/context attention and knowledge conflict explain complementary failure routes. Unreliable context also makes blind contextual preference undesirable, motivating adaptive balancing.",
+  "decisive_connection": "The solution must use reliable context without surrendering useful parametric information when retrieval is poor.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does retrieval quality affect answers and improvement?",
+      "visual_design": "Paired accuracy bars across ground-truth and ranked retrieval, with a no-retrieval horizontal baseline.",
+      "text_relationship": "Introduces the reliability tradeoff and shows improvement over MRAG at each displayed level.",
+      "scope_or_issue": "Truncated bar baseline magnifies differences; higher accuracy does not demonstrate the caption claim of fully exploiting knowledge."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where are the two interventions applied?",
+      "visual_design": "Shared token colors connect a dual-branch model overview to a detailed last-row attention transformation.",
+      "text_relationship": "Overview shows logits fusion while the inset makes reallocation operations explicit.",
+      "scope_or_issue": "The overview caption only names the method; branch semantics and fusion weights require body text. Attention magnitude alone is not causal proof."
+    }
+  ],
+  "transferable_lesson": "Use a diagnostic comparison to justify adaptive behavior, then make the matching interventions legible. End the abstract with a supported outcome instead of repeating generic effectiveness.",
+  "limits": "Complete abstract/introduction pp.1–2 and motivation/method pp.3–5 read; Figures 1,3,4 directly viewed. Full result tables, attention examples and ablations not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/34e1dbe95d34d7ebaf99b9bcaeb5b2be-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Boosting Knowledge Utilization in Multimodal Large Language Models via Adaptive Logits Fusion and Attention Reallocation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-013",
+  "title": "Adaptive Surrogate Gradients for Sequential Reinforcement Learning in Spiking Neural Networks",
+  "pdf_sha256": "1259b72a3b6dac8fc9393252fe83f128edacf072e1ac93a53cab47a79f871434",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Stateful spiking control has gradient and sequence-availability problems. Slope analysis motivates adaptation; a privileged guide supplies usable early trajectories. Drone-control returns close the contribution, while broad energy promises require separate measurement.",
+  "introduction_argument": "Non-differentiable neurons introduce uncertain surrogate optimization; temporal processing additionally requires warmed-up sequences. Early crashes prevent obtaining those sequences, giving a concrete learning deadlock that the guiding policy addresses.",
+  "decisive_connection": "The agent cannot learn stable recurrent control from trajectories that end before its hidden state becomes usable.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What tradeoff does surrogate slope create?",
+      "visual_design": "Aligned slope, gradient-magnitude and direction-similarity panels keep the same color mapping.",
+      "text_relationship": "Explains why neither steep nor shallow slopes are unconditionally preferable.",
+      "scope_or_issue": "Misalignment alone does not prove improved exploration; that requires the RL experiments."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the guide enable learning as the curriculum changes?",
+      "visual_design": "Reward and episode-length curves share training steps and methods.",
+      "text_relationship": "Pairs the task outcome with the proposed short-trajectory bottleneck.",
+      "scope_or_issue": "TD3 is plotted near zero reward while text says all baselines stay below−200; preserve this discrepancy rather than repeating the600-point claim."
+    }
+  ],
+  "transferable_lesson": "Explain the operational deadlock and plot both its intermediate variable and task consequence. Preserve privileged training inputs when describing a deployable policy.",
+  "limits": "Full Abstract/Introduction pages1–2 and selected methods/results read; Figures1,4 viewed. Energy is estimated, not measured on neuromorphic deployment hardware. Real-flight Figure5 not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d94b46ec30adee2bbb134f813fc9dde0-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Adaptive Surrogate Gradients for Sequential Reinforcement Learning in Spiking Neural Networks",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-010",
+  "title": "A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders",
+  "pdf_sha256": "824e067e5ec1fc6ed201700f819e44c9e4196683f3c3d1cbb57cdda0dd579126",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "SAEs seek interpretable directions; finer splitting appears promising but hierarchical features can be absorbed. A sparsity mechanism, detection metric and broad empirical investigation support the resulting interpretability concern.",
+  "introduction_argument": "Interpretability narrows through linear representations and superposition to the assumed recovery behavior of sparse coding. A hierarchical counterexample violates that expectation even when linearity and sparse activation hold, motivating measurement of the failure.",
+  "decisive_connection": "A feature can reconstruct correctly while failing as a faithful concept detector because activating fewer hierarchical latents satisfies the optimization objective.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can reconstruction and interpretability disagree?",
+      "visual_design": "Parallel encoder/decoder tables compare ideal and absorbed encodings of one nested concept.",
+      "text_relationship": "A small concrete example explains the causal incentive before the metric.",
+      "scope_or_issue": "This conceptual case establishes possibility, not frequency."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does introducing co-occurrence produce the predicted change?",
+      "visual_design": "Matched encoder/decoder heatmaps compare independent and hierarchical synthetic features.",
+      "text_relationship": "Controlled toy data connects the proposed mechanism to learned directions.",
+      "scope_or_issue": "Ground-truth directions are available here; LLM feature truth is a separate issue."
+    },
+    {
+      "id": "Figure 3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What do the changed directions mean?",
+      "visual_design": "A compact logical table translates the heatmap into activation conditions and reconstruction components.",
+      "text_relationship": "Closes the mechanism explanation.",
+      "scope_or_issue": "Interpretation is specific to this toy setup."
+    }
+  ],
+  "transferable_lesson": "Explain a failure by separating the objective being optimized from the property the reader expects. Pair a minimal counterexample with a controlled test.",
+  "limits": "Full Abstract/Introduction pages1–2 and toy-model text read; Figures1–3 viewed. Large-scale SAE results/appendix not visually audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/764ff7477b8e24dbe01531f6791e8bdf-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders",
+  "source_kind": "official proceedings PDF"
+}

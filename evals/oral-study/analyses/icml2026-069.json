@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-069",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces simultaneous direction and profile learning, promises information-exponent-controlled convergence despite negative initial alignment, and connects the population analysis to a Hermite-kernel implementation.",
+  "introduction_argument": "A flexible scalar profile makes single-index learning a tractable model of representation learning. Hermite coordinates expose the feedback between geometric alignment and function estimation, allowing a direct comparison with fixing the true profile in advance.",
+  "decisive_connection": "Adaptive coefficients can compensate for a reversed direction: convergence to minus the target direction with parity-flipped coefficients still recovers the same predictor. The claim concerns this joint predictive equivalence, not correction of every initialization toward the positive direction. Fast coefficient adjustment precedes slow alignment growth and eventual exponential convergence.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What produces the three learning phases?",
+      "visual_design": "Three coefficient–alignment phase portraits overlay quasi-static curves; a fourth panel plots all variables against logarithmic time.",
+      "text_relationship": "The plots translate the proof sketch's timescale separation into trajectories.",
+      "scope_or_issue": "Direct ODE simulation illustrates the population model rather than independently validating its assumptions."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the mechanism survive empirical optimization?",
+      "visual_design": "Individual seed trajectories are split by final alignment sign, preserving abrupt transitions.",
+      "text_relationship": "Parity changes show how opposite directions can encode the same target.",
+      "scope_or_issue": "A truncated polynomial example and controlled initialization support qualitative persistence, not sample-complexity guarantees."
+    }
+  ],
+  "transferable_lesson": "Plot individual trajectories when averaging would erase the transition that the theory explains.",
+  "limits": "Read main pages 1–9 and both figures. Gaussian population assumptions, profile regularity, and information exponent bound the theorem. Finite-sample theory remains open; appendix proofs were not audited.",
+  "title": "Joint Learning in the Gaussian Single Index Model",
+  "pdf_sha256": "39adfdb6467bd65788c181b06be40c0a921fc3ac04dec42f60644482735ad4a4",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/pillaud-vivien26a/pillaud-vivien26a.pdf",
+  "inventory_title": "Joint Learning in the Gaussian Single Index Model",
+  "source_kind": "official proceedings PDF"
+}

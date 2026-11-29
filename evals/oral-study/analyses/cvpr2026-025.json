@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-025",
+  "title": "Data Leakage Detection and De-duplication in Large Scale Geospatial Image Datasets",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Works"
+  },
+  "abstract_progression": "The audit population comes first, followed by substantial duplication/leakage findings, then a perceptual-hash validation pipeline and its intended reliability benefit.",
+  "introduction_argument": "Remote-sensing applications establish dependence on data quality. Convenient polygon annotations and formats explain AICrowd's adoption. Manual observations contrast its problems with two other datasets, motivating an accessible audit pipeline rather than another predictive model.",
+  "decisive_connection": "A popular benchmark's convenient format does not ensure independent evaluation; repeated source imagery can undermine reported generalization.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is image similarity encoded efficiently?",
+      "visual_design": "A dimension-labeled flow converts an example tile through downsampling, cosine frequencies, thresholding and flattening into a hash.",
+      "text_relationship": "Caption defines each transformation; body adds rotations/flips and exact hash matching for the audit.",
+      "scope_or_issue": "Hash equality is a candidate-duplicate criterion, not proof of identical geographic content."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Are reported overlaps visibly plausible?",
+      "visual_design": "Four validation rows align three training copies with filenames under every image.",
+      "text_relationship": "Provides inspectable examples supporting the aggregate leakage table.",
+      "scope_or_issue": "Examples establish existence, not the reported prevalence or downstream score inflation."
+    }
+  ],
+  "transferable_lesson": "For an audit, identify the population and failure magnitude early, then provide traceable instances and an explicit detection rule.",
+  "limits": "Complete abstract/Introduction and audit text read. Figures 3–4 captions only; supplement uninspected. Abstract conflates identical copies with exact/augmented duplicates; body distinguishes 93.45% direct validation overlap from augmented matching. Hash false positives are acknowledged.",
+  "pdf_sha256": "b72398293d9103e5d55e4510a43ac2b96c46bc3636d6458ad5b6e35d6a9186d4",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Adimoolam_Data_Leakage_Detection_and_De-duplication_in_Large_Scale_Geospatial_Image_CVPR_2026_paper.pdf",
+  "inventory_title": "Data Leakage Detection and De-duplication in Large Scale Geospatial Image Datasets",
+  "source_kind": "official proceedings PDF"
+}

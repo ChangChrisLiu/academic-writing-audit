@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-023",
+  "title": "CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Weak grounding and factual inconsistency motivate an error-aware curriculum; public-data multitask training and harder-sample emphasis lead to grounding, report-quality and hallucination-reduction results.",
+  "introduction_argument": "Clinical report automation establishes usefulness and reliability requirements. Domain tuning does not guarantee grounding, and even grounded models can associate anatomy with unsupported pathology. Anatomy-centered supervision and adaptive sampling address this specific failure while keeping data requirements limited.",
+  "decisive_connection": "Locating the correct anatomical region and describing it accurately are distinct obligations; both localization and textual errors must influence training allocation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can a localized report still invent a finding?",
+      "visual_design": "Identical clavicle prompts and X-rays pair approximate boxes with contrasting fracture/no-abnormality descriptions.",
+      "text_relationship": "Makes the introduction's false-positive problem concrete despite plausible localization.",
+      "scope_or_issue": "Pathology interpretation is the authors' annotated example, not an independent clinical judgment from this reading."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does measured error alter learning?",
+      "visual_design": "A curriculum block links anatomy score bars, datasets and repeated stages; task icons map training supervision to evaluation datasets.",
+      "text_relationship": "Caption supplies periodic validation, IoU/text metrics and sampling updates; body distinguishes inter- and intra-dataset weighting.",
+      "scope_or_issue": "Small icons require the caption to clarify held-out and zero-shot evaluation roles."
+    }
+  ],
+  "transferable_lesson": "For reliability claims, show a counterexample where one apparently successful component still permits the consequential failure, then explain the supervision that addresses both.",
+  "limits": "Complete abstract/Introduction and curriculum text read. Figure 3 caption only; supplement uninspected. No-additional-data means reused public annotations, including derived instruction instances; benchmark improvements do not establish clinical deployment safety.",
+  "pdf_sha256": "dcd0521f841b8de4ad217c9b9eb6823c5f5a490611d9eb0df6017ae063445b27",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Messina_CURE_Curriculum-guided_Multi-task_Training_for_Reliable_Anatomy_Grounded_Report_Generation_CVPR_2026_paper.pdf",
+  "inventory_title": "CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation",
+  "source_kind": "official proceedings PDF"
+}

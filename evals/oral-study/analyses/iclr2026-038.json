@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-038",
+  "title": "Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models: Characterization and Learning",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Problem Setup."
+  },
+  "abstract_progression": "Restrictive latent-structure assumptions motivate an identifiability gap; equivalence characterization introduces edge ranks, traversal, and discovery up to the identifiable class.",
+  "introduction_argument": "Scientific examples establish latent-variable relevance. The account distinguishes FCI's observed-variable information from latent-structure recovery, then explains why parametric progress retains restrictions. Equivalence becomes the prerequisite for three nested questions: characterize, traverse, and learn.",
+  "decisive_connection": "Knowing which graphs observational data cannot distinguish defines a legitimate discovery target before designing an algorithm to recover it.",
+  "figures": [
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How can a global path constraint become locally manipulable?",
+      "visual_design": "Consistent colored vertex groups link a directed bottleneck graph, bipartite matching, and support matrix; four red matches map directly to highlighted diagonal entries.",
+      "text_relationship": "The caption walks through the dual ranks numerically while the body explains why path ranks alone are operationally cumbersome.",
+      "scope_or_issue": "A worked construction illustrates the theorem, not its proof or empirical rank-estimation reliability."
+    },
+    {
+      "id": "3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What does traversing an equivalence class mean?",
+      "visual_design": "Six consistently laid-out graphs retain square latent and circular observed nodes; solid horizontal links denote edge changes and dashed vertical links cycle reversals.",
+      "text_relationship": "An adjacent example checks one permissible addition; the theorem generalizes the two operations.",
+      "scope_or_issue": "The inter-graph links represent transformations, not causal edges. This finite example does not imply all classes are small."
+    }
+  ],
+  "transferable_lesson": "For identifiability work, let the introduction establish the recoverable object before presenting an algorithm, and let figures preserve mappings across mathematical representations.",
+  "limits": "Full abstract/introduction and central theory read. Figures 1,4–8 caption-only; proofs unaudited. Structural-assumption-free retains linear non-Gaussian, invertibility, faithfulness, and oracle-OICA conditions. March 2026 arXiv v1.",
+  "pdf_sha256": "66082a334b5a47764986523859d845f81c562546534692c9005dfb7d2930580c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2603.04780",
+  "inventory_title": "Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models: Characterization and Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

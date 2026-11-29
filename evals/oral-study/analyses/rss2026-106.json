@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-106",
+  "title": "Stabilizing 3D Continuum-Arm Rollouts via Equilibrium Anchoring and Feature-Lifted Residual Learning",
+  "pdf_sha256": "73192b665cb8005c7a3a0a149a4b71373ea005603f9fcd1a0609f4d2dec66a77",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies recursive drift under shifted actuation, divides steady response from transient mismatch, assigns static and dynamic data distinct roles, and reports rollout accuracy, stability, and additional hardware/benchmark checks.",
+  "introduction_argument": "The introduction compares biased physical models with drifting learned predictors, then explains why ordinary additive residuals do not explicitly anchor equilibrium. A contractive update and prior-consistent residual targets answer separate needs, motivating matched input sequences and both error and failure metrics.",
+  "decisive_connection": "A separately learned steady response can constrain recursive drift while residual learning restores dynamics that an equilibrium estimate cannot represent.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why combine an equilibrium prior and a residual?",
+      "visual_design": "Three matched shape overlays compare stable bias, transient accuracy with drift, and their intended combination.",
+      "text_relationship": "The introduction invokes this tradeoff; the caption explicitly identifies illustrative, unscaled error insets.",
+      "scope_or_issue": "The scorecard is conceptual and must not be treated as measured performance."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where and across which trajectories does anchoring improve prediction?",
+      "visual_design": "Temporal and backbone-position error panels share method ordering, followed by one coordinate trace and per-trajectory boxplots.",
+      "text_relationship": "The body distinguishes aggregate geometric RMSE from time-averaged shape-error distributions and notes modest gains over residual-only prediction.",
+      "scope_or_issue": "Uncertainty bands summarize trajectory variation; the example trace is not the aggregate."
+    }
+  ],
+  "transferable_lesson": "Separate a conceptual tradeoff illustration from measured distributions, and explain aggregation changes before comparing their rankings.",
+  "limits": "Table I lists Hybrid orientation error below Residual, contradicting the nearby prose that calls Residual best and assigns Hybrid the Neural Hybrid value. Selected coverage does not audit stability proofs.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p106.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p106.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p106.pdf",
+  "inventory_title": "Stabilizing 3D Continuum-Arm Rollouts via Equilibrium Anchoring and Feature-Lifted Residual Learning",
+  "source_kind": "official proceedings PDF"
+}

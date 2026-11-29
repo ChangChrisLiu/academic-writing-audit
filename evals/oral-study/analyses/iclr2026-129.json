@@ -1,0 +1,40 @@
+{
+  "id": "iclr2026-129",
+  "title": "On The Surprising Effectiveness of a Single Global Merging in Decentralized Learning",
+  "pdf_sha256": "d3aba493d9fb322d02070f81c6058eeeb3bf858a720bfc3db8ae159f435739da",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract turns a communication constraint into a scheduling question, reports the late-communication and final-merge observations, then introduces a convergence interpretation. Its final broad promise and release sentence weaken the empirical ending. A single final global merge still follows nonzero peer communication.",
+  "introduction_argument": "The introduction narrows from distributed computation to scarce communication, distinguishes spatial graph design from temporal allocation, and tests communication windows before asking whether one final merge is enough. This question-to-experiment progression is useful. Boxed questions, surprise labels and contribution lists repeat the same observation rather than adding reasoning.",
+  "decisive_connection": "Poor individual-model accuracy does not imply that their parameter average is poor; sparse communication may preserve mergeability without producing local consensus, so the evaluation must distinguish local models from a hypothetical or actual merged model.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes at the final merge, and what training preceded it?",
+      "visual_design": "Two accuracy trajectories show a final jump; a loss-surface panel and three network schematics explain the setups.",
+      "text_relationship": "Links the headline observation to communication structure and a geometric interpretation.",
+      "scope_or_issue": "The landscape uses16 agents while the accuracy panels use32. A 2D projection is illustrative, and final global merging is not communication-free learning."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "When should the same high-communication window occur?",
+      "visual_design": "Window-position bars distinguish peak from final accuracy; a separate panel compares local and counterfactual averaged models with sparse versus zero communication.",
+      "text_relationship": "Tests temporal allocation and separates mergeability from already-achieved local performance.",
+      "scope_or_issue": "Counterfactual averaging is evaluation, not an operation performed at every training round. Peak and final bars answer different questions; isolated decreases should not be flattened into strict monotonicity."
+    }
+  ],
+  "transferable_lesson": "Build the opening around a surprising measured distinction, then design the figure to make that distinction explicit. Keep a counterfactual diagnostic separate from the deployed training protocol.",
+  "limits": "Full Abstract/Introduction pages1–3 and metric, experiment and theory4–8 read; Figures1–2 viewed. Theorem1 uses common initialization and an implicit remainder; matching-rate discussion adds progressive-sharpening and gradient conditions. Its printed strict inequality for every PSD matrix needs qualification at the zero matrix. These theory conditions do not establish the entire cross-initialization empirical narrative. No full proof audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2507.06542v4",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "On The Surprising Effectiveness of a Single Global Merging in Decentralized Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

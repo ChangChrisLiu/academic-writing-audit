@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-133",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract reframes reliability from repeated success inside a fixed app to stability across app variations. A configurable ecosystem enables repeated evaluation, revealing large performance changes and altered failure behaviors.",
+  "introduction_argument": "The Introduction starts with deployment trust, then shows why cloned environments omit design and content shifts. OpenApps exposes configurable state, lightweight execution, and direct UI interaction so researchers can intervene on the environment while retaining task identity and deterministic success checks.",
+  "decisive_connection": "The experimental intervention follows the motivation: fifteen simple tasks are rerun under curated appearance/content variants. Underlying-state checks allow multiple valid action paths while checking collateral changes. This makes environment sensitivity measurable, although full-state access alone does not independently prove immunity to reward exploitation.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What can vary, and why does it matter?",
+      "visual_design": "App screenshots lead to configuration examples and paired success bars.",
+      "text_relationship": "Connects editable environments to the overlooked reliability axis.",
+      "scope_or_issue": "Illustrated variants are a curated subset, not deployment-frequency sampling."
+    },
+    {
+      "id": "Figure 5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How much variation does a fixed environment miss?",
+      "visual_design": "Paired horizontal spans compare within-version and across-version reward deviations.",
+      "text_relationship": "The larger orange spans directly support the reliability distinction.",
+      "scope_or_issue": "Spans encode standard deviations, not confidence intervals; low variance alone need not imply success."
+    }
+  ],
+  "transferable_lesson": "Build the benchmark intervention around the missing evaluation axis, then display the additional variability it exposes.",
+  "limits": "Complete opening and selected main text through page 9 read. Figures 2–4 and 6 body/captions only; page 7 rendered only. Appendix unread. Headline ranges exclude universally failed tasks; agents use different supported observation interfaces. Available preprint not independently verified accepted-final.",
+  "title": "OpenApps: Simulating Environment Variations to Measure UI Agent Reliability",
+  "pdf_sha256": "7a9c73023bb848b7762a2712c42905556bf85d07c004491b759a0969789fe5d8",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2511.20766v1",
+    "author_version_url": "https://arxiv.org/abs/2511.20766v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2511.20766v1",
+  "inventory_title": "OpenApps: Simulating Environment Variations to Measure UI Agent Reliability",
+  "source_kind": "author version; accepted final text not verified"
+}

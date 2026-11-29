@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-152",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Preference alignment motivates value-based control. Three gaps—hierarchical extraction, intensity measurement, and steerability—lead to embeddings, a ranked database, and an anchor evaluator, followed by steering analyses.",
+  "introduction_argument": "The opening distinguishes enduring motivations from contextual preferences, then defines an end-to-end requirement. It links representation and measurement infrastructure to the empirical question of how models respond to graded, potentially conflicting targets.",
+  "decisive_connection": "Relative rankings anchor output evaluation to a reusable reference database. Although reported on the same numerical range, scores are fitted separately per value and cannot establish a globally comparable intensity scale across values.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does extraction-to-steering-to-evaluation mean concretely?",
+      "visual_design": "Two illustrative profiles steer the same conflict question; colored phrases connect values to outputs and anchor scores.",
+      "text_relationship": "The repeated query makes the intended behavioral contrast visible.",
+      "scope_or_issue": "Examples illustrate profiling, not validation of an individual's or profession's authentic values."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where do intensity scores come from?",
+      "visual_design": "Separate database-construction and response-evaluation lanes show ranking, aggregation, calibration, and human review.",
+      "text_relationship": "The shared database connects the two procedures without conflating them.",
+      "scope_or_issue": "Human review targets flagged cases; most labels remain model-mediated."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What control and representation differences are observable?",
+      "visual_design": "Signed intensity bars align values and prompting conditions against default dots; grouped embedding metrics sit below.",
+      "text_relationship": "Asymmetric shifts support graded steering rather than unrestricted controllability.",
+      "scope_or_issue": "No uncertainty displayed; embedding metrics assess the constructed taxonomy."
+    }
+  ],
+  "transferable_lesson": "Explain the measurement infrastructure before interpreting differences in the measured behavior.",
+  "limits": "Complete opening and main text read. Figures 2 and 6–8 caption/body only; appendix unverified. Textual value expression and demographic modal-answer prediction do not establish real-world value alignment.",
+  "title": "VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models",
+  "pdf_sha256": "5306e66a84fa8f5810bdd92601ab58b7693ccd4b329b77781e42bbef71ab1567",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26r/kim26r.pdf",
+  "inventory_title": "VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models",
+  "source_kind": "official proceedings PDF"
+}

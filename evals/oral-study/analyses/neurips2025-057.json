@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-057",
+  "title": "Mean Flows for One-step Generative Modeling",
+  "pdf_sha256": "c0b560a099c17966bbb0bb293f6c8d295f4a5a5f47b5698b4f26bd2d0f793caa",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The proposed one-step framework is immediately explained through average rather than instantaneous velocity. An identity supplies the training principle, then a bounded ImageNet FID result closes the substantive account. Six content sentences plus a code sentence are concise, though the future-research flourish dilutes the result ending.",
+  "introduction_argument": "Distribution transport narrows to flow fields, iterative sampling and the limitations of network-level consistency constraints. Defining an underlying average-velocity field provides a conceptual alternative, followed by learnability, guidance and measured performance. The introduction progresses in prose without a contribution list.",
+  "decisive_connection": "Learning displacement per interval can replace numerical integration at inference, provided the field can be trained through an accessible identity.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What quality and training cost are achieved with one-step generation?",
+      "visual_design": "Compute-versus-FID bubbles encode parameter count beside generated examples.",
+      "text_relationship": "Places the main performance claim before the conceptual explanation.",
+      "scope_or_issue": "One step is not always one function evaluation: the caption explicitly identifies IMM guidance as two NFEs."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why can straight conditional paths still require integration?",
+      "visual_design": "Conditional and marginal flow diagrams separate crossing pairs from the averaged field.",
+      "text_relationship": "Supports the distinction between conditional straightness and curved marginal trajectories.",
+      "scope_or_issue": "Curvature is not attributed solely to neural approximation."
+    },
+    {
+      "id": "Figure 3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does average velocity differ geometrically from instantaneous velocity?",
+      "visual_design": "Tangent and displacement directions share a curve; three time-conditioned fields extend the distinction.",
+      "text_relationship": "Turns the central definition into a visible relation.",
+      "scope_or_issue": "Exact field identities do not certify that a finite trained network learns them exactly."
+    },
+    {
+      "id": "Figure 4 and Table 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How does quality vary with size, training and NFE?",
+      "visual_design": "Training curves and explicitly grouped comparison tables separate sampling regimes.",
+      "text_relationship": "Bounds the headline result and contextualizes the one-step gain.",
+      "scope_or_issue": "Other model families are reference comparisons; the longer-trained two-NFE model is not the headline one-NFE setting."
+    }
+  ],
+  "transferable_lesson": "A useful central figure shows the relation that makes the method plausible. Keep the definition, tractable training surrogate and empirical approximation distinct while maintaining a single narrative.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant field/training/results pp.3–5,9 read; Figures 1–4 viewed. Full guidance derivation and all ablations not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6d13e085b79d454da5910e4ca82a3d9d-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Mean Flows for One-step Generative Modeling",
+  "source_kind": "official proceedings PDF"
+}

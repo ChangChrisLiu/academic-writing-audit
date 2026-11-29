@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-101",
+  "title": "VRA: Grounding Discrete-Time Joint Acceleration in Voltage-Constrained Actuation",
+  "pdf_sha256": "f5a714912171254f94dc93b1e8673d59022d2b953d74705a748c64b2cc81d122",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The short abstract names a familiar kinematic constraint, exposes its unrealizable actuator commands, proposes an acceleration-level interface, and ends with hardware consistency and oscillation outcomes.",
+  "introduction_argument": "The introduction separates two mismatches: actuator physics is omitted from admissibility, and discrete reasoning assumes transitions that continuous hardware may not execute. It locates the missing abstraction at the joint interface, then limits its contribution to realizable acceleration rather than whole-body safety guarantees.",
+  "decisive_connection": "Constraint reasoning cannot protect the intended motion if the actuator cannot execute the state transition on which that reasoning depends.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where does admissibility stop implying executability?",
+      "visual_design": "Set sketches and paired robot outcomes sit above a system/joint/actuator chain identifying the intervention point.",
+      "text_relationship": "The first two introduction paragraphs explicitly assign motivation and scope to panels a and b.",
+      "scope_or_issue": "The sets are conceptual; operational bounds require the subsequent current/acceleration construction."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Do the actuator-aware limits remove voltage-unrealizable commands?",
+      "visual_design": "Stacked realized/unrealized proportions compare methods across two motors and two operating regimes, with repeat markers.",
+      "text_relationship": "Section V-B keeps hardware and low-level settings matched and interprets saturation as execution evidence.",
+      "scope_or_issue": "These are actuator-level tests; later whole-body behavior is a separate validation step."
+    }
+  ],
+  "transferable_lesson": "An interface contribution can be motivated by showing exactly which assumed implication fails between adjacent system levels.",
+  "limits": "Official PDF title differs from inventory and is preserved. Extraction includes obsolete hidden figure text; actual rendered labels were checked. Final current projection remains necessary for model mismatch, so kinematic bounds alone are not claimed sufficient.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Grounding Discrete-Time Joint-Level Acceleration Bounds in Voltage-Constrained Actuation",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p101.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p101.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p101.pdf",
+  "source_kind": "official proceedings PDF"
+}

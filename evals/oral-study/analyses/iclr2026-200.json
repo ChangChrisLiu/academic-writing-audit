@@ -1,0 +1,81 @@
+{
+  "id": "iclr2026-200",
+  "title": "TRACE: Your Diffusion Model is Secretly an Instance Edge Detector",
+  "pdf_sha256": "dc63ec1b53dbbfd93c4a8c1621a3218d320820a4b3aedb1799d69ae8ef331a24",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Frames instance annotation as a scaling obstacle, reveals transient instance structure in diffusion attention, extracts boundary pseudo-labels, and distills a one-pass predictor before reporting segmentation improvements.",
+  "introduction_argument": "The introduction distinguishes cross-image semantic grouping from separating neighboring instances. It uses that mismatch to motivate looking inside diffusion self-attention, then gives each step a purpose: locate informative time, turn attention differences into edges, and remove repeated inversion from deployment.",
+  "decisive_connection": "The first figure makes the hidden boundary signal visible; the method figure separates discovering supervision from learning an efficient predictor of that supervision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where is instance separation visible inside a generator?",
+      "visual_design": "Time-indexed self- and cross-attention maps contrast semantic grouping with boundary emergence; a second branch shows extraction and refinement.",
+      "text_relationship": "The opening uses the two panels to move from observation to the three-stage method.",
+      "scope_or_issue": "An illustrative attention visualization motivates the signal but does not establish universal instance emergence."
+    },
+    {
+      "id": "4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can expensive per-image discovery become one-pass inference?",
+      "visual_design": "Frozen-backbone pseudo-edge generation sits above a trainable decoder pathway and a progression of closing edge gaps.",
+      "text_relationship": "The caption distinguishes training from inference; methods specify uncertainty masking, reconstruction loss, and LoRA adaptation.",
+      "scope_or_issue": "Self-distillation uses generated edges, while downstream masks still depend on a separate segmentation pipeline."
+    }
+  ],
+  "transferable_lesson": "For repurposed pretrained knowledge, distinguish where a signal is discovered, how it becomes supervision, and what computation remains at inference.",
+  "limits": "Instance-label-free learning still depends on pretrained data and, for panoptic tasks, image tags. Figure 2 was also viewed; Figures 3, 5, and 6 were caption/text only. Gains concern differing protocols. February author-version accepted-final equivalence remains unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=BjElYlJKMj",
+  "source_pdf_url": "https://arxiv.org/pdf/2503.07982v4",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2503.07982v4",
+  "author_version_updated": "2026-02-25T14:42:58Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2503.07982v4",
+  "inventory_title": "TRACE: Your Diffusion Model is Secretly an Instance Edge Detector",
+  "source_kind": "author version; accepted final text not verified"
+}

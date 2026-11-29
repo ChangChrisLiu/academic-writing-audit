@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-124",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract motivates exact inversion for generative differential equations, presents a reusable reversible solver construction, then connects numerical guarantees to reconstruction, editing, and molecular sampling.",
+  "introduction_argument": "The Introduction makes inversion an application requirement rather than a cosmetic numerical property. Prior reversible methods’ order, stability, and stochastic limitations motivate combining exponential transformations with an algebraically invertible coupled-state scheme.",
+  "decisive_connection": "Lawson transformations isolate a convenient semilinear problem; a base Runge–Kutta scheme is wrapped in reversible coupled updates. Stochastic reversal reuses the same Brownian realization through seeded reconstruction. Algebraic inverse consistency remains distinct from discretization accuracy and finite-precision stability.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What exactly is being reversed?",
+      "visual_design": "Forward solid and backward dashed trajectories either separate or land on identical discrete points.",
+      "text_relationship": "The schematic introduces the desired round-trip property before solver construction.",
+      "scope_or_issue": "Zero error refers to exact-arithmetic reversal of iterates, not exact recovery of the continuous solution."
+    },
+    {
+      "id": "Figure 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does algebraic reversibility survive actual arithmetic?",
+      "visual_design": "Log-scale grouped bars compare latent reconstruction error at three step counts.",
+      "text_relationship": "FP32 results show very small Rex error and expose another solver’s worsening error with additional steps.",
+      "scope_or_issue": "The experiment excludes VAE reconstruction error and fixes guidance; latent MSE is not image-editing quality or likelihood correctness."
+    }
+  ],
+  "transferable_lesson": "Separate a structural numerical guarantee from the measured errors and downstream metrics it is expected to improve.",
+  "limits": "Complete opening and relevant construction, theorem statements, reconstruction and Boltzmann results read. Figures 2–3 and 5–9 caption-only. Arbitrary-order inheritance and nonzero stability are established for Rex ODEs; the stated SDE order theorem concerns Princeps. Appendix proofs were not audited.",
+  "title": "Rex: A Family of Reversible Exponential (Stochastic) Runge-Kutta Solvers",
+  "pdf_sha256": "cf0127e8f3e819d4c2929b2fceff663bbeb2b4411e3ac35406ebab12d67bd1fa",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/blasingame26a/blasingame26a.pdf",
+  "inventory_title": "Rex: A Family of Reversible Exponential (Stochastic) Runge-Kutta Solvers",
+  "source_kind": "official proceedings PDF"
+}

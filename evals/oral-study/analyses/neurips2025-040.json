@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-040",
+  "title": "GnnXemplar: Exemplars to Explanations - Natural Language Rules for Global GNN Interpretability",
+  "pdf_sha256": "dc99f0f6940395a05d657e7c27a5231a054a42ae2ddcc0b3361c0a4c2669949f",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Opaque node classification narrows to global explanations and the failure of motifs on large attributed graphs. Exemplars and rule discovery answer representativeness and interpretability, ending with fidelity and a preference study. The eight-sentence abstract devotes substantial space to implementation.",
+  "introduction_argument": "The combined introduction/related-work section defines local versus global explanation, introduces exemplar theory, then details large-graph challenges. Returning to exemplar theory in contributions repeats motivation. A tighter chain would move from motif failure to representative embedding neighborhoods to readable signatures.",
+  "decisive_connection": "When exact attributed motifs rarely repeat, representative neighborhoods in the learned embedding can support approximate global rules.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do graph embeddings become global rules?",
+      "visual_design": "A winding pipeline connects distances, nearest-neighbor sets, reverse sets, coverage selection and signatures.",
+      "text_relationship": "Locates exemplar selection before rule generation.",
+      "scope_or_issue": "The one-line caption leaves reverse-neighbor notation and class aggregation to the body; decorative icons do not explain those operations."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How are proposed rules checked and revised?",
+      "visual_design": "Prompt, executable rule, validation feedback and a stopping decision form a loop.",
+      "text_relationship": "Makes self-refinement operational rather than rhetorical.",
+      "scope_or_issue": "Accuracy is agreement with the GNN, not ground-truth correctness; validation feedback is used for refinement."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do selection and refinement each improve fidelity?",
+      "visual_design": "Paired ablation bars with error bars isolate two components across five datasets.",
+      "text_relationship": "Connects the two design choices to measurable effects.",
+      "scope_or_issue": "Fidelity does not establish causal internal explanations or human understanding; the separate 60-person study measures modality preference, not comprehension accuracy."
+    }
+  ],
+  "transferable_lesson": "Define what an explanation is intended to match before describing it as faithful. Distinguish preference, comprehensibility and correctness, and avoid repeating a conceptual analogy in several sections.",
+  "limits": "Complete abstract/combined introduction pp.1–3 and selected method/results pp.4,7,9–10 read; Figures 1–3 viewed. No full statistics or explanation-faithfulness audit performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/698b6c484ca4988c9aa21f8d965a7f90-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "GnnXemplar: Exemplars to Explanations - Natural Language Rules for Global GNN Interpretability",
+  "source_kind": "official proceedings PDF"
+}

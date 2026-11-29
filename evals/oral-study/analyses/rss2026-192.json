@@ -1,0 +1,84 @@
+{
+  "id": "rss2026-192",
+  "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance",
+  "pdf_sha256": "850e265228117492cce9b30ec804197cdc79abec926bff3fe8b38c0c4259b3a7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links spatially allocated compliance to strength, repeatability, fragile-object manipulation, grasp diversity, and an inexpensive open hand.",
+  "introduction_argument": "The Introduction resolves rigid-hand damage and soft-hand unpredictability by assigning compliant material to joints and rigid material to load-bearing links. Rolling contacts make this division mechanically repeatable.",
+  "decisive_connection": "The proposed material allocation matters because it must preserve control while tolerating uncertain contact.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is compliance placed, and what does it enable?",
+      "visual_design": "Five panels combine the forearm-mounted hand, chopsticks, ball, labeled PLA/TPU finger, and surface conformity.",
+      "text_relationship": "The caption maps material roles to the Introduction’s central design argument.",
+      "scope_or_issue": "The abstract incorrectly locates motors on fingers; caption and design section place them in the forearm."
+    },
+    {
+      "id": "10",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does the design help users handle difficult objects?",
+      "visual_design": "Paired grouped bars compare completion time and success across five named objects; Figure 9 shows the objects alongside.",
+      "text_relationship": "The body specifies two separate ten-person groups and fixed pre-grasp arm poses.",
+      "scope_or_issue": "Ball performance is confounded by hand bulk; faster completion is only a proxy for cognitive effort."
+    }
+  ],
+  "transferable_lesson": "Translate a material-design thesis into both a labeled physical example and task-specific consequences.",
+  "limits": "The comparison uses a modified LEAP with matched motors. Motor-encoder repeatability does not directly measure fingertip accuracy. The user study isolates finger teleoperation; it does not establish autonomous manipulation performance.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "10",
+      "9"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "10"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "9"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p192.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p192.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p192.pdf",
+  "inventory_title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance",
+  "source_kind": "official proceedings PDF"
+}

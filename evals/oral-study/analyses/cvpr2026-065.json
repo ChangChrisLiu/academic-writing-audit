@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-065",
+  "title": "MDCS-MoAME: Multi-directional Composite Scanning with Mixture of Attention and Mamba Experts for Cancer Survival Prediction",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Introduces complementary pathology/genomics, diagnoses serialization and heterogeneous fusion, then maps scanning, expert selection and alignment to those bottlenecks before reporting five-dataset results.",
+  "introduction_argument": "Separates underused slide hierarchy, directional sequence bias, dispersed genomic relationships and rigid cross-modal fusion. The proposed components follow this problem list, giving a modular but densely technical rationale.",
+  "decisive_connection": "Serializing spatially adjacent regions far apart changes what a sequence model easily connects. Multiple traversal orders address this before expert routing combines modalities.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What information can ordinary serialization miss?",
+      "visual_design": "A slide/region/patch stack accompanies directional scan arrows and reordered genomic blocks.",
+      "text_relationship": "Provides a compact visual vocabulary for the introduction's first three limitations.",
+      "scope_or_issue": "The schematic motivates information access, not demonstrated biological relevance."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do scanning and adaptive fusion interact?",
+      "visual_design": "Three colored modality/scale streams pass through scanning and Mamba blocks, then routed experts, alignment and prediction; lower insets expand modules.",
+      "text_relationship": "Preserves correspondence between stated bottlenecks and architecture components.",
+      "scope_or_issue": "Dense nesting requires the prose; the embedded survival plot is not independent clinical validation."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What exactly does composite scanning change?",
+      "visual_design": "Five traversal columns show region/patch paths; a separate diagram reorders genomic intervals.",
+      "text_relationship": "Expands the otherwise ambiguous scanning label into reproducible ordering operations.",
+      "scope_or_issue": "Sequence reordering does not itself establish causal gene interactions."
+    }
+  ],
+  "transferable_lesson": "Use a simple problem schematic before a detailed architecture, keeping each proposed operation tied to a specific lost relationship.",
+  "limits": "Figures 4–6 caption starts only. Five TCGA cohorts support predictive evaluation, not prospective clinical benefit. Figure 1 labels 256-pixel patches while methodology states 512. Supplementary materials uninspected.",
+  "pdf_sha256": "11084d2a31b200f15f2b8f47e155a308d2db29012ca7dd7b6a66841ec800d7d4",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_MDCS-MoAME_Multi-directional_Composite_Scanning_with_Mixture_of_Attention_and_Mamba_CVPR_2026_paper.pdf",
+  "inventory_title": "MDCS-MoAME: Multi-directional Composite Scanning with Mixture of Attention and Mamba Experts for Cancer Survival Prediction",
+  "source_kind": "official proceedings PDF"
+}

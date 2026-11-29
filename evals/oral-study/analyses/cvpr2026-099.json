@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-099",
+  "title": "Residual Primitive Fitting of 3D Shapes with SuperFrusta",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after downstream-applications paragraph, before 2. Related Works."
+  },
+  "abstract_progression": "Editable shape assemblies face a fidelity/parsimony tradeoff; an expressive differentiable primitive and residual fitting procedure jointly improve that tradeoff; benchmarks and editing applications demonstrate utility.",
+  "introduction_argument": "The introduction separates representation limits from inference limits. Restricted primitives require excess parts, while fixed partitions or unstructured joint optimization impede fitting. The proposed primitive and alternating procedure answer these causes independently but reinforce each other.",
+  "decisive_connection": "A decomposition should adapt to what the chosen primitive can explain; unexplained residuals provide feedback for the next structural proposal.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can compactness improve without sacrificing shape detail?",
+      "visual_design": "Colored primitive assemblies spanning hollow, curved, and organic forms sit beside reconstruction-error versus primitive-count curves.",
+      "text_relationship": "Qualitative range and the two-axis tradeoff directly support the abstract's paired goals.",
+      "scope_or_issue": "Primitive count is not total parameter count or measured editing effort; the caption does not specify the plotted aggregation."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How can structure proposals and local fitting correct each other?",
+      "visual_design": "A crab passes through decomposition, initialization, optimization, and a residual loop; colored parts persist across stages.",
+      "text_relationship": "The feedback arrow explains the alternative to committing once to a segmentation.",
+      "scope_or_issue": "The no-residual exit is schematic; implementation also stops on objective saturation or iteration budget."
+    }
+  ],
+  "transferable_lesson": "When claiming to improve a tradeoff, show both axes and identify separate representation and inference causes before presenting paired contributions.",
+  "limits": "Figures 2 and 4–8 caption/text only. Core fitting/primitive definitions read. Eight parameters describe primitive shape; pose and blending add parameters. Geometric fit does not establish semantic part correctness, and optimization is not guaranteed globally optimal.",
+  "pdf_sha256": "a925c210f36c7a5687f44f1230d27c8c1c04e10d4308cedb6b89a1784cbc53bf",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ganeshan_Residual_Primitive_Fitting_of_3D_Shapes_with_SuperFrusta_CVPR_2026_paper.pdf",
+  "inventory_title": "Residual Primitive Fitting of 3D Shapes with SuperFrusta",
+  "source_kind": "official proceedings PDF"
+}

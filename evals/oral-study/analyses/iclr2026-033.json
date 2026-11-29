@@ -1,0 +1,51 @@
+{
+  "id": "iclr2026-033",
+  "title": "Differentially Private Domain Discovery",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Including subsection 1.1 Related Work; ends before Section 2 Preliminaries on page 2."
+  },
+  "abstract_progression": "The unknown-domain problem leads to missing-mass guarantees for a simple existing mechanism, downstream top-k/hitting-set extensions, and empirical competitiveness.",
+  "introduction_argument": "Industrial discovery makes the problem practical; absent absolute utility guarantees make it unresolved. Replacing cardinality with mass supplies the central reframing. Contributions progress from set union guarantees to reusable domain discovery and six-dataset tests; related work clarifies stronger versus relative guarantees.",
+  "decisive_connection": "Recovering frequent-item mass can matter more than recovering many distinct items, making a scalable baseline useful under a different explicitly justified objective.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the simpler mechanism preserve useful mass?",
+      "visual_design": "Three dataset panels align contribution-bound axes and consistent method colors; separate vertical ranges reveal within-dataset differences.",
+      "text_relationship": "The body contrasts similar missing mass with prior cardinality advantages of more expensive methods.",
+      "scope_or_issue": "WGM is competitive, not uniformly best. The brief caption omits five-trial and privacy-budget context supplied nearby."
+    },
+    {
+      "id": "2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does discovery help downstream top-k selection?",
+      "visual_design": "Repeated small-dataset panels compare purple two-stage selection with four limited-domain parameter choices as requested k increases.",
+      "text_relationship": "The text explains why large datasets are uninformative here and identifies baseline parameter changes.",
+      "scope_or_issue": "Different panel scales prohibit direct visual magnitude comparison; empirical curves do not establish the stated asymptotic guarantees."
+    }
+  ],
+  "transferable_lesson": "When changing an objective changes an algorithm's apparent value, explain that objective before presenting comparative performance.",
+  "limits": "Full abstract/introduction including related work read. Figures 3–13 caption-only; proofs not audited. Zipf assumptions concern utility, not worst-case privacy. Identity decision matches a retitled/reordered-author version; accepted-final text unverified.",
+  "pdf_sha256": "7a1f3b25fc5d0604b756d853894f42089b383794af84e6732e7e872e61ab0bc6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2603.14016v1",
+  "inventory_title": "Differentially Private Domain Discovery",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-033",
+    "status": "matched-work-author-version",
+    "basis": "Matching abstract, WGM guarantees and experiments; ICLR2026 label. Title prefix and author order differ.",
+    "accepted_final_text_verified": false
+  }
+}

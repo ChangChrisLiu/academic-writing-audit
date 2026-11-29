@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-069",
+  "title": "Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization",
+  "pdf_sha256": "d6144c28e5ccf1883c23e88ebc057c8526f0f1bb70d22e491f5c6c3dec0c340d",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract progresses from speculative decoding to multi-draft verification, its exponential program, the limit of existing reformulations and a compact convex solution. It ends with acceptance and solver runtime. Its long derivation sequence preserves dependencies but could be condensed around the distinction between knowing an optimum and constructing its sampler.",
+  "introduction_argument": "The introduction narrows decoding cost to single-step multi-draft acceptance and separates optimal acceptance values from an implementable verification distribution. Prior work solves parts of the former without an efficient solution to the latter. The proposed reduction answers that constructive gap under i.i.d. drafts, followed by repeated contribution bullets.",
+  "decisive_connection": "Computing the best achievable objective value does not supply the conditional distribution needed to realize it; this difference is the essential missing premise.",
+  "figures": [
+    {
+      "id": "Theorem 5.1 and equations 6–8",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which constraints let the large optimization separate?",
+      "visual_design": "A displayed complementary-slackness system groups outer, inner and zero constraints, followed by a simplified transport slice.",
+      "text_relationship": "Serves as the central formal structural object in place of an architecture illustration.",
+      "scope_or_issue": "This reading checks presentation and logical role, not the proof or every subsequent reduction."
+    },
+    {
+      "id": "Figure 1 and Table 1",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What do more drafts buy, and can the solver afford them?",
+      "visual_design": "Two acceptance-versus-draft panels vary top-k; the runtime table separately marks bounds, memory failures and solver success fractions.",
+      "text_relationship": "Separates attainable acceptance from the cost and reliability of computing the verification rule.",
+      "scope_or_issue": "Global-resolution runtimes include early-termination cases with low success fractions for some settings. The text’s budget-constrained comparison uses fallback solvers; acceptance and raw solve time alone do not establish end-to-end latency."
+    }
+  ],
+  "transferable_lesson": "Identify whether the gap concerns an optimum value, a constructive method, or practical execution. Give each corresponding evidence its own metric, including failure and fallback costs.",
+  "limits": "Complete Abstract/Introduction pp1–2 and relevant formal/results pp3–5,7–10 inspected; central formal object and Figure1/Table1 viewed. Identity decision records the official title variation. Guarantees concern i.i.d. single-model drafts and controlled approximation error; no proof verification or appendix latency audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2511.15898v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-069",
+    "status": "matched-work-author-version",
+    "basis": "Matching abstract, convex reduction, authors and results; Optimization versus Minimization title variant.",
+    "accepted_final_text_verified": false
+  }
+}

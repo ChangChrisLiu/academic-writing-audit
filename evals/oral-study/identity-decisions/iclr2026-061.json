@@ -1,0 +1,14 @@
+{
+  "id": "iclr2026-061",
+  "decision": "matched-author-preprint; accepted-final-text-not-verified",
+  "official_title": "From movement to cognitive maps: recurrent neural networks reveal how locomotor development shapes hippocampal spatial coding",
+  "retrieved_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696864v1.full.pdf",
+  "version": "2025-12-30 v1, under review",
+  "evidence": "Exact title and same author group with fuller names and different ordering. Official ICLR metadata links author repository marcoabrate/movement2cogmaps; its README explicitly identifies this ICLR2026 oral, links forum8bM7MkxJee and the retrieved bioRxiv preprint.",
+  "differences": [
+    "Author ordering differs: Francesca Cacucci appears before Joshua Bassett and Hui Tan in the preprint.",
+    "Preprint expands author names: Joshua P. Bassett, Hui Min Tan, Thomas J. Wills.",
+    "Preprint says under review; accepted final text not verified."
+  ],
+  "accepted_final_text_verified": false
+}

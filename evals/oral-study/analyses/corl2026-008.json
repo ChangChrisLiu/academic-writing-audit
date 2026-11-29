@@ -1,0 +1,57 @@
+{
+  "id": "corl2026-008",
+  "title": "MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation",
+  "pdf_sha256": "40ef16911a8a18522d93a28a0176563fba8a473804ebe3f9d675b667179f2ffe",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Ten sentences including a website ending challenge a sim-to-real assumption, introduce engine/data/three policy classes, describe evaluation and give79.2 versus39.2 percent. The central result is specific, but architecture lists and repeated broad-generalization claims dilute the ending.",
+  "introduction_argument": "Introduction p.2 has a compact three-paragraph progression from costly real demonstrations to simulation domain gap, scalable procedural diversity, and tested transfer. It largely avoids repeated contribution bullets. However, conclusively establishing generalists is broader than the measured tabletop result and limited door trials.",
+  "decisive_connection": "Synthetic breadth offers a scalable way to test whether real-robot demonstrations are required for these tasks; separating scale axes reveals which proposed explanation actually changes outcomes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does synthetic scale reach real robots?",
+      "visual_design": "A dataset collage funnels into three policy families and real-world examples.",
+      "text_relationship": "Visually connects the data contribution to transfer.",
+      "scope_or_issue": "Gallery breadth is not an estimate of mobile-manipulation reliability."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How is data generated without demonstrations?",
+      "visual_design": "Environment construction and randomization feed a planning/execution retry loop.",
+      "text_relationship": "Makes the procedural pipeline operational rather than an unspecified data box.",
+      "scope_or_issue": "Generation-time privileged information is distinct from policy-time inputs."
+    },
+    {
+      "id": "4/Table1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where is zero-shot transfer measured?",
+      "visual_design": "Real-world success bars accompany a separately labeled simulation table.",
+      "text_relationship": "Supports the tabletop comparison and exposes endpoint definitions.",
+      "scope_or_issue": "120 real trials differ from1000-episode simulation; door opening succeeds2/9 with faults. Oracle-at-any-time differs from final success. N/A treated aszero in the simulation average requires disclosure."
+    },
+    {
+      "id": "5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which kind of scale explains improvement?",
+      "visual_design": "Three columns vary demonstrations, object classes and environments; rows separate real and simulation.",
+      "text_relationship": "Tests the introduction’s proposed scale/diversity explanation.",
+      "scope_or_issue": "Environment scaling is not monotonic; real object-class gains saturate. Do not turn broad dataset diversity into a proven universal cause."
+    }
+  ],
+  "transferable_lesson": "A concise introduction can carry one hypothesis through data construction and a concrete result; the explanatory figure must distinguish dimensions that help from those that do not.",
+  "limits": "November8 v3 with CoRL footer. Complete abstract pp.1–2 and Introduction p.2; relevant pipeline p.3 and evaluation pp.6–9 read; Figures1,2,4,5/Table1 viewed. No real-robot training refers to policy data, not absence of pretrained web priors; no independent reproducibility audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2603.16861",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation",
+  "source_kind": "author version; accepted final text not verified"
+}

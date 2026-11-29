@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-133",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract distinguishes derivatives from useful optimization directions, identifies fragmented implementations, and presents a unified relaxation library with straight-through support and benchmarking.",
+  "introduction_argument": "Applications establish demand for differentiable programs. Hard primitives expose standard AD's limitations, and existing relaxations reveal an integration problem. Shared methods, softness parameters, and smoothness modes make the toolbox composable and comparable; the roadmap follows operator complexity.",
+  "decisive_connection": "Keeping a hard forward computation while substituting a soft backward derivative is useful only if composition preserves that derivative: multiplicative hard outputs can still gate gradients away.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does the library let a user control?",
+      "visual_design": "Two rank surfaces vary input and softness, with gradient coloring and a short API example.",
+      "text_relationship": "Concrete knobs replace an abstract promise of accessible relaxations.",
+      "scope_or_issue": "Illustrative behavior, not an optimization guarantee."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why does relaxation scope matter?",
+      "visual_design": "Aligned gradient fields contrast hard, separately wrapped, and composite operations; neighboring curves show derived operator families.",
+      "text_relationship": "Product-rule equations and code explain the field differences.",
+      "scope_or_issue": "Figure 3's caption says x below zero; the zero-gradient region actually requires both coordinates negative."
+    },
+    {
+      "id": "Figure 8",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What resources do alternatives require?",
+      "visual_design": "Paired logarithmic time and memory curves share method markers and a hard baseline.",
+      "text_relationship": "Different winners motivate method selection.",
+      "scope_or_issue": "One GPU, sorting operation, and smooth mode; no uncertainty shown."
+    }
+  ],
+  "transferable_lesson": "For a library paper, connect API choices to mathematical behavior, composition pitfalls, and practical cost.",
+  "limits": "Complete opening and relevant sections read; other main-figure captions only. Appendix case studies unaudited. Soft outputs can change domains, and informative gradients do not guarantee better solutions.",
+  "title": "SoftJAX & SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients",
+  "pdf_sha256": "57a9cd949023b59e7724b114a857a1df88a56076d16b63895b455da22f12e548",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/paulus26a/paulus26a.pdf",
+  "inventory_title": "SoftJAX & SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-083",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Delayed observations motivate augmented-state UCB learning, a near-matching regret characterization, and a broader abstraction of partially known dynamics.",
+  "introduction_argument": "Delays force action planning without current states, apparently creating exponentially many histories. Prior polynomial statistical bounds leave the delay dependence unresolved. Matching upper/lower bounds answer that question while distinguishing execution-time blindness from delayed learner feedback.",
+  "decisive_connection": "Queue evolution is known and many augmented transitions share one original state-action distribution. Pooling counts avoids exponential statistical complexity; Bernstein bonuses and a union-bound factor yield the square-root delay dependence. CodeMDP's reduction from norm estimation supplies the lower-bound mechanism.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are multiple arrivals represented without extra decisions?",
+      "visual_design": "A branching transition diagram separates time rows, observation columns, and grey intermediate states; solid and dotted arrows distinguish action and transition.",
+      "text_relationship": "It explains the augmentation's no-action arrival states and stochastic observation timing.",
+      "scope_or_issue": "Structural diagram, not an empirical performance result."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Why is the expanded process statistically learnable?",
+      "visual_design": "Colored state/action segments separate unknown state transitions from deterministic queue shifts.",
+      "text_relationship": "This decomposition directly motivates the general partially known dynamics theorem.",
+      "scope_or_issue": "Shared transition estimates do not eliminate exponential planning computation."
+    }
+  ],
+  "transferable_lesson": "A theory figure is most useful when it exposes the structural fact that makes the bound possible.",
+  "limits": "Full abstract/introduction and main pages 1–9 read; appendix proofs unverified. Regret compares equally delayed policies. Bounds assume structured inter-arrivals, revealed after episodes when unknown; branching-factor saturation and an additional unknown-delay term qualify the headline rate. No empirical figures.",
+  "title": "Minimax Optimal Strategy for Delayed Observations in Online Reinforcement Learning",
+  "pdf_sha256": "7dc2772222d817aa52d55295662d1821e782a9faebdc8861168a678eef4932fe",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26o/lee26o.pdf",
+  "inventory_title": "Minimax Optimal Strategy for Delayed Observations in Online Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

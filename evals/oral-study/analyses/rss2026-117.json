@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-117",
+  "title": "Embodiment Meets Environment: Toward Context-Aware, Safe Physical Caregiving Robots",
+  "pdf_sha256": "30384542abda20087e5adfae29a810d8c196219264da350e2f2845f2c8bd8bdf",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from environment- and embodiment-specific caregiving to jointly represented interaction context, reusable skill templates, runtime constraints, and simulation plus physical validation.",
+  "introduction_argument": "The introduction uses a knife near a person to show why separate scene and robot descriptions are insufficient. Scarce representative caregiving data motivates explicit contextual adaptation of existing skills rather than reliance on broad training coverage.",
+  "decisive_connection": "The contribution concerns relationships between a robot component, another entity, and a task; the unified scene graph supplies those relationships to execution constraints.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why must environment and embodiment be considered jointly?",
+      "visual_design": "Household reconstructions and robot/tool inventories flank three concrete human-interaction examples with behavioral rules.",
+      "text_relationship": "The introduction’s knife example gives causal meaning to the center column, connecting diversity to interaction-specific risk.",
+      "scope_or_issue": "The montage establishes variation and intended behavior, not a universal safety guarantee."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does context change execution without retraining skills?",
+      "visual_design": "Environment and robot graphs merge, a relevant subgraph feeds planning and constraint synthesis, and a filter modifies nominal commands.",
+      "text_relationship": "Sections IV.C–D distinguish predefined hard constraints from language-generated soft preferences and give the control-filter formulation.",
+      "scope_or_issue": "The single synthesis branch visually compresses this important difference in constraint provenance."
+    }
+  ],
+  "transferable_lesson": "Place the interaction that changes the required behavior between examples of environmental and embodiment diversity; then trace that relationship to the control interface.",
+  "limits": "Safety statements depend on modeled geometry, dynamics, and feasible constraint enforcement. The detailed method predefines hard safety rules despite broader overview language about synthesized constraints. Selected result figures were caption-read only; no comprehensive safety audit was performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p117.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p117.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p117.pdf",
+  "inventory_title": "Embodiment Meets Environment: Toward Context-Aware, Safe Physical Caregiving Robots",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "iclr2026-193",
+  "title": "The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology",
+  "pdf_sha256": "f4bc7dcdd2c1272e8e9b9b7899495ae11436bc5eb081da3ceb8532a71e8baa1c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Identifies nonlinear relational structure missed by isolated features, applies persistent homology across two attack modes, and reports simpler but more spatially dispersed adversarial topology.",
+  "introduction_argument": "The introduction asks whether operationally different attacks share a representational signature. It explicitly separates explaining geometry from merely classifying attacks: linear probes can already separate many examples. Barcodes provide a common multiscale description, while global activation clouds and local neuron-pair constructions address different scales.",
+  "decisive_connection": "The opening barcode contrast suggests the phenomenon; resampling controls test whether an associated geometric difference survives within-class comparison.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes in the multiscale representation?",
+      "visual_design": "Blue and orange barcodes repeat across five Mistral layers, showing increasing separation.",
+      "text_relationship": "The caption fixes model, layers, and sample size; the introduction interprets this as structural change.",
+      "scope_or_issue": "Unlabeled numerical axes limit standalone scale interpretation."
+    },
+    {
+      "id": "9",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Could the dispersion difference arise from random splitting?",
+      "visual_design": "Six model panels compare within-class and clean-versus-poisoned differences over layers with error bars.",
+      "text_relationship": "The adjacent discussion uses near-zero within-class curves as a control.",
+      "scope_or_issue": "Caption/body call the third comparison mixed-versus-mixed, but the legend says clean-versus-poisoned; the inconsistency remains unresolved."
+    }
+  ],
+  "transferable_lesson": "Explain what a new analysis reveals beyond classification, and use controls that address the specific alternative explanation.",
+  "limits": "Compression denotes fewer dominant topological structures, not simply smaller spatial extent. Table 2, also viewed, records layer-dependent exceptions. Grouped barcode classification differs from individual-input detection. Other listed figures were caption/text only. The April 24 author version is not verified as the accepted final.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=v2PglvLLKT",
+  "source_pdf_url": "https://arxiv.org/pdf/2505.20435v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2505.20435v3",
+  "author_version_updated": "2026-04-24T16:05:30Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "9"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "9"
+    ],
+    "visually_inspected_pages": [
+      2,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "visually_inspected_table_ids": [
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2505.20435v3",
+  "inventory_title": "The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology",
+  "source_kind": "author version; accepted final text not verified"
+}

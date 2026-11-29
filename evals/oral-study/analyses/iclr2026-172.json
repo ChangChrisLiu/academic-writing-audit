@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-172",
+  "title": "Semi-Supervised Preference Optimization with Limited Feedback",
+  "pdf_sha256": "ac8e245b7afb3cd126ac6d7509ae7fee9386a6eab7524ee473fad9c8388862f0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Limited pairwise feedback motivates combining labeled comparisons with unpaired responses; threshold-based pseudo-labeling and a curriculum yield data-efficient preference tuning.",
+  "introduction_argument": "The introduction moves from annotation cost to unused SFT responses, then questions self-generated preference reliability. A small labeled anchor is meant to make unpaired supervision usable through a reward boundary and a gradual change in training emphasis.",
+  "decisive_connection": "The attractive clean separation in the overview is qualified by the measured overlapping reward distributions, making threshold estimation and curriculum timing essential to the argument.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can an unpaired response contribute preference supervision?",
+      "visual_design": "Shape-coded responses move through a horizontal threshold into pseudo-winning/losing groups and opposing optimization arrows.",
+      "text_relationship": "Section 4 introduces a hypothetical comparison response and estimates the boundary from labeled reward densities.",
+      "scope_or_issue": "The schematic depicts ideal separation; the theorem requires sufficient distributional margin rather than guaranteeing it for arbitrary data."
+    },
+    {
+      "id": "3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the boundary remain useful as rewards change?",
+      "visual_design": "Three training snapshots overlay winning/losing histograms with a dashed estimated threshold.",
+      "text_relationship": "The adjacent discussion connects early overlap to supervised anchoring and later separation to adaptive pseudo-label use.",
+      "scope_or_issue": "This is one business-domain run; residual overlap remains, and the nearby loss plot uses a different dataset."
+    }
+  ],
+  "transferable_lesson": "Pair an idealized mechanism diagram with a diagnostic that reveals when its key assumption is only approximately satisfied.",
+  "limits": "February 2026 author version matches identity; final equivalence unverified. Figure 2 also viewed. Generic LLM-judged benchmarks measure alignment proxies; Table 2 does not support uniform superiority on every metric or label fraction.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=ghwxbTx7do",
+  "source_pdf_url": "https://arxiv.org/pdf/2511.00040v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2511.00040v3",
+  "author_version_updated": "2026-02-19T00:20:50Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2511.00040v3",
+  "inventory_title": "Semi-Supervised Preference Optimization with Limited Feedback",
+  "source_kind": "author version; accepted final text not verified"
+}

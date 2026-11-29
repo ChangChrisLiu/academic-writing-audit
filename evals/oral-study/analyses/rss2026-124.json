@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-124",
+  "title": "One Hand to Rule Them All: Canonical Representations for Unified Dexterous Manipulation",
+  "pdf_sha256": "ec67938dd31636641499997065a896546e25a9fad4c5ef5a7f6e8397df015d9a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Fixed hand designs motivate common morphology and action spaces. The abstract separates conditioning, latent interpolation, and functional preservation before reporting unseen-hand grasp transfer.",
+  "introduction_argument": "The Introduction diagnoses two linked obstacles: heterogeneous URDF structure is awkward for learning, and joint spaces differ across hands. Canonical parameters and inactive joints address these separately, motivating interpolation, replay, and shared-policy evaluations.",
+  "decisive_connection": "Before transfer performance can support a representation, the paper must establish what its standardized model preserves and what approximation removes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does one representation connect different hands?",
+      "visual_design": "Original hands align with colored capsule models and parameter strips; a conditioned policy leads to a ring of physical grasp examples.",
+      "text_relationship": "The caption connects unified morphology and action interfaces to the Introduction’s transfer objective.",
+      "scope_or_issue": "The breadth montage is illustrative, not a matched quantitative comparison."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does canonicalization retain the original geometry?",
+      "visual_design": "Seven named hands each show canonical, original, and two transparent pose overlays, including varied handedness and finger counts.",
+      "text_relationship": "The caption makes visual correspondence explicit; later replay and reorientation tests assess behavioral correspondence.",
+      "scope_or_issue": "Pose agreement cannot establish lossless dynamics or preservation of omitted joints."
+    }
+  ],
+  "transferable_lesson": "For a representation contribution, order evidence from preservation to usefulness; a transfer headline alone cannot explain what was standardized.",
+  "limits": "The canonical model permits up to five fingers and 22 DoF. Allegro replay drops after an axial joint is omitted; interpolation demonstrates continuity, not manufacturability of every intermediate hand.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      4,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p124.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p124.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p124.pdf",
+  "inventory_title": "One Hand to Rule Them All: Canonical Representations for Unified Dexterous Manipulation",
+  "source_kind": "official proceedings PDF"
+}

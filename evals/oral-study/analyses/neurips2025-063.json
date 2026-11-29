@@ -1,0 +1,50 @@
+{
+  "id": "neurips2025-063",
+  "title": "Optimal Mistake Bounds for Transductive Online Learning",
+  "pdf_sha256": "c07a7c2982fb20e1c732bf424d4bb0f802721c715b6329363b595a839b51c9f5",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "An unresolved comparison of transductive and standard online learning leads to matching lower and constructive upper bounds. Eight sentences accurately preserve both quantifiers and close with the quadratic separation and PAC contrast; the historical sequence can be compressed without losing the result.",
+  "introduction_argument": "Predicting known instances motivates the value of unlabeled information, then contrasts PAC intuition with online prediction. Two progressively formal questions lead to explicit games and the largest possible separation. Embedded related work traces bound improvements along this same question rather than unrelated topic categories.",
+  "decisive_connection": "Advance access changes both learner information and adversary adaptivity, so the relevant claim is a precisely defined game comparison.",
+  "figures": [
+    {
+      "id": "Games 1–2 and Theorem 1.1 lower-bound display",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What exactly changes between the two learning settings?",
+      "visual_design": "Aligned protocol boxes expose when instances are chosen and labels revealed, followed by the universal lower bound.",
+      "text_relationship": "Turns the informal unlabeled-data motivation into a defined comparison.",
+      "scope_or_issue": "Both games assume realizable labels and unrestricted computation; this is not an efficient-algorithm runtime claim."
+    },
+    {
+      "id": "Theorem 1.1 upper-bound continuation",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Is the quadratic separation attainable for every class?",
+      "visual_design": "An explicit existence statement completes the main theorem.",
+      "text_relationship": "Supplies tightness through a constructed class.",
+      "scope_or_issue": "The upper bound exists for each dimension; it does not apply to every class of that dimension."
+    },
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do labeled tree paths encode the proof objects?",
+      "visual_design": "Four repeated trees progressively add function labels, a highlighted path and bit-string names.",
+      "text_relationship": "Introduces notation used by the adversary argument without requiring a performance plot.",
+      "scope_or_issue": "Decorative grey tips are explicitly not nodes; the caption’s path-index convention should be checked against the three-node depth-two example."
+    }
+  ],
+  "transferable_lesson": "A theory paper can end its abstract in a bound and use protocol or proof-object visuals. Preserve universal versus existential quantifiers and the exact information advantage during shortening.",
+  "limits": "Complete abstract/introduction including embedded related work pp.1–4 and selected proof overview pp.4–6 read; game/theorem displays and Figure 1 viewed. Full lower/upper proofs not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/df59090e951681e0f98d40f131c4b628-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Optimal Mistake Bounds for Transductive Online Learning",
+  "source_kind": "official proceedings PDF"
+}

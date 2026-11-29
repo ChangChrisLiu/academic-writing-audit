@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-144",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract defines grokking through three temporal obligations, claims ridge-regression guarantees, derives hyperparameter control, and extends the comparison to nonlinear experiments.",
+  "introduction_argument": "The opening contrasts ordinary overfitting intuition with delayed generalization. Prior theories are evaluated by which obligation they leave unproved: early fitting, persistent poor test error, or eventual generalization. Linear teacher–student regression supplies a tractable setting in which all three can be bounded, making architectural complexity unnecessary for this instance.",
+  "decisive_connection": "Data gradients rapidly remove error in the sample-spanned subspace, whereas randomly initialized null-space components shrink only through weight decay. The different time scales connect early interpolation to delayed population improvement.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What temporal pattern must the theorem explain?",
+      "visual_design": "Paired linear/nonlinear plots overlay train/test losses on logarithmic training steps with shaded variability.",
+      "text_relationship": "The long interval between small training loss and small test loss makes the three proof obligations visible.",
+      "scope_or_issue": "Both examples use a zero teacher; shading is not defined in the caption and logarithmic time shapes perceived abruptness."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do predicted hyperparameter dependencies match observed crossing times?",
+      "visual_design": "Four sweeps distinguish training/generalization times by color and theoretical bounds/observations by line style.",
+      "text_relationship": "The curves compare scaling behavior, with upper and lower bounds bracketing measured times.",
+      "scope_or_issue": "Agreement is in trend rather than equality; several axes use different scales."
+    }
+  ],
+  "transferable_lesson": "State a phenomenon as distinct proof obligations and make the empirical figure measure the same threshold events.",
+  "limits": "Full opening, main theorem statements and central text read; Figures 3–4 caption/body-only, appendix proofs unverified. Realizability, bounded features, sufficient sample/dimension and spectral conditions constrain the theorem; nonlinear extension is empirical.",
+  "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
+  "pdf_sha256": "e0add0b2de436a7084c6bcdb8a7b97a9f71983162e7de3fd9c6551131a617b86",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26bd/xu26bd.pdf",
+  "inventory_title": "To Grok Grokking: Provable Grokking in Ridge Regression",
+  "source_kind": "official proceedings PDF"
+}

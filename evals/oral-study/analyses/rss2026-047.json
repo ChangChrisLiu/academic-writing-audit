@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-047",
+  "title": "Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using A Feed-Forward 3D Model",
+  "pdf_sha256": "3225315e5cdc4fe3e7bf51cc90ef8799a15970db7bbf8906818803c8cfe06bdf",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Reliable initialization needs less waiting and fewer feature failures; shared-frame predicted geometry enables a compact linear solution and refinement, followed by success/data-duration results.",
+  "introduction_argument": "The Introduction explains why initial scale, velocity, and gravity determine later estimator stability. It then isolates feature tracking and landmark initialization as fragile dependencies. Feed-forward geometry supplies cross-view structure, while inertial information resolves its missing metric scale; the contribution concerns bootstrapping rather than replacing all tracking.",
+  "decisive_connection": "Removing correspondence estimation is useful because predicted points already share a reference frame, not simply because a neural model is used.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do scale-ambiguous predictions initialize metric states?",
+      "visual_design": "Yellow geometry and green inertial paths converge into a linear system and compact factor graph.",
+      "text_relationship": "Caption identifies the distinct information supplied by each source and the handoff to tracking.",
+      "scope_or_issue": "The fully feature-free variant differs from the optional correspondence-preserving refinement."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which part of initialization is actually faster?",
+      "visual_design": "Stacked horizontal bars separate model inference, linear solving, and nonlinear refinement.",
+      "text_relationship": "Body acknowledges a slower individual attempt than the nonlearned baseline, but fewer failed attempts.",
+      "scope_or_issue": "Per-attempt compute and required sensor-data duration are different quantities."
+    }
+  ],
+  "transferable_lesson": "Disaggregate efficiency into the unit of work, number of repetitions, and data acquisition duration.",
+  "limits": "Complete abstract/Introduction read. Figure 3 also viewed: categorized failures explain fewer retries. Later trajectory figures unreviewed; selected results expose an accuracy–success tradeoff between refinement variants.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p047.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p047.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p047.pdf",
+  "inventory_title": "Efficient Feature-Free Initialization for Monocular Visual-Inertial Systems Using A Feed-Forward 3D Model",
+  "source_kind": "official proceedings PDF"
+}

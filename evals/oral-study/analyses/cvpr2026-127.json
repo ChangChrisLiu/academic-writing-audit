@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-127",
+  "title": "Texvent: Asynchronous Event Data Simulation via Text Prompt",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related work."
+  },
+  "abstract_progression": "Costly video collection limits event simulation; text-conditioned videos, adaptive interpolation, revised activation, noise, and timestamps provide a reusable synthetic-event pipeline.",
+  "introduction_argument": "Video conversion limits content scalability, while trained text-to-event models need scarce paired data. Simply cascading existing generators and simulators leaves efficiency and fidelity problems. Brightness-dependent interpolation addresses redundant computation; activation balancing and cached references address event corruption.",
+  "decisive_connection": "Text supplies controllable scene content, but the event-specific contribution lies in conversion. The argument requires separating semantic variety from sensor-statistical fidelity, since one does not guarantee the other.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What variety does a prompt produce?",
+      "visual_design": "Animal rows place a real image/event pair before synthetic event sequences and a generated RGB frame; red/blue encode polarity.",
+      "text_relationship": "Exhibits content diversity and temporal continuation promised by the opening.",
+      "scope_or_issue": "Generated animals and viewpoints differ from references; these are semantic examples, not aligned ground-truth event reconstructions."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does frame-based video become asynchronous data?",
+      "visual_design": "Layered filmstrips pass through interpolation and reference caches into event frames, a brightness-rate plot, and a space–time point cloud; insets isolate activation and refresh.",
+      "text_relationship": "Assigns each proposed correction a location and links modules to equations.",
+      "scope_or_issue": "The final dense timestamps are reconstructed under a brightness-change assumption, not directly observed high-rate motion."
+    }
+  ],
+  "transferable_lesson": "For generated training data, distinguish the source of semantic coverage from the mechanism that approximates sensor measurements.",
+  "limits": "Figures 3–7 caption/text only. Method/evaluation read. Training-free means reusing pretrained video/interpolation models. NT-ImageNet pairs existing image/event samples with generated captions. Accumulated visualizations cannot establish microsecond accuracy; image reconstruction and distribution scores are proxies. Low-dynamic-range video cannot recover clipped physical radiance.",
+  "pdf_sha256": "d1fb9d1057d74d0800e50ee2eb4df133a89cc4109419b5d303e2b5a559c9966a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Texvent_Asynchronous_Event_Data_Simulation_via_Text_Prompt_CVPR_2026_paper.pdf",
+  "inventory_title": "Texvent: Asynchronous Event Data Simulation via Text Prompt",
+  "source_kind": "official proceedings PDF"
+}

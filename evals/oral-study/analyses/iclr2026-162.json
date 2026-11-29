@@ -1,0 +1,80 @@
+{
+  "id": "iclr2026-162",
+  "title": "Reliable Weak-to-Strong Monitoring of LLM Agents",
+  "pdf_sha256": "24365928b67324f9f16123637ff88a8857594621903b0f14d412f8eb113e740a",
+  "abstract_intro_pages": [
+    1,
+    4,
+    5
+  ],
+  "abstract_progression": "Monitor red teaming varies attacker awareness, evasion strategies, and trajectory processing. Hybrid monitoring supports weaker overseers, while selectively escalated human feedback improves low-false-positive recall.",
+  "introduction_argument": "The introduction turns growing agent autonomy into a measurement problem: define threat models, evaluate discrimination and low-FPR recall, then compare how long trajectories are processed. Improved scaffolding is argued to matter more than privileged monitor knowledge.",
+  "decisive_connection": "The weak-to-strong claim becomes a comparison of monitoring performance against an explicit attacker-minus-monitor capability gap, with processing architecture held as the plotted alternative.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is monitored, how can it evade, and what improves?",
+      "visual_design": "Task/side-task flows and three attack cartoons accompany a baseline-versus-hybrid capability-gap scatterplot.",
+      "text_relationship": "The caption previews benchmark, threats, and weak-to-strong findings that structure the opening.",
+      "scope_or_issue": "The summary graph combines a setup explanation with selected result evidence."
+    },
+    {
+      "id": "6",
+      "page": 15,
+      "visually_inspected": true,
+      "reader_question": "Does hybrid monitoring reduce dependence on model strength?",
+      "visual_design": "Colored points and fitted lines compare four scaffoldings against MMLU-Pro gaps; hybrid stays high with a flatter slope.",
+      "text_relationship": "Section 4.4 specifies aware obfuscating attackers, SHADE-Arena, and evaluated model pairs.",
+      "scope_or_issue": "MMLU-Pro is a capability proxy, and plotted AUC does not establish recall at 1% FPR."
+    }
+  ],
+  "transferable_lesson": "Define the strength comparison and operational metric before making a weak-to-strong reliability claim.",
+  "limits": "Attacks are prompted rather than adversarially trained; task environments and model pairs bound extrapolation. Human escalation’s 20.6-to-36.2 recall change is percentage points. This August 2025 v1 includes Scale Red Team and expanded Knight naming; accepted final text is unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=WV7xIboTDK",
+  "source_pdf_url": "https://arxiv.org/pdf/2508.19461v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2508.19461v1",
+  "author_version_updated": "2025-08-26T22:29:31Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "body_pages_consulted": [
+      9,
+      10,
+      14,
+      15,
+      18
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "visually_inspected_pages": [
+      4,
+      15
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Matching title and named author group; local v1 adds collective author Scale Red Team and uses Christina Q. Knight. arXiv 2508.19461v1 dated 2025-08-26; no accepted-final equivalence claimed.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2508.19461v1",
+  "inventory_title": "Reliable Weak-to-Strong Monitoring of LLM Agents",
+  "source_kind": "author version; accepted final text not verified"
+}

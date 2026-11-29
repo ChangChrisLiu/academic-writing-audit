@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-109",
+  "title": "Tempered Sequential Monte Carlo for Trajectory and Policy Optimization with Differentiable Dynamics",
+  "pdf_sha256": "1d04881c7455ef401fa640aa6a6f125828365ca20918364e14f700c4bdf5ffd9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract converts controller design into distributional inference, identifies difficult low-temperature targets, introduces tempered particles with gradient-driven rejuvenation, then extends the construction from trajectories to policies.",
+  "introduction_argument": "The introduction defines both optimization settings under one objective before asking how sampling exploration and differentiable-model exploitation can cooperate. A closed-form target distribution exposes the remaining challenge: drawing useful samples from sharp, multimodal densities.",
+  "decisive_connection": "Tempering gradually creates the difficult landscape, while rejuvenation moves particles beyond their initial support; the experiments separate these two contributions through baseline choices.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What changes during tempering and rejuvenation?",
+      "visual_design": "Stacked density surfaces accompany a sequence of contour plots with before/after particle markers.",
+      "text_relationship": "Section II explains adaptive effective-sample-size scheduling, resampling, and invariant HMC moves in the same order displayed.",
+      "scope_or_issue": "A two-dimensional tutorial example, not an optimization guarantee."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do better particle populations produce useful motions?",
+      "visual_design": "Cost boxplots sit above aligned best-trajectory panels with temporal color progression.",
+      "text_relationship": "The caption distinguishes population costs from selected trajectories; Section V uses baselines to isolate tempering, gradients, and multistart optimization.",
+      "scope_or_issue": "Only pendulum has a certified lower-bound reference; pushing uses method-dependent contact relaxations."
+    }
+  ],
+  "transferable_lesson": "Pair distribution-level evidence with a clearly labeled selected physical trajectory, making both optimization reliability and behavioral meaning visible.",
+  "limits": "Final particles are not independent experimental trials. IPOPT uses a different contact relaxation before rounding; free-space pushing motion is excluded. Contact-rich policy optimization remains outside the reported scope.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p109.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p109.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p109.pdf",
+  "inventory_title": "Tempered Sequential Monte Carlo for Trajectory and Policy Optimization with Differentiable Dynamics",
+  "source_kind": "official proceedings PDF"
+}

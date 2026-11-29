@@ -13,7 +13,7 @@ Reconstruct the argument, check the evidence, and change only what needs changin
 
 [中文使用说明](README.zh-CN.md) · [完整指南与 skill 目录](docs/README.md) · [安装方法](#install)
 
-[摘要与引言逻辑指南](docs/manuscript-guide.md)结合 18 篇原始论文的逐句、逐段分析，帮助 agent 从研究答案组织问题与动机，避免把写作变成结构填空。
+[摘要与引言逻辑指南](docs/manuscript-guide.md)与[科研图文指南](docs/figure-guide.md)帮助 agent 把研究问题、方法理由和结果连起来，并明确主图、图注与正文各自承担的论证。近期六个会议的 [oral 阅读记录](evals/oral-study/README.md)列出 851 篇，已完成 835 篇的完整摘要、引言和选定主图阅读，16 篇全文来源仍待解决。
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-943D32"></a>
@@ -44,6 +44,7 @@ Start with the task you have. Each skill is independently installable; a focused
 | Repair terminology, reasoning, sentences, or repetition | [Academic prose editing](skills/academic-prose-editing/SKILL.md), or a [focused skill](docs/README.md#skill-catalog) |
 | Write a rebuttal or response letter | [Reviewer response writing](skills/reviewer-response-writing/SKILL.md) |
 | Compare an original and revised draft | [Revision integrity audit](skills/revision-integrity-audit/SKILL.md) |
+| Plan a principal figure or reconcile figure, caption and text | [Figure and caption audit](skills/figure-caption-audit/SKILL.md) and the [figure guide](docs/figure-guide.md) |
 | Verify references or reconcile citations | [Reference guide](docs/reference-guide.md), with separate authenticity, LaTeX, and Word skills |
 | Check the final manuscript and handoff | [Manuscript release check](skills/manuscript-release-check/SKILL.md) |
 
@@ -135,6 +136,8 @@ An audit returns findings. An authorized revision proceeds with bounded edits. A
 ## Evidence and maintenance
 
 [Evaluation records](evals/index.md) preserve fixtures, rubrics, complete outputs, failures, assessments, and follow-up checks. They include small control/guided comparisons, guided development trials, and checks of actual LaTeX and Word artifacts. Some controls already passed the core checks. These records support only the reported observations; they do not establish broad or cross-model effectiveness.
+
+The [recent-year oral study](evals/oral-study/README.md) covers the official inventories of CoRL, RSS, CVPR, ICLR, ICML and NeurIPS in the selected year, with **835 readings and 16 unresolved sources across 851 entries**. Original analyses connect openings, scientific operations and selected visuals, including counterexamples to imitation. A separate [five-case trial](evals/figure-argument/README.md) retains frozen old/new skills and two assessments with reversed blind labels. Neither oral selection nor this small trial establishes a general writing advantage.
 
 To contribute, report an observed failure, propose the smallest useful repair, and preserve a regression case. See [CONTRIBUTING.md](CONTRIBUTING.md).
 

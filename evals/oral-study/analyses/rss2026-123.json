@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-123",
+  "title": "Minimalist Compliance Control",
+  "pdf_sha256": "e7e09b96b6e709e4df1c2617d35315bd584e56519989fd91997aa866fd1ece28",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Hardware barriers motivate estimating contact wrenches from existing actuator signals, then using ordinary position control to realize admittance. Four platforms and three planning paradigms test accessibility.",
+  "introduction_argument": "The Introduction argues that improved motor sensing and compliance requiring useful direction and frequency response, rather than perfect force magnitude, reopen a classical approach. This observation connects practical simplification to sufficient feedback quality.",
+  "decisive_connection": "The force comparison tests the indispensable intermediate claim: motor-derived estimates can preserve contact events sufficiently for the proposed controller.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is removed, and what remains?",
+      "visual_design": "A closed signal chain sits beside embodiment photographs and three planner examples, with stiffness directions enlarged.",
+      "text_relationship": "The caption maps the Introduction’s accessibility claim onto estimation, control, and planner interfaces.",
+      "scope_or_issue": "The runtime sensor-free message does not describe all calibration instrumentation."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Do inexpensive signals retain useful contact information?",
+      "visual_design": "Two stacked platforms share axis-colored estimated/ATI time traces; dashed versus solid distinguishes source.",
+      "text_relationship": "The caption supplies errors and gear ratios; the experiment specifies axis pushes during compliant interaction.",
+      "scope_or_issue": "Selected transients and filtering matter; this is not arbitrary dynamic whole-body contact recovery."
+    }
+  ],
+  "transferable_lesson": "Validate the intermediate quantity that makes a simpler system credible before presenting breadth of applications.",
+  "limits": "Motor calibration can require external current or load measurements. Wrench recovery assumes quasi-static motion and an equivalent end-effector contact; the safety bound assumes bounded estimation error in the task band.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "6"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p123.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p123.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p123.pdf",
+  "inventory_title": "Minimalist Compliance Control",
+  "source_kind": "official proceedings PDF"
+}

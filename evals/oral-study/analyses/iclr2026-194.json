@@ -1,0 +1,80 @@
+{
+  "id": "iclr2026-194",
+  "title": "The Spacetime of Diffusion Models: An Information Geometry Perspective",
+  "pdf_sha256": "fb5b20462740dcfccfc4519c0b365699c3be947f9849df009a0c8f462a888d52",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Rejects deterministic pullback geometry, identifies collapse when stochastic decoding uses terminal noise alone, introduces state-and-time geometry, and derives tractable distances and transition-path applications.",
+  "introduction_argument": "The introduction advances through two failed geometric choices before explaining why time must be part of the latent coordinate. An exponential-family result makes the proposed Fisher-Rao geometry computable, and edit distance and molecular paths supply concrete uses for that construction.",
+  "decisive_connection": "The opening sketch depicts distributions along a spacetime path; image paths then show the proposed meaning of editing as selective forgetting followed by reconstruction.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does a shortest path connect?",
+      "visual_design": "A curved path crosses a state/time density field beside colored denoising distributions.",
+      "text_relationship": "The caption names distributions as the objects connected; the opening and Section 5 explain why the time coordinate avoids collapse.",
+      "scope_or_issue": "This is conceptual geometry, not measured image performance."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does an edit travel between clean images?",
+      "visual_design": "Rows traverse noisy intermediate states between specified endpoints, with visibly different noise levels across examples.",
+      "text_relationship": "The caption defines path length as Diffusion Edit Distance; subsequent prose explains forgetting endpoint-specific information.",
+      "scope_or_issue": "Noisier intermediates illustrate the construction, not superior perceptual similarity."
+    }
+  ],
+  "transferable_lesson": "Introduce a new mathematical space by explaining why simpler spaces fail, then visualize what motion in the new space means operationally.",
+  "limits": "Geodesics require known endpoints and are not a replacement sampler. Numerical endpoints use positive minimum noise; DiffED has low reported LPIPS correlation. Figure 3 was also viewed; Figures 2 and 5 were caption/text only. Final accepted equivalence remains unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=qCsbYJZRA5",
+  "source_pdf_url": "https://arxiv.org/pdf/2505.17517v4",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2505.17517v4",
+  "author_version_updated": "2026-02-26T18:04:18Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2505.17517v4",
+  "inventory_title": "The Spacetime of Diffusion Models: An Information Geometry Perspective",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-161",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies a neglected harm, supports agenda mismatch with a literature sample, distinguishes viewer deception from subject dignity, and proposes research changes with explicit ethical conditions.",
+  "introduction_argument": "Reports of sexualized image abuse establish urgency. The opening then changes the governing question from authenticity to injury without consent. Its contributions move from documenting research attention to examining mismatched defenses and recommending subject-centered threat models.",
+  "decisive_connection": "Authenticity and consent answer different questions. Knowing that an image is synthetic need not repair the subject's harm; verification can also remove protective uncertainty for victims of authentic-image abuse. This supports reconsidering the endpoint of defensive tools, independently of exact prevalence estimates.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does observed abuse compare with research attention?",
+      "visual_design": "Three bars juxtapose reported content prevalence with papers mentioning or technically addressing the harm.",
+      "text_relationship": "The visual compresses the landscape analysis into an attention-gap argument.",
+      "scope_or_issue": "The bars have different populations: a platform report and 39 highly cited selected papers. They do not establish prevalence across all generative-AI usage."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Can harm persist without deceiving viewers?",
+      "visual_design": "A two-axis conceptual matrix places examples by viewer and subject harm.",
+      "text_relationship": "The matrix makes the missing threat-model dimension explicit before discussing intervention consequences.",
+      "scope_or_issue": "Illustrative categories, not measured severities or statistical independence."
+    }
+  ],
+  "transferable_lesson": "Audit whether a benchmark's measurable target corresponds to the affected person's harm.",
+  "limits": "Complete opening and main argument read; both figures viewed. Literature coding and external reports unverified. Citation-based sampling limits coverage; proposed safeguards are recommendations rather than tested harm-reduction results.",
+  "title": "Position: AI/ML Deepfake Research is Misaligned with AI Generated Non-Consensual Intimate Imagery (AIG-NCII)",
+  "pdf_sha256": "6e2dea646687583d980159cfd60462ad54d7bd40bed3b774fbe552bd8e17d5b2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiwei26a/qiwei26a.pdf",
+  "inventory_title": "Position: AI/ML Deepfake Research is Misaligned with AI Generated Non-Consensual Intimate Imagery (AIG-NCII)",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-079",
+  "title": "OLATverse: A Large-scale Real-world Object Dataset with Precise Lighting Control",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Introduces the dataset, locates the synthetic/small-real-data gap, specifies controlled multiview illumination and auxiliary annotations, then establishes benchmark use.",
+  "introduction_argument": "Existing resources trade off realism, scale, and lighting control. The lightstage supplies controlled appearance across diverse real objects, while calibration, masks, and photometric estimates make that capture useful for several distinct tasks.",
+  "decisive_connection": "One-light-at-a-time capture is a reusable basis for novel illumination through linear light transport; its value extends beyond a large image count.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What variation and tasks does the resource support?",
+      "visual_design": "An object/material collage sits beside a view-light grid and above relighting, view-synthesis, and normal-estimation examples.",
+      "text_relationship": "Separates object diversity, controlled acquisition, and downstream uses.",
+      "scope_or_issue": "The collage illustrates breadth but does not measure representativeness; relit images combine captured lighting responses."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What do current normal predictors miss on real objects?",
+      "visual_design": "Four object rows align input, pseudo reference, and four predicted normal maps, exposing orientation/detail differences.",
+      "text_relationship": "Supports the need for real-data evaluation and complements angular-error metrics.",
+      "scope_or_issue": "Pseudo references retain material-dependent artifacts. The caption describes four illuminations per object in evaluation, while the displayed grid shows one input per object."
+    }
+  ],
+  "transferable_lesson": "Explain the experimental freedom a capture design enables, and label derived reference quantities according to their actual certainty.",
+  "limits": "Figures 2–6 caption starts only. Benchmark subset is 42 of 765 objects; normal evaluation uses five polarized views. Auxiliary normals/albedo are not exact ground truth. Selected extraction/evaluation/limitations prose read; PDF syntax warnings but legible renders; no external release verification.",
+  "pdf_sha256": "559f780a372901f14ef8fc2f6a69a26508d83dad8a4467941b47b37649854240",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_OLATverse_A_Large-scale_Real-world_Object_Dataset_with_Precise_Lighting_Control_CVPR_2026_paper.pdf",
+  "inventory_title": "OLATverse: A Large-scale Real-world Object Dataset with Precise Lighting Control",
+  "source_kind": "official proceedings PDF"
+}

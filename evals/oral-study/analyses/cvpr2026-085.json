@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-085",
+  "title": "PhyGaP: Physically-Grounded Gaussians with Polarization Cues",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Good reflective-object reconstruction can conceal incorrect physical attributes. Polarization-aware rendering and local environment maps target decomposition and relighting, followed by synthetic/real evidence.",
+  "introduction_argument": "The authors acknowledge progress in normals and deferred rendering, then use relighting failures to reveal unresolved albedo/illumination ambiguity. Polarization supplies additional constraints; GridMap prevents self-occlusion from being absorbed into scene-specific lighting parameters.",
+  "decisive_connection": "Relighting changes the illumination while keeping object attributes fixed, exposing errors that ordinary novel-view appearance matching can hide.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What additional measurement enables reusable object appearance?",
+      "visual_design": "Capture hardware and polarization maps lead to physical-attribute channels, decomposed comparison rows, and three relit environments.",
+      "text_relationship": "Connects acquisition, representation, decomposition, and downstream reuse in one object example.",
+      "scope_or_issue": "The real Buddha comparison has no measured component ground truth; plausible decomposition is qualitative evidence, with synthetic evaluation carrying quantitative validation."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why is a single global environment map insufficient?",
+      "visual_design": "Bounding-box anchors, visibility masks, ray directions, and local/global irradiance maps show the object entering its own surroundings.",
+      "text_relationship": "Explains the efficient approximation replacing scene-specific indirect-light fitting.",
+      "scope_or_issue": "Local cubemap blending is a one-step approximation, not complete multi-bounce light transport; the diagram supports mechanism, not accuracy alone."
+    }
+  ],
+  "transferable_lesson": "Use a downstream intervention to expose a hidden reconstruction ambiguity, then show exactly which extra measurement resolves it.",
+  "limits": "Figures 2 and 4–9 caption/text only. Selected method/results/limitations prose read. Polarization is additional input; RGB-only comparisons do not isolate architecture. Metallic surfaces, complex inter-reflections, and finite-depth lighting remain limitations; supplementary captures and videos unviewed.",
+  "pdf_sha256": "687c3a4cf0f1d9835a765eaef9df443960ebf4fc9f3e9e82cb8794ab20b42d3a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_PhyGaP_Physically-Grounded_Gaussians_with_Polarization_Cues_CVPR_2026_paper.pdf",
+  "inventory_title": "PhyGaP: Physically-Grounded Gaussians with Polarization Cues",
+  "source_kind": "official proceedings PDF"
+}

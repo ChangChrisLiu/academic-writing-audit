@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-098",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Count branching motivates Poisson-thinning causal models, latent confounding breaks existing sufficiency assumptions, and a Trie-to-PGF connection enables local identification and an algorithm.",
+  "introduction_argument": "Existing confounder methods ignore branching while branching methods assume all common causes observed. Restricting hidden causes to exogenous roots makes a tractable intermediate problem, with three-variable monomial completeness stated explicitly.",
+  "decisive_connection": "Different causal paths can generate repeated occurrences of one observed variable. A prefix tree preserves that multiplicity, producing higher-power log-PGF monomials that distinguish otherwise ambiguous orientations.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why model counts as branching events with hidden causes?",
+      "visual_design": "Advertising icons connect a causal graph to observed and unobserved branching trees.",
+      "text_relationship": "Grounds the thinning operator and confounding problem in a concrete mechanism.",
+      "scope_or_issue": "Illustrative causal story, not verified advertising ground truth."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where does direction-identifying algebra come from?",
+      "visual_design": "Paired graphs reverse one red edge; pruned trees and merged path prefixes expose a distinguishing red monomial.",
+      "text_relationship": "Carries the central topology-to-algebra argument, including duplicated X2 nodes and latent marginalization.",
+      "scope_or_issue": "Dense coefficient labels require the body; unequal supports imply distinguishability, not full identification of every graph."
+    }
+  ],
+  "transferable_lesson": "Make the mathematical representation solve the motivating ambiguity visibly, then delimit completeness by the exact equivalence relation and local scope.",
+  "limits": "Read main definitions, rules, algorithm, and results through page 9. Figures 3–6 caption/body only; page 7 rendered but not viewed. Assumes independent Poisson root confounders, thinning, and faithfulness. Completeness concerns three-variable monomial classes; finite-sample derivative testing and larger graphs add difficulties.",
+  "title": "On the Identifiability of Poisson Branching Structural Causal Model Under Latent Confounding",
+  "pdf_sha256": "534ea55b9dd2b6d2ca87ba74267ff54a05e27f9a5ddd937ad1708de96d9a672d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiao26k/qiao26k.pdf",
+  "inventory_title": "On the Identifiability of Poisson Branching Structural Causal Model Under Latent Confounding",
+  "source_kind": "official proceedings PDF"
+}

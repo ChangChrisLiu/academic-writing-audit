@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-094",
+  "title": "QuadSync: Quadrifocal Tensor Synchronization via Tucker Decomposition",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after 1.2 contributions, before 2. Background; includes 1.1 prior work."
+  },
+  "abstract_progression": "Quadrifocal information is considered impractical; a camera-factor Tucker structure supplies a low-rank constraint; synchronization algorithms and numerical results establish practical potential.",
+  "introduction_argument": "The introduction identifies a missing synchronization formulation rather than simply insufficient accuracy. It contrasts incremental, pairwise-global, and higher-order approaches before separating the algebraic contribution, algorithm, and empirical demonstration.",
+  "decisive_connection": "A structural identity becomes useful by turning unknown global cameras into factors recoverable from local measurements.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does higher-order synchronization improve real-data location estimates?",
+      "visual_design": "Grouped log-scale error bars compare seven methods across eleven ETH3D scenes.",
+      "text_relationship": "Scene-wise results test practicality and reveal substantial exceptions to superiority.",
+      "scope_or_issue": "Bars are errors, not uncertainty intervals; dense subsets were selected and one insufficiently dense dataset discarded."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the pattern extend to a second collection?",
+      "visual_design": "The same color mapping and log-error layout cover six EPFL scenes.",
+      "text_relationship": "Repeated visual grammar supports cross-dataset comparison without hiding failures on castle scenes.",
+      "scope_or_issue": "Absolute axis units are unspecified; completion rate and runtime are deferred to appendices."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can the method handle a difficult near-collinear configuration?",
+      "visual_design": "A small 3D plot displays camera glyphs along a nearly straight trajectory.",
+      "text_relationship": "The example illustrates the geometric motivation beyond average accuracy.",
+      "scope_or_issue": "Red/black glyphs lack a legend; the plot alone does not quantify pose error."
+    }
+  ],
+  "transferable_lesson": "Separate structural theorem, algorithmic use, and numerical promise, and retain per-scene results that reveal the method's favorable regime.",
+  "limits": "All three main figures viewed; appendix figures unviewed. Experimental sections read, proofs not independently verified. Extraction contains spacing and equation-symbol corruption; calibrated dense-graph evaluation limits generality.",
+  "pdf_sha256": "f02bf57156f27e0b57dd241342f42b6799dbe60d48996d1ad8e9b634c4972438",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Miao_QuadSync_Quadrifocal_Tensor_Synchronization_via_Tucker_Decomposition_CVPR_2026_paper.pdf",
+  "inventory_title": "QuadSync: Quadrifocal Tensor Synchronization via Tucker Decomposition",
+  "source_kind": "official proceedings PDF"
+}

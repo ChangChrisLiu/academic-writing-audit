@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-051",
+  "title": "Large Language Diffusion Models",
+  "pdf_sha256": "0dea659bdc80d73a316d2422e91507fe7c89a7f415d2ef40187ccd8cbe938e77",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Autoregressive dominance motivates testing whether diffusion can acquire similar language capabilities. Masked pretraining and instruction tuning lead to scaling, task and reversal results. Eight sentences plus a release line cover the evidence but scatter the central answer across several capability claims.",
+  "introduction_argument": "The introduction separates the generative objective from autoregressive factorization, turning a prevailing implementation into a testable necessity question. Diffusion supplies an alternative construction, followed by training scale and capability evidence. The formal distinction advances motivation rather than serving as decorative background.",
+  "decisive_connection": "If another factorization supports the capabilities attributed to autoregression, autoregression is not necessary for those demonstrated capabilities.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How competitive is the alternative at 8B scale?",
+      "visual_design": "Two radars compare base and instruction models across heterogeneous benchmarks.",
+      "text_relationship": "Provides a capability overview before the mechanism.",
+      "scope_or_issue": "Axis ranges vary and start above zero; external models differ in data and post-training, so this is not an isolated architectural comparison."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What changes between pretraining, instruction tuning and sampling?",
+      "visual_design": "Three aligned token diagrams distinguish masking all tokens, masking responses and iterative remasking.",
+      "text_relationship": "Makes the alternative factorization operational.",
+      "scope_or_issue": "Training masks and inference masks have different roles; neither implies a single-pass generator."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does performance improve with compute under a controlled training corpus?",
+      "visual_design": "Six scatter panels compare tasks over FLOPs on logarithmic axes.",
+      "text_relationship": "Tests the scaling component of the introductory question.",
+      "scope_or_issue": "Larger models differ slightly in size; PIQA and HumanEval show weaker performance, and no universal fitted scaling law is established."
+    }
+  ],
+  "transferable_lesson": "Build an opening around a precise necessity question, then align each evidence view with one part of the answer. One successful alternative does not establish that every conditional generative model has the same capabilities.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant benchmark discussion pp.6–7 read; Figures 1–3 viewed. Full training implementation and all capability tests not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/48b383b24230e0e6e649d9c98dae4d8c-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Large Language Diffusion Models",
+  "source_kind": "official proceedings PDF"
+}

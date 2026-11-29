@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-099",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Brittle memorized query-response keys motivate replacing both halves: semantic query domains and distributed statistical signals. The abstract then claims improved stealth and deployment robustness.",
+  "introduction_argument": "An API-only observer needs a fingerprint surviving ordinary model changes and deliberate filtering. Fixed unusual strings make exact matching fragile and conspicuous. Domain-conditioned watermark distillation offers many natural queries and accumulable evidence instead.",
+  "decisive_connection": "Distillation embeds the signal in weights while an out-of-domain preservation objective limits collateral changes. Concatenating many responses recovers weakened signals, making query budget integral to robustness. Detection establishes an embedded signature; it does not alone establish rightful ownership.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which deployment failures does the design address?",
+      "visual_design": "A threat-model column lists model transformations beside contrasting fixed-key and natural-language statistical-signal workflows.",
+      "text_relationship": "It connects the two design substitutions directly to brittleness and visibility.",
+      "scope_or_issue": "Checkmarks summarize tested behavior, not a universal guarantee against all deployers."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can generic filtering recognize detection traffic?",
+      "visual_design": "Paired input/output bar groups separate false-positive rates from recall for three fingerprint types.",
+      "text_relationship": "Low recognition recall supports stealth relative to an unusual-key baseline.",
+      "scope_or_issue": "One GPT5-MINI classifier on one model operationalizes stealth; this is not human imperceptibility or resistance to a domain-informed detector."
+    }
+  ],
+  "transferable_lesson": "Tie robustness claims to an explicit intervention set, evidence accumulation budget, and adversary knowledge.",
+  "limits": "Complete opening and main body read; both main figures viewed, appendices uninspected. Three models, five detection repetitions, and 1000-query batches support the reported success. Known-domain blocking remains a limitation; individual benchmark regressions qualify average utility preservation.",
+  "title": "LLM Fingerprinting via Semantically Conditioned Watermarks",
+  "pdf_sha256": "ec328bad1575b2cc8809507bb3624310007cb62eb6f836dc0f0dc33737374d61",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2505.16723v3",
+    "author_version_url": "https://arxiv.org/abs/2505.16723v3",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2505.16723v3",
+  "inventory_title": "LLM Fingerprinting via Semantically Conditioned Watermarks",
+  "source_kind": "author version; accepted final text not verified"
+}

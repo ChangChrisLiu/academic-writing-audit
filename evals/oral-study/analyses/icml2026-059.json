@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-059",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Beam search makes compositional neuron explanations tractable but leaves optimality unknown. An exact IoU decomposition yields admissible bounds, an optimal search, and a faster heuristic-guided beam variant; comparisons reveal missed explanations.",
+  "introduction_argument": "An optimum is valuable both as a better alignment description and as a reference for approximate algorithms. The argument retains existing restrictions on formulas, defines feasible runtime comparatively, and limits evaluation to annotated vision datasets and CNNs.",
+  "decisive_connection": "Unique versus overlapping annotation locations let logical operators bound intersections and extras separately. Best-first search refines cheap aggregate bounds with per-sample quantities and prunes safely. Optimality concerns dataset IoU within distinct-concept, incrementally chained, zero-preserving formulas, not a neuron's causal semantics.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What can beam search miss?",
+      "visual_design": "Two labeled image strips contrast optimal and beam formulas using blue captured and yellow missed activation regions.",
+      "text_relationship": "The modest IoU change accompanies a different conjunction of concepts.",
+      "scope_or_issue": "The strips use different image selections, illustrating formulas rather than a fully paired comparison."
+    },
+    {
+      "id": "Tables 3 and 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How often do explanations differ, and by how much?",
+      "visual_design": "Model-wise discrepancy percentages sit above paired IoU values and category breakdowns.",
+      "text_relationship": "They qualify the headline frequency with small alignment gains and semantic differences.",
+      "scope_or_issue": "One discrepancy category has equal IoU, so every differing explanation is not strictly score-suboptimal."
+    }
+  ],
+  "transferable_lesson": "Separate exact optimization of a specified explanation score from claims about understanding a model.",
+  "limits": "Only one numbered main figure; tables provide additional evidence. Main text read through limitations; appendix proofs and examples unreviewed. Runtime can grow sharply for long formulas or weakly interpretable units.",
+  "title": "Guaranteed Optimal Compositional Explanations for Neurons",
+  "pdf_sha256": "846725a5d1c8e93f7d527634a9d3703ad19d2ac1581ecfc00e3d0e559c26292c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/la-rosa26a/la-rosa26a.pdf",
+  "inventory_title": "Guaranteed Optimal Compositional Explanations for Neurons",
+  "source_kind": "official proceedings PDF"
+}

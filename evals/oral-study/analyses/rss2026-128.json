@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-128",
+  "title": "Force Policy: Learning Hybrid Force-Position Control Policy under Interaction Frame for Contact-Rich Manipulation",
+  "pdf_sha256": "42d34fed819b5948b88d29f158e89f6ebb940deb0ea29a262abd370d8d806284",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Entangled perception and interaction motivate a global-local policy and an explicit interaction frame. The abstract links recoverable contact structure to hybrid control and physical task performance.",
+  "introduction_argument": "The Introduction poses two questions, one architectural and one representational. Slow-fast separation alone does not define what force control should regulate; an inferred local basis supplies the missing directional structure.",
+  "decisive_connection": "An explicit frame, selection mask, and wrench let the local policy specify physical objectives while the global policy retains visual context.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What division of labor motivates the system?",
+      "visual_design": "An EV charging example progresses through visual approach, structured contact, and force correction before a compact two-rate policy sketch.",
+      "text_relationship": "The caption and Introduction use human interaction to motivate two research questions.",
+      "scope_or_issue": "The human sequence is explanatory analogy, not experimental validation of the architecture."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does structured local action become executable control?",
+      "visual_design": "A 5 Hz/50 Hz pipeline names frame, mask, wrench, and motion outputs; a scheduler inset exposes routing and time alignment.",
+      "text_relationship": "The body defines phase-wise authority and mask-based switching, while the caption identifies latency and jerk handling.",
+      "scope_or_issue": "The local policy also uses wrist images and global features; it is not force-only."
+    }
+  ],
+  "transferable_lesson": "When proposing modular control, make both information flow and command authority visible; parallel network boxes alone leave the mechanism unclear.",
+  "limits": "Frame theory assumes locally conservative, topologically stable contact. Evaluation covers insertion and surface interactions; full contact-point recovery and torque control remain outside the demonstrated formulation.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      5,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p128.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p128.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p128.pdf",
+  "inventory_title": "Force Policy: Learning Hybrid Force-Position Control Policy under Interaction Frame for Contact-Rich Manipulation",
+  "source_kind": "official proceedings PDF"
+}

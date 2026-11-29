@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-080",
+  "title": "OpenDance: Multimodal Controllable 3D Dance Generation with Large-scale Internet Data",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Works."
+  },
+  "abstract_progression": "Practical choreography needs control beyond music. A richly paired internet-derived dataset and unified masked model support spatial/style inputs, followed by fidelity, diversity, and contact claims.",
+  "introduction_argument": "The authors separate two bottlenecks: missing paired dance-specific annotations and models unable to combine arbitrary controls. Spatial/style tokenization and joint masked prediction connect the dataset's modalities to flexible inference; refinement addresses contact artifacts.",
+  "decisive_connection": "Data modalities are motivated by choreographic decisions—where and how to move—rather than added as an undifferentiated multimodal inventory.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do the paired modalities become controls?",
+      "visual_design": "Video, motion, audio, text, and keypoints on the left feed a right-hand token/masking/generation schematic.",
+      "text_relationship": "Links the dataset contribution to model interfaces and separates spatial from stylistic signals.",
+      "scope_or_issue": "The schematic does not validate disentanglement or reliable control for every modality combination."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can generated dances follow different spatial constraints?",
+      "visual_design": "Four motion-strip rows show a final-frame keypoint target, reference trajectory, straight path, and circular path with colored guides.",
+      "text_relationship": "Makes the user-facing control claim observable and complements trajectory/keypoint errors.",
+      "scope_or_issue": "Static poses show selected alignment; they cannot establish beat synchronization or continuous contact quality. Top rows use reference conditions, bottom rows authored paths."
+    }
+  ],
+  "transferable_lesson": "Organize a multimodal contribution around distinct user controls, then demonstrate each control with its target visible.",
+  "limits": "Figures 2–4 caption/text only; videos unviewed. 3D motion is estimated/optimized from internet video, not MoCap ground truth. Text annotation mixes experts, annotators, and models. Refinement improves some contact/geometric metrics while worsening kinematic FID; fine text distinctions remain limited.",
+  "pdf_sha256": "64a7efc6d4a3dfd1ee9d23ec73afd9a7ef0528871c03520eb39333e33b3f9601",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_OpenDance_Multimodal_Controllable_3D_Dance_Generation_with_Large-scale_Internet_Data_CVPR_2026_paper.pdf",
+  "inventory_title": "OpenDance: Multimodal Controllable 3D Dance Generation with Large-scale Internet Data",
+  "source_kind": "official proceedings PDF"
+}

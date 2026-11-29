@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-073",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract reframes understanding as constructing executable explanations, introduces latent compositional programs, and makes generalization through primitive reuse the empirical endpoint.",
+  "introduction_argument": "Developmental theory motivates an alternative to prediction alone. The concrete gap is that accurate input–output reconstruction can encode entangled transformations. NEO therefore shares primitive execution across examples and tests whether inferred programs transfer to new instances and longer compositions.",
+  "decisive_connection": "The decisive evaluation transfers a program inferred from one source–target pair to another source governed by the same hidden transformation. This blocks a latent code from succeeding merely by memorizing the first target. Discrete codes, decoded-state consistency, and length-weighted reconstruction jointly encourage reusable operations; causal interpretability is not guaranteed.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why should decomposing a transformation help on unseen combinations?",
+      "visual_design": "Paired image edits branch into reusable primitive sequences versus indivisible composite codes, then confront a novel transformation.",
+      "text_relationship": "The diagram translates the introduction's explanatory ambition into compositional transfer.",
+      "scope_or_issue": "Its semantic primitive names illustrate the intended outcome rather than supplied training labels."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do reusable explanations improve image-editing generalization?",
+      "visual_design": "Grouped bars compare self-reconstruction and transfer across composition/length splits; an adjacent example exposes intermediate edits.",
+      "text_relationship": "The quantitative separation and visible execution stages jointly support the operational definition of explanation.",
+      "scope_or_issue": "The bars lack uncertainty intervals; the qualitative example alone does not prove transfer."
+    }
+  ],
+  "transferable_lesson": "Turn an abstract cognitive claim into an evaluation that excludes the easiest competing explanation.",
+  "limits": "Read main pages 1–9; other figures text/caption only. Synthetic controlled programs, pretrained encoders/decoders, deterministic execution, and substantial search for arithmetic length transfer bound the result; appendices uninspected.",
+  "title": "Learning to Theorize the World from Observation",
+  "pdf_sha256": "2b58ee2f383f275869b62e50c250b5c50cc52432604e36d6c66652511955a535",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/baek26b/baek26b.pdf",
+  "inventory_title": "Learning to Theorize the World from Observation",
+  "source_kind": "official proceedings PDF"
+}

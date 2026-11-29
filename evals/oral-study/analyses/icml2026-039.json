@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-039",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A production bottleneck invalidates familiar speculative-decoding evaluations. Static waste and dynamic-control errors motivate budget scheduling, sparse gating, system integration, and measured speedups.",
+  "introduction_argument": "The introduction starts with a demonstrated reversal at high concurrency, then reframes the objective from accepted length to useful progress under limited verification compute. Depth-dependent confidence motivates selective decisions, while irregular-shape kernel support explains why an algorithm alone is insufficient.",
+  "decisive_connection": "Treat all request trees as competitors for one verification budget: truncating an uncertain request can fund deeper speculation elsewhere, rather than merely shrinking that request’s tree.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can speculation become slower than ordinary decoding?",
+      "visual_design": "Latency-component curves sit beside throughput bars across increasing batch sizes, using different models for the two demonstrations.",
+      "text_relationship": "Creates the serving-regime problem before presenting the solution.",
+      "scope_or_issue": "The panels jointly motivate a mechanism but are not measurements from one identical model configuration."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does local confidence control batch-level resource allocation?",
+      "visual_design": "Color-coded trees show sparse gates, discarded branches, local widening, cross-request budget transfer, packing, and target verification.",
+      "text_relationship": "Connects algorithmic decisions to executable system stages.",
+      "scope_or_issue": "The body specifies depth-first priority and confidence calibration; the schematic alone does not establish optimal scheduling."
+    }
+  ],
+  "transferable_lesson": "When performance reverses under realistic load, make that reversal the opening evidence and connect the remedy through the execution stack.",
+  "limits": "Full Abstract/Introduction and pages 3–6 read; Figures 2, 4–5 caption/text only, appendices unreviewed. Confidence proxies unobserved marginal utility; theoretical exchange gains are conditional. Experiments use specified GPUs and greedy decoding, limiting universal serving claims.",
+  "title": "ECHO: Elastic Speculative Decoding with Sparse Gating for High-Concurrency Scenarios",
+  "pdf_sha256": "99e2db150b6c5428a75f27cd71e14799d1ce062041a2a9b0a506c70a2bc09d08",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26ar/hu26ar.pdf",
+  "inventory_title": "ECHO: Elastic Speculative Decoding with Sparse Gating for High-Concurrency Scenarios",
+  "source_kind": "official proceedings PDF"
+}

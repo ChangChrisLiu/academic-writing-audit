@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-204",
+  "title": "Unlocking In-the-Wild Loco-Manipulation with Robot-Free Egocentric Demonstration",
+  "pdf_sha256": "7d8ce723a6ad8d5685d84a014b6c1bf633321d252e00f490d886f4a6644dccbb",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract proposes human/robot co-training for loco-manipulation, identifies view/action alignment, and reports improved deployment across environments.",
+  "introduction_argument": "The Introduction contrasts limited robot collection with diverse human activity, then identifies amplified viewpoint and morphology gaps. Its central hypothesis is that behavioral structure transfers more readily than precise embodiment-specific control.",
+  "decisive_connection": "Aligned human data supplies environmental and navigation coverage while robot data grounds demanding manipulation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where does each data source contribute?",
+      "visual_design": "Blue diverse human scenes and red laboratory robot data converge through alignment into a policy and deployment montage.",
+      "text_relationship": "The caption matches the Introduction’s collection bottleneck and highlights gains without scene-specific robot demonstrations.",
+      "scope_or_issue": "Generalization scenes in the main experiment are covered by human training data."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which failures explain the benefit of combining sources?",
+      "visual_design": "Three Sankey diagrams split failed episodes into locomotion/manipulation and finer causes, with explicit counts.",
+      "text_relationship": "The body interprets human-only manipulation failures alongside the subtask table.",
+      "scope_or_issue": "Failure composition is conditional on failures; sequential subtask rates also depend on earlier success."
+    }
+  ],
+  "transferable_lesson": "Use failure categories to explain complementarity between data sources rather than presenting only an aggregate gain.",
+  "limits": "The headline improvement corresponds to roughly 31-to-82 normalized-score points, not full-task success or a 51% relative increase. Precision transfer remains difficult; deployment uses a separate locomotion controller and discrete commands. Fully unseen scenes are assessed separately.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p204.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p204.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p204.pdf",
+  "inventory_title": "Unlocking In-the-Wild Loco-Manipulation with Robot-Free Egocentric Demonstration",
+  "source_kind": "official proceedings PDF"
+}

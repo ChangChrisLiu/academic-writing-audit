@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-090",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long-horizon instability motivates conditioning memory writes, adding momentum, preserving scan structure, and testing several modalities.",
+  "introduction_argument": "Scalar gates regulate update magnitude without explicitly changing accumulated update geometry. MuonSSM normalizes each input injection with a Newton–Schulz polynomial and accumulates it in a momentum state, borrowing optimizer intuition inside the recurrence rather than applying a new parameter optimizer.",
+  "decisive_connection": "A block-affine representation preserves associative scanning; the momentum block supplies an additional gradient route. Bounded individual writes and generic rank accumulation motivate the mechanism, while retrieval and state-dimension ablations test practical benefit. These arguments do not guarantee stable nonlinear deep models.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which object is conditioned and where is memory retained?",
+      "visual_design": "Low-rank injection passes through a highlighted normalization block, then joins separate momentum and memory paths before query readout.",
+      "text_relationship": "The diagram localizes the intervention to writes, leaving the input-dependent transition visible.",
+      "scope_or_issue": "It is not orthogonalization of the recurrent transition matrix."
+    },
+    {
+      "id": "Figures 2 and 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the mechanism improve conditioning at acceptable cost?",
+      "visual_design": "Log singular-value bars and condition numbers accompany loss-versus-step and time-versus-length plots.",
+      "text_relationship": "Spectra improve and loss falls faster by steps, while runtime remains higher with comparable scaling.",
+      "scope_or_issue": "Condition number remains about 120,000, qualifying the near-isometric wording. Step efficiency is not wall-clock speedup."
+    }
+  ],
+  "transferable_lesson": "State precisely which matrix a theoretical result concerns, then keep update bounds, memory spectra, and downstream outcomes distinct.",
+  "limits": "Full abstract/introduction and pages 1–8 read; other figures caption/text only, appendix proofs unverified. Reported spectral object varies between state and transition terminology. Rank-one normalization and claimed backward enrichment require implementation-level verification.",
+  "title": "MuonSSM: Orthogonalizing State Space Models for Sequence Modeling",
+  "pdf_sha256": "228f731fe2447d54e2c91f40c18596d16d7020402e09a5332e889a8f7b3a5204",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/nguyen26t/nguyen26t.pdf",
+  "inventory_title": "MuonSSM: Orthogonalizing State Space Models for Sequence Modeling",
+  "source_kind": "official proceedings PDF"
+}

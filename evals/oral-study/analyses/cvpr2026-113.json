@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-113",
+  "title": "Selfi: Self-improving Reconstruction Engine via 3D Geometric Feature Alignment",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Known-camera reconstruction gives way to uncalibrated foundation models, whose features lack explicit consistency; self-generated correspondences train an adapter benefiting rendering and poses.",
+  "introduction_argument": "SfM dependence is expensive and fragile, but directly decoding foundation features sacrifices fidelity. The authors hypothesize that geometric feature alignment is the missing bridge, using frozen VGGT outputs as supervision and the resulting features for Gaussian prediction and bundle adjustment.",
+  "decisive_connection": "Better poses alone can worsen rendering if the existing Gaussians remain in the old geometry; propagating depth changes closes the proposed improvement loop.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does self-generated geometry become a better reconstruction?",
+      "visual_design": "Three stages connect cross-view feature alignment, Gaussian/camera reconstruction and paired rendered RGB/depth.",
+      "text_relationship": "Introduces the common representation serving both rendering and pose refinement.",
+      "scope_or_issue": "No new 3D annotations means adaptation supervision, not annotation-free VGGT pretraining."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which visible details improve?",
+      "visual_design": "Four aligned method/GT columns enlarge lettering and thin railing crops.",
+      "text_relationship": "Supplies concrete output evidence for fidelity claims.",
+      "scope_or_issue": "Selected views do not establish geometric correctness everywhere."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why adjust depth after bundle adjustment?",
+      "visual_design": "Before/after corrected render pairs accompany a sparse-depth scatter departing from the identity line.",
+      "text_relationship": "Shows the otherwise counterintuitive failure and motivates affine depth propagation.",
+      "scope_or_issue": "One near-linear scatter supports an approximation, not a universal transformation law."
+    }
+  ],
+  "transferable_lesson": "Show the compatibility correction needed when two individually improved modules interact.",
+  "limits": "Figures 2, 5–6 caption/text only; core method read. Pseudo-depth visibility and teacher errors remain dependencies. View-dependent opacity can hide uncertain geometry. Corrupted extracted figure labels were resolved in renders.",
+  "pdf_sha256": "dc20fd0845d45fcac05e15bbc3c44034f04ddcb5eb5237bc641ab8e927b31cb7",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Deng_Selfi_Self-improving_Reconstruction_Engine_via_3D_Geometric_Feature_Alignment_CVPR_2026_paper.pdf",
+  "inventory_title": "Selfi: Self-improving Reconstruction Engine via 3D Geometric Feature Alignment",
+  "source_kind": "official proceedings PDF"
+}

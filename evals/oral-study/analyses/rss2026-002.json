@@ -1,0 +1,112 @@
+{
+  "id": "rss2026-002",
+  "title": "Supervised Mixture-of-Experts for Surgical Grasping and Retraction",
+  "pdf_sha256": "074f4ebe0103a14d39412e6316faea6d3d0e6483b511f56455eed47a00071a67",
+  "abstract_intro_pages": [
+    2,
+    3
+  ],
+  "abstract_progression": "Surgical constraints → phase-supervised MoE → low-data endoscopic task → baseline/OOD results → ex-vivo transfer → explicitly preliminary in-vivo examples.",
+  "introduction_argument": "General IL progress is narrowed by surgical data, sensing and latency constraints. Lightweight policies still need excessive data or cameras. Observable task phases motivate expert decomposition, while unstable unsupervised routing motivates phase labels. Clinical collaboration then defines the evaluated task and contributions.",
+  "decisive_connection": "Ordered, observable surgical phases supply supervision for routing, connecting the domain structure directly to the architecture.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does collaborative autonomy mean?",
+      "visual_design": "Columns align phantom, ex-vivo and in-vivo settings; rows align pointing, grasping and retraction.",
+      "text_relationship": "Caption assigns surgeon/robot roles.",
+      "scope_or_issue": "In-vivo is qualitative."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is added to ACT?",
+      "visual_design": "Backbone and MoE grouped separately; classifier gates action/gripper heads.",
+      "text_relationship": "Method defines weighted outputs.",
+      "scope_or_issue": "Phase-label supervision is primarily explained in text."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does viewpoint variation preserve behavior?",
+      "visual_design": "Start/end pairs across viewpoints.",
+      "text_relationship": "Results specify held-out views.",
+      "scope_or_issue": "Selected examples."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "When does specialization help?",
+      "visual_design": "Paired bars with trial counts across data fractions.",
+      "text_relationship": "Body observes equal performance at smallest subset.",
+      "scope_or_issue": "Twenty trials per condition; no intervals."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does routing identify phases?",
+      "visual_design": "Labeled confusion matrix.",
+      "text_relationship": "Supports learned auxiliary classifier.",
+      "scope_or_issue": "Validation split only."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Are experts used?",
+      "visual_design": "Usage bars per expert.",
+      "text_relationship": "Compared verbally with phase frequency.",
+      "scope_or_issue": "Training-frequency reference not plotted."
+    },
+    {
+      "id": "8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why might grasps improve?",
+      "visual_design": "Shared-start 3D trajectories plus matched grasp frames.",
+      "text_relationship": "Body interprets deeper engagement.",
+      "scope_or_issue": "Illustrative mechanism, not causal proof."
+    }
+  ],
+  "transferable_lesson": "Let task structure motivate supervision; separate behavioral examples from quantitative deployment evidence.",
+  "limits": "Full abstract/Introduction read. Figures 2,9,10 captions only; related main-body references read. Table III grasping values and prose disagree; retain table endpoints when citing. No clinical efficacy inference.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_notes": "PDF title matches inventory; PDF lists nine authors, whereas supplied inventory authors field contains only Lorenzo Mazza and Ariel Rodriguez.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p002.pdf",
+  "inventory_title": "Supervised Mixture-of-Experts for Surgical Grasping and Retraction",
+  "source_kind": "official proceedings PDF"
+}

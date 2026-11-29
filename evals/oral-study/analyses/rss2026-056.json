@@ -1,0 +1,83 @@
+{
+  "id": "rss2026-056",
+  "title": "Robo3R: Enhancing Robotic Manipulation with Accurate Feed-Forward 3D Reconstruction",
+  "pdf_sha256": "b2a72356f2956dd46eca4b65e3f605f015a121a51307ec171435ddbfb9d9a1a6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links unreliable depth and insufficient reconstruction precision to robot-conditioned metric geometry, specialized prediction heads, synthetic training, and downstream gains.",
+  "introduction_argument": "The Introduction argues from manipulation requirements to sensing failures: small structures, difficult materials, scale, and robot-frame alignment. Each architectural component is assigned one of these requirements before applications are introduced.",
+  "decisive_connection": "Manipulation-ready geometry must preserve fine structure and a usable coordinate frame; visually plausible scene reconstruction alone does not answer the research question.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why should reconstruction matter for robot behavior?",
+      "visual_design": "A left-to-right pipeline joins RGB plus robot state, three geometric outputs, split reconstruction comparisons, and downstream application panels with headline rates.",
+      "text_relationship": "The caption and Introduction link sensing changes to manipulation utility.",
+      "scope_or_issue": "The compact rates omit task denominators and protocol details, which require the experiment section."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Are the claimed sensing failure modes visible?",
+      "visual_design": "Aligned method columns compare thin ropes, reflective/transparent objects, and clutter; matching green boxes direct attention to missing geometry.",
+      "text_relationship": "The caption identifies the depth camera and manual scale alignment for one comparator; the body explains each row’s difficulty.",
+      "scope_or_issue": "These are selected qualitative cases. Figure 7 on the same page shows the four downstream task setups."
+    }
+  ],
+  "transferable_lesson": "Organize visual comparisons around the physical requirement that motivates the method, and disclose alignment operations that affect what the comparison establishes.",
+  "limits": "Calibration-free deployment still uses robot state and kinematic priors. Figures 2–5 and 8 were caption-only; downstream success claims were not independently audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "7"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p056.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p056.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p056.pdf",
+  "inventory_title": "Robo3R: Enhancing Robotic Manipulation with Accurate Feed-Forward 3D Reconstruction",
+  "source_kind": "official proceedings PDF"
+}

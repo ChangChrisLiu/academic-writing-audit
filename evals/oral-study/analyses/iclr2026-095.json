@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-095",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Stable route segments motivate aggregation, learned instability detection, complementary decoders, and acceleration across iterative solvers.",
+  "introduction_argument": "Instead of replacing a strong routing heuristic, the introduction identifies repeated work inside it. Stable edges suggest a smaller search problem, but deciding which edges may change requires both regional coverage and local dependency modeling. This motivates combining non-autoregressive localization with autoregressive refinement.",
+  "decisive_connection": "Lookahead solver changes become supervision for the segmentation decision. Aggregation preserves feasibility and objective ordering when expanded, but does not guarantee retaining all globally improving moves. The precision–recall balance matters because excessive freezing can trap search while insufficient freezing saves little computation.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does prediction reduce the solver's work?",
+      "visual_design": "An upper route-to-hypernode-to-route cycle expands below into three colored decoder paths sharing inputs and merged-edge outputs.",
+      "text_relationship": "The synergistic path visibly uses global predictions to seed local refinement.",
+      "scope_or_issue": "Oracle nodes are marked for illustration, not supplied at deployment; AR insertion tokens model dependencies rather than execute route edits."
+    },
+    {
+      "id": "Figure 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does the claimed acceleration measure?",
+      "visual_design": "Two objective-versus-time plots pair dashed backbones with solid augmented solvers and horizontal target crossings.",
+      "text_relationship": "Curves distinguish earlier attainment of baseline quality from better quality at the same budget.",
+      "scope_or_issue": "Selected large-capacity settings and average curves support these speedups, without displayed uncertainty."
+    }
+  ],
+  "transferable_lesson": "Make the avoided computation visible, and distinguish safe transformation properties from learned selection quality.",
+  "limits": "Complete opening and main text through page 9 read; other figures caption/body only. Appendix proofs and detailed timings unverified. Available PDF is explicitly a September 2025 under-review preprint; accepted-final text is not verified.",
+  "title": "Learning to Segment for Vehicle Routing Problems",
+  "pdf_sha256": "a32ccd5160c4964ab3ecc5cd4ae3cf03e2f198dabda2c89d8adb853f516bbb28",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2507.01037v2",
+    "author_version_url": "https://arxiv.org/abs/2507.01037v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2507.01037v2",
+  "inventory_title": "Learning to Segment for Vehicle Routing Problems",
+  "source_kind": "author version; accepted final text not verified"
+}

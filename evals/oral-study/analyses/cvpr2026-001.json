@@ -1,0 +1,108 @@
+{
+  "id": "cvpr2026-001",
+  "title": "3D-LATTE: Latent Space 3D Editing from Textual Instructions",
+  "pdf_sha256": "24183efbcedcbccb0d7d6ddd85a8ba37a283bbf5b8c8108113ef6c07b8551e50",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Works"
+  },
+  "abstract_progression": "Editing lags generation; inconsistent 2D supervision explains why. Native 3D latent editing supplies the alternative, attention transfer its mechanism, and three refinements precede the performance claim.",
+  "introduction_argument": "Defines editing as change plus identity preservation. Prior families each leave consistency failures. Gaussian attention links language to 3D structure; masking, geometry, frequency and refinement address subsidiary localization and fidelity problems. Evaluation returns to alignment and preservation.",
+  "decisive_connection": "Because attention already encodes 3D correspondence and composition, transferring it can preserve structure during semantic change.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes?",
+      "visual_design": "Central inputs connect to paired edits.",
+      "text_relationship": "Instantiates task.",
+      "scope_or_issue": "Showcase, not aggregate evidence."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How preserve identity?",
+      "visual_design": "Denoising pipeline with injection insets.",
+      "text_relationship": "Locates mechanisms.",
+      "scope_or_issue": "Dense arrows."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does attention localize?",
+      "visual_design": "Token heatmaps across views.",
+      "text_relationship": "Supports correspondence premise.",
+      "scope_or_issue": "Selected examples."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does structure emerge?",
+      "visual_design": "Eigenvector colors on parts.",
+      "text_relationship": "Supports self-attention premise.",
+      "scope_or_issue": "Qualitative."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which failures improve?",
+      "visual_design": "Aligned methods, paired viewpoints.",
+      "text_relationship": "Separates change from preservation.",
+      "scope_or_issue": "Selected cases."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which edits?",
+      "visual_design": "Input/output pairs.",
+      "text_relationship": "Broadens examples.",
+      "scope_or_issue": "No baselines."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Human preference?",
+      "visual_design": "Two-metric grouped bars.",
+      "text_relationship": "57-participant study.",
+      "scope_or_issue": "No uncertainty shown."
+    },
+    {
+      "id": "8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Refinement benefit?",
+      "visual_design": "Paired rows, zooms.",
+      "text_relationship": "Detail recovery.",
+      "scope_or_issue": "Qualitative."
+    },
+    {
+      "id": "9",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why refinements?",
+      "visual_design": "With/without, circled failures.",
+      "text_relationship": "Geometry versus texture.",
+      "scope_or_issue": "Qualitative."
+    }
+  ],
+  "transferable_lesson": "Visualize the proposed representation's useful property before showing downstream success.",
+  "limits": "All main figures viewed; supplement unread. Extracted null/math artifacts required rendered checks. Reported evaluations not independently reproduced.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Parelli_3D-LATTE_Latent_Space_3D_Editing_from_Textual_Instructions_CVPR_2026_paper.pdf",
+  "inventory_title": "3D-LATTE: Latent Space 3D Editing from Textual Instructions",
+  "source_kind": "official proceedings PDF"
+}

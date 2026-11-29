@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-028",
+  "title": "DCFold: Efficient Protein Structure Generation with Single Forward Pass",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Preliminary"
+  },
+  "abstract_progression": "AlphaFold3's accuracy enables downstream applications but iterative inference limits throughput. Dual consistency and a length-aware schedule promise single-step prediction, with speed and fidelity tested on structure and binder-design benchmarks.",
+  "introduction_argument": "The opening moves from structural prediction progress to screening-scale demand and gradient-based design. Existing accelerators leave two distinct obstacles: variable-dimensional consistency training and recycled Pairformer computation. The method addresses both, then separates prediction accuracy from downstream utility.",
+  "decisive_connection": "Eliminating diffusion iterations alone exposes another bottleneck. Matching successive Pairformer representations complements diffusion consistency, while timestep pairing must account for sequence-dependent distributional change.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What speed-quality trade-off is actually observed?",
+      "visual_design": "Length-binned folding-time curves and mean reference lines sit beside success-rate bars; annotations attribute baseline time to two modules.",
+      "text_relationship": "Quantifies the two bottlenecks motivating dual consistency before the method appears.",
+      "scope_or_issue": "The displayed 82.9% versus 78.6% reveals a fidelity gap despite comparable-accuracy wording; caption omits the RMSD and sample-selection definition supplied later."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which repetitions disappear?",
+      "visual_design": "Aligned baseline and proposed paths collapse multiple Pairformer and diffusion blocks into one each, with colored consistency regions and connecting dotted arrows.",
+      "text_relationship": "The body distinguishes two sequential training stages and their losses.",
+      "scope_or_issue": "Question-mark/check icons imply downstream usability broadly; in-silico binder filters provide narrower evidence than experimental binding."
+    }
+  ],
+  "transferable_lesson": "Pair acceleration claims with retained-quality measurements and show every major bottleneck addressed by the design.",
+  "limits": "Figures 3–7 caption-only. Baselines initialize from Protenix, an AlphaFold3 reimplementation. Appendix proofs and timing protocol unaudited; rendering font warning did not obscure inspected figures. September 2026 preprint; accepted-final equivalence unverified.",
+  "pdf_sha256": "29881562f0d00876f87b146ead052b0cc1bc0970d4cae757c9b078ca15afc938",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2605.17899",
+  "inventory_title": "DCFold: Efficient Protein Structure Generation with Single Forward Pass",
+  "source_kind": "author version; accepted final text not verified"
+}

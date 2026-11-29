@@ -1,0 +1,46 @@
+{
+  "id": "cvpr2026-100",
+  "title": "Rethinking Dataset Distillation: Hard Truths about Soft Labels",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3 after contribution bullets, before 2. Preliminaries and Setup."
+  },
+  "abstract_progression": "Random subsets rival distilled data with soft supervision; controlled label/compute analysis reveals why; hard-label evaluation exposes remaining limitations and motivates compute-aligned sample difficulty.",
+  "introduction_argument": "A contradiction between distillation and coreset results drives the study. The authors vary supervision regimes before judging data quality, then use the resulting hard-label findings to motivate a diagnostic score and improved selection method.",
+  "decisive_connection": "Downstream accuracy can reflect teacher supervision rather than the information retained by selected images; evaluation must isolate the claimed object of improvement.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does subset quality still determine performance with abundant soft labels?",
+      "visual_design": "Matched HL/SL+KD scaling curves, a data-budget plot, and regime-transition lines show errors converging toward a teacher reference.",
+      "text_relationship": "The figure supplies the introduction's motivating anomaly and separates compute, size, and label regime.",
+      "scope_or_issue": "Near-optimal means relative to the tested full-data teacher and budget; remaining curve gaps are not mathematical invariance."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does one fixed soft label restore sensitivity to sample quality?",
+      "visual_design": "Scaling curves accompany normalized difficulty histograms and hardness-quantile error plots for HL versus SL.",
+      "text_relationship": "The histogram proposes a mechanism for reduced quality sensitivity while the neighboring curves test its performance consequence.",
+      "scope_or_issue": "Compressed score distributions support an explanation but do not prove causality; dataset size still matters in SL."
+    }
+  ],
+  "transferable_lesson": "Build a methodological critique around a controlled contradiction, and make supervision, compute, and data budget visible before ranking methods.",
+  "limits": "Figure 3 caption/text only; setup and label-regime sections read. Main settings use ImageNet/ResNet-18 and TinyImageNet/ConvNet-D4; no universal claim across tasks or architectures is established. Title capitalization follows inventory; PDF differs only in About.",
+  "pdf_sha256": "f41843617b26bc0efdb1806b22127744d6e42937ea2735c7dc5cc0e82f431ec6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Dey_Rethinking_Dataset_Distillation_Hard_Truths_about_Soft_Labels_CVPR_2026_paper.pdf",
+  "inventory_title": "Rethinking Dataset Distillation: Hard Truths about Soft Labels",
+  "source_kind": "official proceedings PDF"
+}

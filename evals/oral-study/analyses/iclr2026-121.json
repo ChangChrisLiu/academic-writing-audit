@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-121",
+  "title": "Navigating the Latent Space Dynamics of Neural Models",
+  "pdf_sha256": "55adf0cda8f516c8f7bf8bb4238ff0189c0ef888d3e25abb7638885626ee4141",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract reframes static latent points as trajectories induced by iterated encoding and decoding, then proposes the field as a model representation. Attractors connect this operation to memorization, probing and distribution-shift applications. Seven sentences give an intelligible alternative perspective but end with a broad applicability claim and an embedded application list rather than one precise finding.",
+  "introduction_argument": "A short opening introduces the representation viewpoint and immediately proposes its dynamic alternative. The next paragraph distinguishes memorization as one attractor regime from broader behavior, followed by a five-item contribution inventory. The operation is clear, but the inventory substitutes for explaining how each downstream question follows from trajectory versus endpoint information.",
+  "decisive_connection": "Two inputs can converge to similar attractors through different trajectories, so the path can retain distribution information that the final latent point loses.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does the proposed latent dynamics look like?",
+      "visual_design": "Five two-dimensional vector fields compare initializations with a norm color scale and vanishing-field regions.",
+      "text_relationship": "Gives a concrete referent for the representation before formal definitions.",
+      "scope_or_issue": "A two-dimensional autoencoder example does not establish universal contractivity or guarantee the interpretation for every neural model."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do attractor similarity and test reconstruction vary with bottleneck size?",
+      "visual_design": "Two curves and decoded examples separate a memorization proxy from test error.",
+      "text_relationship": "Tests a proposed representation-to-generalization connection.",
+      "scope_or_issue": "The nearest-training-sample wording conflicts with a printed minimum-cosine formula; text about increasing regularization also needs reconciliation with the plotted bottleneck trend."
+    },
+    {
+      "id": "Figure 5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can trajectory scores separate distribution shifts?",
+      "visual_design": "FPR/AUROC results accompany matched ID/OOD score histograms for feature and trajectory methods.",
+      "text_relationship": "Shows a downstream use of path information.",
+      "scope_or_issue": "This detector uses2000 training images to establish reference attractors; data-free noise probing is a separate experiment. Contractivity is a sufficient fixed-point condition, not the printed if-and-only-if characterization of ODE uniqueness."
+    }
+  ],
+  "transferable_lesson": "Introduce a new analytical viewpoint through the operation that produces it, then distinguish the information in paths and endpoints. Preserve the data requirements of each application.",
+  "limits": "Complete Abstract/Introduction pp1–2 and relevant definitions/evaluation pp3,5,7–8 read; Figures1,2,5 inspected. Fontconfig warning did not prevent visible selected plots. No proof audit or accepted-final equivalence verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2505.22785v4",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Navigating the Latent Space Dynamics of Neural Models",
+  "source_kind": "author version; accepted final text not verified"
+}

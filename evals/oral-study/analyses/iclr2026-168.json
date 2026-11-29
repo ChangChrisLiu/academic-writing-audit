@@ -1,0 +1,81 @@
+{
+  "id": "iclr2026-168",
+  "title": "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data",
+  "pdf_sha256": "6ec95bbb5a13066afb352c80659a164058e7755683b1ecc85763f8a29cd8e6de",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Scarce software interaction data limits computer-use agents; a cross-platform collection pipeline produces understanding, grounding, and trajectory supervision, followed by benchmark gains.",
+  "introduction_argument": "The opening argues that software knowledge cannot simply transfer from web image-text pretraining. Pure manual collection is costly and automated exploration noisy; complementary human and agent acquisition supplies breadth and goal-directed quality for a unified agent.",
+  "decisive_connection": "The lower-row public-data ablation tests the data contribution more directly than the heterogeneous flagship comparisons above it.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does the collected corpus improve component skills and completed tasks?",
+      "visual_design": "A broad model comparison sits above eight paired bars grouped into understanding, grounding, and online interaction.",
+      "text_relationship": "The abstract highlights outcomes; Section 5.3 explicitly returns to the lower row as the corpus ablation.",
+      "scope_or_issue": "Different vertical scales exaggerate visual comparability; component accuracy and task success are separate endpoints."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can varied platforms produce reusable training supervision?",
+      "visual_design": "Platform screenshots feed observation/action loops, raw metadata plus screenshots, and three training corpora; human and agent symbols mark acquisition.",
+      "text_relationship": "Section 3 explains random-walk coverage, expert demonstrations, metadata fallbacks, and VLM annotation behind the compact arrows.",
+      "scope_or_issue": "The visual suggests a shared pipeline, not uniform platform coverage or fully autonomous collection."
+    }
+  ],
+  "transferable_lesson": "Connect a data contribution to both its production mechanism and a controlled data-inclusion comparison before presenting broad system rankings.",
+  "limits": "Local September 2025 technical report has an expanded author list relative to inventory; accepted-final text unverified. Native macOS performance remains low; benchmark budgets and planner–grounder configurations differ.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=yBFUqdJFZn",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.15221v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.15221v2",
+  "author_version_updated": "2025-09-19T05:29:03Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Local author-version report adds Xuan Dong, Yue Yu, Chenyu Lu, YunXiang Mo, Yao Yan, Xiao Zhang, Yuan Huang, Yiqian Liu, and Weijie Su compared with inventory; preserve version distinction.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.15221v2",
+  "inventory_title": "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data",
+  "source_kind": "author version; accepted final text not verified"
+}

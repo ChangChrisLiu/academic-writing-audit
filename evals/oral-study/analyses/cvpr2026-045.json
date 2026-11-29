@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-045",
+  "title": "GeoViS: Geospatially Rewarded Visual Search for Remote Sensing Visual Grounding",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Tiny targets and compositional spatial queries obstruct remote-sensing grounding. Tree-structured search combines semantic cues and regional evidence before localization, with five-benchmark gains and generalization claims.",
+  "introduction_argument": "The introduction separates relational reasoning from target-scale disparity, then cites preliminary evidence that structured semantics and an informative crop help together. Discovering that crop becomes the central problem, motivating reward-guided exploration and one model for actions, evaluation, and grounding.",
+  "decisive_connection": "The method treats image selection as part of reasoning: local detail must improve without discarding the distant relational context needed to identify the correct object.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can recognizing the object category still yield the wrong location?",
+      "visual_design": "A baseball-field query highlights target and reference entities, contrasting a one-step wrong box with structured cues and successive regional views.",
+      "text_relationship": "The introduction walks through this relational example before discussing scale.",
+      "scope_or_issue": "A motivating example, not controlled evidence that all resize/divide strategies fail."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can search recover context after zooming too narrowly?",
+      "visual_design": "Colored image rectangles correspond to tree nodes; zoom-in/out edges, reward numbers, and action/evaluation arrows connect search to final global grounding.",
+      "text_relationship": "Caption and body explain conditional grounding from both selected region and global image.",
+      "scope_or_issue": "Rewards combine model QA judgments with predicted-box overlap against a virtual center, not ground-truth target IoU at inference."
+    }
+  ],
+  "transferable_lesson": "Link the information lost by a simple input strategy to the information deliberately retained by the proposed search process.",
+  "limits": "Complete abstract/Introduction and action/reward/grounding body read. Figures 3–4 caption starts only; appendix uninspected. Interpretable search traces do not themselves validate the model's semantic judgments.",
+  "pdf_sha256": "0bfa7c0aca48f2eb9d56bbf4f889c6c976ee0ba1987ebdd32a2356d613ca2ece",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_GeoViS_Geospatially_Rewarded_Visual_Search_for_Remote_Sensing_Visual_Grounding_CVPR_2026_paper.pdf",
+  "inventory_title": "GeoViS: Geospatially Rewarded Visual Search for Remote Sensing Visual Grounding",
+  "source_kind": "official proceedings PDF"
+}

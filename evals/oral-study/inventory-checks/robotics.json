@@ -1,0 +1,110 @@
+{
+  "corl": {
+    "official_accepted": 687,
+    "observed_unique_openreview_links": 687,
+    "official_orals": 21,
+    "extracted_orals": 21,
+    "oral_session_counts": {
+      "Oral O1 Generalist policies and context scaling": 3,
+      "Oral O2 World models and temporal representations": 3,
+      "Oral O3 Data, simulation and evaluation": 3,
+      "Oral O4 Reinforcement learning and motion reasoning": 3,
+      "Oral O5 Dexterous learning, grasping and assembly": 3,
+      "Oral O6 Force, tactile control and manipulation planning": 3,
+      "Oral O7 Humanoid data, control and skills": 3
+    },
+    "official_spotlights": 72,
+    "spotlights_excluded": true,
+    "pagination": "No pagination; complete official embedded accepted-paper list captured",
+    "source_url": "https://www.corl.org/program/accepted-papers",
+    "raw_frame_file": "corl_accepted_frames.frames.json",
+    "official_count_text": "687 accepted papers · 21 orals · 72 spotlights · 687 posters · November 9–11, 2026 · Austin, TX",
+    "independent_spotlight_section_counts": [
+      {
+        "session": "Spotlight S1 Generalist policies, memory and transfer",
+        "paper_count": 9
+      },
+      {
+        "session": "Spotlight S2 Efficient execution, world models and learning",
+        "paper_count": 9
+      },
+      {
+        "session": "Spotlight S3 Human learning, dexterity and cooperation",
+        "paper_count": 9
+      },
+      {
+        "session": "Spotlight S4 Touch, force and contact-rich manipulation",
+        "paper_count": 9
+      },
+      {
+        "session": "Spotlight S5 Deformable manipulation, geometry and morphology",
+        "paper_count": 9
+      },
+      {
+        "session": "Spotlight S6 Optimization, agentic planning and evaluation",
+        "paper_count": 9
+      },
+      {
+        "session": "Spotlight S7 Humanoid locomotion and whole-body control",
+        "paper_count": 9
+      },
+      {
+        "session": "Spotlight S8 Perception, navigation and autonomous systems",
+        "paper_count": 9
+      }
+    ],
+    "poster_session_totals": [
+      "228",
+      "231",
+      "228"
+    ],
+    "access_limit_file": "access_limit_openreview.json"
+  },
+  "rss": {
+    "extracted_accepted": 210,
+    "consecutive_program_ids": "1 through 210, no gaps",
+    "unique_program_links": 210,
+    "proceedings_title_links": 210,
+    "proceedings_pdf_links": 210,
+    "exact_normalized_title_matches": 209,
+    "title_discrepancies": [
+      {
+        "program_id": 89,
+        "program_title": "RLux-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models",
+        "proceedings_title": "RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models",
+        "resolution": "Matched by official paper 89 link, identical author list, and matching paper subject; primary title follows proceedings"
+      }
+    ],
+    "presentation_rule": "All papers will be assigned a four-minute plenary oral presentation.",
+    "category_note": "Every accepted paper has an oral; this is not a selective oral distinction.",
+    "sessions": {
+      "Manipulation 1": 9,
+      "World Models & Memory": 9,
+      "Humanoids": 13,
+      "Multi-robot Systems": 13,
+      "Localization & Mapping": 9,
+      "Manipulation 2": 9,
+      "Navigation 1": 9,
+      "Imitation learning 1": 9,
+      "VLA Models": 9,
+      "Datasets and Benchmarks": 9,
+      "Control & Dynamics": 13,
+      "HRI": 9,
+      "Manipulation 3": 9,
+      "Navigation 2": 9,
+      "Imitation learning 2": 9,
+      "RL": 9,
+      "Modeling and Optimization": 9,
+      "Perception and Estimation": 13,
+      "Planning": 13,
+      "Robot & Sensor Design": 9,
+      "Imitation learning 3": 10
+    },
+    "pagination": "No pagination; full accepted table and proceedings table captured",
+    "source_urls": [
+      "https://roboticsconference.org/2026/program/papers/",
+      "https://www.roboticsproceedings.org/rss22/index.html",
+      "https://roboticsconference.org/2026/information/presentationInstructions/"
+    ]
+  }
+}

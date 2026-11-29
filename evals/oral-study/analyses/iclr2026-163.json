@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-163",
+  "title": "Revela: Dense Retriever Learning via Language Modeling",
+  "pdf_sha256": "1e5fdc76be816fdcda58cefec3da0d1435aed1b73f97417f14bd75d0cbeda7da",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Expensive retrieval annotations motivate learning document relationships through language modeling. Retriever-weighted cross-document attention supplies supervision from raw texts, with retrieval benchmarks and scaling analyses supporting the approach.",
+  "introduction_argument": "The opening builds an analogy between token dependencies and relationships among chunks, then turns it into an optimization path: helpful neighboring text reduces prediction loss, which updates the retriever. Domain difficulty motivates annotation-free training rather than another source of synthetic pairs.",
+  "decisive_connection": "The critical link is differentiable similarity weighting inside language modeling, so document usefulness can become a retrieval learning signal.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can token prediction train document similarity?",
+      "visual_design": "Color-coded chunks persist through the retriever, similarity matrix, attention modules, and a backward loss arrow; related passages share emphasized text.",
+      "text_relationship": "The caption makes the red/purple relation explicit, while Sections 3.1–3.3 define joint optimization.",
+      "scope_or_issue": "The illustrative passage correspondence is not a separately measured retrieval result."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the learned similarity help demanding retrieval?",
+      "visual_design": "Two ranked bar charts report benchmark means, using opacity for the method and different color keys for supervision or compute.",
+      "text_relationship": "Sections 4.2 and 5 distinguish broad comparisons from a matched-backbone contrastive experiment.",
+      "scope_or_issue": "Averages hide task variation, and the two panels use different categorical legends."
+    }
+  ],
+  "transferable_lesson": "An analogy becomes convincing when the figure exposes the actual gradient path that makes it operational.",
+  "limits": "Pretrained backbones supply prior knowledge; annotation-free here concerns retriever training. Data and compute comparisons span different systems. Larger language models do not consistently help BEIR. The November 2026 v4 is an author version labeled ICLR oral, not verified against accepted-final text.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=e7pAjJZJWb",
+  "source_pdf_url": "https://arxiv.org/pdf/2506.16552v4",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2506.16552v4",
+  "author_version_updated": "2026-11-16T14:07:36Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      2,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Matching full title and author group; local PDF expands Sherry Wu to Sherry Tongshuang Wu. arXiv 2506.16552v4 dated 2026-11-16, after the conference, with ICLR 2026 Oral label.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2506.16552v4",
+  "inventory_title": "Revela: Dense Retriever Learning via Language Modeling",
+  "source_kind": "author version; accepted final text not verified"
+}

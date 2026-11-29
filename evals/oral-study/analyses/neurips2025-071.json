@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-071",
+  "title": "Representation Entanglement for Generation: Training Diffusion Transformers Is Much Easier Than You Think",
+  "pdf_sha256": "6ee5828d784ea204ae2067d660c4a810a63d0664c80f4fba0de0b206a67bee17",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Existing representation alignment motivates keeping a semantic representation in the denoising process. Joint image-token generation then leads to overhead and convergence results. Eight content sentences plus code repeat semantic guidance; the strongest concise chain is training-only alignment, joint denoising, and fewer iterations to matched quality.",
+  "introduction_argument": "Training cost leads to discriminative representations, then to the distinction between a training alignment target and an explicit generated token. The intervention follows this distinction, but the prose repeatedly equates absent alignment loss at inference with absent semantic benefit, which is stronger than demonstrated.",
+  "decisive_connection": "A representation used as a training target can instead become a jointly generated state; the comparison must separate this architectural choice from claims about retained knowledge.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes during training and inference, and at what convergence cost?",
+      "visual_design": "Matched training/inference diagrams accompany FID-versus-iteration curves with target crossings.",
+      "text_relationship": "Connects the proposed change to the main empirical result.",
+      "scope_or_issue": "The generated class token is not a supplied ground-truth image embedding at inference. Speed ratios describe iterations to different matched FID targets, not measured total training time."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed representation correlate with generation quality?",
+      "visual_design": "CKNNA/FID trajectories, layer curves and selected diffusion-time bars separate three diagnostics.",
+      "text_relationship": "Checks the representation explanation beyond a sample gallery.",
+      "scope_or_issue": "Correlation does not prove that CKNNA causes fidelity; three displayed diffusion times do not establish all-time guarantees. The plot axes distinguish optimization progress from diffusion time."
+    }
+  ],
+  "transferable_lesson": "When a training/inference mismatch motivates a method, draw both stages for both methods. Define semantic tokens precisely and attach efficiency ratios to explicit quality targets, batch sizes and cost units.",
+  "limits": "Complete abstract/introduction pp.1–3 and main method/evaluation pp.4–9 read; Figures 2–3 inspected. Figure 1 gallery, appendix training-time measurements and code not audited. Intro small-model comparison names REPA where abstract/table identify REG.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0b99315234cc95e6ef281f9155b68832-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Representation Entanglement for Generation: Training Diffusion Transformers Is Much Easier Than You Think",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "iclr2026-213",
+  "title": "Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy",
+  "pdf_sha256": "a160a8437633ff56454aed88ce33777b5a58115838ad57a546abf0bf6f966340",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies costly 3D inputs, proposes video-driven geometry/reasoning, then introduces feature alignment, metric scale recovery, and staged training before multitask results.",
+  "introduction_argument": "The Introduction treats input requirements and system complexity as the practical obstacle. Reconstruction from video supplies geometry internally; its proposed interaction with semantic reasoning motivates a shared encoder and cross-task bridge. Scale calibration then makes spatial outputs meaningful in real units.",
+  "decisive_connection": "The task showcase promises video-only access to 3D answers; the architecture explains how estimated geometry becomes positional information for language reasoning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What user-facing capabilities follow from video input?",
+      "visual_design": "A frame strip and reconstructed room connect to captioning, questions, and coordinate-grounding examples.",
+      "text_relationship": "The caption and Introduction identify three target tasks.",
+      "scope_or_issue": "Illustrative answers and boxes are not quantitative evidence of accuracy or metric scale."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do geometry and semantics interact?",
+      "visual_design": "A shared encoder splits through attention-linked bridge tokens; reconstruction outputs feed positional embeddings for pooled language tokens.",
+      "text_relationship": "Sections 3.1–3.3 detail feature fusion, metric-depth alignment, and back-projection.",
+      "scope_or_issue": "Section 3.4 limits gradient coupling: VL loss does not directly optimize the reconstruction branch."
+    }
+  ],
+  "transferable_lesson": "Use a capability figure to establish the interface, then trace the intermediate representation required to support that interface.",
+  "limits": "March 2026 author version. Video-only refers to inference inputs, not absence of geometric supervision: training uses pretrained teachers, reconstruction targets, and metric-depth losses. Mutual feature interaction is narrower than unrestricted bidirectional end-to-end gradient flow. Selected figures do not establish comparative compactness or deployment latency.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=l1cLdEjESj",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.24385v4",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.24385v4",
+  "author_version_updated": "2026-03-02T12:53:37Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.24385v4",
+  "inventory_title": "Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy",
+  "source_kind": "author version; accepted final text not verified"
+}

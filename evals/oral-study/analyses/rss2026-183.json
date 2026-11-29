@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-183",
+  "title": "Informative Path Planning with Guaranteed Estimation Uncertainty",
+  "pdf_sha256": "b3d7c10020f50e488c820d6eb3d6f59c1d0ea89a0313bdf0c5edc086e3a36695",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sweeping wastes correlated measurements while ordinary informative planning lacks uncertainty guarantees; kernel-derived coverage enables efficient routes with posterior-variance thresholds; topographic and vehicle studies test feasibility.",
+  "introduction_argument": "The introduction moves from environmental monitoring to resource-limited sensing, then distinguishes geometric coverage from uncertainty-based stopping. Existing guarantees assume stationary kernels and simple domains, motivating nonstationary correlations and nonconvex operating regions.",
+  "decisive_connection": "A single-location covariance threshold creates conservative binary coverage; variance monotonicity lets unions of those sets certify a sampled evaluation grid.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can shorter paths retain an uncertainty guarantee?",
+      "visual_design": "Four aligned maps overlay red paths on uncertainty heatmaps; labels pair length with guarantee type.",
+      "text_relationship": "The introduction contrasts redundant sweeps with correlation-aware routes; the caption fixes mean uncertainty.",
+      "scope_or_issue": "No colorbar or explicit maximum threshold is shown, so the image alone cannot verify the bound."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why does one sensing point cover different-sized regions?",
+      "visual_design": "Two covariance heatmaps mark candidate points and dashed coverage boundaries using a shared scale.",
+      "text_relationship": "Theorems 1–2 and the binary-matrix definition explain how each outlined region becomes a set-cover element.",
+      "scope_or_issue": "Coverage is statistical under the learned kernel, not a physical sensor footprint."
+    }
+  ],
+  "transferable_lesson": "Show the mathematical reduction through a concrete spatial example, and keep the certified quantity distinct from the motivating practical objective.",
+  "limits": "Posterior variance is not an upper bound on actual prediction error. Guarantees concern a finite evaluation grid and specified kernel. Greedy selection has no joint routing approximation guarantee; budgeted planning can miss uncertainty targets. Field execution errors and continuous-domain coverage remain unresolved.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p183.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p183.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p183.pdf",
+  "inventory_title": "Informative Path Planning with Guaranteed Estimation Uncertainty",
+  "source_kind": "official proceedings PDF"
+}

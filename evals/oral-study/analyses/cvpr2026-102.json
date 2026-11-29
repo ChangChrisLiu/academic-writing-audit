@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-102",
+  "title": "Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after experimental summary, before 2. Related Work."
+  },
+  "abstract_progression": "Existing obfuscated image queries remain invertible; dual-anchor line geometry undermines a known point-recovery objective; compatible localization and empirical attack resistance demonstrate the tradeoff.",
+  "introduction_argument": "Cloud localization motivates privacy without abandoning pose utility. The introduction traces the renewed vulnerability to neighboring-line geometry, then explains two ways the proposed arrangement defeats that recovery assumption while retaining a line-based solver.",
+  "decisive_connection": "The representation is designed around the attacker's optimization failure, constrained by the need to avoid degeneracy in legitimate pose estimation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can image detail be concealed while geometric localization remains possible?",
+      "visual_design": "A query-to-map line diagram accompanies original and attack-reconstructed images for random lines and DCL.",
+      "text_relationship": "The teaser links retained geometric utility with visibly degraded inversion output.",
+      "scope_or_issue": "Blurred reconstruction under one attack is evidence of that attack's failure, not a universal privacy guarantee."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which information is removed and which structure remains?",
+      "visual_design": "An image becomes colored keypoints, dual-anchor lines, then a line-only field and failed reconstructed image.",
+      "text_relationship": "The stepwise visual makes point-location concealment concrete; the prose supplies the neighborhood-recovery assumption and solver constraints.",
+      "scope_or_issue": "Descriptors and line associations still support localization; the padlock icon must be read within the evaluated threat model."
+    }
+  ],
+  "transferable_lesson": "Explain a defense by naming the adversary's exploitable assumption and showing how the representation changes it while preserving useful constraints.",
+  "limits": "Figures 3–7 caption/text only. Construction and attack preliminaries read; full robustness proof and server-side/adaptive attack details not independently audited. Claims concern specified geometric recovery and inversion attacks, not information-theoretic secrecy.",
+  "pdf_sha256": "968ad4bb9b6e73ef6a66c2af02eaceb5a89b4e5e3e5cef45fa39d5ec306cb84a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Revisiting_Geometric_Obfuscation_with_Dual_Convergent_Lines_for_Privacy-Preserving_Image_CVPR_2026_paper.pdf",
+  "inventory_title": "Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization",
+  "source_kind": "official proceedings PDF"
+}

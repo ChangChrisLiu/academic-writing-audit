@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-136",
+  "title": "VGGT-Ω",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related work."
+  },
+  "abstract_progression": "A stronger feed-forward reconstructor is framed as evidence for scaling. Architectural efficiency, annotation quality, and self-supervision explain feasibility, followed by training-resource changes and a specific dynamic-scene accuracy gain.",
+  "introduction_argument": "Prior reconstruction success opens the unresolved scaling question. Three bottlenecks then organize unusually detailed rationale: expensive global interaction, activation-heavy dense heads, and reliable dynamic-video supervision. Architecture simplification, conservative annotation, and teacher/student learning enable the scaling experiments rather than serving as disconnected contributions.",
+  "decisive_connection": "Reducing unnecessary prediction machinery preserves multi-task learning signals, making larger experiments feasible; the paper can therefore test scaling instead of merely asserting that more resources should help.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does reconstruction actually improve with scale?",
+      "visual_design": "Stacked blue model-size and orange data-size curves plot point error with selected numerical labels; their horizontal scales differ.",
+      "text_relationship": "The caption supplies approximately matched training-token exposure; later ablations define point error and cautiously discuss power-law-like behavior.",
+      "scope_or_issue": "Equal tokens are not equal compute. Curves lack uncertainty bands and do not establish an extrapolatable scaling law."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What computation remains at inference?",
+      "visual_design": "Camera/scene-token colors persist through alternating attention; dashed lower boxes explicitly mark matching and point losses as training-only.",
+      "text_relationship": "The schematic separates prediction outputs from retained supervisory objectives.",
+      "scope_or_issue": "The default replaces only one quarter of global-attention layers, not all global interaction."
+    }
+  ],
+  "transferable_lesson": "Use a result-led opening when enabling changes are prerequisites for answering a scaling question.",
+  "limits": "Figures 3–4 were caption-only. Annotation-quality comparison excludes dynamic regions and rejected sequences. Scaling evidence averages six datasets. Poppler reported dictionary syntax warnings, but selected pages rendered legibly; mathematical extraction was checked against those renders.",
+  "pdf_sha256": "bbf6890be0e3124a3e661730e586ceb196c227c3bf52a1f55e135b79ab90e459",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_VGGT-ohm_CVPR_2026_paper.pdf",
+  "inventory_title": "VGGT-Ω",
+  "source_kind": "official proceedings PDF"
+}

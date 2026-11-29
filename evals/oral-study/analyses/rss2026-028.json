@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-028",
+  "title": "Mind Your Steps: A General Learning Framework for Accurate Humanoid Foothold Tracking",
+  "pdf_sha256": "b0b9856ae5e42c92aabbe99fa730dea0c4d103c393662a46e12f9fb018d4bc9e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Velocity commands lack explicit foot placement; existing foothold trackers have deployment or integration limits. Stance-relative targets and procedural supports yield a modular tracker tested with different planners.",
+  "introduction_argument": "The Introduction turns spectacular humanoid motion into an everyday precision requirement. It contrasts continuous velocity commands with discrete safe footholds, then narrows the gap to a deployable, reusable low-level interface. Contributions connect target representation, terrain-independent sampling, planner compatibility, and hardware transfer.",
+  "decisive_connection": "A target fixed relative to the stance foot reduces estimation dependence while an explicit interface separates placement control from foothold selection.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What stays fixed when the upstream task changes?",
+      "visual_design": "Several training/deployment goal generators feed the same policy–PD–robot loop.",
+      "text_relationship": "Caption names interchangeable planners and the controller’s inputs.",
+      "scope_or_issue": "Modularity does not imply the low-level tracker chooses safe footholds independently."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are varied feasible targets generated?",
+      "visual_design": "Foot supports, direction arrows, angle arcs, distance, and height depict one swing-phase sample.",
+      "text_relationship": "Method explains independent heading/orientation perturbations and moving support pillars.",
+      "scope_or_issue": "Synthetic support construction is training-only, not terrain prediction."
+    }
+  ],
+  "transferable_lesson": "Make generality concrete by drawing an invariant interface and identifying exactly which component is replaceable.",
+  "limits": "Full abstract/Introduction and selected method references read. Later deployment/result figures not visually inspected. Mathematical extraction is imperfect; rendered labels were checked directly.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p028.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p028.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p028.pdf",
+  "inventory_title": "Mind Your Steps: A General Learning Framework for Accurate Humanoid Foothold Tracking",
+  "source_kind": "official proceedings PDF"
+}

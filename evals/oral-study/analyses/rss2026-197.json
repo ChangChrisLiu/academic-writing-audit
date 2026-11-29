@@ -1,0 +1,81 @@
+{
+  "id": "rss2026-197",
+  "title": "An Electrical Capacitance Tomography Approach for Robotic Proximity Servoing",
+  "pdf_sha256": "f60e87fa046c6994fca9ead22c06cd23545410f977bf1f1b2c1fcaa4b1a0cff6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract bridges far-field vision and contact sensing through two capacitance-array configurations, direct geometric prediction, and pre-touch control demonstrations.",
+  "introduction_argument": "The Introduction argues that proximity triggers cannot supply the spatial variables needed for servoing. Mutual-capacitance patterns and a temporal network provide a richer control signal without expensive tomographic reconstruction.",
+  "decisive_connection": "Predicting actionable geometry turns a virtual bumper into a continuous feedback sensor.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do the same sensing principles support different interactions?",
+      "visual_design": "Two array geometries connect to robot mounting photographs and strips of avoidance, alignment, and gripper behavior.",
+      "text_relationship": "The Introduction supplies the interpretation missing from the short overview caption.",
+      "scope_or_issue": "Hardware/application coverage is shown; a single universally trained model is not established."
+    },
+    {
+      "id": "8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How does the estimate change approach behavior?",
+      "visual_design": "Aligned distance and velocity plots share time, method colors, a safety threshold, and physical-scene insets.",
+      "text_relationship": "The body specifies approach speed and proximity-dependent control, connecting sensing to action.",
+      "scope_or_issue": "Visible offsets and threshold crossings require distinguishing estimated distance from actual clearance."
+    }
+  ],
+  "transferable_lesson": "Plot the sensed quantity and resulting command together when the contribution is closed-loop perception.",
+  "limits": "The official PDF title differs from inventory. Safety-oriented examples are not formal safety certification. Gripper training sequences are collected after contact, although deployment is described as pre-touch; multi-object and material ambiguity remain acknowledged limitations.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "10"
+    ],
+    "body_pages_consulted": [
+      4,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "8",
+      "9"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "8"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "A Dual-Mode Electrical Capacitance Tomography Sensor for Robotic Proximity Servoing and Grasping",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "additional_visually_inspected_figures": [
+    "9"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p197.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p197.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p197.pdf",
+  "source_kind": "official proceedings PDF"
+}

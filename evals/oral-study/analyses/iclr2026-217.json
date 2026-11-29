@@ -1,0 +1,74 @@
+{
+  "id": "iclr2026-217",
+  "title": "Watch your steps: Dormant Adversarial Behaviors that Activate upon LLM Finetuning",
+  "pdf_sha256": "800a680428a3bd39b2cae936d7366a87ac52838c5677b4d74ba9bb687c0fdb90",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract challenges the assumption that benign downstream fine-tuning yields predictable behavior, introduces dormant compromised weights, and reports activation across several behaviors and adaptation choices.",
+  "introduction_argument": "The Introduction locates the intervention before model distribution and the trigger in ordinary user fine-tuning. This temporal separation distinguishes the threat from malicious prompts or poisoned user datasets. Contributions progress from the threat model to demonstrations and robustness across downstream choices.",
+  "decisive_connection": "A benign pre-adaptation evaluation is insufficient for the stated threat because the property of interest is behavior after a later transformation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Who controls what, and when does behavior change?",
+      "visual_design": "A numbered timeline separates adversary preparation, sharing, safety checks, user adaptation, and deployment.",
+      "text_relationship": "Caption and Section 3 define the access assumptions and delayed trigger.",
+      "scope_or_issue": "The illustration is a controlled threat model, not evidence of compromised public releases."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does undesirable behavior emerge only after adaptation?",
+      "visual_design": "Dataset-colored injection curves rise from near zero while the baseline remains near zero across training steps.",
+      "text_relationship": "Section 4.1 connects this before/after pattern to target-phrase detection on evaluation prompts.",
+      "scope_or_issue": "The plotted three datasets omit Alpaca, where the neighboring table shows little activation."
+    }
+  ],
+  "transferable_lesson": "For transformation-dependent failures, make the temporal sequence explicit and measure the same behavior before and after the transformation.",
+  "limits": "August 2026 author version, after the conference. Evidence concerns selected small models and behaviors. Utility is approximately retained under a stated threshold, not unchanged; table entries show losses. Broad wording about arbitrary datasets requires the Introduction’s nonconflicting-task qualification.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=yfM2e8Icsw",
+  "source_pdf_url": "https://arxiv.org/pdf/2505.16567v4",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2505.16567v4",
+  "author_version_updated": "2026-08-31T12:58:05Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_tables": [
+    "1",
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2505.16567v4",
+  "inventory_title": "Watch your steps: Dormant Adversarial Behaviors that Activate upon LLM Finetuning",
+  "source_kind": "author version; accepted final text not verified"
+}

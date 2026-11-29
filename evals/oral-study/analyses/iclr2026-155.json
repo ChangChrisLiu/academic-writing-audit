@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-155",
+  "title": "RAIN-Merging: A Gradient-Free Method to Enhance Instruction Following in Large Reasoning Models with Preserved Thinking Format",
+  "pdf_sha256": "6c1adefbbfeb0d09a60b656b191c146aca9688bc92414bda2bcaa887cf84daba",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract turns instruction-following failures into a merging question, uses near-orthogonal task vectors as an opportunity, then explains why output-format mismatch still matters. Two calibration-guided stages and benchmark results follow. Its ten sentences overdescribe the stages and finish on code; the useful core is the distinction between parameter compatibility and behavioral preservation.",
+  "introduction_argument": "The introduction moves from reasoning success to instruction failures, from costly retraining to merging, and from encouraging parameter geometry to the remaining output-format constraint. The null-space projection addresses that constraint before attention-guided coefficients improve adherence. This is a connected opportunity–obstacle–solution argument, though broad boom/paradox language and repeated performance assurances add little.",
+  "decisive_connection": "Task vectors can occupy different parameter subspaces while their combination still disrupts downstream output behavior; preserving the relevant forward features is a separate requirement.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Are the task-vector principal subspaces aligned?",
+      "visual_design": "A layer-by-module heatmap shows low cosine similarities.",
+      "text_relationship": "Supplies the empirical premise for trying lightweight merging.",
+      "scope_or_issue": "Near orthogonality is not itself a guarantee of output-format or reasoning preservation."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What is protected and what is adjusted during merging?",
+      "visual_design": "Two panels separate null-space projection at thinking tokens from attention-guided module coefficients, with sample outputs and token masks.",
+      "text_relationship": "Assigns each stage to a distinct failure in the introduction.",
+      "scope_or_issue": "The derivation gives approximate local preservation using calibration features, whereas the caption says preventing shifts more absolutely."
+    },
+    {
+      "id": "Figures 4–6 and Tables 3–4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do structural diagnostics correspond to useful outcomes and costs?",
+      "visual_design": "Memory bars, format-failure bars, attention curves and task/ablation tables report different endpoints.",
+      "text_relationship": "Separates computational expense, structural preservation, proxy alignment and task performance.",
+      "scope_or_issue": "Zero observed missing tokens is finite-sample evidence, not universal preservation; attention score is not correctness. Gradient-free merging still needs calibration data and forward computation."
+    }
+  ],
+  "transferable_lesson": "Retain the diagnostic observation and its limitation together so the method solves the actual remaining problem rather than a straw-man version.",
+  "limits": "Complete Abstract/Introduction pp1–3 and method/result text pp5,9 read; Figures2–6 and Tables3–4 inspected. No independent proof or model evaluation; accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2602.22538v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "RAIN-Merging: A Gradient-Free Method to Enhance Instruction Following in Large Reasoning Models with Preserved Thinking Format",
+  "source_kind": "author version; accepted final text not verified"
+}

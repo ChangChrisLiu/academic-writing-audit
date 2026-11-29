@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-025",
+  "title": "Coupling Experts and Routers in Mixture-of-Experts via an Auxiliary Loss",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p3 begins Section 2 Background"
+  },
+  "abstract_progression": "Router decisions may misalign with expert capabilities. Proxy tokens and two activation constraints supply a cheap coupling loss; its token-independent cost precedes large-model evidence and specialization analysis.",
+  "introduction_argument": "Sparse activation establishes MoE's efficiency objective. Router ignorance of expert parameters identifies the mismatch, while dense activation methods reveal why direct measurement is costly. The introduction then explains the complete three-step intervention and derives specialization analysis as a second use of the same mechanism.",
+  "decisive_connection": "Router vectors stand in for routed token populations, allowing cross-expert probing without evaluating every actual token everywhere. This computational substitution is the method's crucial premise.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What exactly do the two constraints compare?",
+      "visual_design": "Perturbed cluster centers feed all expert input projections; a three-dimensional matrix slice shows diagonal activation and row/column excess above a threshold plane.",
+      "text_relationship": "Numbered stages mirror the introduction and expose the two directions of coupling.",
+      "scope_or_issue": "Activation norm is a capability proxy; the cluster-center interpretation assumes comparable router norms. The illustration is not a guarantee for all routed tokens."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Are accuracy gains compatible with load balancing?",
+      "visual_design": "Paired training-token curves contrast downstream accuracy with load-balance loss for three models.",
+      "text_relationship": "The body supplies throughput and memory comparisons separately, then scales to a larger model in Table 1.",
+      "scope_or_issue": "Load balance is not measured runtime; fluctuations are visible, while trial-level uncertainty is unspecified."
+    }
+  ],
+  "transferable_lesson": "Make a computational proxy's substitution explicit and test the performance benefit separately from the constraint it must preserve.",
+  "limits": "Figures 2 and 4–9 caption-only; Table 1 visually inspected. February 2026 arXiv author version; accepted-final equivalence unverified.",
+  "pdf_sha256": "e9f8eb0ac10da531dc396d5d56219ccfec03359a780b894031f2d3b2c7e5c547",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2512.23447",
+  "inventory_title": "Coupling Experts and Routers in Mixture-of-Experts via an Auxiliary Loss",
+  "source_kind": "author version; accepted final text not verified"
+}

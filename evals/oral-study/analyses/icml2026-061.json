@@ -1,0 +1,21 @@
+{
+  "id": "icml2026-061",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract leads with an accuracy-complexity improvement using approximate scores, then distinguishes minimal-data, smoothness, and intrinsic-dimension regimes before extending the method to log-concave sampling.",
+  "introduction_argument": "Density-based rejection methods already achieve high accuracy, but diffusion models learn scores. This access mismatch motivates the question rather than a generic need for faster sampling. Prior higher-order solvers, density-query methods, and concurrent work delimit what must improve and which comparisons remain incomparable.",
+  "decisive_connection": "A path integral turns gradient queries into unbiased estimates of a log-density tilt. A Poisson-randomized product implements its acceptance probability without reconstructing that density. Clipping makes the estimator bounded, introducing controlled approximation; Gaussian proposals then make this subroutine usable for reverse transitions and proximal sampling.",
+  "figures": [],
+  "transferable_lesson": "A small illustrative derivation can explain a theoretical algorithm more directly than an added schematic. The one-dimensional example exposes why unbiased estimates suffice, and the subsequent Gaussian-tilt construction shows exactly how that insight enters diffusion sampling.",
+  "limits": "No numbered figures found across the PDF. Full main text read; rendered pages 4 and 7 inspected the acceptance algorithm and improved-dimension theorem statements. Appendix proofs unreviewed. Minimal-assumption accuracy for original data uses bounded-Lipschitz distance; stronger divergences concern early-stopped distributions or added regularity. Better dimension dependence worsens score-error sensitivity, and the intrinsic-dimension variant strengthens its error definition. Log-concave guarantees involve initialization and oracle conditions. No empirical speed demonstration is provided; the authors explicitly leave practical competitiveness open.",
+  "title": "High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions",
+  "pdf_sha256": "e7a52f3d0955cb37c1f72e8261bbf20a2a67ec56a590ddb5b97b526652b90fa1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26p/chen26p.pdf",
+  "inventory_title": "High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions",
+  "source_kind": "official proceedings PDF"
+}

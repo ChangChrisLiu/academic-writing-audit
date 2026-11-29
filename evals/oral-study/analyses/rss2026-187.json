@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-187",
+  "title": "Implicit Null-space Manifold Generation for Redundant Robotic Systems",
+  "pdf_sha256": "c0e21386e45c10ecdaf16ec4c141ca25e17123d942ba2b5accfb9ed671ad6f33",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Redundancy creates families of solutions that query-based methods discard; Jacobian-guided sampling and a GP field retain their geometry for proximity queries and continuously varying tasks.",
+  "introduction_argument": "The introduction reframes redundancy from finding one feasible configuration to preserving the solution set. Classical manifold theory establishes the object of interest; existing traces remain instance-specific samples. A differentiable task map supplies local geometry for a reusable implicit representation.",
+  "decisive_connection": "Local Jacobian information guides sampling, while the retained field amortizes that exploration across later queries for the same task.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does a task definition become reusable geometry?",
+      "visual_design": "Equations lead to a sampled loop and then a colored implicit field with the same points.",
+      "text_relationship": "The opening defines the task map and solution manifold before describing construction.",
+      "scope_or_issue": "The caption says zero-level set, but implementation identifies field values near one."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does guided traversal distribute samples along the manifold?",
+      "visual_design": "Matched joint-space plots compare dense and sparse samples from three methods.",
+      "text_relationship": "Section IV-A links gaps to coverage volume and Table I separates runtime from residual accuracy.",
+      "scope_or_issue": "Overlapping guided methods require the table to distinguish their errors; body text mistakenly calls the panels upper/lower."
+    }
+  ],
+  "transferable_lesson": "For representation papers, separate construction evidence, geometric fidelity, and query benefits rather than treating one solver success as sufficient.",
+  "limits": "Traversal focuses on one redundant degree of freedom and one connected component per seed. The induced distance is approximate; self-collision is excluded. Millisecond fixed-task construction does not describe multi-point tasks, whose GP construction reaches seconds. Higher-dimensional visualizations are projections, not complete topology evidence.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "source_text_issue": "Discussion extraction repeats paragraphs and a macro token; semantic reading uses the nonduplicated content without assuming an independently verified clean source.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p187.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p187.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p187.pdf",
+  "inventory_title": "Implicit Null-space Manifold Generation for Redundant Robotic Systems",
+  "source_kind": "official proceedings PDF"
+}

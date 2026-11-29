@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-087",
+  "title": "Real-Time Hyper-Personalized Generative AI Should Be Regulated to Prevent the Rise of \"Digital Heroin\"",
+  "pdf_sha256": "12d53e5d03db110ccec310aa83111c66d5466bb2d1015fa098f9c17d94fae9df",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Six sentences connect real-time generation, engagement optimization, possible compulsive use and a regulatory/community response. This is structurally concise, but long clauses pack many speculative consequences together. The drug metaphor and certainty of future harms exceed what generation-quality and latency examples alone establish.",
+  "introduction_argument": "Content generation narrows to personalization and an engagement-driven feedback loop, then to the proposed risk and need for coordinated intervention. The causal storyline is clear, but evidence from existing social-media use is repeatedly transferred to future generative systems without marking each inferential step.",
+  "decisive_connection": "Removing production bottlenecks may let engagement-optimized systems adapt content more frequently, but the additional effects on compulsive use and health require evidence beyond improved media quality or faster rendering.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Has generated visual appearance improved?",
+      "visual_design": "Two provider examples use the same teddy-bear prompt across model generations.",
+      "text_relationship": "Supports a narrow technological premise in the argument.",
+      "scope_or_issue": "Still frames cannot establish motion coherence, population-level quality, personalization or addictive impact."
+    },
+    {
+      "id": "Table 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Could rendering costs and latency cease to be a deployment barrier?",
+      "visual_design": "GPU generations align assumed cloud rates, runtime and calculated clip costs.",
+      "text_relationship": "Quantifies one premise behind the predicted feedback loop.",
+      "scope_or_issue": "Caption identifies H100/GB200 values as extrapolated; body describes them like measured gains. Twenty-two seconds per one-second clip is not demonstrated real-time generation."
+    }
+  ],
+  "transferable_lesson": "An anticipatory position paper needs a chain of conditional inferences and a specific proposed action, not an invented experimental result. Distinguish measured inputs, extrapolations, analogies and untested health consequences; provocative language should not substitute for the missing causal evidence.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant technical/risk/recommendation passages pp.3–8 read; Figure 1 p.3 and Table 1 p.4 viewed. Health studies, legal proposals, product capabilities and extrapolated hardware performance not independently verified; no clinical conclusion adopted.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b64401e90a03f04dbfb2b6caf8691d1a-Paper-Position_Paper_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Real-Time Hyper-Personalized Generative AI Should Be Regulated to Prevent the Rise of \"Digital Heroin\"",
+  "source_kind": "official proceedings PDF"
+}

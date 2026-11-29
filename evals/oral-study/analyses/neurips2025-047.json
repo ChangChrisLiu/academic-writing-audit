@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-047",
+  "title": "In Search of Adam’s Secret Sauce",
+  "pdf_sha256": "5d20b1b0ea223eed9dd69582e47e0c0b7c851bf9e20958243ccb853c3c63e495",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Adam’s unexplained efficacy motivates carefully tuned simplifications. Signed momentum leaves a meaningful gap, whereas equal beta values preserve performance and enable a precise online mean/variance interpretation. Six sentences advance from failed simplification to a useful one and its explanation.",
+  "introduction_argument": "The introduction turns an apparently small perplexity gap into a meaningful training-budget difference, then asks which Adam mechanism remains necessary. Extensive tuning supports equal-beta simplification; the theoretical reformulation and toy landscape explain why that simplification is informative. The newer-optimizer detour contains useful context but is longer than the core question requires.",
+  "decisive_connection": "A simplification should preserve the behavior being explained; equal betas retain the empirical advantage that replacing Adam with signed momentum loses.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Is closing most of a metric gap practically sufficient?",
+      "visual_design": "Perplexity trajectories compare different token budgets and learning-rate decay endpoints.",
+      "text_relationship": "Turns a residual quality gap into an equivalent-budget question.",
+      "scope_or_issue": "Using three quarters of another method’s tokens is 25% fewer tokens, not automatically 25% slower in the reverse comparison or measured wall time."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does the simplification survive careful tuning?",
+      "visual_design": "Small multiples sweep learning rate, clipping and beta values.",
+      "text_relationship": "Checks whether a claimed mechanism is a tuning artifact.",
+      "scope_or_issue": "Some poor runs are explicitly omitted; near-optimality is within the searched grid and tested scales, not universal optimality."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Do favorable beta pairs change across batch sizes?",
+      "visual_design": "Matched heatmaps show the gap to the best beta2 for each beta1.",
+      "text_relationship": "Checks robustness of equal-beta simplification across batch sizes.",
+      "scope_or_issue": "Near-optimal means within the tested grid; heatmap gaps are not uncertainty intervals."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can controlled geometry reproduce the advantage?",
+      "visual_design": "Matched-spectrum homogeneous/heterogeneous quadratic panels pair loss with coordinate variance dynamics.",
+      "text_relationship": "Connects a statistical interpretation to an interpretable toy mechanism.",
+      "scope_or_issue": "Nine-dimensional quadratics give intuition, not a full account of language-model training; quantile bands are not mean confidence intervals."
+    }
+  ],
+  "transferable_lesson": "Build explanations around a simplification that demonstrably retains the phenomenon. Keep training budget, quality gap and wall time separate, and preserve valid technical terms such as momentum buffers.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected setup/interpretation pp.3,5,9 read; Figures 1–3 and 6 viewed (Figure 3 is on p.5). Full tuning archive and theory proofs not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5bd9aa206d782e4e1f7ab5d177a10828-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "In Search of Adam’s Secret Sauce",
+  "source_kind": "official proceedings PDF"
+}

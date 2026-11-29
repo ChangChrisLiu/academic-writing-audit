@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-084",
+  "title": "PAVAS: Physics-Aware Video-to-Audio Synthesis",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Perceptual synchronization can miss impact physics. Estimated mass/motion condition a diffusion adapter; a targeted impact subset and correlation metric test the proposed physical consistency.",
+  "introduction_argument": "The hammer example distinguishes recognizing a sound category from modulating its strength and duration. The authors introduce explicit object quantities, explain their estimation/injection, then argue that conventional audio metrics need a complementary physics-oriented endpoint.",
+  "decisive_connection": "The same proposed physical relationship motivates both conditioning and evaluation: impact-energy changes should covary with acoustic onset strength.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does ordinary audiovisual alignment miss?",
+      "visual_design": "Hammer spectrograms highlight excessive duration/energy, followed by a video-to-physics-estimator-to-adapter diagram and corrected spectrum.",
+      "text_relationship": "Connects a specific failure to the added information path.",
+      "scope_or_issue": "Illustrative mass/velocity values are estimates, not measured quantities; the cartoon expert does not establish estimator accuracy."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do generated spectral events occur at the depicted interactions?",
+      "visual_design": "Two event sequences align frames, stacked method spectrograms, dashed timing guides, and event icons.",
+      "text_relationship": "Makes synchronization, impact bursts, and sustained resonance visually comparable.",
+      "scope_or_issue": "No numerical time/frequency/color scales are supplied; visual spectrogram similarity cannot establish perceived sound quality. Audio was not listened to."
+    }
+  ],
+  "transferable_lesson": "When adding a physical latent, connect its intended audible consequence to both an example and a clearly bounded metric.",
+  "limits": "Figure 2 caption only. Selected estimator/metric/results prose read. APCC compares within-class correlations using predicted mass/velocity over 272 curated impact moments; it is a proxy, not direct energy measurement or complete acoustic physics. Explicit material modeling remains future work.",
+  "pdf_sha256": "181ae4bed4d81f5c225256a6f2a602fe62ad183a7e5aa01a93ca3d99530c69cb",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hyun-Bin_PAVAS_Physics-Aware_Video-to-Audio_Synthesis_CVPR_2026_paper.pdf",
+  "inventory_title": "PAVAS: Physics-Aware Video-to-Audio Synthesis",
+  "source_kind": "official proceedings PDF"
+}

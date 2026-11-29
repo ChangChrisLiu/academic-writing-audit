@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-099",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Frames annotation reliability around prior–instruction interaction, then presents definition similarity, error-rescue persistence, and misaligned-definition confidence as three complementary findings.",
+  "introduction_argument": "A shared task name can hide different operational definitions. This motivates testing which models fit a policy, whether prompts repair initial mistakes, and whether incorrect definitions produce detectable uncertainty.",
+  "decisive_connection": "DSF compares elicited definitions with dataset definitions, while rescue and corruption separate beneficial from harmful label changes. Together they explain why average accuracy alone cannot characterize steerability.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do the three questions differ experimentally?",
+      "visual_design": "One annotation example branches into three color-framed rows linking question, intervention or metric, and stylized finding.",
+      "text_relationship": "Maps the introduction directly onto the study design.",
+      "scope_or_issue": "Inset trends are summaries; the rescue–confidence relation is simplified and misalignment does not always reduce accuracy."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does definition similarity predict performance across prompt conditions?",
+      "visual_design": "Four marker series with confidence intervals are grouped by prompting condition against a zero-reference line.",
+      "text_relationship": "Shows persistent positive DSF association after controlling dataset identity.",
+      "scope_or_issue": "DSF uses model–dataset cells, whereas memorization uses individual texts; these are different analysis units."
+    }
+  ],
+  "transferable_lesson": "Split a broad reliability claim into distinct measurable questions and expose both rescued errors and newly introduced errors.",
+  "limits": "Read methods and results through page 8; Figures 2, 4–5 caption/body only. DSF and text continuation are proxies, not direct measurements of internal concepts or memorization. Reported rescue is condition-averaged, not universal unreachability; swapped definitions are evaluated against original labels, and confidence is verbalized.",
+  "title": "On the Limits of LLM Adaptability: Impact of Model-Internalized Priors on Annotation Task Performance",
+  "pdf_sha256": "5969a233fbd6cc33909f83abb4cf972c4c0b4f89e327cb597ced470e3014bf00",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/casanova26a/casanova26a.pdf",
+  "inventory_title": "On the Limits of LLM Adaptability: Impact of Model-Internalized Priors on Annotation Task Performance",
+  "source_kind": "official proceedings PDF"
+}

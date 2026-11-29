@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-117",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies entropy’s blind spot, proposes a cross-input dependence diagnostic, explains collapse through weak task signal, and derives a reward-variance filtering intervention.",
+  "introduction_argument": "The Introduction separates outcome reward from process entropy, then asks how to diagnose apparently diverse but templated reasoning and why it develops. The method follows the hypothesized mechanism: retain prompts whose sampled returns support discriminative updates.",
+  "decisive_connection": "Cross-scoring a trace under alternative contexts operationalizes input dependence. Reward-variance filtering improves this proxy alongside task success, but dependence is neither reasoning correctness nor causal faithfulness; the gradient bound alone does not prove inevitable information collapse.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What failure can entropy miss?",
+      "visual_design": "Example state–text matches accompany four quadrants crossing variability and input dependence.",
+      "text_relationship": "The taxonomy distinguishes useful deterministic reasoning from diverse boilerplate.",
+      "scope_or_issue": "Illustrative utterances explain the concept rather than independently validating the proxy."
+    },
+    {
+      "id": "Figures 4–6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How is the intervention chosen and what changes during training?",
+      "visual_design": "A cumulative variance selection diagram precedes aligned success, retrieval, entropy curves and length traces.",
+      "text_relationship": "Filtering preserves retrieval and success while unfiltered entropy can spike.",
+      "scope_or_issue": "Top-p retains variance mass, not a fixed prompt fraction. Length reduction varies; the unfiltered Sokoban trace is nearly flat, so compression is not a sufficient diagnostic."
+    }
+  ],
+  "transferable_lesson": "A persuasive diagnostic paper links a missed distinction to an operational measure and a targeted intervention.",
+  "limits": "Full opening and main argument/results read; Figures 2–3 and 7–9 captions/body only. Reward variance can reflect environmental noise; peak gains include task-specific regressions. Appendix causal stress tests were not audited.",
+  "title": "RAGEN-2: Reasoning Collapse in Agentic RL",
+  "pdf_sha256": "a273198f69e986bf929c869850496cc1f99b80de0a6616935c895ccd2df33131",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26bn/wang26bn.pdf",
+  "inventory_title": "RAGEN-2: Reasoning Collapse in Agentic RL",
+  "source_kind": "official proceedings PDF"
+}

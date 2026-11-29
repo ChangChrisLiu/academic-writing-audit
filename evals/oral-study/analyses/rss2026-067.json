@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-067",
+  "title": "OpenFrontier: General Navigation with Visual-Language Grounded Frontiers",
+  "pdf_sha256": "f8ba7b8887a1eeb7828723a54cabc96f13ea95872b5e58df0504d445b894011a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract recasts navigation as sparse subgoal selection and reaching, proposes visual frontiers as semantic anchors, and reports zero-shot benchmark and hardware performance.",
+  "introduction_argument": "The Introduction locates the difficulty at the interface between semantic knowledge and metric decisions. Frontiers preserve image context for VLM reasoning while remaining actionable candidates that can be globally managed without dense semantic reconstruction.",
+  "decisive_connection": "A good interface lets pretrained visual reasoning influence physical exploration without requiring a newly trained navigation policy.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the same scene support different goals?",
+      "visual_design": "Repeated room images show differently colored frontier arrows for exploration and several language goals; a lower row shows resulting spatial routes.",
+      "text_relationship": "The caption defines relevance colors and separates image-space reasoning from sequential metric grounding.",
+      "scope_or_issue": "The route renderings illustrate navigation; they do not imply dense reconstruction is an online input."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does contextual language change exploration from the same start?",
+      "visual_design": "Two aligned trajectory strips pair overhead paths with marked camera observations for a plant query with and without a bathroom constraint.",
+      "text_relationship": "The caption fixes the starting location and identifies termination; the body explains that this contextual capability is not captured well by category-level benchmark scores.",
+      "scope_or_issue": "This is a controlled qualitative contrast, not an aggregate contextual-language evaluation. Figure 7 alongside compares VLM frontier scores."
+    }
+  ],
+  "transferable_lesson": "When claiming a more flexible interface, hold the scene and starting state fixed and change the instruction so the effect on decisions is directly interpretable.",
+  "limits": "Posed observations and metric grounding remain necessary. Hardware evidence is a small ten-trial evaluation; Figure 2 was caption-only and later failure figures were not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "7"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p067.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p067.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p067.pdf",
+  "inventory_title": "OpenFrontier: General Navigation with Visual-Language Grounded Frontiers",
+  "source_kind": "official proceedings PDF"
+}

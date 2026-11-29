@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-151",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "UPD generates and selects partners online, avoiding pretrained populations. The abstract extends this mechanism to environment curricula, then reports artificial-partner and human coordination results.",
+  "introduction_argument": "Unknown partners make fixed coordination brittle. Population cost and fixed random-policy mixing motivate adaptive generation; environment-design work supplies the analogy. Two explicit questions organize the subsequent fixed-layout and procedural evaluations.",
+  "decisive_connection": "Fixing a partner induces an environment for the learner, so curriculum selection can operate over partners and later partner-level pairs. Ablations importantly acknowledge that generation and action bias already deliver much of the gain, with learnability adding improvement.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does partner generation become a curriculum?",
+      "visual_design": "Game sprites label generator, learnability filter, learner, and ego-policy feedback arrows.",
+      "text_relationship": "The loop makes online generation and selection explicit.",
+      "scope_or_issue": "The diagram omits rollout cost and buffering details."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What partners does selection favor?",
+      "visual_design": "Return/variance scatters include marginal histograms; directional-bias curves mark switches.",
+      "text_relationship": "Intermediate-difficulty partners and changing biases support the curriculum interpretation.",
+      "scope_or_issue": "Bias switches are consistent with convention breaking, not direct proof of its cause."
+    },
+    {
+      "id": "Figures 7–8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does coordination transfer to humans and procedural levels?",
+      "visual_design": "Survey/return boxplots precede examples of sampled layouts.",
+      "text_relationship": "Corrected comparison tests support the human study; Table 2 supplies procedural performance.",
+      "scope_or_issue": "Twelve participants; selected layout snapshots alone do not quantify curriculum progress."
+    }
+  ],
+  "transferable_lesson": "Let two motivating questions determine the evaluation structure, and credit strong ablations rather than attributing everything to the named mechanism.",
+  "limits": "Complete opening, methods and relevant results read. Figures 2–4 caption/body only; appendix unverified. Population-free shifts cost toward online evaluation and retains hyperparameters.",
+  "title": "Unsupervised Partner Design Enables Robust Ad-hoc Teamwork",
+  "pdf_sha256": "709ea39e457ef80f6951f904d5ff984344af297786187aa9f199bb122e129032",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ruhdorfer26a/ruhdorfer26a.pdf",
+  "inventory_title": "Unsupervised Partner Design Enables Robust Ad-hoc Teamwork",
+  "source_kind": "official proceedings PDF"
+}

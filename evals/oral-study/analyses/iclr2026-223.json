@@ -1,0 +1,83 @@
+{
+  "id": "iclr2026-223",
+  "title": "World-In-World: World Models in a Closed-Loop World",
+  "pdf_sha256": "a5849ea3308b8e1806ef62ebd35617c01433989af7d30fdb040adb6c3fb8e40d",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract turns realistic generation into a utility question, introduces closed-loop evaluation, and previews findings about controllability, adaptation data, and inference compute.",
+  "introduction_argument": "The Introduction progresses from generated worlds to action-conditioned prediction, then identifies missing evidence that predictions help acting agents. A common planning strategy and action interface make embodied outcomes the organizing endpoint rather than video plausibility.",
+  "decisive_connection": "The benchmark’s contribution depends on placing predictions inside decisions and measuring resulting task performance, not evaluating generated observations alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does the benchmark connect, and what will it investigate?",
+      "visual_design": "Model logos feed an agent between unified controls and four illustrated task domains; a lower strip previews rankings and scaling comparisons.",
+      "text_relationship": "The abstract and opening expand the same utility question; Section 2 specifies proposal, simulation, revision, and execution.",
+      "scope_or_issue": "The lower plots are schematic previews, not substitutes for measured scaling evidence."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does stronger visual quality reliably identify the better embodied model?",
+      "visual_design": "Named models occupy a quality-versus-success scatter with separate symbols for zero-shot, adapted, and other systems.",
+      "text_relationship": "The Introduction invokes rank disagreement; Section 3.2 defines quality and separately studies controllability.",
+      "scope_or_issue": "This is active-recognition evidence; adaptation also changes supervision and control interfaces, preventing simple causal attribution."
+    }
+  ],
+  "transferable_lesson": "Let the opening challenge a proxy metric, then show the endpoint disagreement before explaining the evaluation machinery.",
+  "limits": "August 2026 author version postdates the conference. Experiments use simulators; manipulation gains vary by base policy and some models do not improve. Controllability uses an image-distance proxy. Unified interfaces do not equalize input information. Scaling figures were caption/text-consulted, not visually inspected.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=yDmb7xAfeb",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.18135v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.18135v2",
+  "author_version_updated": "2026-08-16T08:01:32Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Local title matches apart from capitalization. PDF expands inventory names Vishal Patel and Paul Liang to Vishal M. Patel and Paul Pu Liang.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.18135v2",
+  "inventory_title": "World-In-World: World Models in a Closed-Loop World",
+  "source_kind": "author version; accepted final text not verified"
+}

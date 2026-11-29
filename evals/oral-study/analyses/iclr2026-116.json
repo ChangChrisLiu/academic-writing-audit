@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-116",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract connects interactive control to three obstacles: noncausal generation, slow inference, and deteriorating long rollouts. Teacher distillation plus bounded attention addresses operation over time, not only individual clip quality.",
+  "introduction_argument": "The Introduction separates motion following from streaming. Existing controls require future trajectories; ordinary causal conversion still accumulates errors. Training on generated histories with the same rolling cache and persistent sink used at inference makes the proposed streaming behavior plausible.",
+  "decisive_connection": "Track encoding supplies cheap controls, while self-rollout distillation addresses the training/inference mismatch. Sink/window ablations support that mechanism. The 29.5-FPS headline additionally requires TinyVAE; standard decoding reports 16.7 FPS at 480p. Constant memory permits continuing generation without establishing indefinitely preserved quality.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes for the user?",
+      "visual_design": "Teacher/student lanes contrast fixed clips and incremental frames; right-hand examples show transfer, dragging, and camera control.",
+      "text_relationship": "The opening operationalizes streaming with throughput and latency labels.",
+      "scope_or_issue": "Static examples cannot establish temporal responsiveness or infinite fidelity."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is streaming learned?",
+      "visual_design": "Track-conditioned teacher sits above a distilled student; attention masks and cache arrows expose retained sinks and discarded history.",
+      "text_relationship": "The diagram links motion supervision to inference-matched rollout training.",
+      "scope_or_issue": "Few denoising steps remain; guidance is absorbed into distillation."
+    }
+  ],
+  "transferable_lesson": "State the deployment constraint first, then make the training diagram show the exact history and memory conditions deployment creates.",
+  "limits": "Complete opening and selected main text through page 9 read. Figures 3–6 body/captions read; 7–8 captions only. Appendix and videos uninspected. Long-video quantitative tests are finite; control accuracy trades against natural motion.",
+  "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+  "pdf_sha256": "196728c8302b1d5161c90ea0268faa48e89369ea5f688ec9bc11635abe8da27c",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2511.01266v5",
+    "author_version_url": "https://arxiv.org/abs/2511.01266v5",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2511.01266v5",
+  "inventory_title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+  "source_kind": "author version; accepted final text not verified"
+}

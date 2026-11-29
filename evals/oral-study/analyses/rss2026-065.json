@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-065",
+  "title": "D-Nav: End-to-End Dynamic UAV Navigation with Dual-Resolution Motion Awareness",
+  "pdf_sha256": "c149d64726ec6c1fc7916e8b9bbbfc4542fd232ca08b453ad59163ef195fc9ad",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract connects diverse obstacle scales and motion to a dual-resolution LiDAR representation, adds mission conditioning, and separates simulation improvement from hardware demonstrations.",
+  "introduction_argument": "The Introduction diagnoses explicit tracking’s geometric fragility and coarse motion estimation’s lost detail. It derives global temporal context, selectively refined local geometry, and waypoint conditioning as distinct requirements.",
+  "decisive_connection": "Selective high-resolution processing is motivated by the need to preserve small dynamic hazards while retaining scene-wide context at control speed.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which capabilities motivate each component?",
+      "visual_design": "A three-sector wheel groups six flight examples under global perception, local perception, and waypoint–goal conditioning.",
+      "text_relationship": "The detailed caption assigns each scenario to a design responsibility that reappears in the Introduction.",
+      "scope_or_issue": "The montage is a capability guide, not an ablation demonstrating those causal assignments."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where is detail retained without processing every point equally?",
+      "visual_design": "Parallel global and local branches use temporal depth stacks versus top-ranked bins and raw points; state conditioning joins them before action prediction.",
+      "text_relationship": "The caption describes feature fusion, while the body defines temporal depth differences and point retrieval.",
+      "scope_or_issue": "Figure 3 on the same page makes bin selection concrete. Saliency indicates candidate critical regions rather than guaranteed obstacle detection."
+    }
+  ],
+  "transferable_lesson": "Preserve the problem decomposition across the opening examples, architecture, and method definitions, so every branch answers a named failure mode.",
+  "limits": "Intermediate waypoints come from a higher-level planner or experimental setup. The selected visuals do not establish all hardware robustness claims or the contribution of each module independently.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p065.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p065.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p065.pdf",
+  "inventory_title": "D-Nav: End-to-End Dynamic UAV Navigation with Dual-Resolution Motion Awareness",
+  "source_kind": "official proceedings PDF"
+}

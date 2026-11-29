@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-063",
+  "title": "MVP-Nav: Multi-layer Value Map Planner Navigator",
+  "pdf_sha256": "06e88cba9456c945593eb628961e0684b8d7bae4e08f3bd1d6388fa879fb6af9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames RGB-only navigation as a mismatch between semantic intent and physical constraints, introduces reconstructed occupancy and a shared value space, then reports benchmark gains.",
+  "introduction_argument": "The Introduction contrasts semantic reasoning and implicit control, diagnoses missing geometric grounding, and assigns instance reconstruction and layered planning complementary roles. A persistent spatial list links observations across decisions.",
+  "decisive_connection": "Semantic attraction must be evaluated in the same coordinates as obstacle constraints before it can produce a usable navigation goal.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does semantic reasoning return to physical action?",
+      "visual_design": "An observed room leads through reconstruction and a textual cabinet/rug preference to a value map and projected goal.",
+      "text_relationship": "The very short caption names only the overview; the Introduction supplies the geometric-grounding argument needed to interpret the arrows.",
+      "scope_or_issue": "The image alone leaves the meaning of map colors and the reconstruction’s scale source unclear."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How do semantic preference and geometry combine?",
+      "visual_design": "A reconstructed room and labeled spatial map precede four map panels showing the component fields and fused goal region.",
+      "text_relationship": "The method defines semantic, directional, and traversability layers and their elementwise product; the caption describes their intended integration.",
+      "scope_or_issue": "Individual layer labels are sparse, so the prose is necessary. Figure 5 on the page shows subsequent local-goal construction."
+    }
+  ],
+  "transferable_lesson": "When a representation is the contribution, annotate its component meanings and show how combining them changes the decision, not just the appearance of a map.",
+  "limits": "RGB-only perception assumes reliable global poses, used for scale alignment. Estimated occupancy and multiplicative masking do not themselves guarantee physical safety; Figures 2 and 3 were caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p063.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p063.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p063.pdf",
+  "inventory_title": "MVP-Nav: Multi-layer Value Map Planner Navigator",
+  "source_kind": "official proceedings PDF"
+}

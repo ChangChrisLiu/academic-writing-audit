@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-058",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Post-hoc attribution and degraded outputs motivate direct control of generation. A static-signature baseline exposes a recovery vulnerability, leading to input-dependent signatures and evaluations of protection alongside authorized quality.",
+  "introduction_argument": "The introduction changes the target from tracing misuse to denying useful output after model weights leak. It then challenges its own simplest solution: a reusable perturbation is also a reusable attack target. This failure gives the signature network a specific purpose.",
+  "decisive_connection": "Joint training pairs signed inputs with desired images and clean inputs with a warning image. The model can be distributed while its signature network remains separately controlled. Failure to recover one universal perturbation supports the tested defense, but does not establish resistance to every input-dependent attack or model modification.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does authorization alter generation?",
+      "visual_design": "Static and dynamic signature boxes accompany blue authorized and red warning trajectories across a stylized diffusion landscape.",
+      "text_relationship": "The bifurcated endpoints explain the reversed-backdoor training objective.",
+      "scope_or_issue": "The landscape is conceptual; its robust label exceeds a universal-surrogate test."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does rejection differ visibly from degradation?",
+      "visual_design": "Three restoration-task rows align inputs, warning outputs, signatures, four models, and targets.",
+      "text_relationship": "Warning images demonstrate the intended behavioral switch.",
+      "scope_or_issue": "Selected examples do not quantify attack resistance."
+    },
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What quality tradeoff remains?",
+      "visual_design": "Three metric plots contrast authorized, normal, and unauthorized outputs.",
+      "text_relationship": "Authorized points remain near normal generations.",
+      "scope_or_issue": "Task averaging hides individual costs."
+    }
+  ],
+  "transferable_lesson": "Make the baseline's failure explain the added mechanism.",
+  "limits": "Figure 4 was caption-only; appendix proof and extended attacks unreviewed. Abuse rates depend on reconstruction thresholds and threat-model assumptions.",
+  "title": "GoodDiffusion: Proactive Copyright Protection for Diffusion Bridge Models via Learnable Sample-specific Signatures",
+  "pdf_sha256": "3352c9657d2948d772d1d0f267b2a138b1be199e73129c3494bbddec0c52c2a3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qin26k/qin26k.pdf",
+  "inventory_title": "GoodDiffusion: Proactive Copyright Protection for Diffusion Bridge Models via Learnable Sample-specific Signatures",
+  "source_kind": "official proceedings PDF"
+}

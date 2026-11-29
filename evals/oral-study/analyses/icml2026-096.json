@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-096",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "LoRA's practical simplicity contrasts with lost smoothness after factorization; a stacked-matrix reformulation, modified descent lemma, and controlled steps yield a nonasymptotic rate.",
+  "introduction_argument": "Existing analyses change the algorithm, assume bounded adapters, or consider infinite regimes. Removing boundedness makes parameter growth central, motivating learning rates that respond to position and gradient size.",
+  "decisive_connection": "A block of VV-transpose recovers BA, exposing higher-order descent terms. Bounding squared parameter growth linearly keeps cumulative steps at least harmonic and yields a logarithmic best-iterate stationarity bound.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What practical behavior motivates adapting the step size?",
+      "visual_design": "Early loss curves, a zoomed later window, and learning-rate traces contrast constant and responsive schedules.",
+      "text_relationship": "Connects theory-inspired scaling with faster early descent and stability.",
+      "scope_or_issue": "Smoothed minibatch losses illustrate behavior beyond deterministic theory."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does parameter growth persist, and when do LLM gains disappear?",
+      "visual_design": "Long logistic-regression traces separate loss from parameter/gradient norms; LLM panels compare small and large initializations.",
+      "text_relationship": "Shows why an apparently settled loss can coexist with increasing norms and why adaptation can become nearly constant.",
+      "scope_or_issue": "Finite trajectories cannot establish unbounded growth or a tight asymptotic rate."
+    }
+  ],
+  "transferable_lesson": "Translate the proof's obstructing quantity into a plotted training diagnostic, while stating which practical experiment falls outside the theorem.",
+  "limits": "Read main analysis and experiments through page 8; Figures 2–3 caption/body only. The O(1/log T) result bounds minimum squared adapter-gradient norm under a specified schedule, not optimality or arbitrary LoRA training. It is an upper bound, not a proven slowdown lower bound.",
+  "title": "On the Convergence Rate of LoRA Gradient Descent",
+  "pdf_sha256": "65a916f716ddb5c9570954f91277933cd15530b620cf355ea92e6216bed91dd2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mu26a/mu26a.pdf",
+  "inventory_title": "On the Convergence Rate of LoRA Gradient Descent",
+  "source_kind": "official proceedings PDF"
+}

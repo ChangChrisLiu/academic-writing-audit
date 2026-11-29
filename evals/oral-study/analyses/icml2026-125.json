@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-125",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from costly neighborhood geometry to a directly learned metric, explains conditional denoising supervision, and separates limiting geometric recovery from demonstrated scalable applications.",
+  "introduction_argument": "The introduction first motivates local geometry, then identifies separate graph and denoiser-Jacobian bottlenecks. Regressing the carré du champ replaces both with an amortized network. Finite-data kernel equivalence and local-manifold convergence justify the target before dimension, tangent, and interpolation applications establish usefulness.",
+  "decisive_connection": "An intractable marginal operator equals the conditional expectation of a sample-wise outer product; conditional and marginal regression therefore share parameter gradients. Low-rank positive-semidefinite outputs make that connection computationally usable.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does one learned local object enable?",
+      "visual_design": "A shared point cloud links metric ellipses and a training inset to gradient arrows, dimension colors, and an interpolating path.",
+      "text_relationship": "The introduction's toolkit becomes observable through coordinated views of the same geometry.",
+      "scope_or_issue": "Illustrative geometry, not a quantitative recovery guarantee; dimension colors require the caption."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does amortization preserve geometric accuracy while scaling?",
+      "visual_design": "Aligned dataset-size axes pair throughput curves with tangent-projector error; solid and dashed curves separate operator and eigenspace costs.",
+      "text_relationship": "Flat neural throughput supports dataset-size independence, while error curves show small-data gains and large-data convergence.",
+      "scope_or_issue": "Fixed synthetic manifold, architecture, and GPU; training cost is excluded."
+    }
+  ],
+  "transferable_lesson": "Connect a learnable local target to its downstream geometric operations, then assess computational and statistical consequences separately.",
+  "limits": "Complete opening and relevant main text read; Figures 3–5 captions read, not visually inspected. Image feature stability is a proxy; interpolation need not reach its endpoint or be shortest. Appendix proofs unaudited.",
+  "title": "Riemannian Metric Matching for Scalable Geometric Modeling of Distributions",
+  "pdf_sha256": "ba0b7698a11ead65adb3357261b59b0168c315b7cb97c5b6bcabaf782cee2f44",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/bamberger26a/bamberger26a.pdf",
+  "inventory_title": "Riemannian Metric Matching for Scalable Geometric Modeling of Distributions",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-104",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Inference scaling motivates recurrent alternatives, but theoretical efficiency leaves capability and hardware gaps. Mamba-3 introduces richer discretization, complex transitions, and multiple inputs/outputs, then connects them to language quality, state tracking, and decoding efficiency.",
+  "introduction_argument": "The opening identifies three shortcomings of training-oriented linear models and assigns each an SSM-derived intervention. This organization makes the design cumulative: implicit input convolution improves expressivity, data-dependent rotations enable tracking, and matrix updates exploit idle compute during memory-bound decoding.",
+  "decisive_connection": "Parameter-matched MIMO comparisons reduce MLP width; controlled state-size experiments connect quality gains to fixed memory. Separate formal-language ablations isolate rotations, while latency measurements test the hardware premise rather than assuming fewer asymptotic operations suffice.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "How do the principles alter the existing block?",
+      "visual_design": "Aligned Mamba-2/3 diagrams share projection and recurrence structure while marking normalization, rotary transformation, and optional MIMO paths.",
+      "text_relationship": "Turns three methodological arguments into an integrated architecture.",
+      "scope_or_issue": "Discretization remains inside the SSM box and needs the equations."
+    },
+    {
+      "id": "Figure 3 and Tables 6–7",
+      "page": 15,
+      "visually_inspected": true,
+      "reader_question": "Does improved modeling retain efficient inference?",
+      "visual_design": "Three descending perplexity curves accompany kernel and end-to-end latency tables.",
+      "text_relationship": "Combines a state-size proxy with measured runtime evidence.",
+      "scope_or_issue": "State size is not latency; MIMO adds prefill overhead and is not always fastest."
+    }
+  ],
+  "transferable_lesson": "Pair each architectural motivation with a distinct ablation and distinguish mathematical efficiency from measured deployment cost.",
+  "limits": "Complete opening read; selected derivation pages and empirical sections inspected. Figure 1 received caption/body reading only; appendix proofs uninspected. Results span limited training scales; fixed-state retrieval remains weaker on several tasks.",
+  "title": "Mamba-3: Improved Sequence Modeling using State Space Principles",
+  "pdf_sha256": "17e65b882c4b7dc7dad82a437e54c5fa973e4624d5653dc431f1a2a55538c826",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2603.15569v1",
+    "author_version_url": "https://arxiv.org/abs/2603.15569v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2603.15569v1",
+  "inventory_title": "Mamba-3: Improved Sequence Modeling using State Space Principles",
+  "source_kind": "author version; accepted final text not verified"
+}

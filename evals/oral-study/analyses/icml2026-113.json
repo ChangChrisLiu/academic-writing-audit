@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-113",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract advances from synthetic warmup to algorithmic probes, semantic transfer, component localization, and mixtures. Its numerical savings concern matching a baseline performance level, not universal reductions at arbitrary training scale.",
+  "introduction_argument": "The Introduction treats simultaneous acquisition of structure and semantics as a potentially inefficient entanglement. Procedural data supplies a controllable intervention; task probes establish specificity before domain transfer and selective weight transfer investigate usefulness and location.",
+  "decisive_connection": "Shuffling procedural sequences and pretrained weights removes benefits, narrowing explanations beyond token frequencies or initialization magnitude. Selective transfer reinitializes other components and embeddings; it locates transferable influence without identifying a complete internal algorithm.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which abstract training transfers to which domain?",
+      "visual_design": "Concrete set/union examples feed semantic datasets; adjacent bars separate full, MLP, and attention transfer.",
+      "text_relationship": "The overview makes domain-dependent component benefits visible before the detailed probes.",
+      "scope_or_issue": "Selected examples summarize distinct experiments, not one common universal transfer rule."
+    },
+    {
+      "id": "Figure 5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does warmup add value or substitute for semantic tokens?",
+      "visual_design": "Columns distinguish domains; rows show learning curves, additive budgets, and equal-performance token tradeoffs.",
+      "text_relationship": "The bottom row supports the savings claim while middle curves reveal nonmonotonic warmup effects.",
+      "scope_or_issue": "Math uses accuracy whereas language/code use perplexity; token savings depend on the chosen reference endpoint."
+    }
+  ],
+  "transferable_lesson": "Turn an attractive training idea into sequential questions about specificity, transfer, localization, and resource substitution.",
+  "limits": "Full opening and relevant main text read; Figures 2–4 and 6–8 captions/body only. Appendix scaling and mechanism experiments were not visually audited.",
+  "title": "Procedural Pretraining: Warming Up Language Models with Abstract Data",
+  "pdf_sha256": "3995a0c41f391ec41f062d2165b0bf6b8bde27aa4b3eb14a24adb5ddade7ea25",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jiang26ap/jiang26ap.pdf",
+  "inventory_title": "Procedural Pretraining: Warming Up Language Models with Abstract Data",
+  "source_kind": "official proceedings PDF"
+}

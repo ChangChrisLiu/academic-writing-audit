@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-037",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long-form research exposes the limits of short-answer rewards. Evolving rubrics offer a training mechanism, followed by an open model and performance/cost comparisons across research tasks.",
+  "introduction_argument": "The introduction moves from under-specified response quality and changing external knowledge to rewards that co-evolve with the policy. It then separates system-level comparisons, an expert-domain application, behavioral analysis, and infrastructure release. The recurring question is how to make long-form feedback informative throughout training.",
+  "decisive_connection": "A rubric generator sees multiple retrieved traces and contrasting responses, giving verification information beyond any single rollout. Retaining discriminative criteria makes that informational advantage usable for policy updates.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Is the resulting open agent competitive at practical inference cost?",
+      "visual_design": "A labeled scatterplot places performance vertically and logarithmic query cost horizontally, distinguishing open and closed systems by shape.",
+      "text_relationship": "Condenses the introduction’s system-level outcome.",
+      "scope_or_issue": "Performance averages four benchmarks, whereas cost comes from SQAv2; free paper search and pricing assumptions shape the apparent frontier."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do responses update their own evaluation criteria?",
+      "visual_design": "Concrete contrasting research claims flow into positive/negative rubrics, a persistent/evolving buffer, scoring, and a policy update.",
+      "text_relationship": "Makes the generation–verification information gap operational.",
+      "scope_or_issue": "Buffer pruning by score variance is explained in the caption/body more clearly than in the drawing."
+    }
+  ],
+  "transferable_lesson": "Show the evidence that creates a reward, not merely a generic reward-model box.",
+  "limits": "Full Abstract/Introduction, pages 3–6 and 8 read; Figures 3–6 caption/text only, appendices unreviewed. Evolving-rubric ablations isolate smaller gains than total training gains; model judges, heterogeneous baseline evaluations, and task-specific costs qualify headline comparisons.",
+  "title": "DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research",
+  "pdf_sha256": "3a45b394d5257def9d8fdd785d9df540ba52f3f4c9bd2aef4654d7889948b877",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shao26a/shao26a.pdf",
+  "inventory_title": "DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research",
+  "source_kind": "official proceedings PDF"
+}

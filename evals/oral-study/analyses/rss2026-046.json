@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-046",
+  "title": "Dr-BA: Separable Optimization for Direct Radar Bundle Adjustment & Localization",
+  "pdf_sha256": "4b6a2cf13e881fcc6c594b575d90059a669a3ca52039fd25ff355dd3b66c2a35",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Direct radar bundle adjustment preserves dense returns; separable optimization makes joint mapping tractable and enables downstream localization, validated over varied routes.",
+  "introduction_argument": "The Introduction begins with a measurement mismatch: accurate trajectories need not yield locally consistent maps. Dense radar maps address downstream usability, while variable projection answers their computational burden. Localization is then positioned as a practical test of the map, not an unrelated application.",
+  "decisive_connection": "The map’s usefulness should be assessed beyond the trajectory metric used to construct it.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can a map support localization under changed weather?",
+      "visual_design": "Clear/snowy camera views accompany a large radar map, trajectory overlay, scale bar, and enlarged junction.",
+      "text_relationship": "Introduction connects mapping on a clear day to localization during snow.",
+      "scope_or_issue": "Caption reverses red/black meanings relative to the plotted legend; identity should not be inferred from color alone."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What local error can a good trajectory score conceal?",
+      "visual_design": "Method rows overlay opposite-direction radar scans in blue/orange across two routes.",
+      "text_relationship": "Caption and body identify longitudinal mismatch after pose-graph initialization and improved alignment after bundle adjustment.",
+      "scope_or_issue": "Examples visualize local consistency; route-level metrics establish broader behavior."
+    }
+  ],
+  "transferable_lesson": "When challenging a standard metric, show the specific failure it can miss and connect that failure to a downstream use.",
+  "limits": "Full abstract/Introduction and comparison context read. Other figures unreviewed. Mapping is an offline optimization taking substantial time; the title’s sheep icon is decorative rather than a different source identity.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p046.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p046.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p046.pdf",
+  "inventory_title": "Dr-BA: Separable Optimization for Direct Radar Bundle Adjustment & Localization",
+  "source_kind": "official proceedings PDF"
+}

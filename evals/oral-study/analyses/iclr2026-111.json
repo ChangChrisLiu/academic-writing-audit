@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-111",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Single-vector retrieval loses detail, while full token-level interaction is expensive. MetaEmbed compresses inputs into learned tokens and trains nested prefixes, permitting adjustable retrieval budgets with competitive multimodal and document retrieval results.",
+  "introduction_argument": "The opening locates a specific bottleneck between representation richness and index/scoring cost. Compact meta tokens address size, while nested contrastive objectives make subsets independently useful. This separates a trainable representation from the deployment choice of how much of it to use.",
+  "decisive_connection": "The MMR ablation matters beyond the headline leaderboard: without prefix training, truncating to one vector sharply degrades retrieval. Thus flexibility is learned, not obtained merely by discarding arbitrary vectors. Identical-setting single-vector comparisons help isolate representation effects from backbone scaling.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes relative to single-vector and conventional late interaction?",
+      "visual_design": "Three panels contrast one score, dense MaxSim interactions, and colored nested meta-token groups with parallel losses.",
+      "text_relationship": "Visually separates compact embedding construction from prefix supervision.",
+      "scope_or_issue": "The crossed-out image query denotes practical cost limitations, not mathematical impossibility."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the trained budget control work?",
+      "visual_design": "Budget curves across four backbones accompany model-scaling and with/without-MMR comparisons.",
+      "text_relationship": "Shows increasing accuracy and particularly strong prefix-training benefits at small budgets.",
+      "scope_or_issue": "Budget coordinates are vector counts, not measured end-to-end latency; uncertainty is not plotted."
+    }
+  ],
+  "transferable_lesson": "If deployment must trade quality for cost, train the reduced representations explicitly and test the smallest usable configuration.",
+  "limits": "Complete opening and main body read; Figure 2 caption/body-only, page 7 rendered but not viewed, appendices uninspected. Reported scoring timings exclude dominant query encoding, and larger budgets increase index memory substantially.",
+  "title": "MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction",
+  "pdf_sha256": "0b37095523b38e8b8ba4520f78f12d3720723e170db08c74cfb1b3605db3b319",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2509.18095v2",
+    "author_version_url": "https://arxiv.org/abs/2509.18095v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2509.18095v2",
+  "inventory_title": "MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction",
+  "source_kind": "author version; accepted final text not verified"
+}

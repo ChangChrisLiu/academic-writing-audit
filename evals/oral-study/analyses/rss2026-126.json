@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-126",
+  "title": "Learning Dynamic Rope Manipulation Using Task-Level Iterative Learning Control",
+  "pdf_sha256": "87521204c80322af927d722b5622d3e30ee5d21158b3da4b475e27e765fdcc63",
+  "abstract_intro_pages": [
+    1
+  ],
+  "abstract_progression": "A single demonstration and approximate model initialize hardware learning of a flying knot. Task-level corrections achieve rapid adaptation across seven rope types.",
+  "introduction_argument": "The Introduction identifies a failure of conventional trajectory objectives: equally weighted errors can prioritize irrelevant motion. It proposes correcting the unactuated rope state at one consequential instant, linking data efficiency to a deliberately restricted objective.",
+  "decisive_connection": "The collision state is both a useful success proxy and the last tractable observation before overlap complicates tracking, so objective design also reduces modeling burden.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What dynamic task must the robot reproduce?",
+      "visual_design": "Human and robot motion sequences are stacked across a common short interval, ending in a visible knot.",
+      "text_relationship": "The caption establishes the temporal scale; introductory prose explains loop formation and the strike.",
+      "scope_or_issue": "It demonstrates task structure rather than learning reliability."
+    },
+    {
+      "id": "4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why can matching less of the demonstration succeed?",
+      "visual_design": "Two aligned timeline rows overlay measured green and demonstrated red ropes, ending with contrasting physical outcomes.",
+      "text_relationship": "The caption explains intentional handle deviation; method and results connect collision alignment to success despite earlier differences.",
+      "scope_or_issue": "The comparison shows representative learned trials after eight iterations, not a success-rate distribution."
+    }
+  ],
+  "transferable_lesson": "Use a visual counterexample to explain why a seemingly stronger objective can optimize the wrong behavior.",
+  "limits": "The critical point is manually annotated and only a proxy. Reported perfect execution repeats successful commands immediately; continued learning can degrade them. The PDF contains unresolved appendix references.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "body_pages_consulted": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Learning Deformable Object Manipulation Using Task-Level Iterative Learning Control",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p126.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p126.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p126.pdf",
+  "source_kind": "official proceedings PDF"
+}

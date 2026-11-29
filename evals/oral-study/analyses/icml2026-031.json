@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-031",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Offline inverse learning is extended from point rewards and expected returns to reward and return distributions. Stochastic dominance motivates the objective, risk-sensitive policy learning makes it practical, and theory plus experiments support the framework.",
+  "introduction_argument": "Examples of variable rewards expose information lost by deterministic estimates. Bayesian parameter uncertainty alone does not ensure a distribution-sensitive learning signal. The decisive distinction is then between matching distributions and ordering expert versus learner performance; the latter motivates first-order stochastic dominance.",
+  "decisive_connection": "Reward learning penalizes dominance violations, while policy learning seeks informative distributional alternatives. The practical fixed distortion-risk objective approximates this game; it is not equivalent to enforcing every dominance condition.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does a distributional preference violation mean?",
+      "visual_design": "Crossing cumulative distributions, shaded violating area, and horizontal probability levels connect CDF ordering to quantiles.",
+      "text_relationship": "Makes the new objective and its quantile computation legible.",
+      "scope_or_issue": "A definition diagram, not empirical support for recovering a unique reward distribution."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can the method recover variability that mean-oriented learning misses?",
+      "visual_design": "Aligned gridworld heatmaps compare truth and two methods, with separate rows for mean and variance.",
+      "text_relationship": "Targets the specific information-loss argument with a controlled example.",
+      "scope_or_issue": "Each map has its own color scale; learned variance magnitude differs substantially from truth, so spatial agreement is stronger than absolute recovery."
+    }
+  ],
+  "transferable_lesson": "Explain why an apparently natural alternative objective misses the task's defining relation before introducing a replacement.",
+  "limits": "Full Abstract/Introduction and pages 3–7 read; Figures 3–5 caption/selected-text only, appendix proofs unreviewed. Convergence concerns an idealized stationary-point analysis; prior choice, reward-family assumptions, and fixed risk surrogate limit identifiability claims.",
+  "title": "Distributional Inverse Reinforcement Learning",
+  "pdf_sha256": "d63bce0be77646ec2fb27068287ff7fc83ad67a07867a6338f1d60aa93dd73ac",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26ch/wu26ch.pdf",
+  "inventory_title": "Distributional Inverse Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

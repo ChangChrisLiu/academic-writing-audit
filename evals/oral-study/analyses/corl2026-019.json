@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-019",
+  "title": "GRAIL: Generating Humanoid Loco-Manipulation from World Models",
+  "pdf_sha256": "caef6ba780b835d9d61297a1bacf175ee8f59be5463e1a0644ba1f688f136009",
+  "abstract_intro_pages": [
+    2,
+    3
+  ],
+  "abstract_progression": "Seven sentences move from demonstration cost to digital generation, known-scene conditioning, reconstruction and tracking, then dataset scale and real deployment. The logical novelty is specifying geometry before video generation, which reduces what reconstruction must infer. This dependency is more useful than a list of pipeline modules.",
+  "introduction_argument": "Introduction pp.2–3 compares physical collection cost with ambiguity in uncontrolled video, then asks whether fixing the scene first permits scalable interaction generation. It answers with known geometry and robot-proportioned assets, follows through tracking to deployment, and repeats four contributions. The first paragraph creates a strong reason for the design; repeated component inventories can be compressed.",
+  "decisive_connection": "Controlling the generative starting conditions turns unknown reconstruction quantities into available inputs. Executability tests and real deployment then test whether that advantage survives the subsequent transformations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does fully digital generation produce?",
+      "visual_design": "Large simulation gallery transitions to labeled real stair and pick-up examples.",
+      "text_relationship": "Makes the data-to-deployment aim concrete.",
+      "scope_or_issue": "Simulation spans four families; real trials cover pick-up and stairs, not every illustrated behavior."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why should reconstruction be better conditioned?",
+      "visual_design": "Known scene assembly feeds generated video and joint refinement.",
+      "text_relationship": "Visualizes the order of decisions central to the introduction.",
+      "scope_or_issue": "VFM and VLM outputs are generated estimates, not physical ground truth; known initial geometry does not ensure every generated interaction remains consistent."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How do recovered references become robot actions?",
+      "visual_design": "Shared controller diagram distinguishes latent object adaptor and height-map conditioning.",
+      "text_relationship": "Explains two adaptation regimes.",
+      "scope_or_issue": "Frozen manipulation controller and finetuned scene tracker are distinct; deployed RGB policies are separately distilled, not the privileged-state tracker itself."
+    },
+    {
+      "id": "Tables1–2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Are plausible reconstructions also executable?",
+      "visual_design": "Geometry, VLM ratings, smoothness and two tracking evaluations.",
+      "text_relationship": "Separates visual plausibility from physical tracking.",
+      "scope_or_issue": "Table1 SR counts qualifying frames; Table2 SR counts episodes with average object error below20cm. Neither is real grasp success. Best body tracking alone has worse manipulation, supporting task-specific evaluation."
+    },
+    {
+      "id": "5/Table3",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "Does synthetic training reach the real robot?",
+      "visual_design": "Real rollout sequences and seen/unseen object trial counts.",
+      "text_relationship": "Closes the digital-generation story with deployment.",
+      "scope_or_issue": "84% uses five seen objects,80% five unseen,ten trials each;90% stairs has no denominator in the main result. Synthetic-only task training still uses pretrained controllers/foundation models."
+    }
+  ],
+  "transferable_lesson": "A strong opening can change which variables are assumed known, then follow the consequences through an evidence chain. Keep each stage’s evaluation unit and the teacher/student deployment boundary visible.",
+  "limits": "October2026 v2 author version, accepted-final identity unverified. Complete abstract p.2/Introduction pp.2–3 and methods/results pp.4–12 read; Figures1–3,5/Tables1–3 inspected. RGB policies use offboard RTX5090 inference at10Hz. No complete appendix or independent metric reproduction.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2606.05160",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "GRAIL: Generating Humanoid Loco-Manipulation from World Models",
+  "source_kind": "author version; accepted final text not verified"
+}

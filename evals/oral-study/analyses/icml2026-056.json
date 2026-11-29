@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-056",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Event-driven forecasting motivates text, but qualitative narratives resist numerical fusion. Controlled diagnostics identify two obstacles before an intermediate primitive space, reliability gating, and benchmark improvements are introduced.",
+  "introduction_argument": "Historical numbers cannot anticipate external shocks, yet text embeddings mix sparse predictive content with irrelevant detail. The introduction separates locating useful information from translating its meaning, assigning the semantic bottleneck a role beyond compression.",
+  "decisive_connection": "Frozen-LLM predictions of mean shift, volatility, shape, and lag become gated PatchTST prefix tokens. Future-derived labels supervise gate correctness during training; inference uses text predictions and probability margins. Synthetic diagnostic text intentionally contains future statistics and must remain distinct from real-data forecasting.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What bridges narrative and forecast?",
+      "visual_design": "Three colored spaces connect a textual example, categorical temporal descriptors, and a forecast trace.",
+      "text_relationship": "The conceptual bridge previews an interpretable intermediate target.",
+      "scope_or_issue": "It does not establish sufficiency of the four primitives."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does fusion attend to useful content?",
+      "visual_design": "Two density comparisons separate helpful and harmful samples by attention ratio and redundant-token count.",
+      "text_relationship": "Negative ratios and longer harmful narratives motivate filtering.",
+      "scope_or_issue": "These associations do not identify causal attention failure."
+    },
+    {
+      "id": "Figure 3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Is removing redundancy sufficient?",
+      "visual_design": "Three MSE bars accompany training curves.",
+      "text_relationship": "Signal-only text improves on full text but trails numerical features.",
+      "scope_or_issue": "Future-derived inputs test utilization, not deployable prediction."
+    }
+  ],
+  "transferable_lesson": "Use successive controls to distinguish information selection from representation conversion.",
+  "limits": "Figures 4–8 were text/caption-only; appendix dataset provenance read, proofs unreviewed. Timestamp alignment is described without an audited cutoff implementation; sufficiency and reliability guarantees are conditional.",
+  "title": "From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space",
+  "pdf_sha256": "784f54cc0cfc3c4caf335a87e4f504546e8b5d05895a56e09c4e1b389c1f2598",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26hc/li26hc.pdf",
+  "inventory_title": "From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space",
+  "source_kind": "official proceedings PDF"
+}

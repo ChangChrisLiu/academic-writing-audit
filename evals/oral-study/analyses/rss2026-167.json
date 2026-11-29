@@ -1,0 +1,83 @@
+{
+  "id": "rss2026-167",
+  "title": "More with LESS – Local Scene Representations for Tactile Imaging",
+  "pdf_sha256": "6f55702ee09d12c274192de35f1923941cc0833b0ec9a9632622dc9ba117057f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Tactile imaging needs transferable internal structure estimates. The abstract replaces a global latent with local recurrent encoders, then extends the argument to compositional reconstruction, spatial uncertainty and handheld use.",
+  "introduction_argument": "The Introduction diagnoses three specific restrictions of earlier artificial palpation: entangled scene encoding, robot-specific motion and pose sensing, and two-dimensional output. Locality addresses combinations; external tracking and richer motion address handheld transfer.",
+  "decisive_connection": "Force prediction pretrains local representations, but MRI labels supervise image reconstruction. Shared, centered receptive fields let the same learned response tile unseen compositions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes between data collection and practical imaging?",
+      "visual_design": "Four panels move from robot/MRI data through spatial particles and unseen inclusions to a handheld monitor.",
+      "text_relationship": "The caption previews the same representation, generalization and deployment branches developed in the opening.",
+      "scope_or_issue": "The clinical-looking setup remains an artificial-phantom demonstration."
+    },
+    {
+      "id": "6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does locality recover unseen combinations?",
+      "visual_design": "Rows align phantom CAD, MRI, LESS and GLOBAL; the latter often returns one inclusion in multi-inclusion rows.",
+      "text_relationship": "Section V-B links these examples to training on single inclusions and Table II; nearby Figure 5 shows reconstruction developing over time.",
+      "scope_or_issue": "Large-phantom F1 remains low despite improvement; representative images do not establish uniformly accurate volumes."
+    }
+  ],
+  "transferable_lesson": "Make the representation assumption visible through a controlled change in scene composition, then distinguish architectural transfer from sensor-motion transfer.",
+  "limits": "Handheld accuracy trails robotic sensing and uses visually calibrated thresholds. Uncertainty is qualitative entropy, not calibrated diagnostic confidence. Human-subject validation is future work.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p167.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p167.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p167.pdf",
+  "inventory_title": "More with LESS – Local Scene Representations for Tactile Imaging",
+  "source_kind": "official proceedings PDF"
+}

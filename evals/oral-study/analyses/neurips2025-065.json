@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-065",
+  "title": "Perception Encoder: The best visual embeddings are not at the output of the network",
+  "pdf_sha256": "93fc083e9441a7a6d676570a7116b8b14b268bb0cd7a1eb89cc8c42cc1e27be5",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Different visual objectives motivate a shared contrastive starting point. The unexpected finding that useful features reside inside the network leads to two alignment procedures and task evidence. Seven sentences include a release ending; the scientific ending could instead state which accessibility problem the alignments resolve.",
+  "introduction_argument": "Task-specific objectives create scaling complexity. Contrastive pretraining then reveals strong intermediate features, but different tasks prefer different layers. This observation motivates separate language and spatial alignments rather than an unrelated module list.",
+  "decisive_connection": "Possessing useful intermediate features and exposing them at the output are different capabilities; the observed mismatch determines the intervention.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which encoder serves which task?",
+      "visual_design": "A core model branches into language and spatial alignment routes.",
+      "text_relationship": "Summarizes the discovery-driven model family.",
+      "scope_or_issue": "Separate aligned encoders are not one identical checkpoint solving every task."
+    },
+    {
+      "id": "Figure 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where does each visual capability occur?",
+      "visual_design": "Task-by-layer curves compare three encoders with best-layer markers and task-normalized scores.",
+      "text_relationship": "Makes hidden capability and inconsistent best-layer locations visible.",
+      "scope_or_issue": "Frozen-encoder probes train task heads; the AIM grounding marker reads 37/24 and needs label checking."
+    },
+    {
+      "id": "Figure 8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does language alignment expose useful features at the output?",
+      "visual_design": "Layer curves compare core and language-aligned encoders across four language tasks.",
+      "text_relationship": "Tests the intervention against the motivating diagnosis.",
+      "scope_or_issue": "Alignment uses additional multimodal training; contrastive pretraining alone does not describe all final training."
+    },
+    {
+      "id": "Figures 9–10",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What does each spatial supervision source contribute?",
+      "visual_design": "Layer-wise ablation curves accompany color-coded feature maps.",
+      "text_relationship": "Separates self-distilled semantics from SAM-derived locality.",
+      "scope_or_issue": "Combined alignment trades off tasks and does not improve every best layer; PCA appearance is illustrative, not independent semantic validation."
+    }
+  ],
+  "transferable_lesson": "Organize the opening around a discovered mismatch, then design the principal diagnostic and intervention figures to answer the same question. Preserve model-family, supervision and task-specific qualifications.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant recipe/alignment text pp.3,6,8–9 read; Figures 1,4,8–10 inspected. Full evaluation protocols and PCA appendix not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/57bc0a850255e2041341bf74c7e2b9fa-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Perception Encoder: The best visual embeddings are not at the output of the network",
+  "source_kind": "official proceedings PDF"
+}

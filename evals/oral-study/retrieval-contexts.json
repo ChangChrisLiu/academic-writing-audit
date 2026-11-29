@@ -1,0 +1,719 @@
+{
+  "scope": "Observed private browser context creation for source inventory and retrieval. Reading agents used the resulting local sources.",
+  "contexts": [
+    {
+      "log": "arxiv-locators/private-context.jsonl",
+      "at": "2026-11-28T22:31:54.770Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "F04925C504C98767041750EB4AB41FBC"
+      ],
+      "observed_target": {
+        "targetId": "EDD56A9B45E8B4B53BEA93285137DD97",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "F04925C504C98767041750EB4AB41FBC"
+      }
+    },
+    {
+      "log": "project-locators/private-context.jsonl",
+      "at": "2026-11-28T22:54:14.417Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "9656E75EB12770051B66E11C4E65A3F8"
+      ],
+      "observed_target": {
+        "targetId": "929723C270881A29480B9220162A5957",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "9656E75EB12770051B66E11C4E65A3F8"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:20:09.804Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "938ADB902B4EF7E185F34AA92E0A6E92"
+      ],
+      "observed_target": {
+        "targetId": "7000A35ADD48775DF19E5AF967604232",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "938ADB902B4EF7E185F34AA92E0A6E92"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:21:21.910Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "3499F8FDAA86EA8AE61CCE6D46F20B8F"
+      ],
+      "observed_target": {
+        "targetId": "1AC88D96803B69F0FCFCE1F286E22FED",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "3499F8FDAA86EA8AE61CCE6D46F20B8F"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:21:23.268Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "B561D3D6C3E997D85739CF865F1E8F79"
+      ],
+      "observed_target": {
+        "targetId": "4234A9C8583FF96D646073CADCB61E82",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "B561D3D6C3E997D85739CF865F1E8F79"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:22:46.350Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "271846B5D6649DC9EDFC2AFB4AABDDF1"
+      ],
+      "observed_target": {
+        "targetId": "78959FA8A9F17A56063D72C81D6A7B23",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "271846B5D6649DC9EDFC2AFB4AABDDF1"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:28:56.270Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "0745365AC7909E95B8FD4DA68016F535"
+      ],
+      "observed_target": {
+        "targetId": "FDD5392F63360F48DFC85730E99D4D98",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "0745365AC7909E95B8FD4DA68016F535"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:30:58.020Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "E340F0D505FD32705B721B44EBEF60F0"
+      ],
+      "observed_target": {
+        "targetId": "3BA97B3563B0C30492B88FA5A7121B5D",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "E340F0D505FD32705B721B44EBEF60F0"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:32:41.707Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "61E8A8652D029C8D3E05627D824EDF63"
+      ],
+      "observed_target": {
+        "targetId": "AE01511770CFADFECC28007FEB5FD718",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "61E8A8652D029C8D3E05627D824EDF63"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:41:55.301Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "4D8597C689171C1CC8271F7F772799E2"
+      ],
+      "observed_target": {
+        "targetId": "BEC1C156DFE941525917EC296E459259",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "4D8597C689171C1CC8271F7F772799E2"
+      }
+    },
+    {
+      "log": "papers/private-context.jsonl",
+      "at": "2026-11-28T22:56:13.961Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "B5CE58D6F118C6C32EE2152AA27E5D47"
+      ],
+      "observed_target": {
+        "targetId": "5199BF1D8723504923EAF15CA3884759",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "B5CE58D6F118C6C32EE2152AA27E5D47"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:15:02.992Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "C5BEBB24C8A072673406C3E97266B496"
+      ],
+      "observed_target": {
+        "targetId": "CDF1C3D98C6BDE96A84F9638F1399323",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "C5BEBB24C8A072673406C3E97266B496"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:15:15.501Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "83457DA5A96969757206A871E629E765"
+      ],
+      "observed_target": {
+        "targetId": "94B7E549F243DB26DB5EC532D89FA810",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "83457DA5A96969757206A871E629E765"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:15:36.373Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "768908185F20677768DC0ADDB7F78AD4"
+      ],
+      "observed_target": {
+        "targetId": "79F5D2F6C45EAD71A636AA8D444F77DB",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "768908185F20677768DC0ADDB7F78AD4"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:15:39.783Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "F37A9198D07D6733DF5C8A5FF344D1F9"
+      ],
+      "observed_target": {
+        "targetId": "81071CCB9EDC3217C1D08D57EC6EDCD6",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "F37A9198D07D6733DF5C8A5FF344D1F9"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:16:12.263Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "F1056C4BFC40C44355BD6F9B02744E39"
+      ],
+      "observed_target": {
+        "targetId": "DAB7EB91C60FC24F255058504D78A3A9",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "F1056C4BFC40C44355BD6F9B02744E39"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:16:25.747Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "6EAD91D5B1B1F7FDF79B1508A4529F74"
+      ],
+      "observed_target": {
+        "targetId": "145289F9D1561C9E08C95B32975B0A93",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "6EAD91D5B1B1F7FDF79B1508A4529F74"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:17:24.534Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "11DBDB017258B3918B06A6487CC36F9C"
+      ],
+      "observed_target": {
+        "targetId": "3AE539099D607F4D9AC7B8E7CF4BE01E",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "11DBDB017258B3918B06A6487CC36F9C"
+      }
+    },
+    {
+      "log": "robotics/private-context.jsonl",
+      "at": "2026-11-28T22:17:55.448Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "6AC535E2B5A957F7E767D6FB860CE97C"
+      ],
+      "observed_target": {
+        "targetId": "9F3A024E22FB18AEA566BAA2A2E5F92F",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "6AC535E2B5A957F7E767D6FB860CE97C"
+      }
+    },
+    {
+      "log": "variant-candidates/private-context.jsonl",
+      "at": "2026-11-28T22:50:01.493Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "943FE28A6F9FCC0180321C4B041A0AA7"
+      ],
+      "observed_target": {
+        "targetId": "6E5289783F8DB055A01532AF19159556",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "943FE28A6F9FCC0180321C4B041A0AA7"
+      }
+    },
+    {
+      "log": "vision-iclr/private-context.jsonl",
+      "at": "2026-11-28T22:14:43.789Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "8F56A6B3CCCFB0395EA01AC29C78B072"
+      ],
+      "observed_target": {
+        "targetId": "16A4EF047B0874F8E79AFE5FEBD621B7",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "8F56A6B3CCCFB0395EA01AC29C78B072"
+      }
+    },
+    {
+      "log": "vision-iclr/private-context.jsonl",
+      "at": "2026-11-28T22:15:14.070Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "C5BCC0FE65C434E28E0AD681C2A44610"
+      ],
+      "observed_target": {
+        "targetId": "786253A7DFA42D6C67DE93C6EDE5668E",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "C5BCC0FE65C434E28E0AD681C2A44610"
+      }
+    },
+    {
+      "log": "vision-iclr/private-context.jsonl",
+      "at": "2026-11-28T22:16:20.738Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "E7FED7F05703ACB25E6A582DC1EB40B0"
+      ],
+      "observed_target": {
+        "targetId": "7C7850C9C4FBA07C695F766788977B04",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "E7FED7F05703ACB25E6A582DC1EB40B0"
+      }
+    },
+    {
+      "log": "vision-iclr/private-context.jsonl",
+      "at": "2026-11-28T22:17:32.026Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "6050E79F607C41654E473BCCEBE2C155"
+      ],
+      "observed_target": {
+        "targetId": "8358D6269CB4E06D33314909A2D158CB",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "6050E79F607C41654E473BCCEBE2C155"
+      }
+    },
+    {
+      "log": "locators/private-context.jsonl",
+      "at": "2026-11-28T22:24:40.996Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "12A53D622B8997810A31C886FBB3F83E"
+      ],
+      "observed_target": {
+        "targetId": "C02822E2014D86E32928D9E4DAE80915",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "12A53D622B8997810A31C886FBB3F83E"
+      }
+    },
+    {
+      "log": "bing-locators/private-context.jsonl",
+      "at": "2026-11-28T22:53:10.011Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "3AEB7D1C00593C71ED0BD7A67C12265A"
+      ],
+      "observed_target": {
+        "targetId": "53226EE0DCF4CA504BBFF7365ED9B48B",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "3AEB7D1C00593C71ED0BD7A67C12265A"
+      }
+    },
+    {
+      "log": "official-details/private-context.jsonl",
+      "at": "2026-11-28T22:54:00.352Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "FD641F240A8F8D00C161986FD93FA9DE"
+      ],
+      "observed_target": {
+        "targetId": "D26D2F25A4F8504497BE57FAF4ECBE14",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "FD641F240A8F8D00C161986FD93FA9DE"
+      }
+    },
+    {
+      "log": "memworld-locator/private-context.jsonl",
+      "at": "2026-11-28T22:57:42.505Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "9BE8AE0A50350984C8EE878C179B8085"
+      ],
+      "observed_target": {
+        "targetId": "81ABD7DA4D58890D9B883209BCAC7AEB",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "9BE8AE0A50350984C8EE878C179B8085"
+      }
+    },
+    {
+      "log": "last-sources/private-context.jsonl",
+      "at": "2026-11-28T22:55:30.931Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "305B1F4DA88EE0F4937512A885E74524"
+      ],
+      "observed_target": {
+        "targetId": "391C6669FF60389D5177F89978125CCB",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "305B1F4DA88EE0F4937512A885E74524"
+      }
+    },
+    {
+      "log": "targeted-candidates/private-context.jsonl",
+      "at": "2026-11-28T22:52:35.820Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "EF0D77ADE6A54E88ABFFB3029BD41F1C"
+      ],
+      "observed_target": {
+        "targetId": "CD6819A4430CB14C0D4AFA036ADAE968",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "EF0D77ADE6A54E88ABFFB3029BD41F1C"
+      }
+    },
+    {
+      "log": "web-locators/private-context.jsonl",
+      "at": "2026-11-28T22:52:35.828Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "A560FB5E59FAED595719557E66AE4DD2"
+      ],
+      "observed_target": {
+        "targetId": "A72AE98CDC573DD76F03A5F3EFBA0052",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "A560FB5E59FAED595719557E66AE4DD2"
+      }
+    },
+    {
+      "log": "memworld-v1/private-context.jsonl",
+      "at": "2026-11-28T23:00:20.627Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "43EA6244EB0996236B375BCB2591E28C"
+      ],
+      "observed_target": {
+        "targetId": "B605EC9553B768DF163E3E0492DDE311",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "43EA6244EB0996236B375BCB2591E28C"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:14:52.321Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "D891869269FBD9565270F63841285C79"
+      ],
+      "observed_target": {
+        "targetId": "0060C541F1DA9D45F2AF369A2145259D",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "D891869269FBD9565270F63841285C79"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:15:06.084Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "82F212C5AEEFFB1E6FFA3724203B0B71"
+      ],
+      "observed_target": {
+        "targetId": "B31EE4C66BA304A19D776D74B314ED01",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "82F212C5AEEFFB1E6FFA3724203B0B71"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:15:26.602Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "1E76A3C573F5AAB6788FD550E2624D9D"
+      ],
+      "observed_target": {
+        "targetId": "940E7B87C5DFAD86F4C5441621AA8E5C",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "1E76A3C573F5AAB6788FD550E2624D9D"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:16:03.297Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "BCE604A3130385AA47BEDED457AAAE24"
+      ],
+      "observed_target": {
+        "targetId": "4DE60D6B6BD75A1E60EFD696025CE115",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "BCE604A3130385AA47BEDED457AAAE24"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:16:48.332Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "CE8370D1AD3121A32B65E3FEC1E2F925"
+      ],
+      "observed_target": {
+        "targetId": "763C79E0C9FA3F67BD0A56DE7CCD8D60",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "CE8370D1AD3121A32B65E3FEC1E2F925"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:17:58.522Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "1F4BA0BB690B09FE806443175A16D8E0"
+      ],
+      "observed_target": {
+        "targetId": "96D160D42198B0C299CC94AA48E6389B",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "1F4BA0BB690B09FE806443175A16D8E0"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:17:59.634Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "964F0F101E685CCB70AE4D6D6C750D9C"
+      ],
+      "observed_target": {
+        "targetId": "725F4ECC103C43DB22E04DFDC6737F51",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "964F0F101E685CCB70AE4D6D6C750D9C"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:18:34.334Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "0B8E19E1B15FEC71CEDF646F573A0B87"
+      ],
+      "observed_target": {
+        "targetId": "707659C8190CE5F3158871FA78E25998",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "0B8E19E1B15FEC71CEDF646F573A0B87"
+      }
+    },
+    {
+      "log": "icml-neurips/private-context.jsonl",
+      "at": "2026-11-28T22:20:09.799Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "7BC39DD5E5BC5B875D79062BC98D4149"
+      ],
+      "observed_target": {
+        "targetId": "DA21898DFF69CD5C185560DB01B85579",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "7BC39DD5E5BC5B875D79062BC98D4149"
+      }
+    },
+    {
+      "log": "icml-neurips/pdfs/private-context.jsonl",
+      "at": "2026-11-28T22:21:07.142Z",
+      "confirmed_nonpersistent_incognito": true,
+      "browser_context_ids": [
+        "95512D489087C88A21C19C45E92C88BF"
+      ],
+      "observed_target": {
+        "targetId": "99DA8C6E00A0F938FF2461B7D47561BB",
+        "type": "page",
+        "title": "about:blank",
+        "url": "about:blank",
+        "attached": true,
+        "canAccessOpener": false,
+        "browserContextId": "95512D489087C88A21C19C45E92C88BF"
+      }
+    }
+  ]
+}

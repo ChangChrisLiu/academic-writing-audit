@@ -1,0 +1,63 @@
+{
+  "id": "cvpr2026-005",
+  "title": "Advancing Image Classification with Discrete Diffusion Classification Modeling",
+  "pdf_sha256": "0c3968952f757822042145e48ee78c17578e032308b8f16643d16f98a17498b1",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Problem Formulation"
+  },
+  "abstract_progression": "High-uncertainty classification motivates replacing direct prediction with posterior modeling; two diffusion formulations establish resource tradeoffs; experiments emphasize increasing gains as conditions worsen.",
+  "introduction_argument": "Moves from real-world uncertainty to the authors' stochastic-bias diagnosis, then asks whether diffusion can operate over discrete labels. Tractable label space supports the method. ResNet adaptation and matched training recipes establish a comparison, and controlled data/resolution changes test the motivation.",
+  "decisive_connection": "A finite label posterior makes score-based distribution modeling tractable without reconstructing images.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where are gains largest?",
+      "visual_design": "Paired line styles across training ratios, resolution colors.",
+      "text_relationship": "Previews uncertainty-dependent benefit.",
+      "scope_or_issue": "Top-5 only; no uncertainty intervals."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What does posterior evolution mean?",
+      "visual_design": "Three images beside class-probability trajectories.",
+      "text_relationship": "Distinguishes confidence, multiple objects and ambiguity.",
+      "scope_or_issue": "Different y-scales; illustrative, not calibration evidence."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How comparable is the backbone?",
+      "visual_design": "Blue retained modules, green additions, expanded residual block.",
+      "text_relationship": "Makes architectural changes auditable.",
+      "scope_or_issue": "Does not establish equal compute."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What benefit costs how much?",
+      "visual_design": "Gain small-multiples plus accuracy/evaluation-count plot.",
+      "text_relationship": "Tests regime dependence and sequential-inference cost.",
+      "scope_or_issue": "Efficiency panel uses one resolution/data condition."
+    }
+  ],
+  "transferable_lesson": "Make the motivating condition an explicit experimental axis, and pair accuracy claims with the method's specific resource cost.",
+  "limits": "All four main figures viewed; appendix proofs and expanded corruption experiments unread. Main uncertainty proxies are resolution and data scarcity. Accuracy curves do not independently validate posterior correctness or the stochastic-bias explanation.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Belhasin_Advancing_Image_Classification_with_Discrete_Diffusion_Classification_Modeling_CVPR_2026_paper.pdf",
+  "inventory_title": "Advancing Image Classification with Discrete Diffusion Classification Modeling",
+  "source_kind": "official proceedings PDF"
+}

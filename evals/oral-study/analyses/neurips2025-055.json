@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-055",
+  "title": "Learning to Learn with Contrastive Meta-Objective",
+  "pdf_sha256": "59302db40d20d773255889c64381428ab2e42ce5c7f00c1906442f32526b635b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Episodic training supplies task identity that a conventional validation objective leaves unused. Contrasting model representations adds supervision, and multi-learner experiments close the seven-sentence abstract. Human-learning analogy and generic universality language occupy space better used by a concrete result.",
+  "introduction_argument": "Meta-learning narrows to episodic objectives, then to task identity already available in that process. Same-task consistency and different-task discrimination motivate representation contrasts. The operational information source is a stronger bridge than repeated claims of human-like learning or universal applicability.",
+  "decisive_connection": "Task identity provides relationships between adapted models, not merely labels for individual examples.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is contrasted and which pairs should align?",
+      "visual_design": "Two task datasets feed a shared learner, then task-specific models and projected representations with alignment/separation arrows.",
+      "text_relationship": "Makes the change from sample space to model space explicit.",
+      "scope_or_issue": "The desired geometry is schematic; it does not prove that all distinct tasks should be pushed equally far apart."
+    },
+    {
+      "id": "Figures 2–3 and Table 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How sensitive is the objective and does it help synthetic in-context learning?",
+      "visual_design": "Weight-sweep curves and error-versus-context curves accompany memory/time costs.",
+      "text_relationship": "Qualifies ease-of-use and broad applicability claims.",
+      "scope_or_issue": "Large weights can collapse performance; K=1 approximately doubles memory, despite modest time growth under sufficient parallel resources. ICL tests are synthetic functions, not deployed language-model tasks."
+    }
+  ],
+  "transferable_lesson": "State which existing information a new objective exploits. Separate small implementation effort from memory and compute cost, and preserve within-baseline comparisons when architectures or training settings differ.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected method/results pp.3–4,7–8 read; Figures 1–3 and Table 4 viewed. Generalization theorem and all learner implementations not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2feafd84b23a52b3fa434bc6d7682256-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Learning to Learn with Contrastive Meta-Objective",
+  "source_kind": "official proceedings PDF"
+}

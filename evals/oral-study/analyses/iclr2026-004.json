@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-004",
+  "title": "A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "p3 before Section 2, Fused Kernels for Memory Efficient Registration on a Single GPU"
+  },
+  "abstract_progression": "Acquisition outgrows registration capacity; non-GEMM memory bottlenecks motivate fused kernels and distributed primitives, followed by native-resolution feasibility and acceleration claims.",
+  "introduction_argument": "Anatomical correspondence establishes scientific need. The widening acquisition/optimization scale gap supplies urgency. Transformer systems contribute transferable IO principles; registration-specific convolution boundaries and deformable sampling require new implementations.",
+  "decisive_connection": "The contribution targets intermediate storage and communication rather than changing the registration objective. Single-GPU savings and distributed capacity therefore answer complementary parts of the same feasibility problem.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is optimized, and where is memory spent?",
+      "visual_design": "Brain images, violet correspondences and a warp grid sit beside a feedback pipeline; green marks the variable and red marks sampler/loss bottlenecks.",
+      "text_relationship": "Turns the introductory equation into a spatial task, then locates the systems intervention.",
+      "scope_or_issue": "Illustrative alignment does not quantify anatomical accuracy."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can registration exceed one GPU?",
+      "visual_design": "Repeated GPU rows share yellow halos and violet sampling/reduction blocks; an adjacent log-log memory plot compares scaling and marks single-GPU capacity.",
+      "text_relationship": "Connects distributed operations to the claimed capacity advantage; boundary synchronization explains why ordinary sharding is insufficient.",
+      "scope_or_issue": "Finite plotted sizes support tested scaling, not literally arbitrary hardware-independent capacity; memory is not registration quality."
+    }
+  ],
+  "transferable_lesson": "Place a domain diagram beside an operation diagram, then connect the proposed communication structure to a resource curve.",
+  "limits": "Figures 2 and 4–9 caption-only; appendices uninspected. Native-resolution quality needs separate evidence. September 2025 arXiv preprint; accepted-final equivalence unverified.",
+  "pdf_sha256": "bd3bbf23672c07ea0bf78e104c737c18b49535d801fd7d55a66b97159e940355",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.25044",
+  "inventory_title": "A Scalable Distributed Framework for Multimodal GigaVoxel Image Registration",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-003",
+  "title": "π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+  "pdf_sha256": "54843c88fbabf6bce53ab2ee94cafc9a55c3d5639f7b74c5e8ad24485fe6863b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Seven sentences move from a new generalist and a long capability list to context describing how as well as what to do, then heterogeneous data and generic experimental confirmation. The conditioning insight connects the capabilities; the enumerated opening and nonspecific ending are weaker models for a concise abstract.",
+  "introduction_argument": "Introduction p.2 moves from foundation-model composition to diverse strategies and data quality, whose naive pooling loses useful distinctions, then to contextual steering and combined capabilities. The LLM analogy motivates rather than establishes robotic composition. The methods distinguish desired runtime metadata from training annotations and generated subgoals from training targets.",
+  "decisive_connection": "Heterogeneous demonstrations become useful when their strategy and quality are represented as conditions; removing context and autonomous data tests that bridge more directly than a gallery of skills.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does varied data become controllable behavior?",
+      "visual_design": "Training inputs above inference prompt sources; task photographs surround a central model.",
+      "text_relationship": "Introduces the how/what conditioning idea and claimed capabilities.",
+      "scope_or_issue": "Out-of-the-box does not mean every depicted task was absent from broad training."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Who supplies the runtime context?",
+      "visual_design": "Separate human or learned high-level instruction and world-model branches feed the VLA.",
+      "text_relationship": "Makes the inference sources explicit.",
+      "scope_or_issue": "The 5B VLA does not include the separate 14B world model; coaching and learned autonomy differ."
+    },
+    {
+      "id": "6–7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Are dexterity and conditioning gains measured?",
+      "visual_design": "Paired throughput/success charts, progress charts, and data/context ablations.",
+      "text_relationship": "Connects selected specialist comparisons to the conditioning mechanism.",
+      "scope_or_issue": "Throughput normalization reference changes between figures; progress is not binary success."
+    },
+    {
+      "id": "12–13",
+      "page": 12,
+      "visually_inspected": true,
+      "reader_question": "Which embodiment transfer is demonstrated?",
+      "visual_design": "Source-to-target robot icons, task-progress bars, and strategy photographs.",
+      "text_relationship": "Locates the unseen robot-task pairing and illustrates changed grasp behavior.",
+      "scope_or_issue": "No target laundry data differs from no target-robot training; human comparison uses experienced operators on this pairing."
+    },
+    {
+      "id": "14–17",
+      "page": 13,
+      "visually_inspected": true,
+      "reader_question": "How do coaching and autonomous generalization relate?",
+      "visual_design": "Verbal coaching sequence followed by separate long- and short-horizon result panels.",
+      "text_relationship": "Shows the path from human subinstructions to a trained high-level autonomous policy.",
+      "scope_or_issue": "No additional low-level teleoperation does not mean no coaching data or high-level training."
+    }
+  ],
+  "transferable_lesson": "Make the central information distinction do the narrative work, and split broad capability claims into the conditions readers can actually inspect.",
+  "limits": "April2026 arXiv v2, not confirmed conference-final. Complete abstract pp.1–2 and Introduction p.2; related work p.3 and relevant methods/results pp.4–6,8–9,12–14 read. Selected Figures1,2,6–7,12–17 viewed; no independent training-provenance or full-report audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2604.15483",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+  "source_kind": "author version; accepted final text not verified"
+}

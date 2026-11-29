@@ -1,0 +1,55 @@
+{
+  "id": "cvpr2026-070",
+  "title": "Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3 before Section 2 Data."
+  },
+  "abstract_progression": "Opaque training data and weak video grounding motivate nine released datasets; annotation pipelines and training changes lead to open-model benchmark claims.",
+  "introduction_argument": "Video answers need locatable events and persistent object identities. The Introduction moves from this output requirement to missing annotations, human/model collection workflows, spatiotemporal point formats, and three-stage training. Release scope and model comparisons close the argument.",
+  "decisive_connection": "The new annotation unit—coordinates plus time and identity—explains the capability extension more directly than model size. Dataset construction carries the main novelty.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What supervision supports each new capability?",
+      "visual_design": "Five aligned rows pair pink collection workflows with captioning, interaction, localization, tracking, and skill examples.",
+      "text_relationship": "Operationalizes the Introduction's data-to-capability argument.",
+      "scope_or_issue": "Selected outputs illustrate capability; they do not establish benchmark superiority."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are video points produced?",
+      "visual_design": "Waterfall frames and a query enter encoder/connector/LLM branches and leave as coordinate text.",
+      "text_relationship": "Explains output representation within an explicitly standard architecture.",
+      "scope_or_issue": "Schematic, not architectural ablation evidence."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can packing preserve independent examples?",
+      "visual_design": "Colored attention cells expose visual forward attention and empty cross-example and cross-answer blocks.",
+      "text_relationship": "Makes the packing/message-tree constraint inspectable.",
+      "scope_or_issue": "Mask semantics do not measure throughput gains."
+    }
+  ],
+  "transferable_lesson": "Tie each dataset contribution to the output information it makes learnable; distinguish data novelty from supporting training engineering.",
+  "limits": "All three figures inspected. Data and training context read; appendix and videos not inspected. No closed-VLM visual distillation does not mean no proprietary assistance: text-only Claude and Whisper are described. Openness and benchmark claims are source-reported.",
+  "pdf_sha256": "a6f6d939b797427b79dbdf3071b7ef01ac278d75505138a182543b02a86d81ed",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Clark_Molmo2_Open_Weights_and_Data_for_Vision-Language_Models_with_Video_CVPR_2026_paper.pdf",
+  "inventory_title": "Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding",
+  "source_kind": "official proceedings PDF"
+}

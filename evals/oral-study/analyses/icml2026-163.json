@@ -1,0 +1,27 @@
+{
+  "id": "icml2026-163",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A question about scientific understanding reframes models as products of evolving training processes. The abstract diagnoses endpoint-focused research, proposes prediction, intervention, and design as signs of progress, identifies scaling laws as a precedent, and previews case studies and open problems.",
+  "introduction_argument": "A physical-motion analogy introduces explanatory prediction. The filmmaking metaphor then contrasts correcting outputs with explaining how undesirable behavior developed. Examples of brittle safety and bias remediation establish practical consequences. Historical comparisons motivate theory-building, ending with a diagnosis of benchmark-centered incentives. The analogy motivates inquiry; it does not prove that one unified AI theory is attainable.",
+  "decisive_connection": "The explanatory target changes from a particular model response to the training process producing it. Longitudinal checkpoints and controlled variation across runs can expose mechanisms that endpoint comparisons obscure. Predicting, intervening, and designing are useful progress indicators, but the paper explicitly says opaque prediction or successful recipes alone are insufficient explanations.",
+  "figures": [],
+  "transferable_lesson": "State what remains fixed, what varies, and what a proposed explanation should predict before evaluating it. The data-attribution example usefully distinguishes a realized training run from hypothetical retraining under reshuffled data. Boxed open questions make a broad methodological position concrete without implying solved methods.",
+  "limits": "Complete abstract, Introduction including subsection 1.1, and main argument read. No numbered figures or empirical result plots appear; rendered pages 1, 2, and 8 inspected for the opening and example/open-problem boxes. Cited studies and historical accounts were not independently checked. The PDF title says Training Dynamics; the inventory says Learning Dynamics.",
+  "title": "Position: Don't Just \"Fix it in Post'': A Science of AI Must Study Learning Dynamics",
+  "pdf_sha256": "a4e51585fd6a4651a6a5bad43b9d692b0cc30796454542cb0c58b76c687e97a3",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "inventory_title": "Position: Don't Just \"Fix it in Post'': A Science of AI Must Study Learning Dynamics",
+    "pdf_title": "Position: Don’t Just “Fix it in Post”: A Science of AI Must Study Training Dynamics",
+    "provenance": "Local source metadata records the official PMLR proceedings title as Training Dynamics and links the retrieved PDF at the mlresearch/v306 repository. Local retrieval log records HTTP 200; no online recheck performed.",
+    "proceedings_url": "https://proceedings.mlr.press/v306/biderman26a.html",
+    "retrieved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/biderman26a/biderman26a.pdf"
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/biderman26a/biderman26a.pdf",
+  "inventory_title": "Position: Don't Just \"Fix it in Post'': A Science of AI Must Study Learning Dynamics",
+  "source_kind": "official proceedings PDF"
+}

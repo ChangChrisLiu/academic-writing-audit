@@ -1,0 +1,69 @@
+{
+  "id": "rss2026-025",
+  "title": "TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior",
+  "pdf_sha256": "d4637051011e4b97f82d48cf04560a878fdc0536946a78e186741d46bb097f26",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Diverse real-time teleoperation challenges unified control; retained experts avoid distillation loss, and a history-derived motion prior compensates for unavailable future references.",
+  "introduction_argument": "The opening separates missing future information from heterogeneous motion dynamics. Prior capacity scaling and distillation are positioned as costly or lossy responses. Runtime gating preserves specialists, while predictive latent features address anticipation. Evaluation spans tracking and execution rather than model size alone.",
+  "decisive_connection": "Choosing a capable specialist and anticipating a motion transition are different responsibilities, even within one controller.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which motions must an operator control?",
+      "visual_design": "Paired human/robot photographs show manipulation, jumping, recovery, and kicking.",
+      "text_relationship": "Opening and deployment text connect the gallery to real-time teleoperation.",
+      "scope_or_issue": "Examples do not establish that distillation always loses capability."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are anticipation and expert choice learned?",
+      "visual_design": "Three stages separate data curation, VAE-guided experts, and gating; colored temporal windows mark past/current/future information.",
+      "text_relationship": "Method explains reconstruction supervision and frozen experts during gate learning.",
+      "scope_or_issue": "Future frames supervise training; they are unavailable during live operation."
+    }
+  ],
+  "transferable_lesson": "Expose information availability across training and execution, especially when prediction is introduced to replace unavailable inputs.",
+  "limits": "Full abstract/Introduction and selected method/deployment references read. Remaining result figures not visually reviewed; broad claims of inevitable distillation degradation exceed what a schematic demonstrates.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      5,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p025.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p025.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p025.pdf",
+  "inventory_title": "TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior",
+  "source_kind": "official proceedings PDF"
+}

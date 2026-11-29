@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-142",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract narrows distillation to choosing among correct teacher responses, identifies a mixed-teacher failure of global likelihood, proposes step-local scoring, and distinguishes teacher selection from per-prompt curation.",
+  "introduction_argument": "Prompt selection is separated from response selection. Expensive influence estimates motivate student likelihood, whose success in short homogeneous responses makes its reversal on long heterogeneous traces informative. Step-level similarity motivates a reusable-transition hypothesis and local conditioning; downstream fine-tuning tests whether that hypothesis supplies a useful selector.",
+  "decisive_connection": "LALP truncates prior-step context and weights steps equally, reducing domination by verbose scaffolding. Local plausibility is still a model probability, not verification that the transition is logically justified.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does a student's preferred teacher predict useful supervision?",
+      "visual_design": "A shared accuracy axis and separate colored horizontal scales compare local and global scores for three teachers.",
+      "text_relationship": "The ranking reversal motivates the new selector.",
+      "scope_or_issue": "The caption describes two students and global scores, but the displayed plot contrasts scoring methods and does not identify two student series."
+    },
+    {
+      "id": "Figures 2–3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why local scoring, and how sensitive is it to context?",
+      "visual_design": "Per-problem similarity lines and bands precede teacher-score curves over context percentages.",
+      "text_relationship": "The first motivates step reuse; the second shows rankings changing with context length.",
+      "scope_or_issue": "Figure 2's caption says violins although lines are drawn; stated ranges disagree with plotted values. Similarity does not establish a learning mechanism."
+    }
+  ],
+  "transferable_lesson": "Use baseline success conditions to define the new failure regime, while keeping diagnostic correlations distinct from causal explanations.",
+  "limits": "Full opening/main text read; Figures 4–6 caption/body-only, appendix unviewed. Segmentation requires an auxiliary model; truncation can discard genuine long-range premises.",
+  "title": "The Signal is in the Steps: Local Scoring for Reasoning Data Selection",
+  "pdf_sha256": "7252b38bb24742994e039bc3fbf80b0a891613efbdbac93fb5c44bcfabe6dde0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/just26a/just26a.pdf",
+  "inventory_title": "The Signal is in the Steps: Local Scoring for Reasoning Data Selection",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "neurips2025-066",
+  "title": "PhySense: Sensor Placement Optimization for Accurate Physics Sensing",
+  "pdf_sha256": "04da7de9f234dadadc5d1930997116823ebde9a5f5f12f4ac8c81b4e781392ca",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sparse sensing couples field reconstruction with sensor placement. Ignoring placement motivates a two-stage reconstructor and placement optimizer, followed by variance-based theory and three benchmark results. Repeated synergy language and contribution summaries obscure the more concrete measurement-design question.",
+  "introduction_argument": "Limited sensors constrain recoverable information. Existing reconstructors typically fix sensor positions, while a same-model placement comparison reveals a remediable bottleneck. Training a reconstruction model and then optimizing positions follows naturally; repeating the framework in a contribution list adds little.",
+  "decisive_connection": "Reconstruction quality depends on what was measured, so optimizing the measurement locations can matter even when the reconstruction model is unchanged.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does placement matter for a fixed reconstructor?",
+      "visual_design": "Matched car scenes show positions, reconstructed fields and residual maps.",
+      "text_relationship": "Provides the motivating controlled example.",
+      "scope_or_issue": "One illustrated case is not the aggregate benchmark effect."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do observations condition reconstruction?",
+      "visual_design": "Attention architecture is paired with a circular sensing diagram and colored feedback arrows.",
+      "text_relationship": "Connects observations, reconstruction and location feedback.",
+      "scope_or_issue": "The closed-loop co-optimization wording exceeds the implementation description: the reconstructor is trained once and then frozen."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What is updated under geometric constraints?",
+      "visual_design": "A faded trained model feeds projected position updates.",
+      "text_relationship": "Clarifies the second-stage optimization.",
+      "scope_or_issue": "Variance arguments assume an optimal model and conditional Gaussian structure; they are not unconditional global-optimality guarantees."
+    },
+    {
+      "id": "Figure 4 and Table 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How much benefit comes from placement versus changing the model?",
+      "visual_design": "Same-model placement curves and residual maps accompany cross-model benchmark rows.",
+      "text_relationship": "Separates placement ablation from full-system comparison.",
+      "scope_or_issue": "The headline gain against other models is not attributable to placement alone."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Are learned placements interpretable, stable and efficient?",
+      "visual_design": "Attention maps, two initialization outcomes and error-versus-step curves answer distinct questions.",
+      "text_relationship": "Adds diagnostic evidence.",
+      "scope_or_issue": "Attention is not physical causality; two initializations do not establish global convergence; step-count ratios are not measured wall-clock speedups."
+    }
+  ],
+  "transferable_lesson": "Let the diagnostic motivate the intervention, and check that diagram arrows match actual training stages. Preserve theorem assumptions and distinguish mechanism ablations from full-system comparisons.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant method/evaluation pp.3–7,9 read; Figures 1–4,6 viewed. Displayed theorem bounds merit a separate dimensional check; proofs and hardware timing not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/332b4fbe322e11a71fa39d91c664d8fa-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "PhySense: Sensor Placement Optimization for Accurate Physics Sensing",
+  "source_kind": "official proceedings PDF"
+}

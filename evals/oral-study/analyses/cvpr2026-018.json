@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-018",
+  "title": "CineBrain: A Large-Scale Multi-Modal Audiovisual Brain Dataset for Brain-Conditioned Video Generation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Visual-only decoding misses sensory integration; a new multimodal reconstruction task requires synchronized data, followed by a fusion decoder, reconstruction gains and auditory-region interpretation.",
+  "introduction_argument": "The opening shifts attention from generative control toward perception. Auditory influence and complementary spatial/temporal measurements motivate the task; missing synchronized recordings motivate the dataset. Narrative stimuli, dual encoders and semantic alignment lead to modality and cortical-region comparisons.",
+  "decisive_connection": "Simultaneous fMRI/EEG can combine spatial localization and rapid dynamics while audiovisual stimuli expose information missed by visual-only paradigms.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which stimuli and recordings are paired?",
+      "visual_design": "Four quadrants separate fMRI, EEG, video and audio around a central participant/decoding diagram.",
+      "text_relationship": "Summarizes acquisition and resource scale introduced in the task rationale.",
+      "scope_or_issue": "540 stimulus minutes and 2,160 recording minutes need population labels; methods specify six hours per participant."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does multimodal fusion improve visibly?",
+      "visual_design": "Ground-truth and three model rows align sampled video frames across examples.",
+      "text_relationship": "Supports the body’s temporal/perceptual comparison alongside quantitative modality ablations.",
+      "scope_or_issue": "Scene and identity mismatches remain visible; static frames cannot establish continuous motion quality."
+    }
+  ],
+  "transferable_lesson": "For multimodal datasets, visually distinguish stimulus channels, measured channels and reconstruction targets before explaining fusion.",
+  "limits": "Complete abstract/Introduction and selected dataset/result text read. Figures 2–5 captions only; supplement uninspected. Six participants and one television domain bound generalization; auditory-ROI gains do not isolate causal sensory integration.",
+  "pdf_sha256": "db2bc6096d6430b3be098798027b80e792ab20ff0871b4001aefa1fb3ae2c633",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_CineBrain_A_Large-Scale_Multi-Modal_Audiovisual_Brain_Dataset_for_Brain-Conditioned_Video_CVPR_2026_paper.pdf",
+  "inventory_title": "CineBrain: A Large-Scale Multi-Modal Audiovisual Brain Dataset for Brain-Conditioned Video Generation",
+  "source_kind": "official proceedings PDF"
+}

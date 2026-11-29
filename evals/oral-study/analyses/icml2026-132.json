@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-132",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract challenges fixed layer execution, reports alternative successful programs, converts this existence finding into a learned predictor, and closes with accuracy and transfer results.",
+  "introduction_argument": "A programming analogy motivates input-dependent computation. Diagnostic search establishes useful skip/repeat combinations and local segment structure, but its expense motivates a separate prediction problem. The proposed constrained predictor and downstream evaluation address practicality rather than treating search-discovered correctness as deployable performance.",
+  "decisive_connection": "Successful searched programs mostly reuse short contiguous segments, allowing a large execution space to be compressed into segmentation boundaries and skip/keep/repeat labels learned from offline traces.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes when frozen layers become callable modules?",
+      "visual_design": "Two aligned layer stacks use dashed skips, enclosing recurrence arrows, frozen markers, and corresponding pseudocode for different inputs.",
+      "text_relationship": "The program metaphor becomes a concrete composition of unchanged functions.",
+      "scope_or_issue": "Illustrates execution flexibility; training-free applies to base weights, not the learned predictor."
+    },
+    {
+      "id": "Figure 8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do predicted programs improve candidate success and reduce layer usage?",
+      "visual_design": "Paired pass-at-k bars share method colors with a unique-depth CDF and full-depth reference.",
+      "text_relationship": "The results connect learned program selection to success and shorter selected paths.",
+      "scope_or_issue": "CDF conditions on the shortest successful top-five candidate; unique layers exclude repeated executions and cannot measure total compute."
+    }
+  ],
+  "transferable_lesson": "Separate evidence that a useful solution exists from evidence that a practical selector can find it.",
+  "limits": "Complete opening and main text read; Figures 2–7 captions/body only. Predictor training uses correctness-labeled search traces and inference includes small beam search. Pass-at-k assumes success identification; latency evidence is narrower than universal efficiency. Appendix unaudited.",
+  "title": "Skip a Layer or Loop It? Learning Program-of-Layers in LLMs",
+  "pdf_sha256": "2e261448d4d66014842c3de65b29fbe32f4ba8a9fc163173af00929ceb50a1f5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26cq/li26cq.pdf",
+  "inventory_title": "Skip a Layer or Loop It? Learning Program-of-Layers in LLMs",
+  "source_kind": "official proceedings PDF"
+}

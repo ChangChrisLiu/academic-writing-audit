@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-106",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Short retrieval benchmarks miss adaptive multimodal reasoning. MC-Search supplies verified multihop chains, process metrics, and a common agent pipeline; diagnosed failures then motivate supervised alignment using those trajectories.",
+  "introduction_argument": "The opening moves from complex visual questions to three evaluation omissions: fixed retrieval, short chains, and missing step annotations. Five topologies and hop verification answer those omissions, making evaluation and training two uses of the same structured evidence.",
+  "decisive_connection": "HAVE tests both answer utility and navigational necessity, preserving intermediate entity-identification hops even when removing their evidence barely changes answer F1. Evidence-hit and length-deviation metrics then expose failures hidden by final-answer scores.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do construction and evaluation share a representation?",
+      "visual_design": "Parallel panels connect five chain/fork topologies and filtering to an iterative agent and gold/predicted chain matching.",
+      "text_relationship": "Unifies the benchmark, retrieval loop, and diagnostic metrics.",
+      "scope_or_issue": "Generated gold chains and uniqueness filtering define the permissible evidence paths."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How do chain length and excess retrieval relate to performance?",
+      "visual_design": "A hop-count radar and colored delta-step curves show model-specific patterns.",
+      "text_relationship": "Supports difficulty at longer chains and penalties from excessive retrieval.",
+      "scope_or_issue": "Early-hop performance is not monotonically decreasing; optimal extra steps vary. Associations do not isolate retrieval-count causality, and displayed shading is unexplained here."
+    }
+  ],
+  "transferable_lesson": "Define what a necessary intermediate step contributes before scoring or supervising the process.",
+  "limits": "Complete opening and main body read. Figures 1 and 5 were caption/body-only; appendices uninspected. Local top-1 retrieval, model-generated verification, and restricted evidence paths limit generalization to open-web search.",
+  "title": "MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains",
+  "pdf_sha256": "552f9264cfef79808dc9c0d5fef7bc342a391eb972487a988b44a5bd07ab9728",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2603.00873v1",
+    "author_version_url": "https://arxiv.org/abs/2603.00873v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2603.00873v1",
+  "inventory_title": "MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains",
+  "source_kind": "author version; accepted final text not verified"
+}

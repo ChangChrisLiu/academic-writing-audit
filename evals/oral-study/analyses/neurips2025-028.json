@@ -1,0 +1,41 @@
+{
+  "id": "neurips2025-028",
+  "title": "Does Stochastic Gradient really succeed for bandits?",
+  "pdf_sha256": "a3aff97fe2179c47fff61cc51453b84a082332e2a205f7fa2268cc68cba73b3d",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Known asymptotic convergence and small-rate regret leave a tuning question. Two-arm threshold regimes and a necessary arm-count dependence provide the answer, followed by analysis tools. The unresolved critical regime remains explicit in the introduction.",
+  "introduction_argument": "Formal bandit setup leads to softmax-gradient difficulties and the difference between convergence and cumulative regret. A decomposition separates benign post-convergence cost from failure probability, enabling rate-dependent results and carefully bounded extensions.",
+  "decisive_connection": "Eventually selecting the optimal action does not control how costly the path to convergence is.",
+  "figures": [
+    {
+      "id": "Table 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which learning-rate regimes are proved or unresolved?",
+      "visual_design": "Three columns juxtapose universal upper bound, explicitly labeled conjecture and existential lower bound.",
+      "text_relationship": "Summarizes the contribution with quantifiers intact.",
+      "scope_or_issue": "Necessary conditions, sufficient conditions and the critical conjecture must not merge into a proved universal threshold."
+    },
+    {
+      "id": "Figures 1 and 2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "How do trajectory failures affect aggregate regret?",
+      "visual_design": "Mean/percentile curves pair with failure-frequency tabulation and final-regret histograms.",
+      "text_relationship": "Makes the two-term theoretical decomposition observable in synthetic runs.",
+      "scope_or_issue": "Percentiles describe run variability, not confidence intervals on the mean; finite-horizon experiments illustrate rather than prove asymptotic regimes."
+    }
+  ],
+  "transferable_lesson": "Distinguish the performance notion the earlier result guarantees from the one the new question requires. Show distributional failures when averages conceal the mechanism.",
+  "limits": "Complete abstract/introduction pp.1–4 and central experimental discussion pp.9–10 read; Table 1 and Figures 1,2 viewed. Full proofs and appendix experiments not reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/a4e683f0ce6b91e7fbdae9d32642d88f-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Does Stochastic Gradient really succeed for bandits?",
+  "source_kind": "official proceedings PDF"
+}

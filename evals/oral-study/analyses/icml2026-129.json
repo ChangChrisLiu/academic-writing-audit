@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-129",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract contrasts frame/voxel conversion with temporal loss and computational expense, identifies point-cloud scaling limits, and introduces structural polarity and spectral features before broad evaluation.",
+  "introduction_argument": "Sensor properties establish why timing and sparsity matter. Representation alternatives expose three obstacles: treating event coordinates alike, weak long-sequence modeling, and repeated expensive feature operations. Each component addresses one obstacle, while multiple tasks test usefulness beyond one dataset.",
+  "decisive_connection": "Preserving chronological event samples only helps if the network can process more of them economically; differentiated grouping and local/global spectral operations connect representation fidelity to scalable computation.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does the representation compete across datasets?",
+      "visual_design": "A seven-axis radar overlays three methods and prints individual accuracy values.",
+      "text_relationship": "The opening previews empirical breadth before explaining the architecture.",
+      "scope_or_issue": "Undocumented radial scaling magnifies tiny accuracy differences; selected baselines do not establish superiority over every method."
+    },
+    {
+      "id": "Figure 3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do polarity and temporal structure enter computation?",
+      "visual_design": "A time-ordered event column feeds a repeated hierarchy; expanded grouping, spectral, aggregation, and residual boxes share symbols, colors, and tensor dimensions.",
+      "text_relationship": "The diagram maps the introduction's limitations onto distinct operations and tracks coordinate updates separately from features.",
+      "scope_or_issue": "Dense detail benefits from accompanying definitions; schematic complexity does not establish runtime savings."
+    }
+  ],
+  "transferable_lesson": "Link preserved input information to the operation that exploits it, then separate representation conversion, model inference, and component hardware costs.",
+  "limits": "Complete opening and main text read; Figures 2 and 4 captions only. Fixed subsampling bounds input size; FPGA measurements concern SFA rather than the complete network. Accuracy gains and ablation differences vary by task.",
+  "title": "Scalable Event Cloud Network for Event-based Classification",
+  "pdf_sha256": "8dbde06105e54e77c565e061b95b34fcf565720a56ad73f2d25d511dfaf693f9",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ren26j/ren26j.pdf",
+  "inventory_title": "Scalable Event Cloud Network for Event-based Classification",
+  "source_kind": "official proceedings PDF"
+}

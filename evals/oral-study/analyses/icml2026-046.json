@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-046",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Edge constraints lead to expensive smooth activations, then automatic approximation, hardware benchmarks, and post-training model preservation. The abstract promises a deployment improvement rather than a new learned architecture.",
+  "introduction_argument": "Small models devote a larger fraction of computation to activations, precisely where hardware lacks fast exponentials. Existing approximation choices need hardware changes or manual design, motivating a compiler that rewrites expressions and tunes their constants.",
+  "decisive_connection": "Floating-point bit layouts approximate logarithms and exponentials. Expression-wide tuning turns this computational shortcut into sufficiently accurate replacements; model accuracy must therefore be checked independently of microbenchmark speed.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where does activation cost matter?",
+      "visual_design": "Three descending curves contrast activation costs across log-spaced input dimensions, with embedded and LLM regions shaded.",
+      "text_relationship": "The plot localizes the motivation to small dimensions.",
+      "scope_or_issue": "Cost framing, not measured deployment latency."
+    },
+    {
+      "id": "Figures 4 and 5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How is an accurate replacement generated?",
+      "visual_design": "A compiler pipeline connects training to inference; an adjacent two-constant error surface illustrates tuning.",
+      "text_relationship": "Rewriting and joint optimization explain the automated mechanism.",
+      "scope_or_issue": "Pipeline starts from sigmoid notation while labeling the output SiLU."
+    },
+    {
+      "id": "Figure 7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do kernel savings survive whole blocks?",
+      "visual_design": "Six grouped bar panels compare FastGELU and ReLU across ConvNeXt stages and processors.",
+      "text_relationship": "Stage-dependent gains support the small-model motivation.",
+      "scope_or_issue": "These are stage speedups, not one aggregate model latency."
+    }
+  ],
+  "transferable_lesson": "Carry an optimization claim through operation cost, application timing, and preserved predictions.",
+  "limits": "Figures 2, 3, 6, and 8 were text/caption-only. Seven models preserve accuracy, but anomaly detection produces NaNs; range-safe generation remains future work.",
+  "title": "Faster Activation Functions at the Edge for Post-Training Speedups",
+  "pdf_sha256": "63105e0c927ee4bd189d832325482c3ba88653bbf1f73731760619871253f0f3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lydike26a/lydike26a.pdf",
+  "inventory_title": "Faster Activation Functions at the Edge for Post-Training Speedups",
+  "source_kind": "official proceedings PDF"
+}

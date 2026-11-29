@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-032",
+  "title": "Efficient Unrolled Networks for Large-Scale 3D Inverse Problems",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related work"
+  },
+  "abstract_progression": "Effective inverse solvers embed physics, but global operators obstruct ordinary patch training; partitioning and operator approximation restore practical unrolling, demonstrated in two volumetric imaging tasks.",
+  "introduction_argument": "The introduction establishes ill-posed recovery, distinguishes unconstrained postprocessing from data-consistent unrolling, then locates the scaling problem in full-volume network evaluation. Equilibrium training alone cannot remove that requirement. Two complementary changes address memory and computation separately.",
+  "decisive_connection": "The obstacle is not simply an expensive imaging operator: global coupling forces an expensive learned prior onto the full volume. Conditioning on surrounding context makes patch learning possible without pretending the measurements decompose naturally.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which component actually limits scaling?",
+      "visual_design": "Resolution curves separate network and CT/MRI data steps, with memory and time on distinct axes and dataset resolutions marked.",
+      "text_relationship": "The introduction cites this diagnostic before proposing partitioning.",
+      "scope_or_issue": "Isolated-component measurements are not complete training benchmarks; mixed line encodings require the caption."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can a globally mixing operator support a local unknown?",
+      "visual_design": "A compact algebraic diagram separates red patch from blue context and subtracts the latter's measurement contribution.",
+      "text_relationship": "It renders the conditional decomposition used in equations and training loss.",
+      "scope_or_issue": "Training uses known context; adjacent prose explains estimated-context deployment."
+    }
+  ],
+  "transferable_lesson": "Diagnose the component causing the constraint before presenting the mechanism that relaxes it.",
+  "limits": "Full abstract/Introduction and partitioning body read. Figures 3–4 caption starts only; reconstruction results and appendix not visually inspected. Arbitrarily large is a framework claim, not measured unlimited scaling.",
+  "pdf_sha256": "05c9667a50da1e95acd1db58139cbe2b04839b1ca754ffb35a739e49151e764a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Vo_Efficient_Unrolled_Networks_for_Large-Scale_3D_Inverse_Problems_CVPR_2026_paper.pdf",
+  "inventory_title": "Efficient Unrolled Networks for Large-Scale 3D Inverse Problems",
+  "source_kind": "official proceedings PDF"
+}

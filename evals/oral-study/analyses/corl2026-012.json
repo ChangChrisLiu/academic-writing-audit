@@ -1,0 +1,57 @@
+{
+  "id": "corl2026-012",
+  "title": "RL Token: Bootstrapping Online RL with Vision-Language-Action Models",
+  "pdf_sha256": "a64c94a365332756ee45c5762a630bae9bfa13fdba80bd626744883032ac4c8b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Six sentences move from precision/speed bottlenecks to compact VLA readout and lightweight RL, then task outcomes and teleoperation speed. The third sentence carries a two-part mechanism; the fourth repeats efficiency, leaving room for more precise training-budget and evaluation scope.",
+  "introduction_argument": "Introduction pp.1–2 starts at the last critical execution stage, explains why demonstrations and expensive foundation-model RL leave a practical gap, and asks how VLA priors can meet the sample budget of a small learner. Compact representation plus anchored action refinement answers the same question; final results return to the critical phase.",
+  "decisive_connection": "Preserve pretrained perception and reference actions while adapting a small learner where precision limits success; the two information paths are meaningful design choices, not an arbitrary module list.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does a large VLA support small online RL?",
+      "visual_design": "Readout path feeds actor/critic while a separate action-expert path supplies reference actions.",
+      "text_relationship": "Makes the division of labor visible before formal definitions.",
+      "scope_or_issue": "Online-frozen VLA follows task-specific demonstration adaptation; it is not never-trained."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is compressed?",
+      "visual_design": "Encoder-decoder reconstruction through one token above a VLA.",
+      "text_relationship": "Connects compact state to the representation objective.",
+      "scope_or_issue": "Decoder is for readout training; task experiments omit fixed language embeddings. Bottleneck reconstruction does not guarantee all task information survives."
+    },
+    {
+      "id": "4–6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are precision and speed improved at the same scope?",
+      "visual_design": "Separate full-task boxes, critical-phase panels and success/throughput comparisons.",
+      "text_relationship": "Prevents speed and reliability from collapsing into one metric.",
+      "scope_or_issue": "20→65 percent screw success concerns the critical phase; full-task rate is lower. Throughput is successes per10 minutes, not raw action frequency."
+    },
+    {
+      "id": "7–9",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How fast does learning improve and what changes?",
+      "visual_design": "Learning curves plus duration histograms with medians.",
+      "text_relationship": "Connects online experience to faster Ethernet insertion.",
+      "scope_or_issue": "Five minutes of data takes about40 minutes total; prior1–10 hours demos are additional. No-chunk also replaces the encoder, confounding attribution. Pass-through ablation catches final performance."
+    }
+  ],
+  "transferable_lesson": "Start with a concrete operational bottleneck and explain why each design supplies missing information. Preserve stage, human supervision and total-versus-active time when compressing results.",
+  "limits": "April2026 v2 author version, final unverified. Complete abstract/Introduction pp.1–2, relevant methods/evaluations pp.3–9 read; Figures1,2,4–9 viewed. Human labels/interventions and phase handoff are part of training; speed against teleoperation is a specific insertion phase, not general human superiority. Replay buffer is a correct technical term here.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2604.23073",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "RL Token: Bootstrapping Online RL with Vision-Language-Action Models",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "rss2026-092",
+  "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
+  "pdf_sha256": "158fffc5c9126b16681ce09dd21f12d9c1b4dfcdb5c1d33795499f092294698a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract converts robot-data cost into an opportunity for human demonstrations, identifies fragmentation, introduces a collaborative infrastructure, quantifies its release, and ends with alignment-dependent transfer rather than unconditional scaling.",
+  "introduction_argument": "The introduction separates two obstacles: collecting a growing corpus and learning across embodiment. Controlled academic data, diverse industry data, shared ingestion, and replicated experiments answer different parts. The findings return to whether task/scene alignment and particular forms of diversity determine usefulness.",
+  "decisive_connection": "More human experience is not automatically transferable; aligned demonstrations provide the grounding through which diverse data becomes useful.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do distributed recordings become robot-learning evidence?",
+      "visual_design": "Capture sources flow through a central annotated dataset into three robot platforms.",
+      "text_relationship": "Its caption names capture, dataset, and evaluation, matching the introduction’s distinct contributions.",
+      "scope_or_issue": "Photographs establish collection and embodiment scope, not successful transfer."
+    },
+    {
+      "id": "10",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does diverse data help without alignment?",
+      "visual_design": "Three task panels compare matched mixtures and single-source baselines with dataset hours embedded in labels.",
+      "text_relationship": "Section IV-E keeps robot data fixed and interprets the joint mixture advantage as anchoring transfer.",
+      "scope_or_issue": "These bars show normalized task performance without visible uncertainty; they do not establish a universal scaling law."
+    }
+  ],
+  "transferable_lesson": "Let a dataset paper’s experiment test the condition under which its data is useful, rather than treating size as that evidence.",
+  "limits": "Same-page Figures 11–12 were inspected: offline human action error and embedding overlap are distinct from robot rollout success. Cross-robot absolute scores have different execution conditions.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "10",
+      "11",
+      "12"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "10"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "11",
+    "12"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p092.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p092.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p092.pdf",
+  "inventory_title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
+  "source_kind": "official proceedings PDF"
+}

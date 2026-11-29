@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-043",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Confounded SAT benchmarks motivate controlled 2-SAT generators, specified structural competencies, decision/witness metrics, and targeted robustness failures hidden by aggregate accuracy.",
+  "introduction_argument": "Strong reasoning scores raise an invariance question: does behavior survive changes that preserve meaning? Tractable 2-SAT is chosen deliberately to isolate structural tracking from computational intractability. Generator parameters and certified witnesses then turn that question into controlled interventions, with claims explicitly limited to these families.",
+  "decisive_connection": "Hold satisfiability and selected size factors fixed while changing structural or presentation features; separately verify assignments so a SAT-answer bias cannot masquerade as constructive reasoning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which backbone properties matter at fixed clause count?",
+      "visual_design": "Three parameter sweeps share model colors and shaded confidence intervals.",
+      "text_relationship": "Separates backbone, density, and polarity effects.",
+      "scope_or_issue": "Axes differ; polarity is categorical despite connected lines, and overlapping intervals discourage universal trends."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does bridge structure expose distinct brittleness?",
+      "visual_design": "Matched sweeps show balance, density, and bridge-position responses.",
+      "text_relationship": "Supports parameter-specific valleys rather than a single difficulty scale.",
+      "scope_or_issue": "Bridge position is not significant under the reported protocol."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does clause order alter equivalent problems?",
+      "visual_design": "Paired bars compare construction and shuffled orders across four generators, with confidence intervals.",
+      "text_relationship": "Directly tests presentation invariance.",
+      "scope_or_issue": "Shuffling helps EquivalenceCore but generally hurts others; SAT panels measure witness validity."
+    }
+  ],
+  "transferable_lesson": "Define the invariant first, then design perturbations and metrics that expose violations without changing the intended problem.",
+  "limits": "Full Abstract/Introduction and pages 3–8 read; other main figures caption/text only, appendix visuals unreviewed. Ten formulas per setting, output truncation, and restricted renaming probes limit generalization beyond these diagnostic families.",
+  "title": "Evaluating Robustness of Reasoning Models on Parameterized Logical Problems",
+  "pdf_sha256": "a58abcfc4ff987a77b2a8f0d4e7a015be2c75483f03d907d27189b70437dcedd",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/es-sebbani26a/es-sebbani26a.pdf",
+  "inventory_title": "Evaluating Robustness of Reasoning Models on Parameterized Logical Problems",
+  "source_kind": "official proceedings PDF"
+}

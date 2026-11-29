@@ -1,0 +1,74 @@
+{
+  "id": "iclr2026-161",
+  "title": "RefineStat: Efficient Exploration for Probabilistic Program Synthesis",
+  "pdf_sha256": "e3bfd16e3c26dbdb5d5279226a0f29e0b0d8ed2df38ea786dcccb0736ac466b9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Probabilistic program generation requires semantic validity and reliable inference. Constrained small-model generation followed by diagnostic-directed resampling aims to provide both affordably.",
+  "introduction_argument": "The introduction moves from expert-designed model search to language-model proposals, then exposes why runnable code is insufficient through concrete parameter mistakes. Small-model affordability motivates external constraints and Bayesian workflow checks rather than expecting generation alone to assure correctness.",
+  "decisive_connection": "Syntactic validity and statistical reliability require different feedback loops. The workflow connects fragment validation to whole-model diagnostics before predictive comparison.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do construction checks and inference checks interact?",
+      "visual_design": "A constrained-generation box feeds prior/likelihood blocks and diagnostics; a return arrow marks refinement and a pass branch emits the model.",
+      "text_relationship": "Section 3 and Algorithm 1 specify when prior or likelihood blocks are resampled and how valid candidates are ranked.",
+      "scope_or_issue": "The pass icon simplifies a threshold allowing some diagnostic failures."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What does semantic decoding actually change?",
+      "visual_design": "Two near-identical code fragments trace validity checks, rejecting sd and accepting sigma before generation continues.",
+      "text_relationship": "The example returns to the introduction’s API-parameter error and grounds the parameter-validity predicate.",
+      "scope_or_issue": "It illustrates a construction error, not proof that intended statistical meaning is recovered."
+    }
+  ],
+  "transferable_lesson": "Reuse a concrete motivating failure inside the method figure, while separating local repair from downstream validation.",
+  "limits": "Reliability uses a five-of-seven diagnostic cutoff; run rates remain below universal success. Five datasets limit scope. The introduction names five models but the methods and main table list four. BoxLM comparisons use published results. The local v3 PDF carries an ICLR oral label; final-text equivalence remains unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=SAl337ZX5d",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.01082v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.01082v3",
+  "author_version_updated": "2026-04-19T01:13:14Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      3,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Matching title and author group; Shubham Ugare appears without the inventory middle name Dipak. Local PDF is arXiv 2509.01082v3, dated 2026-04-19, labeled Accepted at ICLR 2026 (Oral).",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.01082v3",
+  "inventory_title": "RefineStat: Efficient Exploration for Probabilistic Program Synthesis",
+  "source_kind": "author version; accepted final text not verified"
+}

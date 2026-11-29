@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-003",
+  "title": "A Representer Theorem for Hawkes Processes via Penalized Least Squares Minimization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Proposed Method."
+  },
+  "abstract_progression": "The representer theorem's computational role introduces Hawkes triggering-kernel estimation. Transformed kernels and unit dual coefficients yield the theoretical contribution, followed by an efficient estimator and synthetic accuracy/runtime evidence.",
+  "introduction_argument": "Classical independent-data kernel learning establishes the baseline. Integral point-process losses explain why its theorem cannot transfer directly. Earlier equivalent-kernel results supply a route forward, while nonlinear Hawkes coefficient optimization defines the scaling bottleneck. Linear least squares permits the new theorem and practical feature approximation.",
+  "decisive_connection": "Fixing dual coefficients removes one optimization problem, but transformed kernels still require solving coupled integral equations. Random Fourier features make that remaining computation tractable through analytic integration and matrix inversion.",
+  "figures": [
+    {
+      "id": "A1",
+      "page": 13,
+      "visually_inspected": true,
+      "reader_question": "Which interaction shapes are actually recovered?",
+      "visual_design": "A three-by-three kernel matrix aligns colored method curves against dashed synthetic truth over a common lag interval.",
+      "text_relationship": "Main-text discussion uses these examples to explain why restricted exponential baselines miss nonexponential interactions.",
+      "scope_or_issue": "Oscillation and underestimated peaks remain visible; selected curves lack uncertainty bands."
+    },
+    {
+      "id": "A2",
+      "page": 13,
+      "visually_inspected": true,
+      "reader_question": "Can the estimator capture short-term inhibition?",
+      "visual_design": "The same matrix layout adds negative ranges, exposing inhibitory diagonal kernels and zero cross-interactions.",
+      "text_relationship": "It complements the refractory-scenario aggregate results.",
+      "scope_or_issue": "Recovering negative triggering functions does not guarantee nonnegative predicted intensities."
+    }
+  ],
+  "transferable_lesson": "Explain what a theorem removes computationally and what numerical work remains; use functional examples to qualify aggregate performance.",
+  "limits": "No main-text figure exists. Tables 1–2 on page 8 visually checked: ten-trial errors/times include standard errors; refractory Ber outliers were excluded. No caption-only figures. Synthetic tests and cubic process-dimension cost limit scope. Clipping may be required; supplied arXiv v2 was not compared with accepted-final text.",
+  "pdf_sha256": "fd5c8b9048b3c0d8cce8a4ad8fe48b00c752c1f581bef1e6f97bfe66b03f63f7",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.08916",
+  "inventory_title": "A Representer Theorem for Hawkes Processes via Penalized Least Squares Minimization",
+  "source_kind": "author version; accepted final text not verified"
+}

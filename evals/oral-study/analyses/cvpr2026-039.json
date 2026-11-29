@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-039",
+  "title": "FILTR: Extracting Topological Features from Pretrained 3D Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related works"
+  },
+  "abstract_progression": "Strong semantic/geometric encoders motivate a question about topology. A controlled dataset and set-prediction decoder enable testing; limited global topology coexists with useful persistence-diagram approximation.",
+  "introduction_argument": "Two purposes guide the paper: reveal representational limitations and enable efficient learned descriptors. The introduction stages component/genus probing, parameter-free alignment, then trainable diagram prediction, avoiding the assumption that these measure identical capabilities.",
+  "decisive_connection": "Poor recovery of global invariants does not rule out recoverable multiscale local topology. The analysis therefore motivates a decoder rather than ending with a binary judgment about encoder understanding.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which meanings of topological information are being tested?",
+      "visual_design": "One point cloud branches to frozen encoder features and classical homology, then to component/genus probes, alignment, and diagram prediction; freeze/train icons distinguish roles.",
+      "text_relationship": "The introduction explicitly calls this the map of tasks and protocols.",
+      "scope_or_issue": "Schematic task organization does not establish that all tasks have comparable difficulty."
+    },
+    {
+      "id": "7",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How can a network output a variable-size persistence diagram?",
+      "visual_design": "Learned queries cross-attend to frozen spatial features and split into coordinate and existence heads, matched against classical-filtration targets.",
+      "text_relationship": "The method explains set prediction, birth/death ordering, matching, and diagonal regularization.",
+      "scope_or_issue": "Existence intensity conveys optional pairs; target diagrams are quantile-pruned rather than exact full homology."
+    }
+  ],
+  "transferable_lesson": "When asking whether a representation contains information, distinguish probing, alignment, and learned extraction rather than treating one score as the answer.",
+  "limits": "Complete abstract/Introduction and decoder/loss rationale read. Figures 2–6 and 8 caption starts only; appendix uninspected. Learned diagrams approximate selected persistence targets, not guaranteed exact topology.",
+  "pdf_sha256": "58b50c0f4801b29bbb211d045701a1bfd9afe7e23433681f5904acf8e915277d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Martinez_FILTR_Extracting_Topological_Features_from_Pretrained_3D_Models_CVPR_2026_paper.pdf",
+  "inventory_title": "FILTR: Extracting Topological Features from Pretrained 3D Models",
+  "source_kind": "official proceedings PDF"
+}

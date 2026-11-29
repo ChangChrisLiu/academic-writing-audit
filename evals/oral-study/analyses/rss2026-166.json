@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-166",
+  "title": "FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction",
+  "pdf_sha256": "d648829ffd427d1ce9a4b197b0902edb60ec88c0fb6a305fde34064e58b0a9d1",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract replaces dataset-trained occupancy prediction with a four-layer mapping pipeline, then evaluates annotation-free transfer and introduces a test-only benchmark.",
+  "introduction_argument": "The Introduction contrasts point clouds, photometric Gaussians and explicit occupancy boundaries. It connects costly supervision and poor transfer to SLAM-anchored geometry plus pretrained open-vocabulary semantics.",
+  "decisive_connection": "Geometry consistency supplies the bridge from view-based reconstruction to voxel reasoning, while pretrained language features remove a fixed task-specific label vocabulary.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What inputs are removed, and what semantic detail is gained?",
+      "visual_design": "Input images lead through four map representations; boxed RGB evidence compares chair/window predictions with coarse occupancy labels.",
+      "text_relationship": "The caption identifies concrete label mismatches; the evaluation discusses annotation coarseness when interpreting semantic scores.",
+      "scope_or_issue": "Selected label corrections do not establish universal ground-truth superiority or occupancy accuracy."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do estimated poses, Gaussian geometry and language become occupancy?",
+      "visual_design": "Colored layer boxes connect SLAM, anchored Gaussian updates, semantic lifting and volumetric projection, ending in a lamp query.",
+      "text_relationship": "Sections IV-B/D specify fixed Gaussian centers at SLAM points, appearance optimization and probabilistic spatial support.",
+      "scope_or_issue": "The figure’s query is retrieval in a reconstructed map, not demonstrated navigation or interaction."
+    }
+  ],
+  "transferable_lesson": "Carry the same intermediate representations from the opening claim through the method diagram, and expose evaluation-label limitations with observable examples.",
+  "limits": "Training-free excludes task-specific network training but uses pretrained SLAM/VLMs and online Gaussian optimization. Evaluation aligns reconstructed maps using ground-truth camera centers; longer original sequences support SLAM. In-domain supervised methods remain stronger.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p166.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p166.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p166.pdf",
+  "inventory_title": "FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction",
+  "source_kind": "official proceedings PDF"
+}

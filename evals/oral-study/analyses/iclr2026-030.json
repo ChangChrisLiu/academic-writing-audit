@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-030",
+  "title": "Depth Anything 3: Recovering the Visual Space from Any Views",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      3,
+      4
+    ],
+    "end": "Page 4 before Section 2 Related Work."
+  },
+  "abstract_progression": "A general geometry capability leads to two minimal-design insights, teacher-student training, a benchmark, and comparative geometry/depth results with a public-data boundary.",
+  "introduction_argument": "Specialized tasks obscure their shared geometry problem. Two explicit questions separate sufficient prediction targets from sufficient architecture. Subsequent paragraphs answer representation, cross-view communication, supervision quality, evaluation, and rendering transfer in that order.",
+  "decisive_connection": "Depth combined with per-pixel rays recovers common-frame points, making multiple task outputs consequences of a shared representation rather than unrelated prediction heads.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does any-view geometry recovery include?",
+      "visual_design": "Single image, image collection, and filmstrip converge on one model; a large reconstructed landmark anchors depth, cameras, rendering, and comparative chart insets.",
+      "text_relationship": "The caption establishes input/output scope before the introduction separates the two design questions.",
+      "scope_or_issue": "Inset radar and bars omit usable numeric scales; they communicate breadth, while detailed tables must carry magnitude and metric definitions."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does a plain backbone support multiple views and optional cameras?",
+      "visual_design": "Token streams traverse alternating color-coded attention blocks; depth/ray branches converge into points, with a separate optional camera-token route.",
+      "text_relationship": "Section 3 explains token rearrangement, shared decoding, and supervision symbols.",
+      "scope_or_issue": "The displayed camera head qualifies minimal-target rhetoric: the final implementation retains it for faster inference, despite depth-ray sufficiency ablations."
+    }
+  ],
+  "transferable_lesson": "State independent design questions explicitly, then make representation, architecture, supervision, and evaluation each answer its own part.",
+  "limits": "Full abstract/introduction read. Figures 3–14 caption-only; method and sufficiency ablations read. November 2025 arXiv v1; accepted-final equivalence unverified.",
+  "pdf_sha256": "afa74735e20b667b91183f604224abbcd61d4f927c23a3c635015d0c9d83d083",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2511.10647",
+  "inventory_title": "Depth Anything 3: Recovering the Visual Space from Any Views",
+  "source_kind": "author version; accepted final text not verified"
+}

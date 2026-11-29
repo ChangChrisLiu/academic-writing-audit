@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-153",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "App-centric benchmarks miss user diversity and instability. Intent-driven tasks and capability annotations motivate a harder benchmark, followed by performance, diagnostic, and robustness findings.",
+  "introduction_argument": "Mobile assistance is framed around user goals rather than app functions. Two gaps—task relevance and diagnostic resolution—become two construction pillars, with perturbations testing whether success persists across conditions.",
+  "decisive_connection": "Capability-tagged task subsets expose associations between requirements and failure, but successful completion depends on multiple capabilities simultaneously. Thus dimension-wise success does not independently establish the root cause claimed in the narrative.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does the new benchmark expose?",
+      "visual_design": "Matched model markers compare benchmark success, alongside overlapping capability-score distributions.",
+      "text_relationship": "The opening visually pairs lower success with greater annotated difficulty.",
+      "scope_or_issue": "Harder curated tasks alone do not prove representative real-world frequency."
+    },
+    {
+      "id": "Figure 5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How are interactions and outcomes evaluated?",
+      "visual_design": "Agent/emulator feedback feeds either trajectory-based MLLM judgment or system-state verification.",
+      "text_relationship": "The explicit alternative paths explain heterogeneous task evaluation.",
+      "scope_or_issue": "Judge reliability requires supporting validation beyond this infrastructure diagram."
+    },
+    {
+      "id": "Figure 6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where does performance deteriorate with annotated difficulty?",
+      "visual_design": "Paired capability radars compare lower and higher tiers on aligned axes.",
+      "text_relationship": "Shrinking profiles support requirement-conditioned performance differences.",
+      "scope_or_issue": "Overlapping task memberships and absent uncertainty limit causal diagnostic interpretation."
+    }
+  ],
+  "transferable_lesson": "Separate what a benchmark samples, how it verifies completion, and what its diagnostic statistics can infer.",
+  "limits": "Complete opening and main text read. Figures 2–4 caption/body only; appendix unverified. Stability requires all five variants, reaching 15% for the strongest system; this is not near-zero success on each variant. Closed-source planners share a UI-Venus executor.",
+  "title": "VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics",
+  "pdf_sha256": "eb34153def1962cb16d6aa51427c448193e202f6cbae31dec9e88a00734989c5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gong26a/gong26a.pdf",
+  "inventory_title": "VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics",
+  "source_kind": "official proceedings PDF"
+}

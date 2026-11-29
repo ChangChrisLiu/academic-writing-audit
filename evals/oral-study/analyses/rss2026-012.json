@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-012",
+  "title": "RISE: Self-Improving Robot Policy with Compositional World Model",
+  "pdf_sha256": "1443855a92842f4d699c3fb2557a391ab35a70fb88f5b39b38076ee1486a5f1e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "VLA brittleness motivates RL; physical interaction limits RL; separate dynamics and value models enable imagined policy improvement, followed by three real-task outcomes.",
+  "introduction_argument": "The Introduction narrows broad foundation-model progress to recovery failures, then distinguishes simulator throughput from physical interaction costs. World models must supply both action-faithful futures and useful intermediate credit. These two requirements justify the compositional design before architecture details appear.",
+  "decisive_connection": "A plausible future alone is insufficient: improvement also needs a failure-sensitive evaluation of that future.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why move the learning loop into imagination?",
+      "visual_design": "Gray physical-reset cycle contrasts with blue imagination loop; green task strip adds outcome bars.",
+      "text_relationship": "Introduction explicitly walks through physical and imagined panels.",
+      "scope_or_issue": "Small bars omit uncertainty and use differing vertical ranges."
+    },
+    {
+      "id": "4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why separate dynamics and value?",
+      "visual_design": "Two colored model columns preserve distinct initialization/objectives, then join predictions to reward and optimization.",
+      "text_relationship": "Caption distinguishes training recipe from generation-time workflow.",
+      "scope_or_issue": "World model is training-only; inference here means imagined sample generation."
+    }
+  ],
+  "transferable_lesson": "Let a decomposition follow two unmet requirements, and show their recombination at the point where useful supervision is produced.",
+  "limits": "Figure 3 on the same rendered page also inspected: aligned predicted/real sequences and reward traces illustrate fidelity, not population accuracy. Figure 2 caption only; results not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Self-Improving Robot Policy with Compositional World Model",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p012.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p012.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p012.pdf",
+  "source_kind": "official proceedings PDF"
+}

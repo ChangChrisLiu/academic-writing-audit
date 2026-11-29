@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-089",
+  "title": "PoseGAM: Robust Unseen Object Pose Estimation via Geometry-Aware Multi-View Reasoning",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after contributions, before 2. Related Works."
+  },
+  "abstract_progression": "Unreliable explicit correspondences limit unseen-object pose; geometry-aware multiview prediction and diverse synthetic training replace that stage; benchmark gains establish the proposed route.",
+  "introduction_argument": "The introduction separates architecture inheritance from task suitability. Multiview foundation models supply pretrained reasoning, but omit available object geometry and assume appearance consistency. View-aligned geometry and varied rendering address those two mismatches.",
+  "decisive_connection": "Geometry helps only when represented in a format compatible with the inherited image architecture; the view-map conversion is the bridge between available information and usable evidence.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What output is sought from a query image and CAD models?",
+      "visual_design": "Red initial model arrangements flank a query camera; arrows lead to green arrangements matching two photographed scenes.",
+      "text_relationship": "The teaser makes object-to-camera alignment concrete before discussing matching failures.",
+      "scope_or_issue": "A task illustration with selected outcomes; the red arrangements should not be mistaken for required iterative initialization."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does known geometry enter direct pose prediction?",
+      "visual_design": "Rendered RGB, point maps, and redistributed geometry features occupy parallel paths into cross/self-attention; camera tokens decode and invert to object pose.",
+      "text_relationship": "The diagram exposes the central view-alignment operation and separates image queries from geometry keys/values.",
+      "scope_or_issue": "Multiview refers to rendered templates plus a query, not multiple observed query photographs; foreground masks and CAD geometry remain inputs."
+    }
+  ],
+  "transferable_lesson": "When adapting a foundation architecture, explain the missing task information and show the representation change that makes it usable.",
+  "limits": "Figures 3–4 caption/text only. Sections 3.1–3.3 read; benchmark improvement denominator and preprocessing costs not independently audited. Unseen objects still require their known model at inference.",
+  "pdf_sha256": "f8b73cd182f85d61b56612e116d60baacab680b4f5b92a784d46676753ea7028",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_PoseGAM_Robust_Unseen_Object_Pose_Estimation_via_Geometry-Aware_Multi-View_Reasoning_CVPR_2026_paper.pdf",
+  "inventory_title": "PoseGAM: Robust Unseen Object Pose Estimation via Geometry-Aware Multi-View Reasoning",
+  "source_kind": "official proceedings PDF"
+}

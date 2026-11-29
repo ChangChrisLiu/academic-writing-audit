@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-028",
+  "title": "DK-DDIL: Adaptive Knowledge Retention for Dynamic Domain-Incremental Learning in Medical Imaging",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Static pretraining and fixed-label incremental learning motivate dynamic adaptation; adaptive low-rank capacity and knowledge consolidation answer complementary needs, followed by medical/natural-domain evaluations.",
+  "introduction_argument": "Clinical distribution changes, retraining cost and unavailable historical data establish constraints. Evolving labels add a second difficulty beyond ordinary domain shifts. Fixed-rank LoRA and independently trained adapters expose capacity/interference problems, motivating rank regulation plus parameter/prototype consistency.",
+  "decisive_connection": "Different domain complexities require flexible capacity, while changing classes require retained discriminative relationships; one adaptation mechanism alone does not address both.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are flexibility and retention coordinated?",
+      "visual_design": "Sequential institution icons and expanding class symbols frame a frozen transformer; magnified panels show rank masks, adapter fusion and prototype separation.",
+      "text_relationship": "Maps DAM and KIR to the two problems established in the introduction.",
+      "scope_or_issue": "Domain boundaries and retained prototype knowledge remain part of the setup."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which components support the claimed balance?",
+      "visual_design": "Paired mean/final-accuracy bars show component and parameter ablations; a triangular heatmap explores rank bounds.",
+      "text_relationship": "The body links the largest component gain to adaptation and incremental gains to consolidation.",
+      "scope_or_issue": "Panels use differing y-axis ranges; ablation bars omit uncertainty despite repeated-run benchmark results."
+    }
+  ],
+  "transferable_lesson": "When a framework addresses two tensions, make the component-to-problem mapping explicit and evaluate their combinations, rather than naming modules alone.",
+  "limits": "Complete abstract/Introduction and selected method/ablation text read; Figure 3 rerendered larger for labels. Figure 2 caption only; supplement uninspected. Rehearsal-free adaptation is not itself a formal privacy guarantee or clinical validation.",
+  "pdf_sha256": "ece712a4eef0e5a2d2f7bbd7fd725db35192bf2d50779b196b1e6def863eeac7",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_DK-DDIL_Adaptive_Knowledge_Retention_for_Dynamic_Domain-Incremental_Learning_in_Medical_CVPR_2026_paper.pdf",
+  "inventory_title": "DK-DDIL: Adaptive Knowledge Retention for Dynamic Domain-Incremental Learning in Medical Imaging",
+  "source_kind": "official proceedings PDF"
+}

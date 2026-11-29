@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-012",
+  "title": "Black-box Membership Inference Attacks on the Pre-training Data of Image-generation Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Data-use concern leads to the pretraining/black-box gap, an explanation of failed image perturbations, text-conditioned probing, aligned benchmarks and comparative performance claims.",
+  "introduction_argument": "The introduction distinguishes fine-tuning memorization from weaker pretraining traces and inaccessible internal-feature methods. It explains why compression and diffusion suppress image perturbations, contrasts persistent textual conditioning, then introduces cross-modal scoring and realistic benchmark construction.",
+  "decisive_connection": "Different computational paths make text perturbations potentially preserve membership-sensitive output variation when image perturbations vanish.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why change the perturbation modality?",
+      "visual_design": "Stacked image/text pipelines hold member and nonmember examples parallel; compression, likelihood sketches and generated samples expose the proposed distinction.",
+      "text_relationship": "Makes the introduction's path asymmetry explicit; the body adds assumptions behind local probability behavior.",
+      "scope_or_issue": "Curvature and high/low likelihood panels are conceptual, not observed probabilities."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does this distinction appear in output similarity?",
+      "visual_design": "Matched density plots compare overlapping image-perturbation distributions with shifted text-perturbation distributions.",
+      "text_relationship": "Provides empirical support for the mechanism narrative under SD1.5, with statistical annotations.",
+      "scope_or_issue": "Text distributions still overlap substantially; a small p-value does not establish reliable individual identification."
+    }
+  ],
+  "transferable_lesson": "Pair a mechanism contrast with a measurement expressed in observable quantities, and preserve the distinction between significance and separability.",
+  "limits": "Complete abstract/Introduction and selected figure bodies read. Figures 3–7 caption starts only; supplement uninspected. Schematic assumptions and broader black-box generalization are not independently validated.",
+  "pdf_sha256": "f32a651d1e002b6711c9f628486cd57d2bc2cb1d314bc24cd1c49b954a8a311d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qi_Black-box_Membership_Inference_Attacks_on_the_Pre-training_Data_of_Image-generation_CVPR_2026_paper.pdf",
+  "inventory_title": "Black-box Membership Inference Attacks on the Pre-training Data of Image-generation Models",
+  "source_kind": "official proceedings PDF"
+}

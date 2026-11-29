@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-061",
+  "title": "Distributionally Robust Control via Stein Variational Inference for Contact-rich Manipulation",
+  "pdf_sha256": "003a43724b84ec996ea804e34d2f920bb85830ea1542c01d3ede85bcb97720aa",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract contrasts data-heavy adaptation and limited model-based uncertainty, proposes task-sensitive distributionally robust control, and reports improved contact-task reliability.",
+  "introduction_argument": "The Introduction separates average-case ensembles from conservative worst-case optimization. It proposes evolving parameter particles according to their effect on the current task, with a footnote explicitly limiting exactness claims for finite particles.",
+  "decisive_connection": "The method adapts the uncertainty representation needed for control rather than first identifying the object’s true physical parameters.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does task-sensitive uncertainty look like physically?",
+      "visual_design": "Superimposed tray poses, a goal axis, and a small trajectory ensemble show a cup sliding toward the tray center.",
+      "text_relationship": "The caption identifies uncertain mass, inertia, and friction; the Introduction uses this scene to ground the control objective.",
+      "scope_or_issue": "The demonstration establishes the intended interaction, not the reported robustness multiplier."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does the uncertainty representation change during control?",
+      "visual_design": "Three time-indexed Push-T panels pair translucent particle-conditioned rollouts with evolving friction distributions and a fixed goal.",
+      "text_relationship": "The caption and following body reference explain optimality-gap-driven particle transport and intermittent feedback.",
+      "scope_or_issue": "The evolving distribution represents consequential task uncertainty, not a calibrated estimate of the true friction."
+    }
+  ],
+  "transferable_lesson": "When a method changes the meaning of an internal distribution, show both its evolution and the physical trajectories it induces, and state what it does not estimate.",
+  "limits": "Finite-particle inference is approximate despite stronger language elsewhere. Theoretical derivations and broad robustness claims were not independently verified; Figure 3 was caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p061.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p061.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p061.pdf",
+  "inventory_title": "Distributionally Robust Control via Stein Variational Inference for Contact-rich Manipulation",
+  "source_kind": "official proceedings PDF"
+}

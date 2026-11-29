@@ -1,0 +1,90 @@
+{
+  "id": "rss2026-156",
+  "title": "Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion",
+  "pdf_sha256": "75ed22484bc5f271d748b46e473330de0fdd3acba2b086cae4a9eee1da80bcc5",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Training success can conceal locomotion transfer failures. The abstract combines specialist latent representations with a simulation-based assessment suite, followed by diverse hardware demonstrations.",
+  "introduction_argument": "The Introduction argues that hardware testing is costly and training rewards unreliable. MoE addresses terrain/command representation while RoboGauge supplies a separate selection signal.",
+  "decisive_connection": "The integrated argument requires both a stronger controller and evidence that the proposed score predicts deployment quality; these are separate empirical questions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does assessment influence policy development?",
+      "visual_design": "A central train-evaluate-deploy triangle connects MoE training, parallel simulation evaluation and hardware terrain photographs.",
+      "text_relationship": "Sections III–IV unpack latent gating and hierarchical scoring; evaluation feeds adjustment and selection.",
+      "scope_or_issue": "The diagram is a workflow, not an empirical transfer guarantee; adjacent Figure 2 reports simulated terrain aggregates."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Why is training terrain level insufficient for selecting controllers?",
+      "visual_design": "Shared training-step axes contrast RoboGauge score with average training terrain level, retaining method colors.",
+      "text_relationship": "Section V-B emphasizes different method rankings; Section V-A separately compares simulation metric errors with hardware measurements.",
+      "scope_or_issue": "Caption language about fluctuating terrain levels is not obvious in the largely plateauing curves; plot disagreement alone cannot validate the new score."
+    }
+  ],
+  "transferable_lesson": "Keep the evidence for a model improvement separate from evidence validating the metric used to select it.",
+  "limits": "The opening says six metrics while the final score uses eight. Hardware proxy checking covers limited settings; baselines use different command ranges. Four-metre-per-second evidence is a short peak-speed test, not sustained terrain performance.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "2",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2",
+    "5",
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p156.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p156.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p156.pdf",
+  "inventory_title": "Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion",
+  "source_kind": "official proceedings PDF"
+}

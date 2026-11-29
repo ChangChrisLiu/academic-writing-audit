@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-006",
+  "title": "Adversarial Style Optimization: Enhancing VLM Jailbreaks by GRPO-based Stylistic Triggers Optimization",
+  "pdf_sha256": "ed7d2ee9a16d4b6e0a09d565429b6a5cdd701e9ec12fe11ac4720152fd2a9f6b",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Deployment capability is contrasted with safety fragility; content-focused attacks leave a stylistic vulnerability; empirical inconsistency motivates an enhancement module; optimization and reward design precede cross-model evaluation claims.",
+  "introduction_argument": "Establishes red-teaming's purpose, separates depicted content from presentation, and uses an initial style observation to motivate optimization. The framework is positioned as an addition to existing attacks. Sparse feedback motivates its learning design, and contributions return to vulnerability identification and generality.",
+  "decisive_connection": "If presentation changes safety behavior while meaning remains interpretable, robustness evaluation must vary style as well as content.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can presentation change the outcome?",
+      "visual_design": "Original/refusal path above transformed examples and four-model gain bars.",
+      "text_relationship": "Combines motivating example with empirical preview.",
+      "scope_or_issue": "Tiny bars lack visible denominator or uncertainty; illustration alone cannot establish unchanged semantics."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does the observation become a method?",
+      "visual_design": "Two shaded stages share target and judge; arrows separate selection and update loops.",
+      "text_relationship": "Locates probing, evaluation and optimization.",
+      "scope_or_issue": "Success/bypass labels are not clearly aligned with prose definitions."
+    }
+  ],
+  "transferable_lesson": "A preliminary observation can motivate a second-stage method, but the paper must separately test observation validity and incremental method benefit.",
+  "limits": "Both main figures plus result Tables 1–4 visually inspected; appendix unread. Tables support many improvements but contain a decline, limiting universal language. Comprehension invariance is stronger than the displayed evidence. Automated-judge outcomes and model versions bound conclusions; optimization was not reproduced.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_Adversarial_Style_Optimization_Enhancing_VLM_Jailbreaks_by_GRPO-based_Stylistic_Triggers_CVPR_2026_paper.pdf",
+  "inventory_title": "Adversarial Style Optimization: Enhancing VLM Jailbreaks by GRPO-based Stylistic Triggers Optimization",
+  "source_kind": "official proceedings PDF"
+}

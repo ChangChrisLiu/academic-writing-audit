@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-025",
+  "title": "Depth-Bounds for Neural Networks via the Braid Arrangement",
+  "pdf_sha256": "5c5e1195db2c9d5b6de34a8679ae8fd3b491ed49b15b23eea4b35600aa653178",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Exact ReLU representation has an unresolved depth lower bound. Restricting breakpoint geometry makes a growing lower bound provable; a smaller-case combinatorial proof and maxout counterexample complete the results. The six sentences retain explicit conditional scope.",
+  "introduction_argument": "Approximation success is separated from exact representation. Known upper bounds and a recent refutation sharpen what remains open. Existing breakpoint/weight restrictions locate the chosen tractable class; the proof idea translates geometric compatibility into Boolean-lattice subspaces.",
+  "decisive_connection": "A restricted but weight-unconstrained network class permits a nonconstant depth result without claiming to settle the unrestricted problem.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What geometric and combinatorial objects drive the proof?",
+      "visual_design": "A coordinate-arrangement sketch sits beside highlighted subsets in two Boolean lattices.",
+      "text_relationship": "Links compatibility and coefficient/support arguments used by nearby propositions and lemmas.",
+      "scope_or_issue": "Panels serve distinct proof steps; they are not empirical evidence or a network architecture schematic."
+    },
+    {
+      "id": "Figures 2 and 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How does lattice decomposition support induction?",
+      "visual_design": "Repeated lattices use shared shading and dashed cuts to expose sublattices and their relationships.",
+      "text_relationship": "Makes the induction construction visible alongside symbolic identities.",
+      "scope_or_issue": "Figure 3 caption says it follows that F(R) without giving its value; nearby body specifies zero. A missing relation is substantive, not stylistic."
+    }
+  ],
+  "transferable_lesson": "Theory figures can explain a construction or proof step. Preserve exact-versus-approximate distinctions and conditional function classes when compressing introductions.",
+  "limits": "Complete abstract/introduction including related work pp.1–3; central proof exposition pp.5–7 and Figures 1–3 inspected. Remaining lemmas and full appendix proof not verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b98d5883da07b3b3b8afd3fd654dc57a-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Depth-Bounds for Neural Networks via the Braid Arrangement",
+  "source_kind": "official proceedings PDF"
+}

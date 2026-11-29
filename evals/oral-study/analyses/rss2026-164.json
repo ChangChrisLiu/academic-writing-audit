@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-164",
+  "title": "RIO: Flexible Real-time Robot I/O for Cross-Embodiment Robot Learning",
+  "pdf_sha256": "29ab5cc0f09a66c6c183b721b7556565c65f014291451ab589d62b35718c3d96",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies fragmented hardware infrastructure as a barrier to reusable robot learning, introduces configurable Python components, and validates collection-to-deployment workflows across morphologies.",
+  "introduction_argument": "The Introduction uses reproduction on different hardware as its concrete problem. It argues for reusable building blocks analogous to machine-learning infrastructure, then positions RIO as flexible components rather than a complete training solution.",
+  "decisive_connection": "The research claim is reduced integration dependence on a particular setup; breadth of compatible workflows and timing evidence address different parts of that claim.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What remains common across visibly different robots?",
+      "visual_design": "State and command lists flank morphology categories, beside a montage of manipulation and locomotion tasks.",
+      "text_relationship": "The caption identifies common I/O coordination; evaluation explains that station/policy configurations change while the stack is reused.",
+      "scope_or_issue": "The montage demonstrates infrastructure breadth, not a single policy’s cross-embodiment generalization."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does hardware-specific code stop affecting application logic?",
+      "visual_design": "Hardware and policy groups connect through one middleware layer to nodes, data/command buffers and a central process.",
+      "text_relationship": "Section III-B explains matched client/server nodes, ring buffers and request queues; station configurations instantiate hardware topology.",
+      "scope_or_issue": "This is an abstraction diagram; latency measurements and deployment examples, not arrows alone, substantiate performance and flexibility."
+    }
+  ],
+  "transferable_lesson": "For infrastructure papers, make the reusable boundary visible and validate both compatibility and runtime behavior.",
+  "limits": "Main VLA results use separate checkpoints per task/embodiment. Training remains external. The table caption’s universal 50-demo wording conflicts with 150 humanoid demonstrations in the body; sampled latency results are not hard real-time guarantees.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p164.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p164.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p164.pdf",
+  "inventory_title": "RIO: Flexible Real-time Robot I/O for Cross-Embodiment Robot Learning",
+  "source_kind": "official proceedings PDF"
+}

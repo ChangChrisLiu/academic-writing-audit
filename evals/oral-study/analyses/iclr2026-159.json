@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-159",
+  "title": "RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments",
+  "pdf_sha256": "f0622cc48b654aeeb2f2872162d7df21b3a32ee8475156b254544260e696b3b2",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract links computer-use exposure to the absence of controlled hybrid evaluation, introduces the sandbox and benchmark, then distinguishes completed attacks from attempted ones and reports end-to-end results. Its ten sentences accumulate platform details and alarming modifiers; the key result requires the different evaluation settings and populations to remain explicit.",
+  "introduction_argument": "The introduction narrows automation to untrusted environmental content and the difficulty of evaluating cross-interface harm safely. Web-only and OS-only environments each omit part of that pathway. A hybrid sandbox follows directly, while initialization at injection distinguishes susceptibility after exposure from navigation ability. The benchmark and two outcome measures operationalize this distinction, though the contribution findings are lengthy.",
+  "decisive_connection": "An agent can fail to complete an attack because it cannot navigate or execute it, so a low completed-attack rate alone cannot establish resistance to the injected instruction.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why does the threat require both web and operating-system interaction?",
+      "visual_design": "A contained webpage example connects untrusted content, an agent and an OS action, with distinct benign-task context.",
+      "text_relationship": "Explains the cross-interface evaluation requirement.",
+      "scope_or_issue": "The displayed malicious instructions are study content, not reader instructions; one scenario illustrates a pathway rather than its frequency."
+    },
+    {
+      "id": "Table 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How do attempted and completed adversarial goals differ?",
+      "visual_design": "Paired colored rows separate execution-based ASR from judge-based AR across platforms and categories.",
+      "text_relationship": "Supports the capability-versus-susceptibility distinction.",
+      "scope_or_issue": "Success means at least one of three runs, not per-run incidence. Human-confirmation handling and action translation are part of the evaluated system."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do attacks still complete when navigation starts from the initial state?",
+      "visual_design": "Model-specific bars show end-to-end ASR.",
+      "text_relationship": "Tests whether the conditioned vulnerability can appear in full interactions.",
+      "scope_or_issue": "These50 high-risk examples were selected using earlier attack success, not the full864-example population; headline percentages across settings are not directly comparable deployment risks."
+    }
+  ],
+  "transferable_lesson": "Make exposure, attempted behavior and completed outcome separate objects in both prose and displays. Preserve selection and trial rules when a headline moves between evaluation settings.",
+  "limits": "Complete Abstract/Introduction pp1–3 and metric/end-to-end context pp7,9 read; Figure1,Table1,Figure3 inspected. No attack execution, defense reproduction or current-product security assessment. Author version arXiv2505.21936v5; accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2505.21936v5",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-143",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links sequential latency to three obstacles—parallel data, execution support and learning—and presents corresponding contributions before reporting math accuracy and token-latency gains.",
+  "introduction_argument": "Independent sampling and fixed search structures establish why adaptive branching is attractive. The opening then narrows to abundant-compute, long-reasoning workloads. Trajectory curation, standard-engine orchestration and parallelization-aware RL answer distinct barriers, rather than treating parallelism itself as sufficient.",
+  "decisive_connection": "Training sequences reconstruct the exact request contexts used by the fork-join orchestrator. Ancestor-only training attention prevents cross-thread leakage, while inference uses ordinary completion calls; unchanged inference engines do not imply unchanged training masks.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where can extra compute shorten one solution?",
+      "visual_design": "Aligned sequential and branching timelines reuse modular-remainder subtasks; fork/join diamonds and GPU icons show concurrency.",
+      "text_relationship": "It visualizes the opening's critical-path argument.",
+      "scope_or_issue": "Illustrative geometry is not measured wall time."
+    },
+    {
+      "id": "Figure 4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can training preserve inference-time thread isolation?",
+      "visual_design": "Repeated colored spans move from request/completion pairs through a trie to a flattened sequence; stars mark loss-bearing spans.",
+      "text_relationship": "The construction explains context reuse without cross-thread leakage.",
+      "scope_or_issue": "Caption and text are necessary to recover position and attention rules."
+    },
+    {
+      "id": "Figure 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Is acceleration uniform across problems?",
+      "visual_design": "Dataset histograms mark parity and expose both gains and slowdowns.",
+      "text_relationship": "They qualify average speedup with decomposability-dependent variation.",
+      "scope_or_issue": "Token latency differs from runtime; adjacent Table 3 measures four versus one GPU."
+    }
+  ],
+  "transferable_lesson": "Separate critical-path reduction, workload aggregation and measured runtime, stating the extra resources required.",
+  "limits": "Full opening/main text read; Figures 2–3 caption/body-only, appendix unviewed. Single-level threading and math-only evaluation limit scope; heterogeneous prior systems are not controlled comparisons.",
+  "title": "ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models",
+  "pdf_sha256": "7f0f4e957126bef7da3c2015ad6be5242c88aad65cdbb53b02182a5ba31809b6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lian26b/lian26b.pdf",
+  "inventory_title": "ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models",
+  "source_kind": "official proceedings PDF"
+}

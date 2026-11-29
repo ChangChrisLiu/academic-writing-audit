@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-020",
+  "title": "Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching",
+  "pdf_sha256": "381413ded8138e44667b154ef5804654b4324aa2cfeeb09de4b07b7c96af5252",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Agile parkour requires expressive skills, composition, and perception. Motion matching expands scarce clips into references; expert learning and corrective student training enable autonomous traversal.",
+  "introduction_argument": "Parkour is introduced as a concrete test of contextual skill chaining. Physical difficulty leads to a data scarcity argument: short demonstrations lack transitions and approach variation. Motion matching supplies those references. A separate paragraph explains why imitation-only distillation still needs task feedback.",
+  "decisive_connection": "Creating diverse feasible references and learning perceptive execution solve different bottlenecks; one does not substitute for the other.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What agility and composition are demonstrated?",
+      "visual_design": "Four photo montages annotate speed, obstacle height, and a long traversal path.",
+      "text_relationship": "Caption distinguishes isolated maneuvers from continuous skill selection.",
+      "scope_or_issue": "Exemplar sequences are not success-rate estimates."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do scarce clips yield a deployable policy?",
+      "visual_design": "Four columns move from matching to teachers, student, and hardware; input lists expose privileged-to-depth changes.",
+      "text_relationship": "Method specifies offline synthesis and DAgger-plus-RL distillation.",
+      "scope_or_issue": "Motion matching is not an online deployment planner."
+    }
+  ],
+  "transferable_lesson": "When a pipeline contains both data construction and control learning, identify the different deficiency each stage repairs.",
+  "limits": "Complete abstract/Introduction and selected method references read. Later ablations, performance figures, and supplementary videos not inspected; no universal autonomy claim inferred from gallery.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p020.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p020.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p020.pdf",
+  "inventory_title": "Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching",
+  "source_kind": "official proceedings PDF"
+}

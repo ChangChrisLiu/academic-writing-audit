@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-119",
+  "title": "Knowing When Not to Help: Active Estimation of Human Reachability for Just-Right Robot Assistance",
+  "pdf_sha256": "9c260012986a290a50478031abc375201d77df7fd3da981e0c3b8fdab7d1e2d1",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies unnecessary assistance as a capability-estimation problem, introduces a structured reachability prior and active calibration, and separates inference accuracy, perceived engagement, and online adaptation evidence.",
+  "introduction_argument": "The introduction distinguishes knowing the user’s goal from knowing physical ability. Sparse and changing reachability observations motivate uncertainty-aware inference, while the sandwich example explains why successful completion alone cannot measure appropriate assistance.",
+  "decisive_connection": "Both an inaccurate capability model and an indiscriminate helping policy can suppress participation; the experiments vary these causes separately.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can assistance fail even when the robot completes the task?",
+      "visual_design": "Four matched scenes overlay estimated and actual reach envelopes with human and robot movement arrows.",
+      "text_relationship": "The labels distinguish modeling error from policy error, making the introduction’s over-assistance argument concrete.",
+      "scope_or_issue": "Task-space drawings explain a joint-space model; they are illustrative boundaries."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does calibrated assistance preserve participation and adapt when capability changes?",
+      "visual_design": "Condition diagrams, ingredient sequences, ratings, and an ARAT-inspired adaptation sequence occupy labeled panels.",
+      "text_relationship": "Section VI.D separates fixed estimates during sandwich making from online updates during changed resistance, and distinguishes ratings from objective success.",
+      "scope_or_issue": "These are ten healthy participants with resistance bands, not clinical rehabilitation outcomes."
+    }
+  ],
+  "transferable_lesson": "Show separate failure causes before the method, then preserve those distinctions in experimental conditions and outcome measures.",
+  "limits": "The model covers four arm degrees of freedom. Clinical-literature anchors do not establish clinical validity. The workload prose names underestimation, while the plotted largest workload corresponds to over-prediction; the record retains this apparent labeling inconsistency.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p119.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p119.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p119.pdf",
+  "inventory_title": "Knowing When Not to Help: Active Estimation of Human Reachability for Just-Right Robot Assistance",
+  "source_kind": "official proceedings PDF"
+}

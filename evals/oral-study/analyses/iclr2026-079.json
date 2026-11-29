@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-079",
+  "title": "Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport",
+  "pdf_sha256": "88083b5262a6bf732b0ed0049847033154569909ed9b966259e3ff6ad28ed6d4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from hyperparameter-controlled behavior through changing deployment preferences to a surrogate task. Nonlinear conditional paths supply the technical obstacle, learned Lagrangian structure supplies the response, and reconstruction performance supplies a generic final result. Seven sentences and several abbreviations could be reduced while preserving that inference-time adjustment is approximate.",
+  "introduction_argument": "The introduction defines the behavior-distribution relationship before giving RL and quantile examples. Those examples make the shared need concrete, then nonlinear paths and conditioning explain why naive interpolation is insufficient. Conditional transport and learned geometry follow from that obstacle. The numerical contribution list repeats much of the mechanism; an integrated ending could retain the single-continuous-hyperparameter scope with less inventory.",
+  "decisive_connection": "Learning endpoint models is insufficient when the intended product is a plausible continuum between them; the intermediate conditional distributions become the object that needs evidence.",
+  "figures": [
+    {
+      "id": "Figure 1 and Table 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does each inductive bias contribute to intermediate paths?",
+      "visual_design": "A two-by-two plot holds colored target arcs fixed while varying learned metric and density potential; the adjacent table measures withheld intermediate times.",
+      "text_relationship": "Makes the two mechanism components interpretable and then checks interpolation quantitatively.",
+      "scope_or_issue": "Synthetic dots and estimated paths are distinct. Equivalent rounded circle-distance means do not establish a unique winner on every metric."
+    },
+    {
+      "id": "Figure 2 and Table 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the surrogate preserve the intended reward trade-off at unseen settings?",
+      "visual_design": "True-policy and surrogate penalty curves share a reward-weight axis, beside average held-out-setting rewards.",
+      "text_relationship": "Connects the opening use case to a measured behavioral response, beyond distribution resemblance.",
+      "scope_or_issue": "Cancer is a simulator, not clinical validation; the 15-minute surrogate fit excludes the separately trained endpoint policies. Standard errors are over 20 runs."
+    },
+    {
+      "id": "Figure 3 and Table 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do interpolated quantile models reproduce endpoint-model-derived intervals?",
+      "visual_design": "Columns reuse the same sample histories while rows vary surrogate; colored interval bands overlay the reference intervals.",
+      "text_relationship": "Makes the reconstruction target visible and pairs examples with MSE over held-out quantiles and inputs.",
+      "scope_or_issue": "True means outputs of separately trained reference networks, not the unknown data-generating quantiles; matching their 80% intervals does not itself prove calibrated 80% coverage."
+    }
+  ],
+  "transferable_lesson": "Choose examples that expose a shared technical requirement, then return to precisely that requirement in the evidence. Distinguish reference-model fidelity from truth, calibration and downstream safety.",
+  "limits": "Complete Abstract/Introduction pp1–2 and relevant method/evaluation pp6–9 read; Figures1–3 and adjacent tables inspected. The method covers interpolation over a single continuous hyperparameter; no medical advice, clinical efficacy claim or full proof audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2603.01771v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport",
+  "source_kind": "author version; accepted final text not verified"
+}

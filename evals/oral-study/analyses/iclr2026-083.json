@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-083",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Contrastive learning's prevalence motivates a distributional question. Two conditional routes connect InfoNCE to Gaussian structure, followed by finite-dimensional diagnostics and potential analytical uses.",
+  "introduction_argument": "The introduction moves from familiar alignment/uniformity geometry to the missing probability law. Existing Gaussian-based applications explain why an account is useful. An augmentation-dependent alignment bound then supports two routes: plateau plus norm concentration, or entropy/norm regularization with attainable alignment at uniformity. Synthetic, CIFAR, and pretrained-model studies examine progressively less controlled settings.",
+  "decisive_connection": "Uniformity on a high-dimensional sphere yields Gaussian fixed-dimensional projections after scaling; it does not make the entire normalized vector an unconstrained Gaussian. The regularized route explicitly controls radii that normalized InfoNCE alone cannot determine.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What distributional claim is being investigated?",
+      "visual_design": "Paired animal images feed a generic encoder and a translucent sphere with image clusters.",
+      "text_relationship": "It introduces the claim before the assumptions and projection distinction appear.",
+      "scope_or_issue": "Illustrative sphere labeled Gaussian can obscure the distinction between spherical support and Gaussian projections."
+    },
+    {
+      "id": "Figure 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do finite representations approach the predicted statistics?",
+      "visual_design": "Three epoch plots align norm variation, an AD threshold, and normality-test pass fractions.",
+      "text_relationship": "These diagnostics operationalize radial concentration and coordinate behavior.",
+      "scope_or_issue": "Representative seed; threshold coloring says Gaussian although failure to reject is weaker evidence."
+    }
+  ],
+  "transferable_lesson": "Carry the theorem's object and assumptions into the visual shorthand and empirical interpretation.",
+  "limits": "Complete opening and main text through page 10 read; Figures 2–3 caption/body only, appendices unverified. Coordinate normality does not prove joint normality, and population optima do not guarantee training convergence.",
+  "title": "InfoNCE Induces Gaussian Distribution",
+  "pdf_sha256": "c11597e33299b9931f809ec45882274d269a2e96fd28d0699951ed0936d1b68b",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2602.24012v2",
+    "author_version_url": "https://arxiv.org/abs/2602.24012v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2602.24012v2",
+  "inventory_title": "InfoNCE Induces Gaussian Distribution",
+  "source_kind": "author version; accepted final text not verified"
+}

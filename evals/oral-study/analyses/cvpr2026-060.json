@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-060",
+  "title": "Linear Fundamental Matrix Estimation from 7 or 5 Points",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Recalls the usual linear/minimal sample requirements, isolates an unexpectedly unique special configuration, separates elementary theory and exact solver from a five-point heuristic, then states conditional practical competitiveness.",
+  "introduction_argument": "An unresolved uniqueness observation supplies theoretical motivation. Virtual midpoint correspondences supply a separate practical route to fewer real matches, justified approximately by affine projection behavior and evaluated within robust estimation.",
+  "decisive_connection": "The exact seven-point configuration becomes a practical five-point proposal only by synthesizing dependent matches; early non-minimal fitting is crucial to converting cheap hypotheses into accurate estimates.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which correspondences are observed and which are constructed?",
+      "visual_design": "Two camera frusta surround a building reconstruction; orange real points and cyan virtual midpoints define the configuration in both image planes.",
+      "text_relationship": "Grounds the unusual geometry while the caption explicitly denies guaranteed physical correspondence for virtual points.",
+      "scope_or_issue": "It illustrates a heuristic configuration, not five-point exact recovery for arbitrary perspective cameras."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "When does cheaper estimation improve the end-to-end trade-off?",
+      "visual_design": "Runtime/accuracy and runtime/error curves compare methods with solid versus dashed ENM settings, plus zoomed views.",
+      "text_relationship": "Shows why raw speed alone is insufficient and why the abstract qualifies competitiveness with refinement.",
+      "scope_or_issue": "At fixed 1000 samples, ENM variants remain slower than strong non-ENM baselines despite similar accuracy."
+    }
+  ],
+  "transferable_lesson": "Separate an exact theoretical contribution from its approximate practical adaptation, and make the enabling downstream condition visible in evaluation.",
+  "limits": "Figures 2–4 caption starts only. Special-configuration uniqueness is not a general linear five-point theorem. Proof details, synthetic trials and supplementary material not independently audited.",
+  "pdf_sha256": "85e54d48dddec7cf19555cc367d21a3effab720e6b74212936ebbb7825c75430",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kucukpinar_Linear_Fundamental_Matrix_Estimation_from_7_or_5_Points_CVPR_2026_paper.pdf",
+  "inventory_title": "Linear Fundamental Matrix Estimation from 7 or 5 Points",
+  "source_kind": "official proceedings PDF"
+}

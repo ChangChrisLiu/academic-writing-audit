@@ -1,0 +1,73 @@
+{
+  "id": "iclr2026-185",
+  "title": "Task-free Adaptive Meta Black-box Optimization",
+  "pdf_sha256": "e4855f6f3473f6ca29b66374a9e4e972e1f8979e257e2c684e68fa92850c8ea5",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Identifies dependence on handcrafted meta-training tasks, introduces online learning from target-task populations, and closes with benchmark performance and interpretable evolutionary patterns.",
+  "introduction_argument": "The opening progresses from derivative-free search to adaptive heuristics and then learned meta-strategies. Its remaining obstacle is access to a representative task distribution. ABOM changes the learning-data source: evaluated offspring and an elite archive supervise operators during the very optimization being solved.",
+  "decisive_connection": "The paired paradigms explain what dependency disappears; the architecture then specifies where replacement supervision enters the loop.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What supplies experience when no training-task distribution exists?",
+      "visual_design": "Parallel panels preserve the optimizer/task arrangement but replace the task-distribution feedback arrow with population-and-fitness feedback.",
+      "text_relationship": "The introduction explicitly refers to each half when stating the gap and proposed change.",
+      "scope_or_issue": "Task-free means no separate handcrafted task family, not absence of target evaluations."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does that feedback update an evolutionary search?",
+      "visual_design": "An upper optimization cycle exposes elitism and parameter adaptation; lower colored modules expand selection, crossover, and mutation.",
+      "text_relationship": "Methods define attention relations and the offspring-to-elite loss corresponding to the arrows.",
+      "scope_or_issue": "Differentiability applies to learned operators; objective values still come from black-box queries."
+    }
+  ],
+  "transferable_lesson": "When removing a training prerequisite, draw the old and new information paths before expanding the new machinery.",
+  "limits": "The convergence statement is asymptotic under compactness, continuity, interior-optimum, and exploration assumptions. Task-specific learning and hyperparameters remain. Selected visuals explain the mechanism, not empirical dominance. Matching author-version identity does not establish accepted-final text equivalence.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=AufVSUgMUo",
+  "source_pdf_url": "https://arxiv.org/pdf/2601.21475v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2601.21475v2",
+  "author_version_updated": "2026-02-07T08:54:32Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2601.21475v2",
+  "inventory_title": "Task-free Adaptive Meta Black-box Optimization",
+  "source_kind": "author version; accepted final text not verified"
+}

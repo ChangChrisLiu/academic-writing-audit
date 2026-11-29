@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-142",
+  "title": "Pareto-Conditioned Diffusion Models for Offline Multi-Objective Optimization",
+  "pdf_sha256": "3a107f83cea658c2db4fadc712181667717f4d1ed882ab06af0921c5295553af",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Offline trade-offs and generalization motivate direct conditional generation. Reweighting and reference-direction targets explain how the generator explores useful regions, followed by a consistency claim. The six-sentence structure is compact, but generic competitive language needs the actual rank-based evidence and task exceptions.",
+  "introduction_argument": "The introduction moves from costly objective queries to fixed-data optimization, then explains the tension between reliable support and better unseen designs. Surrogate-guided methods motivate direct conditioning; two component roles follow. Repeated statements about reliability and end-to-end simplicity could be shortened without deleting the support-versus-exploration tension.",
+  "decisive_connection": "Removing an explicit objective surrogate changes how desired trade-offs guide generation, but target selection and data support still determine whether unseen designs are useful.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What differs between offline learning and candidate generation?",
+      "visual_design": "A training/sampling split maps dataset reweighting to a conditional model, then target objectives plus noise to designs.",
+      "text_relationship": "Makes the proposed alternative to separate surrogate optimization concrete.",
+      "scope_or_issue": "No objective queries during training does not mean no true-oracle evaluation; desired targets are not guaranteed achieved objective values."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are diverse target conditions constructed?",
+      "visual_design": "Three aligned objective-space sketches show front ranking, direction assignment and extrapolation with noise.",
+      "text_relationship": "Explains the otherwise opaque reference-direction component in the introduction.",
+      "scope_or_issue": "These are algorithmic schematics, not measured Pareto fronts or proof that extrapolated conditions remain feasible."
+    }
+  ],
+  "transferable_lesson": "Explain why each component answers a constraint created by the task, and keep the target used to request an output distinct from its measured outcome.",
+  "limits": "Complete Abstract/Introduction pp1–2, relevant conditioning/setup/results pp3,5–9 read; Figures1–2 inspected. Best average rank is not superiority on every task; MORL results do not exceed the stored nondominated designs, and some reweighting ablations worsen. Accepted-final equivalence and full benchmark replication unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2602.00737v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Pareto-Conditioned Diffusion Models for Offline Multi-Objective Optimization",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "iclr2026-169",
+  "title": "Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute",
+  "pdf_sha256": "ee4e2cd28792a4d941a48f5d69a27f736922693072a7dd373704c6f3bae6f131",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Binder generation and sequence optimization are presented as complementary: synthetic dimer pretraining supplies a strong atomistic prior, then inference-time search improves computational success under comparable budgets.",
+  "introduction_argument": "The authors challenge the generation-versus-hallucination split by importing the pretraining-plus-search pattern. Limited experimental complexes motivate Teddymer; target conditioning makes the prior usable, and predictor-derived rewards make additional inference compute productive.",
+  "decisive_connection": "The opening search schematic gains evidential force when success is plotted against runtime and separated into easy and hard targets.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can a generative prior participate in optimization?",
+      "visual_design": "An atomistic generation strip precedes branching colored trajectories, rollouts, decoding, co-folding, and accepted/rejected rewards.",
+      "text_relationship": "Section 3.4 explains why candidates must be rolled to clean sequences before structure-based scoring.",
+      "scope_or_issue": "Beam search illustrates the framework; other search strategies are not equivalent to this exact diagram."
+    },
+    {
+      "id": "7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "When is structured search worth its cost?",
+      "visual_design": "Matched line charts separate easy and hard targets with shared method colors and GPU-time axes.",
+      "text_relationship": "The body interprets best-of-N strength on easy targets and search gains on hard ones.",
+      "scope_or_issue": "The axis counts unique computational successes although the caption calls them a rate; no laboratory binding endpoint is shown."
+    }
+  ],
+  "transferable_lesson": "Use the same conceptual comparison in the opening schematic and the evaluation axes, while stratifying cases where the proposed mechanism matters.",
+  "limits": "March 2026 author version labels ICLR publication; final equivalence unverified. Predictor scores also guide search; in-silico criteria do not establish experimental efficacy. Figures 8–9 were additionally viewed on page 9.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=qmCpJtFZra",
+  "source_pdf_url": "https://arxiv.org/pdf/2603.27950v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2603.27950v1",
+  "author_version_updated": "2026-03-30T01:54:03Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "8",
+      "9"
+    ],
+    "visually_inspected_pages": [
+      2,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "8",
+    "9"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2603.27950v1",
+  "inventory_title": "Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-028",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Shortcut learning motivates a causal framework, which yields an independence criterion. Differentiable estimators make the criterion usable in deep learning; diverse experiments support practical bias mitigation.",
+  "introduction_argument": "Confounders, selection effects, and unwanted mediators are introduced through distinct examples, then unified within anti-causal prediction. A pathway analysis supplies the desired invariance condition, while its assumptions delimit the guarantee. The remaining obstacle is computational: practical distance-correlation regularization must avoid cubic memory.",
+  "decisive_connection": "An observable independence condition connects the causal objective to a trainable penalty. sDISCO factorizes the sample computation to quadratic memory; this computational equivalence does not itself turn a finite penalty into exact population independence.",
+  "figures": [
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which predictive pathways should survive regularization?",
+      "visual_design": "A compact graph separates target-to-input prediction from mediator and active backdoor routes; directed and undirected connections have distinct roles.",
+      "text_relationship": "Provides the principal structural object used in the effect decomposition.",
+      "scope_or_issue": "Inspected enlarged. Omitted exogenous variables and conditioned colliders are explained in text; this is an assumed model."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can the proposed invariance be tested beyond ordinary accuracy?",
+      "visual_design": "A synthetic multi-bias graph appears beside Table 3's intervention sensitivities and counterfactual accuracy.",
+      "text_relationship": "Instantiates the theory in a controlled generator where interventions are available.",
+      "scope_or_issue": "Inspected enlarged. The terse caption needs the body to explain the hidden-bias comparison and variable roles."
+    }
+  ],
+  "transferable_lesson": "Carry assumptions from the causal diagram into both the optimization objective and the validation design.",
+  "limits": "Full Abstract/Introduction and pages 3–9 read; Figures 1 and 3 caption/text only, appendix proofs unreviewed. Guarantees require overlap, appropriate mediator selection, and sufficient observed bias information; real-world bias discovery is outside scope.",
+  "title": "DISCO: Mitigating Bias in Deep Learning with Conditional Distance Correlation",
+  "pdf_sha256": "b40328ab366aadf5d495fc851e52000b37bf4893109b037544eee7b83824833a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kavak26a/kavak26a.pdf",
+  "inventory_title": "DISCO: Mitigating Bias in Deep Learning with Conditional Distance Correlation",
+  "source_kind": "official proceedings PDF"
+}

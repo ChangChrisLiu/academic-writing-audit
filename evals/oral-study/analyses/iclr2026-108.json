@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-108",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Generative policies trade action expressivity against iterative sampling cost. Mean velocity enables one-step generation; an instantaneous-velocity constraint supplies a boundary condition, followed by manipulation success and efficiency evidence.",
+  "introduction_argument": "Online interaction makes sampling cost consequential for both learning and control. Replacing instantaneous with interval-mean velocity removes iteration but creates a harder learning problem. The introduction identifies boundary underconstraint as the specific failure addressed by the auxiliary loss.",
+  "decisive_connection": "The mean-flow identity motivates diagonal-time supervision, while best-of-N critic selection supplies imitation targets. The theory separates selection benefit from critic and fitting errors, so its lower bound does not guarantee improvement under arbitrary approximation errors. The IVC ablation tests the proposed remedy empirically.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does the policy improve the quality-speed tradeoff?",
+      "visual_design": "Four labeled markers with horizontal and vertical error bars compare average success against training iterations per second.",
+      "text_relationship": "Places MVP above/right of compared methods, previewing the central outcome.",
+      "scope_or_issue": "Nine-task averages conceal near-ties with QC and are not inference-latency measurements."
+    },
+    {
+      "id": "Figure 4 and Table 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed constraint matter?",
+      "visual_design": "Two learning-curve panels compare three constraint weights; the table exposes individual task results.",
+      "text_relationship": "Links the theoretical motivation to controlled performance differences.",
+      "scope_or_issue": "Overlapping variability and two selected hard tasks limit universal conclusions."
+    }
+  ],
+  "transferable_lesson": "Explain the new difficulty introduced by an efficiency change, then isolate the intervention that resolves it.",
+  "limits": "Complete opening and main method/results read; remaining figures caption/body-only, appendices uninspected. One-step generation retains best-of-N selection. CPU inference disables JIT, and FQL is similarly fast. Simulated manipulation does not establish deployed real-time performance.",
+  "title": "Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation",
+  "pdf_sha256": "ad49376585c590614ed8dba2c5905e1d75b129b1e0776053c465098f7ce94254",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2602.13810v2",
+    "author_version_url": "https://arxiv.org/abs/2602.13810v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2602.13810v2",
+  "inventory_title": "Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation",
+  "source_kind": "author version; accepted final text not verified"
+}

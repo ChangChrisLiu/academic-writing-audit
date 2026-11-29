@@ -1,0 +1,110 @@
+{
+  "id": "rss2026-005",
+  "title": "Contact-Grounded Policy: Dexterous Visuotactile Policy with Generative Contact Grounding",
+  "pdf_sha256": "885731d2cb1d66caeaf3ba6ee3eb936df7e2724417fa265f34ddc85d1307793b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Evolving multi-contact difficulty → touch-as-input limitation → coupled state/tactile prediction and controller mapping → two embodiments → comparative performance.",
+  "introduction_argument": "Grasp pipelines restrict reconfiguration; RL has transfer/reward costs. Imitation offers contact-rich supervision but kinematics alone miss interaction. The argument then distinguishes sensing contact from realizing it through the controller, motivating coupled prediction and a learned executable mapping. Latent compression addresses runtime as a subordinate question.",
+  "decisive_connection": "Predicted tactile outcomes become useful control targets only through the actual-state/target-state discrepancy induced by compliance.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What system and tasks are covered?",
+      "visual_design": "Separate simulation/physical acquisition blocks and labeled task gallery.",
+      "text_relationship": "Introduction defines contact grounding.",
+      "scope_or_issue": "Separate deployments, not sim-to-real transfer."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why are actual and target states different?",
+      "visual_design": "Colored finger configurations, contact patches and virtual spring.",
+      "text_relationship": "Physical explanation precedes learned mapping.",
+      "scope_or_issue": "Schematic mechanism."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does prediction become executable?",
+      "visual_design": "Two forecast branches merge into mapping before controller.",
+      "text_relationship": "Method explains intentional factorization.",
+      "scope_or_issue": "Arrow structure exposes the claimed bridge."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Are predicted contacts realized?",
+      "visual_design": "Time-aligned observed/predicted tactile columns and two state-overlay conventions.",
+      "text_relationship": "Body distinguishes hand-dominated from arm-driven contact.",
+      "scope_or_issue": "Selected simulated snapshots."
+    },
+    {
+      "id": "6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does mapping generalize?",
+      "visual_design": "Actual/predicted/ground-truth configurations share object rows.",
+      "text_relationship": "Controlled mapping experiment isolates this component.",
+      "scope_or_issue": "Quantitative errors in Table III."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does reconstruction quality predict control quality?",
+      "visual_design": "Aligned success, reconstruction error and KL panels.",
+      "text_relationship": "Body explains better reconstruction but worse policy without KL.",
+      "scope_or_issue": "Useful counterexample to proxy optimization."
+    },
+    {
+      "id": "8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does grounding cost?",
+      "visual_design": "Stacked runtime components for two sensor types.",
+      "text_relationship": "Body fixes hardware and shared architecture.",
+      "scope_or_issue": "A100 timings, not universal runtime."
+    }
+  ],
+  "transferable_lesson": "Introduce a small physical distinction, carry it through pipeline arrows, then test the predicted-to-realized link explicitly.",
+  "limits": "Full abstract/Introduction read; Figure 4 caption only. Relevant body references read for inspected figures. Controller/sensor-specific mapping is retrained; no direct sim-to-real transfer studied; real tasks use 15 rollouts each.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p005.pdf",
+  "inventory_title": "Contact-Grounded Policy: Dexterous Visuotactile Policy with Generative Contact Grounding",
+  "source_kind": "official proceedings PDF"
+}

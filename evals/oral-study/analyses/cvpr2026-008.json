@@ -1,0 +1,63 @@
+{
+  "id": "cvpr2026-008",
+  "title": "ANTS: Adaptive Negative Textual Space Shaping for OOD Detection via Test-Time MLLM Understanding and Reasoning",
+  "pdf_sha256": "2f5fa3353d451593b894eac345898055ddd735ba633ea8c91f3327685c275921",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Negative labels help but miss actual OOD content and near-ID alternatives. Historical-image descriptions address far OOD, targeted similar labels address near OOD, adaptive weighting handles unknown regimes; benchmark and training-free claims close.",
+  "introduction_argument": "Moves from open-world misclassification to multimodal negative labels, then identifies three mismatches: image grounding, near-OOD coverage and assumed task knowledge. Each motivates a corresponding component. Results separate near and far settings rather than collapsing their different needs.",
+  "decisive_connection": "The two failure regimes need different negative descriptions; historical test evidence can determine both their content and relative weight.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Are negative texts grounded?",
+      "visual_design": "Colored image/text clusters in t-SNE.",
+      "text_relationship": "Motivates semantic mismatch.",
+      "scope_or_issue": "Projection distances are not original-space proof."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why two MLLM uses?",
+      "visual_design": "Parallel conceptual perception/understanding/reasoning chains.",
+      "text_relationship": "Maps near/far needs to outputs.",
+      "scope_or_issue": "Not measured cognition."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What changes at test time?",
+      "visual_design": "Historical cache construction above current-image scoring; frozen/dynamic legend.",
+      "text_relationship": "Distinguishes adaptation from parameter training.",
+      "scope_or_issue": "Several crossing data paths."
+    },
+    {
+      "id": "6",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why selective labels and adaptive weights?",
+      "visual_design": "Conceptual class geometry, threshold curves, paired score bars.",
+      "text_relationship": "Supplies separate rationales for three choices.",
+      "scope_or_issue": "Schematic and measured panels require distinction."
+    }
+  ],
+  "transferable_lesson": "When components solve different regimes, introduce the regimes first and preserve that separation in ablations.",
+  "limits": "Figures 1–3 and 6 plus Tables 2–4 viewed; Figures 4–5 and 7 caption/prose-only. Supplement unread. Test-stream adaptation differs from static zero-shot inference; results do not alone establish MLLM reasoning as the cause.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_ANTS_Adaptive_Negative_Textual_Space_Shaping_for_OOD_Detection_via_CVPR_2026_paper.pdf",
+  "inventory_title": "ANTS: Adaptive Negative Textual Space Shaping for OOD Detection via Test-Time MLLM Understanding and Reasoning",
+  "source_kind": "official proceedings PDF"
+}

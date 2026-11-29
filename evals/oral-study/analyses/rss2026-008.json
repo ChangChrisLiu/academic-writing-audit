@@ -1,0 +1,93 @@
+{
+  "id": "rss2026-008",
+  "title": "SID: Sliding into Distribution for Robust Few-Demonstration Manipulation",
+  "pdf_sha256": "c327a4c098ce2b50bdf60e4b2910ab572d3cb13d5b39d8f572af050fb387cc76",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Few-demo shift → global correction/local execution split → vanishing motion field → consistent augmentation → OOD performance.",
+  "introduction_argument": "Sparse coverage motivates distinguishing ambiguous approach from sensitive interaction. Prior generalization and coarse-to-fine methods motivate structure but leave recovery open. Canonicalization defines an attractive field; augmentation preserves supervision; confidence-based routing returns control to alignment after drift. Contributions mirror these dependencies.",
+  "decisive_connection": "Move the robot into the policy-supported region, instead of requiring the scarce-data policy to solve both large recovery and local interaction.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does distribution recovery mean?",
+      "visual_design": "OOD grippers funnel toward a blue execution region; energy bowl illustrates descent.",
+      "text_relationship": "Introduction separates motion-field and policy roles.",
+      "scope_or_issue": "Conceptual region, not measured support."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are geometry and execution trained?",
+      "visual_design": "Field, augmentation and policy groups share observation paths; ID/OOD labels and stop-gradient shown.",
+      "text_relationship": "Method defines consistent reprojection.",
+      "scope_or_issue": "Explicit pose estimation remains a dependency."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "When is control handed back?",
+      "visual_design": "Open/closed-loop routing diagrams expose thresholds and recovery branch.",
+      "text_relationship": "Algorithms specify confidence gates.",
+      "scope_or_issue": "Recovery is a hand-designed observation pose."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What sequence complexity is evaluated?",
+      "visual_design": "Task strips with stage-colored trajectories.",
+      "text_relationship": "Protocol connects six tasks to five questions.",
+      "scope_or_issue": "Selected examples."
+    },
+    {
+      "id": "6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does skill reuse preserve performance?",
+      "visual_design": "Original/reused bars paired per stage; separate average-length axis.",
+      "text_relationship": "Body explains occlusion and new-object degradation.",
+      "scope_or_issue": "Dual metrics require careful legend reading."
+    }
+  ],
+  "transferable_lesson": "Distinguish regimes by their failure mechanisms, then show the transition condition and its recovery path explicitly.",
+  "limits": "Full abstract/Introduction and inspected figure references read; Figure 3 caption only. Main quantitative evidence is Tables I–III. Baselines have different demonstration budgets; dynamic initial-state conditions differ. Pose/reachability assumptions limit obstacle and unseen-object claims.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p008.pdf",
+  "inventory_title": "SID: Sliding into Distribution for Robust Few-Demonstration Manipulation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "iclr2026-063",
+  "title": "Gaussian certified unlearning in high dimensions: A hypothesis testing approach",
+  "pdf_sha256": "eb1a39f61f9ff8025fba20cccb5d6a5a1bd5908c600a425569adb6d9fcde6cef",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "A useful opening isolates a high-dimensional assumption failure before proposing a different certifiability definition. The noisy single-Newton-step guarantee follows. Several closing sentences compare the previous two-step conclusion and repeat why the certification notion matters.",
+  "introduction_argument": "Practical deletion requirements narrow to approximate unlearning theory and the implicit dimensional restriction of existing assumptions. A ridge-regression Hessian calculation demonstrates the obstruction, giving substance to the gap. The proposed privacy criterion and accuracy analysis then answer it, with a separate growth restriction for multiple deletions.",
+  "decisive_connection": "The apparent need for more Newton steps depends on the certification criterion and its noise calibration; changing that criterion must remain visible when comparing the resulting guarantees.",
+  "figures": [
+    {
+      "id": "Figures 1 and 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does one noisy step approach retraining as dimension grows?",
+      "visual_design": "Matched log-log panels compare Gaussian and Laplace perturbations for three deletion-set sizes, separating new-test GED from removed-data UED.",
+      "text_relationship": "The declining Gaussian curves illustrate the theorem’s asymptotic prediction while the text reports fitted slopes.",
+      "scope_or_issue": "Simulated logistic regression illustrates, rather than proves, the conditional theorem. Error bars are three standard deviations across 200 replications, not confidence intervals; mechanisms use different certification frameworks."
+    }
+  ],
+  "transferable_lesson": "A theory introduction can earn its motivation with a short explicit failure calculation. Match the supporting simulation axis to the theorem’s asymptotic variable and preserve assumptions and the changed comparison criterion.",
+  "limits": "Complete Abstract/Introduction pp1–3, mechanism/assumptions/theorem and relevant simulations pp6–9, and Figures1–2 inspected. Main conditions include smooth convex losses, strongly convex separable regularization, controlled features/responses and a restricted deletion growth rate. No proof verification, legal assessment, or appendix-wide reading.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.13094",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Gaussian certified unlearning in high dimensions: A hypothesis testing approach",
+  "source_kind": "author version; accepted final text not verified"
+}

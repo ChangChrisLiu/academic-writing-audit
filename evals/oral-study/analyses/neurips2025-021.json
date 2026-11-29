@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-021",
+  "title": "Breaking the Performance Ceiling in Reinforcement Learning requires Inference Strategies",
+  "pdf_sha256": "21fc0ed456d3711f7a74de619e3597b834333b9b3fed765a19191712cf615ac0",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Complex multi-agent tasks leave a zero-shot ceiling; accessible simulation and inference budgets permit repeated attempts. Strategy choice yields quantified gains and compute-scaling evidence. The claimed couple of seconds conflicts with the displayed 30-second budget.",
+  "introduction_argument": "Sequential decisions narrow to combinatorial coordination. Available scoring and runtime create an opportunity to search beyond one trained-policy attempt. Prior benchmarks obscure this opportunity through saturation and fixed budgets; a common task/hardware protocol tests strategy and budget together.",
+  "decisive_connection": "The deployment permission to try and score multiple candidate solutions changes what should count as the evaluated system.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How large are improvements across tested tasks?",
+      "visual_design": "Seventeen ascending bars label relative gains with a color intensity gradient.",
+      "text_relationship": "Provides a headline outcome for a 30-second search setting.",
+      "scope_or_issue": "Task identities and independent difficulty measures are absent; sorted gains cannot establish the body claim of near-exponential increase with task complexity."
+    },
+    {
+      "id": "Figures 6 and 7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Where does each strategy work under resource constraints?",
+      "visual_design": "Task columns and strategy rows use aligned time/parallel-attempt contour maps; a fixed-time plot aggregates scaling with error bars.",
+      "text_relationship": "Supports budget-dependent rankings and exceptions hidden by one aggregate score.",
+      "scope_or_issue": "Parallel attempts are a compute proxy on fixed hardware, not FLOPs. Figure 7 covers eight selected hard tasks at 300 seconds."
+    }
+  ],
+  "transferable_lesson": "Let evaluation permissions and resource budgets motivate the research question. Audit every abstract number and difficulty/scaling inference against its actual plotted variables.",
+  "limits": "Complete abstract/introduction pp.1–3; relevant protocol/results pp.4,7–9; Figures 1,6,7 viewed. No claim to all figures or simulator-to-real validity.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2226e1facc28d7cc36cb1f9d1d82b991-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Breaking the Performance Ceiling in Reinforcement Learning requires Inference Strategies",
+  "source_kind": "official proceedings PDF"
+}

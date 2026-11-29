@@ -1,0 +1,82 @@
+{
+  "id": "rss2026-181",
+  "title": "Hypothesis-driven Model Expansion under Uncertainty for Open-World Robot Planning",
+  "pdf_sha256": "d69c973252d431da362055ee337b60a03a309014c0b3d35c9eaaed7b4f035337",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Incomplete household knowledge defeats closed-world planning; uncertain hypotheses connect foundation-model priors with verification actions; iterative expansion improves simulated and physical planning.",
+  "introduction_argument": "A burger-serving example separates unknown location, attribute, and action effect. The introduction then contrasts rigid symbolic models with hallucinated knowledge and passive model repair. Silent failures motivate making verification part of goal-reaching plans rather than waiting for execution failure.",
+  "decisive_connection": "An executable plan can deliberately reach the observation conditions needed to test the knowledge on which its later actions depend.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What knowledge is missing from an ordinary household request?",
+      "visual_design": "Three circular appliance/object close-ups attach distinct hypotheses to one robot scene.",
+      "text_relationship": "The opening reuses the same example to define three uncertainty types.",
+      "scope_or_issue": "This motivates the problem; it does not establish autonomous task completion."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do hypotheses become actions and revised knowledge?",
+      "visual_design": "A generator, stacked hypothesis records, planner, and action list surround an environment/domain knowledge store.",
+      "text_relationship": "The verification return arrow supports the iterative account in Section IV and Algorithm 1.",
+      "scope_or_issue": "The diagram abstracts optimistic determinization and error-prone verification; these require the method text."
+    }
+  ],
+  "transferable_lesson": "Use a concrete request to identify separate missing facts, then show where interaction converts each conjecture into planning knowledge.",
+  "limits": "The implementation uses ternary beliefs and optimistic verification outcomes, not full Bayesian planning. Reliable atomic skills and verifiable logical goals are assumed. Physical trials retry feasible skills and manually reset invalid outcomes, isolating planning from execution reliability; five tasks have three trials each.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p181.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p181.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p181.pdf",
+  "inventory_title": "Hypothesis-driven Model Expansion under Uncertainty for Open-World Robot Planning",
+  "source_kind": "official proceedings PDF"
+}

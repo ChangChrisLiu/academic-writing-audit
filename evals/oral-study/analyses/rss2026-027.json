@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-027",
+  "title": "Now You See That: Learning End-to-End Humanoid Locomotion from Raw Pixels",
+  "pdf_sha256": "d554513be5a1263541af54b07a8e121727f2df62b1f52feaa5c2db3f8f7b9595",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Two obstacles—sensor mismatch and conflicting terrain objectives—organize the abstract. Realistic depth corruption and distillation address transfer, while terrain-specific critics and priors address unified learning.",
+  "introduction_argument": "The Introduction contrasts fine foot placement with extreme traversal to explain why breadth alone is insufficient. Perception choices expose latency and transfer limitations; a separate paragraph identifies reward interference. Proposed components map back to these two bottlenecks, ending with cross-platform validation.",
+  "decisive_connection": "A unified deployment policy can still benefit from differentiated training signals and realistic observation corruption.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which terrain demands must coexist?",
+      "visual_design": "Labeled hardware photographs juxtapose precise stairs with platforms, gaps, and irregular surfaces.",
+      "text_relationship": "The gallery concretizes the Introduction’s fine-versus-extreme distinction.",
+      "scope_or_issue": "Snapshots show tested settings, not comparative reliability."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are learning and transfer separated?",
+      "visual_design": "Blue privileged learning routes terrain-specific value/style signals; orange distillation converts stereo depth to noisy policy inputs.",
+      "text_relationship": "Method identifies a shared actor and frozen teacher.",
+      "scope_or_issue": "Noisy sensing is simulated during training; raw pixels here means depth, not RGB."
+    }
+  ],
+  "transferable_lesson": "Organize a multi-component system around distinct failure sources, then make the training signal for each visible.",
+  "limits": "Full abstract/Introduction and selected method context read. Figure 2 caption only. Extraction includes spurious template text absent from rendered Figure 4. Inventory mangles Guo Huang, Yingdong Wei, and Zongwu Xie.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p027.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p027.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p027.pdf",
+  "inventory_title": "Now You See That: Learning End-to-End Humanoid Locomotion from Raw Pixels",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-138",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract studies informative curvature at initialization in an overparameterized phase-retrieval model. It distinguishes transition location, continuous versus discontinuous emergence, and finite-dimensional departures from asymptotic predictions.",
+  "introduction_argument": "The Introduction connects optimization in nonconvex landscapes to signal-bearing Hessian directions, distinguishing an initialized Hessian from averaged spectral estimators. Quadratic teacher–student networks permit changing width while retaining an analyzable signal. Overparameterization may lower recovery thresholds and change the transition, with exceptions acknowledged.",
+  "decisive_connection": "The informative outlier meets the spectral bulk edge; the edge's decay determines whether overlap emerges continuously or jumps. Thin tails in discontinuous cases are poorly populated at finite dimension, explaining earlier apparent recovery. The lower threshold extrapolates squared overlap and remains conjectural rather than an exact finite-size theorem.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What qualitatively changes at the transition?",
+      "visual_design": "Paired overlap curves show smooth onset versus a finite jump at marked thresholds.",
+      "text_relationship": "Defines the distinction driving the finite-size argument.",
+      "scope_or_issue": "Overlap measures spectral signal recovery, not trained-network accuracy."
+    },
+    {
+      "id": "Figures 2–3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How do width and finite dimension alter recovery?",
+      "visual_design": "Threshold curves and width insets accompany dimension-indexed recovery-frequency curves with theoretical reference lines.",
+      "text_relationship": "Shows nonmonotone exceptions and the mismatch needing explanation.",
+      "scope_or_issue": "Recovery frequency is distinct from overlap magnitude; finite-size curves are not gradient-descent experiments."
+    }
+  ],
+  "transferable_lesson": "Define the theoretical observable before displaying its transition, then use simulation disagreement to motivate a qualified mechanism.",
+  "limits": "Complete opening, main pages 3–9, and appendix B/C text on pages 19–21 read. Figure 4 and appendix Figure 5 captions/body only; remaining derivations unverified. Gaussian inputs, quadratic activations, normalized loss, and ordered infinite limits constrain generalization.",
+  "title": "Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks",
+  "pdf_sha256": "64e78c464578ff8fade278f31c7f36a800170501ecbd64e42e7237d32e723b46",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.18435v1",
+    "author_version_url": "https://arxiv.org/abs/2510.18435v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.18435v1",
+  "inventory_title": "Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-091",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Partitioned neighborhoods and weak anomaly signals motivate shared federated knowledge, three complementary views, and Mahalanobis scoring; benchmark gains close the abstract.",
+  "introduction_argument": "Privacy motivates federation, but missing neighborhoods undermine conventional aggregation. Overlapping score distributions then motivate separating attribute, structural, and weak relational signals rather than merely enlarging a GNN.",
+  "decisive_connection": "The learned global model repairs local propagation; attribute-only features avoid smoothing, while dynamic relational accumulation addresses subtle signals. Their separately normalized scores are averaged.",
+  "figures": [
+    {
+      "id": "Figures 1–2",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why federation, and what improves?",
+      "visual_design": "Data-versus-parameter schematic sits above grouped metric and runtime bars.",
+      "text_relationship": "Introduces deployment motivation and previews two claimed benefits.",
+      "scope_or_issue": "Runtime uses a compressed low range; smaller bars need numeric labels."
+    },
+    {
+      "id": "Figure 4",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do global and local learning connect?",
+      "visual_design": "Client/server exchange feeds three color-coded local branches and common scoring.",
+      "text_relationship": "Makes the two-stage architecture and view correspondence legible.",
+      "scope_or_issue": "Diagram distributions and scores are illustrative."
+    },
+    {
+      "id": "Figure 5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does the weak-signal view separate scores?",
+      "visual_design": "Paired density plots share score axes and class colors.",
+      "text_relationship": "Supplies an observed counterpart to the introductory overlap argument.",
+      "scope_or_issue": "One selected client; overlap remains."
+    }
+  ],
+  "transferable_lesson": "Link each proposed representation to a specific failure, then connect its illustration to measurable distributions and ablations.",
+  "limits": "Read methods and main comparison/ablation text through page 7; other figures caption-only. Supervised labels and Louvain partitions constrain scope. Parameter sharing supplies no formal privacy guarantee; ranking penalizes high variance beyond mean performance.",
+  "title": "MV-FGAD: Towards Efficient and Effective Federated Graph Anomaly Detection via Multi-view Learning",
+  "pdf_sha256": "08ce3026130f92c545b3d9e4218ea66477cf0895ecee3e73914c72dd5f3feaee",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yan26i/yan26i.pdf",
+  "inventory_title": "MV-FGAD: Towards Efficient and Effective Federated Graph Anomaly Detection via Multi-view Learning",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-035",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Consistently wrong multimodal answers expose a weakness in uncertainty detection. Object-guided resampling and a geometric consistency score address response generation and measurement separately, followed by benchmark and ablation evidence.",
+  "introduction_argument": "Deployment risks lead to a distinction between inaccessible internal signals and black-box alternatives. Two specific failures then organize the contribution: repeated visual mistakes hide uncertainty, and semantic clustering becomes unstable with few samples. The proposed prompting and scoring modules map directly to those failures.",
+  "decisive_connection": "Uncertainty estimation depends on how evidence is elicited, not only how sampled outputs are scored; object recognition supplies a second route to answering before geometric aggregation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can agreement miss hallucination, and what improves small-sample detection?",
+      "visual_design": "A landmark example contrasts response pathways beside grouped accuracy bars across sample counts.",
+      "text_relationship": "Combines an explanatory failure case with a metric comparison motivating both modules.",
+      "scope_or_issue": "Bars show accuracy changes, not repeated-run uncertainty; the example is illustrative."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are direct and object-guided responses converted into a decision?",
+      "visual_design": "Three prompt panels feed two frozen embedding branches, resultant-length scores, and one threshold decision.",
+      "text_relationship": "The algorithm clarifies that two within-set concentration scores are averaged.",
+      "scope_or_issue": "Cross-set disagreement is not directly scored, so two internally consistent but contradictory sets can remain highly trusted."
+    }
+  ],
+  "transferable_lesson": "When a metric fails, examine the evidence-generation process before replacing the statistic alone.",
+  "limits": "Full Abstract/Introduction and pages 3–6 read; Figures 3–4 caption/text only, appendices unreviewed. Detection relies on object recognition, embedding geometry, and threshold selection; black-box applicability does not remove sampling costs or guarantee factual verification.",
+  "title": "DOUBT: Decoupled Object-level Understanding and Bridging via vMF-based Trustworthiness for Hallucination Detection in MLLMs",
+  "pdf_sha256": "635ee9cfbfd752499fe22f8d0ba934a9617b68409d606719d76e6123f9f44b68",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26dl/chen26dl.pdf",
+  "inventory_title": "DOUBT: Decoupled Object-level Understanding and Bridging via vMF-based Trustworthiness for Hallucination Detection in MLLMs",
+  "source_kind": "official proceedings PDF"
+}

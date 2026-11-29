@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-090",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Inconsistent tensor APIs and limited alternatives motivate a general notation. Recasting vectorization as an operation transformation supplies the principle; einx and its Python implementation provide the resulting interface.",
+  "introduction_argument": "The introduction starts with tensor operations as hardware abstractions, then compares whole-array notation with explicit indexed loops. The contrast locates shape errors in heterogeneous implicit rules. Existing compact notations establish demand but limited coverage. Contributions proceed from a conceptual decomposition to one notation and finally interoperable compilation.",
+  "decisive_connection": "Separate what an elementary operation does from the axes over which it is repeated. Bracketed sub-tensor axes then make the same vectorization rules applicable to reductions, indexing, products, and custom functions without prescribing a slow loop implementation.",
+  "figures": [
+    {
+      "id": "Table 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Can many API calls share one underlying operation?",
+      "visual_design": "Aligned code columns group multiple existing calls under recurring einx entry points; red expressions highlight varying axes.",
+      "text_relationship": "The table substantiates the introductory API-reduction claim with concrete mappings.",
+      "scope_or_issue": "Illustrative equivalences, not a measured usability study."
+    },
+    {
+      "id": "Unnumbered code comparisons",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What changes when shapes or index expressions change?",
+      "visual_design": "Paired snippets and staged modifications expose entry-point changes, bracket checks, and reduction axes.",
+      "text_relationship": "Examples connect notation rules to specific error and readability claims.",
+      "scope_or_issue": "Selected failure cases do not establish population-level error reduction."
+    }
+  ],
+  "transferable_lesson": "For a notation paper, aligned worked examples can provide the principal visual evidence more effectively than an invented pipeline diagram.",
+  "limits": "Complete opening and main text through page 10 read. No numbered main figures; Table 2 read as text. Appendices, runtime benchmarks, and software execution unverified. Universality concerns order-invariant vectorization expressible in the stated loop model.",
+  "title": "It's All Just Vectorization: einx, a Universal Notation for Tensor Operations",
+  "pdf_sha256": "9b0c76a47a17bd8e3612e75c96cb8c664022cb07b953de0965134cf95e007ed2",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2607.27987v1",
+    "author_version_url": "https://arxiv.org/abs/2607.27987v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2607.27987v1",
+  "inventory_title": "It's All Just Vectorization: einx, a Universal Notation for Tensor Operations",
+  "source_kind": "author version; accepted final text not verified"
+}

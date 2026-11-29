@@ -1,0 +1,58 @@
+{
+  "id": "neurips2025-074",
+  "title": "SAGE: A Unified Framework for Generalizable Object State Recognition with State-Action Graph Embedding",
+  "pdf_sha256": "941d33e4cf726bd5e99f9791a607b226522072817a80ffec8785b26f9972dcc9",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Object-state understanding leads to the generalization limits of fixed state/action models, then shared visual concepts and graph construction. Six sentences end in recognition and inference-time results, giving a compact problem-to-representation-to-evidence progression.",
+  "introduction_argument": "A concrete cooking example separates object identity from physical state. VLM and specialist limitations motivate reusable visual concepts, which support shared representations and novel-object/action evaluation. The same lemon example continues into the method without a separate contribution list, although the construction paragraph could be shorter.",
+  "decisive_connection": "Different objects can share visible state evidence; representing that common evidence makes transfer possible without equating their complete object categories.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What can transfer from a familiar object to an unfamiliar one?",
+      "visual_design": "Matched lemon/tomato examples connect state labels through visible attributes.",
+      "text_relationship": "Makes the abstract notion of shared concepts concrete.",
+      "scope_or_issue": "This illustration motivates generalization but does not establish it quantitatively."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do video features become state and action predictions?",
+      "visual_design": "A vertical pipeline separates frozen vision encoding, temporal learning and constrained decoding.",
+      "text_relationship": "Reuses the motivating example to explain model operations.",
+      "scope_or_issue": "Unlabeled means no frame-level annotations; training still uses video-level action labels and pseudo labels."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What changes during graph refinement?",
+      "visual_design": "Before/after graph insets show shared and unique concept nodes.",
+      "text_relationship": "Exposes the proposed reuse mechanism rather than merely showing a module name.",
+      "scope_or_issue": "Local graph examples do not measure aggregate generalization."
+    },
+    {
+      "id": "Figure 4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Which visual concepts transfer and which fail?",
+      "visual_design": "Known/novel action examples align three states with predicted concepts and error colors.",
+      "text_relationship": "Links representation design to recognizable successes and failures.",
+      "scope_or_issue": "Bottom-row steak/salmon state headings retain pineapple/durian labels. Recognition examples are not robot execution evidence."
+    }
+  ],
+  "transferable_lesson": "Carry a concrete example through motivation, representation and evaluation. Preserve which labels are given, predicted or absent, and qualify runtime advantages by the specialist-selection protocol.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant method/results pp.4–8,10 read; Figures 1–4 inspected. Open-world tables generally provide action information; the under-five-percent runtime applies to unknown-action/object specialist enumeration. Full split and pretraining-contamination audit not performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5623c35f3ab5e2c72aeb3abce27dc28f-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "SAGE: A Unified Framework for Generalizable Object State Recognition with State-Action Graph Embedding",
+  "source_kind": "official proceedings PDF"
+}

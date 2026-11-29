@@ -1,0 +1,83 @@
+{
+  "id": "rss2026-190",
+  "title": "Certified Gradient-Based Contact-Rich Manipulation via Smoothing-Error Reachable Tubes",
+  "pdf_sha256": "9b5ca06f2f5c2e04c657aa03356ce6f5c933360359306b25e7b56714910143a1",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Smoothing restores useful contact gradients but distorts execution; bounded discrepancy and reachable tubes inform feedback synthesis; manipulation experiments test constraint satisfaction and goal accuracy.",
+  "introduction_argument": "The introduction links vanishing contact gradients to randomized and analytical smoothing, then explains why heuristic contact trust regions can lose contact. Treating smoothing error as structured mismatch motivates coupling differentiable simulation with robust policy optimization.",
+  "decisive_connection": "One-sided smoothing-error sets encode unilateral contact, allowing feedback design to compensate for a nominal trajectory that exploits artificial distant forces.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can the feedback policy contain a high-dimensional rollout?",
+      "visual_design": "Cube-reorientation keyframes sit above six aligned state traces comparing nominal motion, executed rollout, and green tubes.",
+      "text_relationship": "Section VI-C supplies the 22-state system, goal error, and 610-second synthesis time.",
+      "scope_or_issue": "This is simulated execution; online feedback cost differs from offline synthesis."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Why must nominal planning compensate for smoothing bias?",
+      "visual_design": "Paired one-dimensional rollouts share a dashed goal; the proposed panel adds a tube and nominal overshoot.",
+      "text_relationship": "Example 2 explains how a smoothed baseline reaches its predicted goal while the nonsmooth rollout falls short.",
+      "scope_or_issue": "The small example isolates the mechanism rather than establishing general hardware safety."
+    }
+  ],
+  "transferable_lesson": "Visualize the discrepancy that motivates robustness, and report exactly which errors the certificate includes.",
+  "limits": "The bound assumes decoupled contacts; experiments use an empirical diagonal-dominance relaxation. Linearization, geometry-smoothing, and physical-parameter errors are excluded. The geometry-smoothed box leaves its tube, and hardware containment is approximate with perception noise. Comparisons discard mutually infeasible samples. Quasistatic dynamics and local optimization further restrict guarantees.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5",
+      "6",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Certifiable Gradient-Based Contact-Rich Manipulation via Smoothing-Error Reachable Tubes",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p190.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p190.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p190.pdf",
+  "source_kind": "official proceedings PDF"
+}

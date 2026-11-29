@@ -1,0 +1,79 @@
+{
+  "id": "iclr2026-186",
+  "title": "TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning",
+  "pdf_sha256": "c39d3b2034403fc26ec5b0e746b997bda2ad7925bc78c29a5787932bb80cdd13",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Introduces latent prediction, identifies short-horizon and policy/data restrictions, then proposes TD-trained encoders and predictors for zero-shot policies, followed by idealized theory and multi-domain evaluation.",
+  "introduction_argument": "The introduction makes long-term policy-conditioned prediction the missing representation property. It promotes latent prediction from auxiliary regularization to the main learning objective and connects the predictor to successor features, explaining why a representation loss can support reward-specific decisions later.",
+  "decisive_connection": "The first figure gives successor features a geometric meaning; the ablation asks whether predicting the intended policies and separating representations improves the downstream behavior.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is the predictor predicting beyond one next state?",
+      "visual_design": "An encoder/predictor schematic is paired with colored trajectories mapped to latent clouds and starred barycenters.",
+      "text_relationship": "The caption identifies discounted visitation representations; the introduction links these to reward-conditioned policy extraction.",
+      "scope_or_issue": "The drawing illustrates an aggregate, not reconstruction of every future observation."
+    },
+    {
+      "id": "3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which part of prediction matters for control?",
+      "visual_design": "Grouped suite bars compare prediction targets; paired horizontal plots show separate-versus-shared encoder differences around zero.",
+      "text_relationship": "Two adjacent research questions interpret multi-step policy dependence and state/task specialization separately.",
+      "scope_or_issue": "Some domain differences favor sharing; benefits are not universal."
+    }
+  ],
+  "transferable_lesson": "Give an abstract representation a visual operational meaning, then ablate the exact distinction introduced in the opening.",
+  "limits": "Zero-shot inference still uses rewarded samples to fit a task vector. Universal optimality requires exact approximation and ideal policies; non-collapse theory is idealized. Figure 2 was also viewed. The October 2025 author version is not verified against the accepted final.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=SzXDuBN8M1",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.00739v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.00739v1",
+  "author_version_updated": "2025-10-01T10:21:18Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.00739v1",
+  "inventory_title": "TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

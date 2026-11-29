@@ -1,0 +1,66 @@
+{
+  "id": "neurips2025-077",
+  "title": "State Entropy Regularization for Robust Reinforcement Learning",
+  "pdf_sha256": "d4526b345c74cb27a48609cb33f9a414b5f5a03755eb9c9852d1ed696a506fb7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Known exploration benefits lead to an unanswered robustness question, followed by structured-perturbation guarantees, failure conditions and rollout sensitivity. Seven sentences close on an operational limitation that is part of the result, showing why concise writing should preserve necessary scope.",
+  "introduction_argument": "Deployment mismatch motivates robust RL and regularization duality. State entropy suggests broader trajectory coverage than local action randomness, leading to an explicit question about the kind of robustness obtained. Positive and negative results jointly answer it; the long section-by-section contribution list could be shortened.",
+  "decisive_connection": "Diversity along one route differs from coverage of multiple routes, so robustness depends on how perturbations are structured and how coverage is estimated.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can two forms of randomness respond differently to a blocked route?",
+      "visual_design": "Nominal and perturbed trajectory overlays retain method colors and goal/obstacle markers.",
+      "text_relationship": "Makes the motivating distinction immediately visible.",
+      "scope_or_issue": "A simulation example illustrates behavior, not a universal guarantee."
+    },
+    {
+      "id": "Figure 2 and Table 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What uncertainty set does each regularizer induce?",
+      "visual_design": "A two-state geometric plot accompanies formal reward-robustness expressions.",
+      "text_relationship": "Connects intuitive coverage to a precise mathematical object.",
+      "scope_or_issue": "Reward duality and transition-kernel performance bounds are different statements."
+    },
+    {
+      "id": "Figure 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Why can one-rollout entropy encourage the wrong behavior?",
+      "visual_design": "A small grid shows a deterministic long route visiting many states.",
+      "text_relationship": "Makes the sample-sensitivity limitation constructive.",
+      "scope_or_issue": "Within-trajectory visitation is not across-trajectory diversity."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which perturbation types favor which regularizer?",
+      "visual_design": "Environment diagrams sit above nominal and perturbed outcome curves.",
+      "text_relationship": "Tests the spatially structured motivation directly.",
+      "scope_or_issue": "Horizontal steps are evaluation horizon, not training iterations."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How do rollout budget and regularization affect robustness?",
+      "visual_design": "Separate nominal/perturbed outcomes accompany budget, strength and Ant experiments.",
+      "text_relationship": "Shows that nominal performance can conceal fragile robustness.",
+      "scope_or_issue": "Experimental state-entropy agents also receive policy entropy for stability; adjacent text misreferences panels b/c instead of c/d."
+    }
+  ],
+  "transferable_lesson": "A complete scientific story can explain benefits and limits together. Preserve perturbation type, training mixture and evaluation horizon instead of compressing the result into generic robustness.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant formal/experimental text pp.3–4,6–9 read; Figures 1–6 viewed. Full proofs, estimator assumptions and implementation not independently audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1e1ec890b48b96abffa63c0396058f4e-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "State Entropy Regularization for Robust Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

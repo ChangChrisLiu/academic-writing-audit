@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-030",
+  "title": "Dynamical Decoupling of Generalization and Overfitting in Large Two-Layer Networks",
+  "pdf_sha256": "3750084b420cc94d0b3bc51679e7e6790ad8f13e250d371917bf0fa5b3789991",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Generalization requires training dynamics; a two-layer mean-field analysis identifies separated timescales, complexity growth and later feature unlearning. Only three sentences, but the last packs four enumerated conclusions, showing that sentence count alone does not ensure concision.",
+  "introduction_argument": "Classical complexity/optimization separation fails when many interpolating solutions generalize differently. Dynamics-dependent observations motivate implicit-bias analysis. A specified two-layer model and initialization lead to connected questions about learning, overfitting and width-dependent stopping.",
+  "decisive_connection": "Feature learning and overfitting can describe different timescales of one training trajectory rather than incompatible explanations.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do learning, complexity growth and overfitting unfold together?",
+      "visual_design": "Shared log-time axis overlays train/test errors and a color-matched second-axis norm, with regime boundaries.",
+      "text_relationship": "Gives a conceptual roadmap backed by numerical DMFT solutions.",
+      "scope_or_issue": "Body p.4 identifies the Gaussian approximation and numerical provenance; this is not an empirical trace from a modern large model."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do predicted dynamics resemble actual finite-network training?",
+      "visual_design": "Theory lines and simulation symbols compare weights and errors across widths.",
+      "text_relationship": "Checks the approximation against ten-run two-layer experiments.",
+      "scope_or_issue": "Agreement is setting-specific, with visible late-time differences."
+    },
+    {
+      "id": "Figure 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does rescaling reveal the proposed slow variable?",
+      "visual_design": "Rescaled width-dependent curves connect weight growth, latent alignment and generalization gap.",
+      "text_relationship": "Supports a scaling interpretation before separate rigorous bounds.",
+      "scope_or_issue": "Curve collapse is numerical evidence; the finite-size theorem only confirms elements of the scenario, not the full exact overfitting timescale."
+    }
+  ],
+  "transferable_lesson": "Use a roadmap figure to integrate related phenomena, then distinguish numerical theory, simulation and proved bounds. Short abstracts still need readable progression rather than a compressed inventory.",
+  "limits": "Complete abstract/introduction pp.1–3; provenance p.4 and selected dynamics/theorem text pp.8–9 read; Figures 1,4,5 viewed. Full DMFT derivations and other 30 figures not reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/261a154e3de61a0a8a1303c8a6c81ac7-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Dynamical Decoupling of Generalization and Overfitting in Large Two-Layer Networks",
+  "source_kind": "official proceedings PDF"
+}

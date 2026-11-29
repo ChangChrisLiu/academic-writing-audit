@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-044",
+  "title": "GaussianFluent: Gaussian Simulation for Dynamic Scenes with Mixed Materials",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before 2. Related work"
+  },
+  "abstract_progression": "Gaussian rendering and elastic simulation leave fracture unresolved. Missing interiors and fracture-aware dynamics motivate generative volumetric texturing plus optimized damage simulation, demonstrated through mixed-material events and relighting.",
+  "introduction_argument": "A watermelon example makes the interior problem unavoidable: breaking a surface representation exposes absent flesh and seeds. The second obstacle concerns unstable or inefficient fracture dynamics. Separate representation and simulator changes jointly support the desired event types.",
+  "decisive_connection": "A convincing fracture requires both newly visible material appearance and evolving physical separation. Either component alone leaves the claimed capability incomplete, which explains the two-part contribution.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What previously difficult events become renderable?",
+      "visual_design": "Three sequential strips show jelly impact, watermelon fracture, and pineapple slicing in a shared scene, exposing interiors as states change.",
+      "text_relationship": "The caption and results body tie visible state changes to mixed materials, internal texture, and lighting.",
+      "scope_or_issue": "Static sequences demonstrate appearance and topology; they cannot establish physically measured trajectory accuracy."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does a hollow surface become a fractured, textured object?",
+      "visual_design": "A watermelon carries the reader through infilling, generative inpainting, material-specific simulation, and lighting, with particle and material insets.",
+      "text_relationship": "The pipeline connects the two diagnosed obstacles to distinct technical stages.",
+      "scope_or_issue": "Interiors are synthesized and material parameters manually assigned; they are not recovered hidden ground truth."
+    }
+  ],
+  "transferable_lesson": "Choose an example where the missing representation becomes visible during the target operation, then show how each prerequisite is supplied.",
+  "limits": "Complete abstract/Introduction and pipeline/results limitations read. Figures 2, 4–7 caption starts only; videos/appendix uninspected. Real-time rendering differs from simulation time; fluid behavior is approximate and hollow structures may overfill.",
+  "pdf_sha256": "163bd75b7436b2a8e5ca311f2dc883bdc1b7aaa3a706909162f0924647d5df9f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_GaussianFluent_Gaussian_Simulation_for_Dynamic_Scenes_with_Mixed_Materials_CVPR_2026_paper.pdf",
+  "inventory_title": "GaussianFluent: Gaussian Simulation for Dynamic Scenes with Mixed Materials",
+  "source_kind": "official proceedings PDF"
+}

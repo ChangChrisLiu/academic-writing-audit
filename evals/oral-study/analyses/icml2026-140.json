@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-140",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract challenges the presumed benefit of arbitrary decoding order, proposes uncertainty bypass as the mechanism, and motivates ordinary GRPO with sequential exploration while retaining parallel inference.",
+  "introduction_argument": "The opening separates diffusion's parallelism from order flexibility, acknowledges benefits on constrained puzzles, then tests the latter on mathematics and code. Pass@k motivates a coverage question; delayed logical connectors motivate an entropy explanation. Removing order flexibility simplifies likelihoods and credit assignment without changing bidirectional architecture.",
+  "decisive_connection": "The training policy observes only a prefix and masks future positions, making its sequential likelihood exact. This restriction need not prohibit a different parallel inference sampler.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How could more order freedom reduce exploration?",
+      "visual_design": "Matched token chains contrast an exposed red branching point with bypass arrows and crossed-out branches.",
+      "text_relationship": "It explains the proposed uncertainty mechanism before empirical tests.",
+      "scope_or_issue": "Schematic causality, not evidence by itself."
+    },
+    {
+      "id": "Figures 6–7",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which decisions are deferred, and what happens to uncertainty?",
+      "visual_design": "A word cloud identifies connectors; paired entropy bars compare them against global-average dashed references.",
+      "text_relationship": "Localized differences support the mechanism beyond average entropy.",
+      "scope_or_issue": "No uncertainty estimates or causal intervention on connectors."
+    },
+    {
+      "id": "Figure 8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does sequential training preserve useful parallel decoding?",
+      "visual_design": "Four accuracy-versus-tokens-per-step plots compare base and trained models.",
+      "text_relationship": "They demonstrate compatibility and improved trade-offs.",
+      "scope_or_issue": "Accuracy still drops at aggressive parallelism; this is not unchanged quality."
+    }
+  ],
+  "transferable_lesson": "Separate coupled capabilities before deciding which constraint a method actually needs.",
+  "limits": "Full opening/main text read; remaining figures caption/body-only, appendix unviewed. Finite-budget Pass@k is a sampling proxy, not a proven intrinsic reasoning bound; tested orders and tasks limit generalization.",
+  "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+  "pdf_sha256": "7178f81df684c9a9f8f5dfec4dbdef50ffed71dc90bee01dea48ef9cb5708a3c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ni26e/ni26e.pdf",
+  "inventory_title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+  "source_kind": "official proceedings PDF"
+}

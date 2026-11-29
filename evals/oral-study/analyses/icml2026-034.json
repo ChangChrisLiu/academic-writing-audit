@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-034",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Established SFT utility leads to a mismatch between token imitation and reasoning correctness. A diagnostic observation motivates selective gradient suppression, then a bounded loss and empirical generalization claims.",
+  "introduction_argument": "The introduction progressively separates valid reasoning from its surface realization, explains why pretrained preferences can conflict with demonstrations, and asks whether every token must be fitted. Diagnostic masking supplies an intervention before the proposed smooth objective. Two algebraic derivations explain the loss, while benchmark comparisons test its usefulness.",
+  "decisive_connection": "A demonstrated token can be improbable despite valid alternative continuations. This motivates reducing its optimization influence, but probability remains a proxy rather than an identified semantic category.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How much demonstration text conflicts with the pretrained distribution?",
+      "visual_design": "Density and cumulative plots share logarithmic probability axes and colored percentile thresholds.",
+      "text_relationship": "Quantifies the tail used to choose masking thresholds.",
+      "scope_or_issue": "Likelihood concentration does not independently prove reasoning competence or that tail tokens are stylistic."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does suppressing that tail help?",
+      "visual_design": "Connected benchmark points compare three masks with SFT, separating difficult and general tasks using different vertical scales.",
+      "text_relationship": "The intervention bridges distribution diagnosis and smooth BLL design.",
+      "scope_or_issue": "Categorical connecting lines imply no continuous trend; shaded improvement is not uncertainty."
+    }
+  ],
+  "transferable_lesson": "Let a simple diagnostic intervention establish the design direction before introducing a more polished objective.",
+  "limits": "Full Abstract/Introduction and pages 3–7 read; Figures 3–4 caption/text only, appendices unreviewed. CE logit gradients are already bounded; BLL additionally suppresses low-confidence contributions. The argument targets capability elicitation, not learning genuinely missing knowledge.",
+  "title": "Don't Force the Fit: Bounded Log-Likelihood Loss for Enhanced Reasoning in Large Language Models",
+  "pdf_sha256": "fa0538b4106a4e4662d05a0838c139dcb20d46574532f83c23ac25f144db6394",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bz/zhao26bz.pdf",
+  "inventory_title": "Don't Force the Fit: Bounded Log-Likelihood Loss for Enhanced Reasoning in Large Language Models",
+  "source_kind": "official proceedings PDF"
+}

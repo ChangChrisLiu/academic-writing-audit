@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-156",
+  "title": "RealPDEBench: A Benchmark for Complex Physical Systems with Real-World Data",
+  "pdf_sha256": "042ce7adc8444587957b1253ccea6d625497af2af0068052b34b3ac94992853b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract motivates measured data for scientific prediction, introduces paired simulations and measurements, then inventories datasets, tasks, metrics and models before reporting a transfer finding. Repetition of the same inventory consumes most of its eleven sentences. A tighter abstract could make the newly answerable sim-to-real question central and end on its qualified result.",
+  "introduction_argument": "The introduction narrows physical prediction through numerical and learned models to simulation-only evaluation. Measurement noise, missing modalities and expensive acquisition explain why the gap exists. Paired data and all-real test endpoints answer that gap. The fourfold contribution inventory then fragments an otherwise clear evaluation story.",
+  "decisive_connection": "Paired operating conditions with real-world test targets allow simulation-only learning, real-only learning and simulation-pretrained adaptation to be compared on the same deployment question.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What differs between measured and simulated physical observations?",
+      "visual_design": "Matched scenario columns show real/sim fields and visibly different available modalities.",
+      "text_relationship": "Makes the data gap concrete before the benchmark inventory.",
+      "scope_or_issue": "A visual mismatch does not isolate numerical error, noise or missing variables as its cause; corresponding settings need not be exact framewise trajectories."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How do domain, adaptation and evaluation metric change conclusions?",
+      "visual_design": "Separate panels show frequency-error distributions, finetuning curves and rollout horizon; a quadrant plot compares pixel and frequency errors across datasets.",
+      "text_relationship": "Demonstrates why one average accuracy number cannot answer every benchmark question.",
+      "scope_or_issue": "Iteration ratios omit pretraining cost; finetuning curves with best-training reference crosses are not full matched learning curves. Some DMD outliers are omitted, and quadrant scales differ. Table1 has model/metric exceptions to the abstract’s consistent-improvement wording."
+    }
+  ],
+  "transferable_lesson": "A benchmark story should explain the comparison it enables and what changes when that comparison is made. Counts and coverage support this argument rather than replace it.",
+  "limits": "Complete Abstract p1 and Introduction p2, task definition p3 and evaluation pp8–9 read; Figures1,3,4 inspected. No dataset download, numerical reproduction or exhaustive physics-metric audit. Author version accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2601.01829v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "RealPDEBench: A Benchmark for Complex Physical Systems with Real-World Data",
+  "source_kind": "author version; accepted final text not verified"
+}

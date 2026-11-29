@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-075",
+  "title": "How Learning Rate Decay Wastes Your Best Data in Curriculum-Based LLM Pretraining",
+  "pdf_sha256": "488c20d7c85339461f62f4cb0db7292af2d4cb12e762bff036cf2cac92dadf49",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract moves from scarce high-quality data through limited curriculum gains to an interaction with learning-rate decay. A controlled observation motivates moderate decay and checkpoint averaging, followed by the measured benchmark gain and model/data scale.",
+  "introduction_argument": "The introduction starts with data utilization, explains why placing valuable samples late seems sensible, then asks why prior instance-level curricula underperform. Existing quality metrics already help selection, motivating an alternative explanation in the optimizer. Early controlled evidence shows the conflicting schedules, and two remedies follow from their shared effect on useful update magnitude. The later paragraphs repeat the co-design takeaway.",
+  "decisive_connection": "A strategy can appear ineffective because another default suppresses its intended effect; the gap is an interaction between data order and optimization, not simply an absence of another curriculum.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can the same curriculum help under one schedule and not another?",
+      "visual_design": "Three matched training-curve panels vary LR schedule; the fourth overlays data quality and LR along training.",
+      "text_relationship": "Supplies the empirical premise for the proposed interaction inside the introduction.",
+      "scope_or_issue": "Validation data are a high-quality held-out subset; lower final loss here alone does not establish universal downstream gains."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How might averaging retain useful updates while reducing noise?",
+      "visual_design": "Matched illustrative landscapes separate signal/noise directions and compare trajectories plus their average.",
+      "text_relationship": "Explains the proposed mechanism after the empirical results.",
+      "scope_or_issue": "The caption correctly calls this intuition; it is not a measured loss landscape of the trained LLM."
+    },
+    {
+      "id": "Figure 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does retuning the joint regime improve downstream scores?",
+      "visual_design": "Matched data settings plot average score against ending LR with four order/averaging combinations.",
+      "text_relationship": "Tests co-design rather than holding a uniform-order default fixed for all methods.",
+      "scope_or_issue": "The labelled optimal region is best among explored settings, not a global optimum; headline gains must preserve the specific baseline and metric scale."
+    }
+  ],
+  "transferable_lesson": "When an apparently good idea previously failed, investigate the interacting default and visualize both schedules on the same timeline. Distinguish the diagnostic experiment, explanatory sketch and measured remedy.",
+  "limits": "Complete Abstract/Introduction pp1–3, relevant setup/intervention/results pp4,6–7,9, Figures1,4,5 inspected. Experiments concern 1.5B models and 30B tokens with named quality scores. No proof or complete training-sweep replication.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2511.18903v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "How Learning Rate Decay Wastes Your Best Data in Curriculum-Based LLM Pretraining",
+  "source_kind": "author version; accepted final text not verified"
+}

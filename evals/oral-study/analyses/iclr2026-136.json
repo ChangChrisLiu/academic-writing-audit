@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-136",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies a hidden cost in zero-shot control: labeled states for task inference. Optimistic interaction replaces a fixed inference dataset, with a bandit connection and simulated adaptation.",
+  "introduction_argument": "The Introduction derives why successor features make policies cheap to retrieve, then separates computational from labeling efficiency. Unknown rewards motivate informative behaviors. Linear reward structure supports uncertainty estimates rather than black-box policy search.",
+  "decisive_connection": "State features update the reward estimate, while successor features score optimistic future return. This explains how learned behaviors collect evidence without retraining the BFM. The regret result assumes perfect successor features, linear rewards, exact optimization, and episode-level updates; practical per-step random shooting is evaluated separately.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What replaces offline task inference?",
+      "visual_design": "Shared unsupervised pretraining branches into an offline point estimate and an online trajectory repeatedly updating an ellipsoidal belief.",
+      "text_relationship": "Shows the changed information flow and retained pretrained policy family.",
+      "scope_or_issue": "Online inference still receives reward labels from interaction."
+    },
+    {
+      "id": "Figures 2–3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does exploration improve behavior and collected data?",
+      "visual_design": "Episode-return curves accompany performance after refitting embeddings from collected transitions.",
+      "text_relationship": "Separates immediate control gains from informativeness of observations.",
+      "scope_or_issue": "Normalization uses a 50k-label approximate oracle; shaded intervals are three-seed ranges, not confidence intervals."
+    }
+  ],
+  "transferable_lesson": "Expose the expensive prerequisite hidden by an efficient inference claim, then test both the acquisition policy and the information it gathers.",
+  "limits": "Complete opening and main text through page 8 read; Figures 4–5 body/captions and Figure 6 caption only, appendix uninspected. Five episodes mean roughly 5k labeled steps in simulated locomotion; physical labeling costs are not measured.",
+  "title": "Optimistic Task Inference for Behavior Foundation Models",
+  "pdf_sha256": "db0a75d81c6776801abd4204d3d2331061d0d8064ce5ecd7e94f07f71d9d6ced",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.20264v2",
+    "author_version_url": "https://arxiv.org/abs/2510.20264v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.20264v2",
+  "inventory_title": "Optimistic Task Inference for Behavior Foundation Models",
+  "source_kind": "author version; accepted final text not verified"
+}

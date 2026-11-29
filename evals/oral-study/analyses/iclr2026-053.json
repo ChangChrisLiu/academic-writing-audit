@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-053",
+  "title": "FALCON: Few-step Accurate Likelihoods for Continuous Flows",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Background and Preliminaries on page 2."
+  },
+  "abstract_progression": "Boltzmann sampling needs both generation and usable densities; expensive CNF likelihoods motivate an invertibility-encouraging objective and matched-quality inference speedups.",
+  "introduction_argument": "Classical simulations mix slowly, while learned proposals require importance correction. CNFs offer flexible training but costly accurate likelihoods; existing few-step maps sample quickly without guaranteed invertibility. FALCON combines regression and cycle consistency to address this missing requirement.",
+  "decisive_connection": "A proposal need not perfectly match the target to support accurate reweighting, but its likelihood must be trustworthy. This separates generation accuracy from the mathematical property needed for scientific estimation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why are likelihoods essential after generating plausible samples?",
+      "visual_design": "Flow trajectories lead from a source density to a biased target, followed by an explicit importance-weighting block and corrected density overlay.",
+      "text_relationship": "Makes the proposal-and-correction logic visible before discussing architecture trade-offs.",
+      "scope_or_issue": "A schematic asymptotic correction, not finite-sample equality or measured molecular density."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does fast sampling retain useful corrected accuracy?",
+      "visual_design": "A logarithmic GPU-hours axis compares Wasserstein error curves for fixed sample count, including exact and approximate likelihood treatments.",
+      "text_relationship": "Directly supports the equivalent-performance speed claim and motivates avoiding stochastic likelihood shortcuts.",
+      "scope_or_issue": "This dipeptide evaluation comparison excludes training time and does not show equal gains on every system."
+    }
+  ],
+  "transferable_lesson": "Identify the downstream operation that makes an apparently adequate generator insufficient, then compare efficiency at matched output accuracy and explicit workload.",
+  "limits": "Figures 3–7 caption-only; appendix visuals uninspected. December 2025 preprint. Embedded equation metadata polluted extraction; principal pages rendered. Numerical inverse errors are empirical evidence, not a global invertibility proof.",
+  "pdf_sha256": "39f5a97380e853ac23224ed5977800feaa0e9e26e47449af4f91950db4a0dca0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2512.09914v1",
+  "inventory_title": "FALCON: Few-step Accurate Likelihoods for Continuous Flows",
+  "source_kind": "author version; accepted final text not verified"
+}

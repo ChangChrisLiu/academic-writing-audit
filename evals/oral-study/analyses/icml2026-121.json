@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-121",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract states an approximate-equilibrium revenue bound and immediately translates it into a polynomial learning horizon. Its contribution is finite-time revenue control, rather than another asymptotic equilibrium characterization.",
+  "introduction_argument": "The Introduction explains why automated first-price bidding makes convergence speed consequential. Existing exact-equilibrium guarantees do not quantify finite play; extending earlier arguments loses too much in discretization, motivating a new dual-fitting proof.",
+  "decisive_connection": "A relaxed equilibrium linear program lower-bounds revenue. Dual weights supported on the two highest-valued bidders certify a near-second-value objective with quadratic approximation penalty; substituting average swap regret yields the time horizon. This concerns averaged play, not last-iterate convergence.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How does the proved guarantee compare with observed learning?",
+      "visual_design": "Time-averaged revenue curves vary the second valuation at fixed discretization.",
+      "text_relationship": "The simulations indicate much faster approach to favorable revenues than the worst-case bound.",
+      "scope_or_issue": "Empirical trajectories supplement the proof; their plateaus need not equal the second valuation exactly."
+    },
+    {
+      "id": "Figures 2 and 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What do finer bid grids and random valuations change?",
+      "visual_design": "Separate convergence plots vary discretization and bidder count.",
+      "text_relationship": "The first explores the precision–convergence tradeoff; the second motivates a Bayesian extension.",
+      "scope_or_issue": "Bayesian convergence is exploratory, not established by the fixed-valuation theorem. No uncertainty bands are shown."
+    }
+  ],
+  "transferable_lesson": "Translate an asymptotic gap into the approximate object actually reached after finite learning, then derive its operational consequence.",
+  "limits": "Complete opening, definitions, main dual-fitting argument and experiments read; appendix case proofs not audited. Bids are valuation-bounded with uniform tie-breaking. The quadratic approximation penalty remains separated from the linear lower-bound construction.",
+  "title": "Revenue Guarantees of No-Swap-Regret Dynamics in First Price Auctions",
+  "pdf_sha256": "4066da7cf8239304720cae2668a81d3185187f6cbbe14417012b391e58110afd",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ipsen26a/ipsen26a.pdf",
+  "inventory_title": "Revenue Guarantees of No-Swap-Regret Dynamics in First Price Auctions",
+  "source_kind": "official proceedings PDF"
+}

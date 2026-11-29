@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-119",
+  "title": "SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Social compliance motivates a brain–action architecture, seven-million-sample reasoning/trajectory data, imitation then reinforcement learning, and claimed success/compliance improvements.",
+  "introduction_argument": "Shortest collision-avoiding paths can violate sidewalks or restricted areas. Semantic reasoning therefore needs an action interface; heterogeneous demonstrations provide navigation breadth, while socially shaped reinforcement supplies corrective experience. A reconstructed nine-scene benchmark closes the proposed evaluation gap.",
+  "decisive_connection": "The argument connects semantic traversability to trajectory choices. Figures demonstrate that distinction, while aggregate metrics test the trained system rather than whether its verbal reasoning causally controls action.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does socially aware navigation change?",
+      "visual_design": "Robot photograph overlays green permitted pavement, red shortcut, goal pin, and explanatory thought bubble; three adjacent examples repeat the choice.",
+      "text_relationship": "Gives the introduction’s geometric-versus-social distinction a concrete route-level referent.",
+      "scope_or_issue": "Illustrative reasoning is not an independent faithfulness test."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where do trajectories differ?",
+      "visual_design": "Three overhead green/red path comparisons align with paired egocentric sequences; warning icons locate shortcuts and collisions.",
+      "text_relationship": "Representative benchmark failures explain the quantitative compliance gains.",
+      "scope_or_issue": "Combines regional norm violations and obstacle failures; selected scenes cannot establish general social understanding."
+    }
+  ],
+  "transferable_lesson": "Make an abstract behavioral requirement visible as alternative actions in the same scene, then define exactly what the metric counts.",
+  "limits": "Figures 2–3 caption/text only. Metrics/method/results read. Success permits fewer than three collisions; compliance scores become zero upon failure. Reported gains are percentage points. Table 3 CityWalker counts total 37/60, inconsistent with printed 62.5%. No causal validation of reasoning faithfulness.",
+  "pdf_sha256": "a5029426b2bf20cb89a74e5a86188d27fa45fffc867c33bcf2ba3eff7fe2aae0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_SocialNav_Training_Human-Inspired_Foundation_Model_for_Socially-Aware_Embodied_Navigation_CVPR_2026_paper.pdf",
+  "inventory_title": "SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation",
+  "source_kind": "official proceedings PDF"
+}

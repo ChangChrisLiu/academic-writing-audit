@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-064",
+  "title": "Generating metamers of human scene understanding",
+  "pdf_sha256": "f0e2cf951496d9aa743b8bbd9d49b97ff643af828d7ab918b47ee367e8607f2f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Human scene understanding motivates a generator combining peripheral gist and fixated detail. The abstract then explains the dual representation, behavioral same/different test and feature analysis. A generic tool endorsement interrupts the movement toward the useful finding about semantic alignment.",
+  "introduction_argument": "The introduction defines the latent-representation question through what people actually see, then explains what metamer judgments reveal. Fixed-gaze texture paradigms cannot answer how successive free-viewing fixations change scene understanding. This specific limitation motivates conditioning on both gist and fixation history, and the closing behavioral protocol makes the claimed alignment observable.",
+  "decisive_connection": "Generated images are hypotheses about retained scene information; the behavioral judgment, not photorealism alone, is the test of those hypotheses.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are gist and fixation information kept distinct?",
+      "visual_design": "Separate high/low-resolution inputs, fixation masking and two query branches feed colour-matched cross-attention paths; trainable/frozen markers distinguish modules.",
+      "text_relationship": "Translates the perceptual premise into concrete conditioning operations.",
+      "scope_or_issue": "DINO tokens are model representations, not directly measured human neural states."
+    },
+    {
+      "id": "Figure 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does a metamer judgment look like?",
+      "visual_design": "Original/generated pairs are grouped by same versus different response with gaze locations overlaid.",
+      "text_relationship": "Makes the behavioral endpoint tangible before feature analysis.",
+      "scope_or_issue": "Selected examples do not establish frequency or universal perceptual indistinguishability; the actual task includes a delay and brief second exposure."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which representation levels track the judgments?",
+      "visual_design": "A proxy-network hierarchy leads to three similarity-response plots with consistent human/random fixation colours.",
+      "text_relationship": "Connects multilevel feature analysis to behavioral responses.",
+      "scope_or_issue": "The brain graphic is a proxy interpretation, not neural measurement in this experiment. Correlations are small, and aggregate human/random metamer rates are similar, so do not rewrite this as superior human-fixation success."
+    }
+  ],
+  "transferable_lesson": "Define a latent scientific construct through an observable task before presenting generated examples. Keep proxy features, behavioral judgments and causal mechanisms distinct.",
+  "limits": "Complete Abstract/Introduction pp1–2, method and behavioral/results passages pp4,6–9, and Figures1,3,4 inspected. Participant groups and selected stimuli constrain generalization; no full appendix or cognitive-validity audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2601.11675",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Generating metamers of human scene understanding",
+  "source_kind": "author version; accepted final text not verified"
+}

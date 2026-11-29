@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-043",
+  "title": "FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Pairwise registration is costly and lacks holistic constraints. Joint scan encoding and alternating attention enable direct global poses; transferred attention priors support accuracy, then a separately named diffusion variant refines estimates.",
+  "introduction_argument": "The authors challenge the assumption that better pairwise estimates automatically produce multiview consistency. Existing pair selection and synchronization remain within that paradigm. Joint reasoning introduces its own attention-cost challenge, answered by compact absolute-coordinate features before refinement is added.",
+  "decisive_connection": "Changing the predicted quantity from pair transforms to global scan poses changes both the necessary context and encoding: translation cues cannot be discarded simply because invariant descriptors helped pairwise matching.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which stages does direct multiview registration replace?",
+      "visual_design": "Identical scan inputs and aligned outputs flank two stacked conventional modules versus one FUSER block.",
+      "text_relationship": "The diagram compresses the introduction's paradigm critique into an explicit input/output comparison.",
+      "scope_or_issue": "Speed and robustness are asserted labels here, not measurements."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How can all scans interact without retaining dense raw points?",
+      "visual_design": "Scans become compact encoded tokens, pass alternating intra/cross-scan attention with a transferred-prior annotation, then yield per-scan poses.",
+      "text_relationship": "The body explains absolute coordinate retention and permutation-equivariant attention behind each block.",
+      "scope_or_issue": "The architecture depicts base FUSER; iterative FUSER-DF is a separate variant."
+    }
+  ],
+  "transferable_lesson": "After challenging a pipeline assumption, explain the new computational and representational obligations created by replacing it.",
+  "limits": "Complete abstract/Introduction and base architecture body read. Figures 3–5 caption starts only; diffusion derivation and refinement visuals uninspected. No-pairwise estimation does not mean no relative-pose supervision or no learned priors.",
+  "pdf_sha256": "e768ae6e2ba94af8cf90c1ad4d6a07454668a149bb8114ef4c878d83faa9d6c6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang_FUSER_Feed-Forward_Multiview_3D_Registration_Transformer_and_SE3N_Diffusion_Refinement_CVPR_2026_paper.pdf",
+  "inventory_title": "FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement",
+  "source_kind": "official proceedings PDF"
+}

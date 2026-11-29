@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-134",
+  "title": "Adaptive Smooth Tchebycheff Attention for Multi-Objective Policy Optimization",
+  "pdf_sha256": "24fc4d2404fbfdf32b85141f7019f0452b6744880364b35f107fafc571a6f02e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Linear scalarization misses non-convex trade-offs, while sharp nonlinear objectives destabilize learning. PASTA adapts smoothing to gradient conflict and tests the resulting policies across robot tasks.",
+  "introduction_argument": "The Introduction develops a tension between geometric precision and stable gradients, then explains why fixed smoothing is especially fragile under changing RL data. Conflict becomes feedback for adaptive curvature rather than merely a training diagnostic.",
+  "decisive_connection": "The controller illustration explains the proposed response law; broader performance and component ablations determine how much that law contributes within the full optimizer.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How should smoothing respond to different conflict patterns?",
+      "visual_design": "Aligned conflict and smoothness traces mark impulse, oscillation, sustained stress, threshold crossings, and recovery toward a baseline schedule.",
+      "text_relationship": "Equations explain braking and smoothing; the caption links transient and persistent conflict to different responses.",
+      "scope_or_issue": "The scenario illustration explains dynamics but is not itself a distribution of task outcomes."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does adaptation avoid choosing one fixed smoothing value per task?",
+      "visual_design": "Five task panels compare the proposed method against linear, sharp, and multiple fixed-smoothing baselines using hypervolume bars.",
+      "text_relationship": "The caption specifies five seeds; adjacent ablations distinguish gradient projection, critic design, decay, and conflict feedback.",
+      "scope_or_issue": "Task axes differ, and hypervolume improvement alone does not prove recovery of every non-convex Pareto solution."
+    }
+  ],
+  "transferable_lesson": "Explain an adaptive mechanism through its input-output response, then qualify aggregate gains with ablations that isolate the feedback contribution.",
+  "limits": "The no-conflict ablation has comparable mean hypervolume, so conflict feedback supports a robustness argument rather than universal mean improvement. Additional controller hyperparameters remain despite eliminating fixed-smoothing search.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      6,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p134.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p134.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p134.pdf",
+  "inventory_title": "Adaptive Smooth Tchebycheff Attention for Multi-Objective Policy Optimization",
+  "source_kind": "official proceedings PDF"
+}

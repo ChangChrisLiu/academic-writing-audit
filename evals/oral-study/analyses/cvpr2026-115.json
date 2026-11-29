@@ -1,0 +1,53 @@
+{
+  "id": "cvpr2026-115",
+  "title": "SimScale: Learning to Drive via Real-World Simulation at Scale",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Before 2. Methodology on page 2."
+  },
+  "abstract_progression": "Rare driving states motivate log-based simulation, reactive rendering and pseudo-expert supervision; co-training gains lead to a fixed-real-data scaling claim.",
+  "introduction_argument": "Three explicit questions organize the study: what simulated data works, which planners benefit, and whether benefits scale. Perturbations alone lack corrective demonstrations, so recovery and privileged planning experts are compared alongside planner families and data volume.",
+  "decisive_connection": "Simulation diversity is useful only if supervision can express multiple plausible responses; exploratory experts and multimodal planners therefore shape the scaling result.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does simulation augment existing logs?",
+      "visual_design": "Real and perturbed sensor/action branches converge into co-training, beside paired robustness/generalization bars for three planner families.",
+      "text_relationship": "Connects the data recipe to its proposed breadth.",
+      "scope_or_issue": "Three tested families support breadth, not literally any planner."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does adding simulation always help?",
+      "visual_design": "Four small multiples compare expert-specific sample-size curves, observed points, fitted bands and plateau markers.",
+      "text_relationship": "Shows recovery saturation and architecture-dependent benefits behind the scaling claim.",
+      "scope_or_issue": "Bands represent fit residuals; log-quadratic fits do not establish extrapolative scaling laws."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What are the added states?",
+      "visual_design": "Four bird's-eye trajectory pairs align with rendered camera views for drift, collision proximity, departure and cut-in.",
+      "text_relationship": "Makes distribution expansion tangible.",
+      "scope_or_issue": "These are simulated perturbations, not recorded intervention successes."
+    }
+  ],
+  "transferable_lesson": "Organize scaling claims around explicit questions and show where gains saturate.",
+  "limits": "Figures 2–3 caption/text only; setup and scaling analysis read. Navhard combines real initial scenes with synthetic second-stage scenarios; EPDMS is a benchmark rule-based score, not on-road safety validation. Reward-only simulation retains real expert supervision.",
+  "pdf_sha256": "e8e5dc6a3a79b4a803924e12422c44c38f62087e0bfc3c5d46ce979f35243a70",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tian_SimScale_Learning_to_Drive_via_Real-World_Simulation_at_Scale_CVPR_2026_paper.pdf",
+  "inventory_title": "SimScale: Learning to Drive via Real-World Simulation at Scale",
+  "source_kind": "official proceedings PDF"
+}

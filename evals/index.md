@@ -10,6 +10,8 @@ The linked records preserve their original procedures, complete public outputs, 
 
 | Record | What to inspect | Evidence boundary |
 | --- | --- | --- |
+| [Recent-year oral papers](oral-study/README.md) | Official six-conference inventory, 835 complete opening and selected-visual readings, source versions and original synthesis. | 851 entries, 16 unresolved full-text sources; most have one assigned reader. No full-paper replication or Scholar authentication. |
+| [Figure and text argument](figure-argument/README.md) | Five fictional cases, frozen old/new skills, complete outputs and two assessments with reversed blind labels. | Case-informed development, one generation per condition, no rendered figures or general improvement estimate. |
 | [Abstract and introduction reasoning](opening-logic/README.md) | Eighteen primary-paper readings, reciprocal source checks, paired old/new drafts and blinded assessments. | Purposive sample, explicit version limits and one generation per condition; no general improvement estimate. |
 | [Original full audit](README.md) | Five controls, five guided responses and guided transfer requests; preservation of a coherent motivation paragraph. | Development inputs influenced the skill; author-assessed and not blinded. |
 | [Focused skills](library/README.md) | Ten cases with control and guided outputs across story, evidence and integrity tasks. | Controls already handled the core problems; no measured skill advantage. |

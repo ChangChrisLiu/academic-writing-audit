@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-150",
+  "title": "ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation",
+  "pdf_sha256": "2df1917bf28c8cbad70acae6ec4ec950063ed0018f6978009de01ba120c0e4fd",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Monocular pose tracking and rendering cost motivate Gaussian-space randomization, separate perception/control training, then pose-estimation comparisons and five-object hardware reorientation.",
+  "introduction_argument": "The introduction connects occlusion-sensitive perception to dexterity limits, then identifies the cost/diversity tension in visual simulation. Static Gaussian representations need structured variation. Pre-rasterization augmentation addresses appearance diversity, while curriculum and distillation handle control learning and noisy state feedback.",
+  "decisive_connection": "Geometry- or color-correlated Gaussian perturbations provide structured appearance changes cheaply; pose estimation then supplies the recurrent controller with a compact geometric interface.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does simulated visual diversity support real reorientation?",
+      "visual_design": "An object-to-Gaussians-to-simulation strip sits above deployment photos grouped by lighting and object, with training phases listed separately.",
+      "text_relationship": "The introduction points to the photos as demonstrations across five objects and lighting regimes.",
+      "scope_or_issue": "The montage shows scope but does not imply one general policy handles unseen objects; models are trained per object."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What distinguishes structured augmentation from independent noise?",
+      "visual_design": "A fixed duck view compares base, random, spatial, color and global variants, each with a matched magnified patch.",
+      "text_relationship": "The methods map the visible variations to spherical-harmonic coefficient groups and clustering; ablations later test their value.",
+      "scope_or_issue": "These are synthetic appearance examples, not physically exact relighting or quantitative robustness evidence."
+    }
+  ],
+  "transferable_lesson": "Hold geometry and viewpoint fixed when illustrating augmentation so the proposed perturbation structure is directly visible; assess its utility separately.",
+  "limits": "Object meshes and per-object segmentation are required. RGB-only describes exteroception, alongside joint sensing. Mean consecutive successes are strongly object-dependent; the globe dominates the aggregate. Pose-test labels use privileged FoundationPose estimates with failed-label frames excluded.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p150.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p150.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p150.pdf",
+  "inventory_title": "ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation",
+  "source_kind": "official proceedings PDF"
+}

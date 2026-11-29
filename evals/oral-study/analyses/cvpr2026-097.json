@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-097",
+  "title": "RefAV: Towards Planning-Centric Scenario Mining",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after Contributions, before 2. Related Works."
+  },
+  "abstract_progression": "Large driving logs hide rare interactions; natural-language scenario mining requires detection and spatiotemporal tracks; RefAV and baseline analysis expose limitations of repurposed VLMs.",
+  "introduction_argument": "The introduction distinguishes the task from tracking, VQA, and planning through absent targets, geometric outputs, and full-log non-ego reasoning. Those requirements motivate high-frequency annotated logs and compositional program-based retrieval.",
+  "decisive_connection": "Planning relevance is translated into a precise retrieval output—participating tracks over an interval—rather than an unconstrained verbal scene description.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What must a successful scenario query return?",
+      "visual_design": "Four synchronized map/camera frames use green for the referred vehicle, blue for its relation, and a green interval on a timeline.",
+      "text_relationship": "The figure binds linguistic roles, geometric tracks, and temporal extent in one example.",
+      "scope_or_issue": "It illustrates a positive match; absent-scenario handling comes from text, and mining is not itself safe-driving validation."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are complex query labels produced and checked?",
+      "visual_design": "An atomic-function list feeds generated programs; colored human/automatic stages include video verification and code repair with a counterexample.",
+      "text_relationship": "The visible correction loop substantiates the claim of human-verified procedural annotation and reveals relational edge cases.",
+      "scope_or_issue": "The finite API shapes the scenario space; manually added interactions extend but do not exhaust real-world behaviors."
+    }
+  ],
+  "transferable_lesson": "Define a new task through differences in inputs, outputs, and allowed absence, then demonstrate one complete annotated interaction.",
+  "limits": "Figures 3–4 caption/text only; dataset construction read. Tracks are clipped to 50 m; 10,000 refers to sampled log-prompt pairs, including negatives. Videos, competition records, and time-sensitive deployment/legal statements not independently checked.",
+  "pdf_sha256": "6c30e3aa1aecdef6805065d89cff9640aa62f7f76c08323397d07c3116f88cc3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Davidson_RefAV_Towards_Planning-Centric_Scenario_Mining_CVPR_2026_paper.pdf",
+  "inventory_title": "RefAV: Towards Planning-Centric Scenario Mining",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-026",
+  "title": "Differentiable Laplacian Matrix Guided Superpixel Segmentation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Disconnected superpixels require nondifferentiable repair; a model-agnostic graph loss and fragmentation metrics support improvements and a qualified step toward eliminating repair.",
+  "introduction_argument": "Region-level efficiency establishes the task. Deep models improve boundaries but fragment labels; enforced connectivity hides this failure while interrupting joint learning. A differentiable graph objective addresses training, and complementary fragment-count/size metrics make the unresolved property measurable.",
+  "decisive_connection": "Evaluate connectivity before repair, otherwise post-processing makes every method appear connected and masks whether learning improved.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does repair conceal?",
+      "visual_design": "A two-by-two model/repair comparison uses identical airplane imagery and matched colored zooms.",
+      "text_relationship": "Turns the introduction's fragmented-boundary diagnosis into a controlled visual contrast.",
+      "scope_or_issue": "One image illustrates improvement, not guaranteed connectivity."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does fragmentation decrease across models?",
+      "visual_design": "Dataset rows and count/size columns share method colors; marker shapes distinguish regularized variants.",
+      "text_relationship": "Quantifies the two newly defined metrics before repair.",
+      "scope_or_issue": "Positive residual counts show reduction rather than elimination."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does stronger regularization cost?",
+      "visual_design": "Dual-axis weight sweep pairs fragmentation incidence with segmentation accuracy.",
+      "text_relationship": "Body describes the connectivity/accuracy trade-off.",
+      "scope_or_issue": "Axis says 20 < XC, legend XC < 20, caption XC ≤ 15; threshold interpretation is inconsistent."
+    }
+  ],
+  "transferable_lesson": "When proposing removal of a corrective stage, compare with/without it and measure the property it otherwise enforces by construction.",
+  "limits": "Complete abstract/Introduction and selected result references read. Figures 2–3,6 captions only; supplement uninspected. Connectivity is encouraged, not guaranteed.",
+  "pdf_sha256": "f585f1ff13c405fbe961edeae605db5e110f72612658539885fa220c9485d4be",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Juybari_Differentiable_Laplacian_Matrix_Guided_Superpixel_Segmentation_CVPR_2026_paper.pdf",
+  "inventory_title": "Differentiable Laplacian Matrix Guided Superpixel Segmentation",
+  "source_kind": "official proceedings PDF"
+}

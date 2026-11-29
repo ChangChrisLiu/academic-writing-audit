@@ -1,0 +1,53 @@
+{
+  "id": "cvpr2026-016",
+  "title": "ChordEdit: One-Step Low-Energy Transport for Image Editing",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Fast synthesis raises an editing opportunity; naive one-step editing fails through unstable drift differences; transport-based smoothing supplies the mechanism, ending with real-time precision claims.",
+  "introduction_argument": "The introduction moves from interactive synthesis to unmet editing needs, distinguishes trained inversion from flexible editing, and links distortions to large-step field instability. A time-weighted control field answers that diagnosis, with optional refinement and benchmark evaluation closing the argument.",
+  "decisive_connection": "A stable generator trajectory does not imply stability of the difference between two conditioned trajectories; editing therefore needs its own transport field.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes while content is preserved?",
+      "visual_design": "Adjacent source/edit pairs label varied semantic changes across two models.",
+      "text_relationship": "Demonstrates the promised editing scope before explaining stability.",
+      "scope_or_issue": "Selected successes alone cannot establish the proposed cause."
+    },
+    {
+      "id": "8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does reduced field energy accompany cleaner edits?",
+      "visual_design": "Matched naive/proposed outputs sit beside energy heatmaps with a shared qualitative color legend.",
+      "text_relationship": "Caption defines the measured energy; body connects localized change with preservation.",
+      "scope_or_issue": "No numeric color scale is shown."
+    },
+    {
+      "id": "9",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Is the effect specific to coarse integration?",
+      "visual_design": "Step-dependent energy/PSNR plots and perceptual-semantic fronts share baseline colors.",
+      "text_relationship": "Tests the introduction's instability explanation through an ablation.",
+      "scope_or_issue": "Axes expose a trade-off; no uncertainty bands appear here."
+    }
+  ],
+  "transferable_lesson": "Connect a claimed failure mechanism to both a spatial diagnostic and a controlled operating-variable sweep.",
+  "limits": "Full abstract/Introduction read. Figures 2–7,10–11 captions only; supplementary material uninspected. Extracted plot symbols are corrupted; inspected plots were read visually.",
+  "pdf_sha256": "8a6ad2513d37b234c6500ec8b48d410fb8f98bca389ad8242c8a53bdc0f80bcb",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ChordEdit_One-Step_Low-Energy_Transport_for_Image_Editing_CVPR_2026_paper.pdf",
+  "inventory_title": "ChordEdit: One-Step Low-Energy Transport for Image Editing",
+  "source_kind": "official proceedings PDF"
+}

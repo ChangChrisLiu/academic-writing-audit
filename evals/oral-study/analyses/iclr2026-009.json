@@ -1,0 +1,51 @@
+{
+  "id": "iclr2026-009",
+  "title": "AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2,
+      3
+    ],
+    "end": "p3 before Section 2 Preliminaries"
+  },
+  "abstract_progression": "Interactive agents need diverse RL environments without preliminary task SFT. A modular framework supplies infrastructure, progressive interaction horizons supply optimization, and task comparisons advertise resulting capability.",
+  "introduction_argument": "Single-turn reasoning advances leave multi-turn environmental learning underdeveloped. The introduction separates framework breadth from instability, then motivates short-to-long horizons as staged mastery followed by exploration, ending with performance and analysis contributions.",
+  "decisive_connection": "The platform makes experiments feasible; the horizon curriculum addresses how training proceeds. Their joint headline performance cannot identify either contribution alone, so the horizon comparison carries the method's explanatory burden.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What practical capability does agent RL unlock?",
+      "visual_design": "Grouped task bars highlight the trained 7B agent; a parameter-count scatter places it above larger open models, with family-linked points.",
+      "text_relationship": "Frontloads the payoff before introducing architecture and curriculum.",
+      "scope_or_issue": "Success/score endpoints and model families differ; the scatter does not isolate returns to compute versus parameter scaling."
+    },
+    {
+      "id": "7",
+      "page": 12,
+      "visually_inspected": true,
+      "reader_question": "Why increase interaction horizons progressively?",
+      "visual_design": "Aligned training-step curves show reward collapse under ten-turn training beside saturation in realized rounds; the curriculum separates from the five-turn plateau.",
+      "text_relationship": "Displays the concrete failure pattern that motivates staged budgets.",
+      "scope_or_issue": "Single-environment curves lack uncertainty; variance, credit assignment and shortcut explanations are not individually isolated."
+    }
+  ],
+  "transferable_lesson": "Pair a broad payoff figure with a focused trajectory that exposes the failure the algorithm addresses.",
+  "limits": "Figures 2–6 and 8–16 caption-only. September 2025 author preprint has title/author-list differences; identity decision confirms the work, not accepted-final text.",
+  "pdf_sha256": "e869afb36921f859c85d8044cedc3785cfba16e677c5d366ce63f531d73927e5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.08755v1",
+  "inventory_title": "AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-009",
+    "status": "matched-work-author-version",
+    "basis": "Same AgentGym-RL and ScalingInter-RL, 27 tasks and official project URL; title and author-list version differences retained.",
+    "accepted_final_text_verified": false
+  }
+}

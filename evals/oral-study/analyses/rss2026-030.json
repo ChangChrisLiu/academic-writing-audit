@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-030",
+  "title": "HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation",
+  "pdf_sha256": "68ba35a2d5beee5af38bc46fdef823601e8b1fbb170156eac9c06bc7148aafd7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "World-frame accuracy exposes drift hidden by body-centric commands. Hierarchical global commands and stable execution, aided by a kinematic prior, address the coupling; simulation and hardware validate different aspects.",
+  "introduction_argument": "The Introduction acknowledges expressive motion and command interfaces before identifying their task-space limitation. Base drift, impacts, and finite reachability motivate an explicit global objective. The hierarchy then separates coordinate-level coordination from motor stability, while residual kinematic guidance reduces exploration difficulty.",
+  "decisive_connection": "Locomotion must reshape reachable workspace while compensating its own disturbances to a world-fixed end-effector target.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What spatial behavior is demonstrated?",
+      "visual_design": "Paired simulated/real reaches precede a simulated target trace and hardware LED traces.",
+      "text_relationship": "Caption explicitly distinguishes evidence types; hardware text explains global localization.",
+      "scope_or_issue": "Long-exposure traces alone do not quantify error."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where are world commands converted to executable motion?",
+      "visual_design": "Blue tracker and orange commander expose world/body interfaces, frozen modules, and upper-body residual addition.",
+      "text_relationship": "Method assigns global base pose to the commander and stability to the tracker.",
+      "scope_or_issue": "Hierarchy does not imply slower high-level updates; implementation uses equal policy frequencies."
+    }
+  ],
+  "transferable_lesson": "When changing coordinate frames is the contribution, label every interface and preserve the localization assumption in the narrative.",
+  "limits": "Full abstract/Introduction and selected method/hardware references read. Figure 7 caption only. World tracking depends on Fast-LIO2 pose; body reports commander hardware tests beyond the abstract’s low-level-transfer emphasis.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p030.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p030.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p030.pdf",
+  "inventory_title": "HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation",
+  "source_kind": "official proceedings PDF"
+}

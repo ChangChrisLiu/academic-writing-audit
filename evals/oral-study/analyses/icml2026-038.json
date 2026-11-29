@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-038",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Demand for unified drone detection leads to imbalanced expert use. Three expert roles and auxiliary task recognition form the response, followed by multi-dataset comparisons.",
+  "introduction_argument": "Dataset and modality differences first explain why specialized detectors multiply deployment burden. Existing unified MoEs offer sharing but can favor dominant tasks. The introduction therefore defines a five-task evaluation scope before dividing the solution into routing structure and optimization feedback.",
+  "decisive_connection": "Shared, task-conditioned, and dynamically selected experts serve different representation needs; task classification adds a training signal that encourages the shared pipeline to retain task identity.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What exactly is unified, and why is this difficult?",
+      "visual_design": "Five modality/task examples surround one detector; a grouped category-count inset depicts imbalance across three datasets.",
+      "text_relationship": "Makes the benchmark scope and motivation concrete before architecture details.",
+      "scope_or_issue": "Inset lacks numeric count ticks and is tiny at publication size; enlarged inspection confirms qualitative imbalance, not exact magnitude."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do common and specialized processing coexist?",
+      "visual_design": "A shared detection pipeline branches into dataset heads and task recognition; an inset expands three expert groups and routing arrows.",
+      "text_relationship": "Explains the two intervention sites named in the introduction.",
+      "scope_or_issue": "Task identity still conditions routing/heads at inference; removing the recognition head does not make task selection autonomous."
+    }
+  ],
+  "transferable_lesson": "When claiming unification, draw the exact shared components and retained task-specific interfaces.",
+  "limits": "Full Abstract/Introduction and pages 3–5, 7 read; Figures 3–4 caption/text only. Evidence covers the specified datasets, not unseen-task transfer. UAV-DETR exceeds DroneDINO on VisDrone, qualifying the broad superiority wording; auxiliary recognition has mixed per-task ablation effects.",
+  "title": "DroneDINO: Towards Heterogeneous Routed Mixture of Experts for Drone-based Unified Object Detection",
+  "pdf_sha256": "c170a04957b6c408b5207a5920ab58e4ce424f5f19169a7924bc720480199356",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26o/li26o.pdf",
+  "inventory_title": "DroneDINO: Towards Heterogeneous Routed Mixture of Experts for Drone-based Unified Object Detection",
+  "source_kind": "official proceedings PDF"
+}

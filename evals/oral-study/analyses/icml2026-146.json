@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-146",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A conflict between uniform instance separation and nested hyperedge semantics motivates spectral separation, prototype alignment, and benchmark validation.",
+  "introduction_argument": "A coauthor hierarchy gives semantic flattening a concrete meaning. The opening assigns local uniqueness to high frequencies and global organization to low frequencies, then proposes jointly preserving both.",
+  "decisive_connection": "The theoretical equilibrium assumes heads depend exclusively on orthogonal spectral components. Implemented complementary soft filters and learned gating do not themselves establish that assumption; the existence argument is stronger than a demonstrated training guarantee.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What information does uniform repulsion lose?",
+      "visual_design": "Overlapping coauthor circles branch into a flattened arrangement and a three-level prototype tree.",
+      "text_relationship": "The example makes the opening's conflict legible.",
+      "scope_or_issue": "Conceptual illustration, not measured semantic recovery."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are the objectives combined?",
+      "visual_design": "Two augmented streams share high/low filters and gating before hierarchical and local branches merge losses.",
+      "text_relationship": "The diagram locates the proposed mechanisms; body equations supply their meaning.",
+      "scope_or_issue": "Fusion does not visually demonstrate orthogonality."
+    },
+    {
+      "id": "Figures 4–6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does joint training support the proposed geometry?",
+      "visual_design": "Three embedding panels compare objectives; ablation bars and parameter curves accompany them.",
+      "text_relationship": "Joint prototypes appear organized, with the full model improving classification.",
+      "scope_or_issue": "Embedding dataset/projection and uncertainty-band definitions are unspecified here."
+    }
+  ],
+  "transferable_lesson": "Connect a concrete representational loss to separate mechanisms and then show both geometry and downstream ablations.",
+  "limits": "Complete opening and main text read. Figure 3 caption/body only; appendix proofs unverified. Classification performance across fifteen datasets supports utility, but does not independently measure recovery of a known semantic hierarchy.",
+  "title": "Towards Hierarchy–Uniformity Equilibrium: Recovering Semantic Depth in Hypergraph Contrastive Learning",
+  "pdf_sha256": "fe4db6aeec63a64bf5e662dc8d293c920e4757447799004d6dbc6f6704dbc845",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26x/zhao26x.pdf",
+  "inventory_title": "Towards Hierarchy–Uniformity Equilibrium: Recovering Semantic Depth in Hypergraph Contrastive Learning",
+  "source_kind": "official proceedings PDF"
+}

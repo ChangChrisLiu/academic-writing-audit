@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-139",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from procedural drift in specialized reasoning to structured expert workflows, interrupted generation and reported accuracy gains. Its claim of faithful adherence exceeds the directly reported end-to-end accuracy endpoint.",
+  "introduction_argument": "Prompting is framed as weakening over long trajectories, fine-tuning as costly and inflexible, and retrieval as insufficiently directive. This progression motivates an expert graph plus stepwise injection. The key distinction is when and where instructions enter generation, not merely whether external knowledge is available.",
+  "decisive_connection": "Graph routing supplies the next directive at generated step boundaries. Conditioning on that directive can improve adherence but does not mathematically guarantee correct routing or execution; the same model still makes semantic branch decisions.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does intervention change the generation loop?",
+      "visual_design": "Aligned static/dynamic lanes contrast a forward pipeline with a retrieve-inject-resume cycle; blue text marks inserted guidance.",
+      "text_relationship": "The diagram makes the procedural intervention locatable before tag-based interruption and dual inputs are specified.",
+      "scope_or_issue": "Illustrative check/cross outcomes imply success without constituting comparative evidence."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do facts and directives contribute differently?",
+      "visual_design": "Four colored/hatched bars repeat across three domains, with numerical labels.",
+      "text_relationship": "Finance benefits from both components; astronomy ties knowledge-only, qualifying the text's necessity claim.",
+      "scope_or_issue": "Different vertical baselines, no uncertainty, and coarsened values differing from Table 1 complicate comparison."
+    }
+  ],
+  "transferable_lesson": "Show the intervention point operationally and evaluate procedural fidelity separately from final-answer accuracy.",
+  "limits": "Full opening/main text read; Figures 1 and 3 caption/body-only, appendix unviewed. Proprietary finance data, expert graph construction and absent direct adherence measurements constrain conclusions.",
+  "title": "TG-RAG: A Retrieval-Augmented Framework for Reasoning Guidance in Specialized Domains",
+  "pdf_sha256": "fbdca116dad3689eede85cd242a6e4baa0cbad021acbb439509febed536e1f1b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/su26p/su26p.pdf",
+  "inventory_title": "TG-RAG: A Retrieval-Augmented Framework for Reasoning Guidance in Specialized Domains",
+  "source_kind": "official proceedings PDF"
+}

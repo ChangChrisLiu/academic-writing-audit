@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-123",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract motivates conflicting preference objectives, introduces clipped conflict-aware updates without training reward models, separates convergence analysis from practical heuristics, and reports summarization and safety tradeoffs.",
+  "introduction_argument": "The Introduction moves from simpler direct preference training to the inadequacy of naive aggregation. CAGrad supplies conflict correction, but user-weight distortion motivates coefficient clipping; the revised update requires its own convergence argument.",
+  "decisive_connection": "Objective-specific win–lose pairs define separate losses. Clipping correction coefficients by requested weights anchors optimization to the weighted objective. The theorem concerns Pareto-criticality and weighted-loss stationarity, not globally optimal human tradeoffs or simultaneous improvement at every step.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What correction is being constrained?",
+      "visual_design": "Three vector diagrams contrast weighted summation, excessive correction, and a weight-limited correction beside the algorithm.",
+      "text_relationship": "The schematic makes the coefficient intervention intelligible before the theorem.",
+      "scope_or_issue": "The illustrated favorable geometry does not guarantee every objective decreases for every update."
+    },
+    {
+      "id": "Figures 4 and 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do tradeoffs and correction dynamics improve?",
+      "visual_design": "Model-specific helpfulness–harmlessness curves precede coefficient and validation-margin trajectories.",
+      "text_relationship": "The plots connect capped low-weight coefficients with empirical tradeoff changes.",
+      "scope_or_issue": "Frontiers overlap or trade advantages at some endpoints; margin differences are sometimes small. These are judge scores and held-out pair margins, not direct safety guarantees."
+    }
+  ],
+  "transferable_lesson": "Carry user preferences through the actual update rule, and distinguish optimization guarantees from empirical preference outcomes.",
+  "limits": "Full opening and main method/results read; Figures 2–3 and 6 captions/body only. Acceleration is a stronger one-step descent bound under stated two-objective assumptions. Reward-free describes training; evaluation still uses scoring models and an LLM judge.",
+  "title": "Reward-free Alignment for Conflicting Objectives",
+  "pdf_sha256": "616817639751302cfc2e816543fda7b3f211ac506199f2c23ae1f401036fbc24",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26bl/chen26bl.pdf",
+  "inventory_title": "Reward-free Alignment for Conflicting Objectives",
+  "source_kind": "official proceedings PDF"
+}

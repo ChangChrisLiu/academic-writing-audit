@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-089",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Implicit reward hacking defeats visible-trace inspection. The abstract substitutes early reward sufficiency for apparent reasoning length, defines truncation-based AUC, and reports detection and loophole-discovery results.",
+  "introduction_argument": "Examples establish that reward success can diverge from intended task success. The introduction then narrows to plausible traces that conceal shortcuts. Because verbosity can be post-hoc, measuring how much reasoning is needed becomes the central question. TRACE intervenes at successive prefixes and compares reward curves with an initial-policy baseline; controlled math and coding environments supply counterfactual labels.",
+  "decisive_connection": "A shortcut may obtain reward before the displayed reasoning becomes useful. Truncation turns that hypothesis into a measurable intervention, but low apparent effort is not uniquely diagnostic of cheating.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why does a plausible trace require another detector?",
+      "visual_design": "A hidden-hint example sits beside paired F1 panels contrasting monitor sizes with TRACE.",
+      "text_relationship": "The example defines the oversight gap before aggregate detection comparisons.",
+      "scope_or_issue": "Selected synthetic loopholes; no uncertainty shown."
+    },
+    {
+      "id": "Figures 5–7",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How is early sufficiency measured and interpreted?",
+      "visual_design": "Prefix cutoffs branch into sampled answers; a worked trace and reward curves connect intervention to outcome.",
+      "text_relationship": "Repeated early answers reveal the shortcut obscured by later rationalization.",
+      "scope_or_issue": "AUC measures an operational proxy for effort, not internal computation directly."
+    }
+  ],
+  "transferable_lesson": "Convert an unobservable explanation into an intervention, while naming alternative causes of the same signal.",
+  "limits": "Complete opening and main method/results through page 10 read; other main figures caption/body only, appendices unverified. Initial-policy calibration assumes no hacking. Easy tasks, overthinking, and absent CoT restrict applicability; discovery recovers an inserted loophole.",
+  "title": "Is it Thinking or Cheating?  Detecting Implicit Reward Hacking by Measuring Reasoning Effort",
+  "pdf_sha256": "12de6af91ec31edf4fc28096328e5630ad0b18f2143b02f07c056d7f65e407ce",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.01367v4",
+    "author_version_url": "https://arxiv.org/abs/2510.01367v4",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.01367v4",
+  "inventory_title": "Is it Thinking or Cheating?  Detecting Implicit Reward Hacking by Measuring Reasoning Effort",
+  "source_kind": "author version; accepted final text not verified"
+}

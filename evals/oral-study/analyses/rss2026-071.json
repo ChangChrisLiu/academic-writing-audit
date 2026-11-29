@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-071",
+  "title": "HumanFlow - Diffusion-Driven MAV Navigation Among Humans via Tightly-Coupled Motion Tracking, Forecasting, and Control",
+  "pdf_sha256": "a97d162ca3b7933570c4709342262d9abeae88efa156e9ff20ad02045ec100b2",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from incomplete human observations to joint scene-conditioned tracking and forecasting, then to a compressed control policy and simulated navigation evidence.",
+  "introduction_argument": "The opening corridor encounter makes occlusion, camera motion, and impending interaction one problem. Separate tracking, prediction, and planning cannot exploit their shared constraints; a latent motion distribution becomes the proposed connection.",
+  "decisive_connection": "The argument depends on usable motion uncertainty reaching control, rather than reconstruction accuracy alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What must a flying robot anticipate?",
+      "visual_design": "A translucent furnished room combines skeleton sequences, a dashed aircraft path, and a destination marker.",
+      "text_relationship": "The introductory encounter becomes a spatial interaction that requires scene context and future human motion.",
+      "scope_or_issue": "An explanatory scenario, not a measured flight trial."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Can partial observations yield plausible complete motion?",
+      "visual_design": "Conditioning, prediction, and ground truth occupy repeated columns; skeletal sequences and room geometry expose missing information.",
+      "text_relationship": "The caption identifies missing frames and body parts; the body explains augmentation and interprets these qualitative reconstructions.",
+      "scope_or_issue": "The rows are illustrative conditions, not a matched scene-conditioning ablation."
+    }
+  ],
+  "transferable_lesson": "Introduce the operational ambiguity first, then show the intermediate representation that could resolve it before claiming downstream control gains.",
+  "limits": "Navigation validation uses simulated aircraft and replayed human trajectories. Collision-free observed trials are not a safety guarantee or evidence of deployed flight. Numerical scene-conditioning evidence is separate from Figure 4.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p071.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p071.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p071.pdf",
+  "inventory_title": "HumanFlow - Diffusion-Driven MAV Navigation Among Humans via Tightly-Coupled Motion Tracking, Forecasting, and Control",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-006",
+  "title": "OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata",
+  "pdf_sha256": "715a5d015aa3f92a2bc543cc22854bafa4e6b33a8eaf3955f8d4412a00feee9b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Resource-constrained aerial localization motivates lightweight orthographic references. The missing aligned benchmark leads to paired data, factor-wise evaluation and a geometric refinement with reported gains. The abstract connects resource and method through viewpoint disparity.",
+  "introduction_argument": "Aerial perspective and coverage requirements expose limits of image retrieval and heavy geometry. Accessible geodata offers a plausible alternative, but aligned full-pose evaluation is missing. Pairing isolates localization; refinement addresses perspective mismatch revealed by the benchmark.",
+  "decisive_connection": "Lightweight reference data only becomes a useful alternative when cross-view correspondence can support full pose, and paired evaluation can isolate that failure from retrieval.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What geometry relates the views?",
+      "visual_design": "Colored camera frusta align UAV views with orthophoto and elevation strips in one coordinate frame.",
+      "text_relationship": "Introduces the reference representation and desired pose.",
+      "scope_or_issue": "Depicts a task, not an accuracy result; GPS-free deployment differs from GPS/RTK-assisted data collection."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How is viewpoint disparity reduced without losing coordinates?",
+      "visual_design": "Initial and refined matching routes show homography, inverse mapping, elevation lifting and acceptance.",
+      "text_relationship": "Numbered operations make the geometric argument executable.",
+      "scope_or_issue": "Quasi-planarity and reprojection-based acceptance matter; the diagram alone cannot establish universal matcher gains."
+    }
+  ],
+  "transferable_lesson": "Show the spatial relationship before the computational operations, then retain transformations and acceptance conditions that make the operation valid.",
+  "limits": "Full Abstract/Introduction pages1–2, acquisition and refinement passages read. Figures1,4 visually inspected; other figures and full result audit excluded. Maximum reported gains are not averages.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2f6a83edafb6b37a80487ce0a6a47e96-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata",
+  "source_kind": "official proceedings PDF"
+}

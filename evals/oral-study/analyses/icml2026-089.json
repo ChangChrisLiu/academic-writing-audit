@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-089",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Heterogeneous modalities create optimization imbalance; conventional coupled training motivates nested learning, separate semantic learning, and coordinated fusion across update timescales.",
+  "introduction_argument": "Suppressing a dominant modality can damage its learning, while conflict reduction leaves a shared training structure. MoNet changes that structure: independent encoder/classifier objectives preserve modality information, and a fusion module learns corrections from temporally decomposed error signals.",
+  "decisive_connection": "Unimodal masked-input losses update each encoder through frozen fusion/classifier modules. EMA differences divide correction signals among three residual fusion layers with different update rates. The ablation shows coordinated fusion can improve the joint endpoint even when individual modality accuracy decreases.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does stronger joint performance require better use of both modalities?",
+      "visual_design": "Contribution bars and unimodal accuracy lines share a panel; an eight-axis radar summarizes fusion results.",
+      "text_relationship": "CREMA-D contrasts neglect of video under concatenation with stronger video utilization and joint recognition.",
+      "scope_or_issue": "Contribution and accuracy are different quantities; MoNet is not best on every unimodal endpoint."
+    },
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is actually decoupled and what remains coordinated?",
+      "visual_design": "Conventional shared backpropagation contrasts with nested boxes, separate optimizers, EMA branches, and labeled slow/fast layers.",
+      "text_relationship": "The diagram locates independent parameter updates and the shared task-error path driving fusion.",
+      "scope_or_issue": "The assignment of error timescales to strong/weak modality roles is a design hypothesis, not guaranteed by the decomposition."
+    }
+  ],
+  "transferable_lesson": "Explain both module independence and the information exchanged between modules; otherwise decoupling sounds incompatible with fusion.",
+  "limits": "Full abstract/introduction and pages 1–8 read; Figures 3–5 caption/text only. Results cover paired-modality classification with three runs. Nested terminology describes optimization schedules, not demonstrated biological memory or unrestricted interference elimination.",
+  "title": "Multimodal Nested Learning for Decoupled and Coordinated Optimization",
+  "pdf_sha256": "8b15d85d276fe3ec52e387d677b36453a77ca45a32cfbba23506cc4b3155ab1f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/feng26m/feng26m.pdf",
+  "inventory_title": "Multimodal Nested Learning for Decoupled and Coordinated Optimization",
+  "source_kind": "official proceedings PDF"
+}

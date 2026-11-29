@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-129",
+  "title": "ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation",
+  "pdf_sha256": "4458f64dbf344e9d777e94d95c300f76d5fe7f94baa31f9f9459b05ccfdc1f33",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Tactile sensing motivates predictive cross-modal representations, a staged training curriculum, and dexterous imitation learning. The abstract culminates in short-task gains and an eleven-stage physical demonstration.",
+  "introduction_argument": "The Introduction argues that merely adding touch leaves its representation shallow. Predicting future contact should encode actionable dynamics, but prediction errors complicate learning, motivating initial ground-truth conditioning before predicted inputs.",
+  "decisive_connection": "The architecture must distinguish tactile forecasting as action-conditioning information from simply attaching an auxiliary prediction loss.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What observations and demonstrations make this learning possible?",
+      "visual_design": "Three photographs identify the robot’s cameras and fingertips, exoskeleton operator, and VR interface with sensory overlays.",
+      "text_relationship": "The hardware section traces synchronized observations and teleoperation to the dataset contribution.",
+      "scope_or_issue": "High-resolution fingertip hardware is reduced to force/torque readings for policy learning."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does anticipated touch influence action generation?",
+      "visual_design": "A dashed boundary separates the style encoder from the multimodal decoder; future touch loops back as an input before action output.",
+      "text_relationship": "The caption supplies the conditional-autoencoder structure; the method explains two fusion passes and the 75/25 curriculum.",
+      "scope_or_issue": "The figure omits curriculum timing and inference setting of the style variable to zero."
+    }
+  ],
+  "transferable_lesson": "For predictive representations, show where predictions re-enter the decision process, then explain how training bridges prediction error.",
+  "limits": "Long-horizon stage-quality scoring permits corrections after failures and must remain separate from the reported 70% uninterrupted success. A successful eleven-stage rollout does not establish uniform autonomy or unseen-task generalization.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p129.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p129.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p129.pdf",
+  "inventory_title": "ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation",
+  "source_kind": "official proceedings PDF"
+}

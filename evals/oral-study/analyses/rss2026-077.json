@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-077",
+  "title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
+  "pdf_sha256": "db8e06418db8c77a985c6dde50b370ea5a285add46ac480cafdc15ebb2ee7b72",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract attributes robot-data burden to static pretraining, proposes video-conditioned inverse dynamics, and reports better data efficiency and convergence.",
+  "introduction_argument": "The Introduction first motivates dynamic visual priors, then identifies full video synthesis as a control-time obstacle. Intermediate video representations separate visual planning from action decoding without requiring pixel reconstruction.",
+  "decisive_connection": "The central hypothesis is that richer visual futures make the action decoder’s learning problem easier.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why change the pretrained backbone?",
+      "visual_design": "Parallel image-text and video-text pathways contrast robot-data demands, accompanied by a sample-efficiency curve and manipulation images.",
+      "text_relationship": "The visual decomposition mirrors the Introduction’s assignment of semantics, dynamics, and control to different training stages.",
+      "scope_or_issue": "The diagram’s categorical dynamics claim is a framing hypothesis, not an isolated causal measurement."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Is future prediction or action decoding the bottleneck?",
+      "visual_design": "Paired bars compare predicted versus expert future inputs under pretrained and adapted video backbones, beside a decoder schematic.",
+      "text_relationship": "The case-study text uses oracle futures to motivate shifting learning effort toward visual prediction.",
+      "scope_or_issue": "Oracle future observations are privileged and do not establish autonomous near-perfect control."
+    }
+  ],
+  "transferable_lesson": "Use a targeted oracle experiment to locate a bottleneck, while keeping the oracle condition explicit when drawing architectural lessons.",
+  "limits": "The efficiency comparison uses a controlled pi0.5-style baseline, not the original fully pretrained model. Real bimanual tests are single-task experts. Figure 3–8 captions were consulted, but only Figures 1 and 2 were viewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p077.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p077.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p077.pdf",
+  "inventory_title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
+  "source_kind": "official proceedings PDF"
+}

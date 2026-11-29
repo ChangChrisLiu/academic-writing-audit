@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-165",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A review-capacity crisis motivates a restrictive position, supported by two empirical failure modes: correlated feedback and rewrite-induced score inflation. The abstract turns these into necessary conditions and calls for task-specific evaluation before automation.",
+  "introduction_argument": "Existing deployments establish urgency; career consequences establish stakes. Diversity and resistance to gaming create concrete tests, followed by the explicit qualification that passing them would not settle accountability or deployment legitimacy. The contributions map directly onto those tests and a proposed research agenda.",
+  "decisive_connection": "Agreement can remove complementary scrutiny, while feedback-conditioned rewrites can increase scores without new experiments. These expose weaknesses of particular reviewer systems. Embedding similarity remains a proxy for perspective diversity, and unchanged experiments do not alone establish unchanged presentation quality or scientific claims.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Do real-world AI-labeled reviews look more homogeneous?",
+      "visual_design": "Overlapping density curves and mean lines show cross-paper similarity distributions.",
+      "text_relationship": "The observational comparison motivates the larger controlled-simulation effects.",
+      "scope_or_issue": "Labels come from an AI-text detector; the comparison group includes AI-assisted reviews. Visible overlap qualifies the dramatic framing."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How broadly do rewriting gains occur?",
+      "visual_design": "Paired mean changes with confidence intervals sit above stacked increase/unchanged/decrease proportions.",
+      "text_relationship": "Multiple prompt/model conditions support repeatability while exposing heterogeneous outcomes.",
+      "scope_or_issue": "Scores concern 60 papers and selected systems; actual acceptance gains and constant manuscript quality are not established."
+    }
+  ],
+  "transferable_lesson": "Derive empirical tests from necessary conditions and distinguish them from sufficient deployment criteria.",
+  "limits": "Complete opening and relevant main text read. Figures 2–3 and 6 caption/body only; appendices unverified. Pairwise dependencies and semantic-content preservation need separate validation.",
+  "title": "Position: Stop Automating Peer Review Without Rigorous Evaluation",
+  "pdf_sha256": "95823780c7e53a18b68f102ad1b54ad87464937b4cf4fc34ea88ec2c3a673bd4",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/baumann26a/baumann26a.pdf",
+  "inventory_title": "Position: Stop Automating Peer Review Without Rigorous Evaluation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-057",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Entangling state and motion is presented as a common cause of implausible trajectories. Tangent-constrained dynamics then links sparse equation discovery, cellular transitions, and synthetic-video detection.",
+  "introduction_argument": "Two failures organize the proposal: ambient integration leaves curved support, while averaging conflicting motions obscures distinct modes. A learned decoder supplies geometry, and reusable velocity primitives supply structure. Three domains test different consequences rather than repeating one benchmark.",
+  "decisive_connection": "The decoder Jacobian maps latent velocities into its tangent range. Staying on decoder support also requires latent integration and decoding; tangency alone does not fix finite ambient steps. The denoising theorem assumes true motion aligns with learned geometry, while the implemented primitive mixture is not necessarily the orthogonal projection appearing in that theorem.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why constrain motion geometrically?",
+      "visual_design": "A curved surface contrasts integration drift and averaged-vector drift, then branches one projection mechanism into three applications.",
+      "text_relationship": "It makes the introduction's two failure mechanisms spatially concrete.",
+      "scope_or_issue": "The application branches express a unifying hypothesis, not universal physical validity."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are state and dynamics coupled?",
+      "visual_design": "Parallel blue and green codebooks feed decoders, joined by a red JVP arrow and consistency loop.",
+      "text_relationship": "Equations identify the velocity output with the state decoder's directional derivative.",
+      "scope_or_issue": "The drawing's separate velocity decoder requires this textual clarification; velocity codes are weighted mixtures."
+    }
+  ],
+  "transferable_lesson": "Give each claimed failure a distinct mechanism and an application that exposes it.",
+  "limits": "Figures 3–6 were text/caption-only; appendix proofs unreviewed. Video residuals measure agreement with pretrained-model flow, not independently certified physical truth.",
+  "title": "Geometric Flow Grounding: A Unified Manifold Decoupling Framework for Dynamics Discovery and Verification",
+  "pdf_sha256": "54e11c0e765bce4e00fcdab54f4b2117dd8c8d3be8bfb967d0f2b0022a82046f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26af/yu26af.pdf",
+  "inventory_title": "Geometric Flow Grounding: A Unified Manifold Decoupling Framework for Dynamics Discovery and Verification",
+  "source_kind": "official proceedings PDF"
+}

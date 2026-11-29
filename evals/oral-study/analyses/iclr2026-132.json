@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-132",
+  "title": "Online Learning and Equilibrium Computation with Ranking Feedback",
+  "pdf_sha256": "36df105dcfc9a0d3b382b7bd8e35ddce975389a19f3107a4393349ecbf16f53e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract narrows from online learning to missing numeric utilities, defines ranking-feedback variants, states impossibility results, then conditions for positive regret and equilibrium guarantees. Its ten sentences carry meaningful distinctions but read as an inventory. Compression should retain the feedback regime, ranking temperature and variation conditions rather than merging all guarantees.",
+  "introduction_argument": "The introduction explains why comparisons may be available when calibrated scores are not, then separates one-shot and persistent feedback and connects no-regret learning to games. Examples make the information restriction tangible. The decisive progression is from information lost in rankings to impossibility and then the extra temporal structure that restores learnability; repeated application examples can be shortened without losing that progression.",
+  "decisive_connection": "Ordinal observations do not automatically preserve the utility information needed for external regret; what can be learned depends on how rankings aggregate time and on the stochastic ranking mechanism.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What information is returned in a ranking-only interaction?",
+      "visual_design": "A time sequence of recommendations and a multi-user network show proposed items and returned orders.",
+      "text_relationship": "Grounds the feedback restriction before formal definitions.",
+      "scope_or_issue": "Matching is a motivating illustration, not a demonstrated stable-matching theorem or evaluated deployed platform."
+    },
+    {
+      "id": "Table 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which feedback regimes admit which guarantees?",
+      "visual_design": "Two matrices separate lower bounds from sufficient assumptions across instantaneous/time-average and full-information/bandit regimes.",
+      "text_relationship": "Keeps negative and positive results compatible by exposing the conditions.",
+      "scope_or_issue": "Full information means rankings over all actions, not observing numeric utilities. Temperature scaling and the stronger bandit variation condition cannot be dropped."
+    },
+    {
+      "id": "Figure 2",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "Does the ranking-based router improve its average regret in the simulation?",
+      "visual_design": "Three panels vary candidate count and colored curves vary ranking temperature.",
+      "text_relationship": "Provides an application illustration after the theory.",
+      "scope_or_issue": "Utilities are supplied by a reward model on generated responses, not measured human satisfaction. Declining average regret does not prove dynamic per-query optimal routing; shaded-band meaning is not given in this caption."
+    }
+  ],
+  "transferable_lesson": "A theory introduction can be driven by an information restriction. Use a regime table to preserve consequential conditions and keep the empirical illustration separate from the theorem’s scope.",
+  "limits": "Full Abstract/Introduction pages1–2 and attached result table3, definitions4–6, application11–12 read; Figures1–2 and Table1 viewed. Synthetic reward-derived ranking simulation does not validate human preference dynamics. No proof verification, user study or full appendix-figure audit performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2603.19221v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Online Learning and Equilibrium Computation with Ranking Feedback",
+  "source_kind": "author version; accepted final text not verified"
+}

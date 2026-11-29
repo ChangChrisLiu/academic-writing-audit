@@ -1,0 +1,69 @@
+{
+  "id": "rss2026-013",
+  "title": "HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model",
+  "pdf_sha256": "b3c12a807b6865834a2158136c83cab8214cdc68aef952ae853505efd4d0c28e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Independent object dynamics and occlusion expose a gap in humanoid interaction; proprioceptive prediction plus geometric projection addresses it, followed by adaptation and hardware demonstrations.",
+  "introduction_argument": "The opening separates rigidly carried objects from independently moving objects. Occlusion and inertial coupling create two linked difficulties. A human analogy introduces geometry-plus-dynamics reasoning; named mechanisms operationalize it, while student adaptation addresses deployment distribution shift.",
+  "decisive_connection": "Predicting motion must be translated into spatial occupancy so an occluded object can influence contact-aware control.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which interactions exceed rigid payload carrying?",
+      "visual_design": "Photo sequences are grouped into underactuated, sequential, and multi-terrain interactions.",
+      "text_relationship": "The gallery gives physical meaning to the Introduction’s taxonomy.",
+      "scope_or_issue": "Demonstrated sequences do not establish comparative reliability."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does proprioception recover spatial information?",
+      "visual_design": "Object and privilege adapters flank a projected point-cloud representation; separate prior and state arrows expose dependencies.",
+      "text_relationship": "Method explicitly links prediction, projection, and policy representation.",
+      "scope_or_issue": "Deployment still uses reference motion and nominal geometry; proprioception-only should not erase these inputs."
+    }
+  ],
+  "transferable_lesson": "Define the overlooked regime through a physical distinction, then make the representation that bridges its difficulties visible.",
+  "limits": "Complete abstract/Introduction read; Figure 2 caption only, its extracted chart labels are corrupt. Selected method figure checked directly; later results not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p013.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p013.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p013.pdf",
+  "inventory_title": "HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model",
+  "source_kind": "official proceedings PDF"
+}

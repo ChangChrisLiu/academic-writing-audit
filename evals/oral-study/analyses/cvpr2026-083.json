@@ -1,0 +1,46 @@
+{
+  "id": "cvpr2026-083",
+  "title": "PAS: A Training-Free Stabilizer for Temporal Encoding in Video LLMs",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3 after the third contribution, before Section 2 Related Work."
+  },
+  "abstract_progression": "Small timing shifts destabilize attention; a Fourier-kernel explanation motivates phase-offset aggregation, theoretical stability claims, and matched-budget benchmark gains.",
+  "introduction_argument": "The paper traces a concrete video failure to rippled temporal modulation inherited from text RoPE. A moving-average interpretation yields a minimal query-only intervention, then theory and sampling-rate predictions define when gains should appear.",
+  "decisive_connection": "Different heads sample nearby phases of the same positional kernel, so aggregation can smooth modulation without changing each head's prescribed frequency magnitudes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How could positional encoding suppress relevant content?",
+      "visual_design": "A bird takeoff question pairs two patch overlays with a kernel trough aligned to the key frame.",
+      "text_relationship": "Connects the abstract temporal-instability diagnosis to a recognizable evidence-selection failure.",
+      "scope_or_issue": "The illustrated attribution is not a controlled causal test; the signed color scale labeled attention needs interpretation beyond ordinary nonnegative attention probabilities."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can unchanged head magnitudes produce smoother aggregate behavior?",
+      "visual_design": "Matched spectrum/phase/time panels show constant amplitudes, shifted phases, and an averaged waveform beside original head curves.",
+      "text_relationship": "Separates per-head invariance from aggregate attenuation, making the mechanism's apparent paradox understandable.",
+      "scope_or_issue": "Idealized kernel plots do not establish equivalent averaging for arbitrary learned heads or all finite-window spectra."
+    }
+  ],
+  "transferable_lesson": "Carry one diagnostic quantity from failure illustration through mechanism and predicted operating regime.",
+  "limits": "Figures 3–5 caption/text only. Selected theorem assumptions and sampling discussion read; proofs not audited. The scalar-kernel factorization is approximate, aggregation assumes specified weights, and spectral claims require stated sampling conditions. Videos and supplementary evidence unviewed.",
+  "pdf_sha256": "0441d5941a2407668dff696545a098bd1e2c57f6b78f3c3618cea0ce365be244",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_PAS_A_Training-Free_Stabilizer_for_Temporal_Encoding_in_Video_LLMs_CVPR_2026_paper.pdf",
+  "inventory_title": "PAS: A Training-Free Stabilizer for Temporal Encoding in Video LLMs",
+  "source_kind": "official proceedings PDF"
+}

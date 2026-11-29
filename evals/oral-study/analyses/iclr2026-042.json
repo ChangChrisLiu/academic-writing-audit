@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-042",
+  "title": "Efficient Resource-Constrained Training of Transformers via Subspace Optimization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Related Works on page 2."
+  },
+  "abstract_progression": "Edge-device constraints motivate transformer subspace training, followed by memory/FLOP savings and a separate Raspberry Pi runtime result.",
+  "introduction_argument": "Existing parameter-efficient methods leave activation storage and inference architecture expensive. Stable parameter subspaces motivate jointly compressing weights and activations, with preliminary diagnostics preceding task and hardware evaluations.",
+  "decisive_connection": "Reusing a low-rank basis must preserve useful training behavior while avoiding repeated SVD. Spectral stability motivates this choice; matched-cost accuracy comparisons test its practical consequence under a matched configuration.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is memory saved?",
+      "visual_design": "Green forward and red backward arrows connect factorized layers; purple paths route compressed activations through memory.",
+      "text_relationship": "Locates the two compression interventions within one iteration.",
+      "scope_or_issue": "Backward blocks explicitly say original space, qualifying the introduction's entirely-low-rank shorthand."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Is iterative reuse defensible?",
+      "visual_design": "An epoch-by-singular-index heatmap accompanies accuracy–FLOP curves with annotated horizontal and vertical comparisons.",
+      "text_relationship": "Pairs the stability premise with a controlled algorithm comparison.",
+      "scope_or_issue": "Stable singular values do not alone establish stable subspace orientation; diagnostic evidence uses ViT/Pets."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Are activations compressible too?",
+      "visual_design": "Three matched perspective plots show variance concentrated near the first singular indices across layers.",
+      "text_relationship": "Supplies the activation-side premise missing from the weight diagnostic.",
+      "scope_or_issue": "Concentration is not an end-task preservation guarantee."
+    }
+  ],
+  "transferable_lesson": "Give each efficiency claim its denominator and separate mathematical cost, measured latency, and diagnostic evidence for the approximation.",
+  "limits": "Figures 2 and 5–12 caption-only. March 2026 conference-labeled author version; energy/privacy motivations were not directly evaluated here.",
+  "pdf_sha256": "67dbbb2e05d12820189d6b4636df4ffb0880ad5695f79291fd1ee6fd44751d75",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.09160",
+  "inventory_title": "Efficient Resource-Constrained Training of Transformers via Subspace Optimization",
+  "source_kind": "author version; accepted final text not verified"
+}

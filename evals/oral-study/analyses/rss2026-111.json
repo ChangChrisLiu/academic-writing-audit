@@ -1,0 +1,83 @@
+{
+  "id": "rss2026-111",
+  "title": "High Precision Hydraulic Excavator Control for Heavy Duty Grading",
+  "pdf_sha256": "e7708ed4269dcd1c1915ed38196a3e668754885d7499e5c35e99ba4beded6385",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract starts with expert-dependent heavy grading, identifies hydraulic diversity as the transfer obstacle, separates low-level hydraulics from path tracking, and reports precision against a commercial controller.",
+  "introduction_argument": "The introduction defines heavy-duty grading through substantial bucket filling, then argues that load-dependent joint responses defeat purely kinematic tracking. A calibrated architecture-specific hydraulic model makes a shared path-tracking layer transferable between two hydraulic families.",
+  "decisive_connection": "The desired outcome is a usable terrain surface; accurate bucket trajectories provide an intermediate control measurement rather than the entire practical result.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What physical operation must remain precise under load?",
+      "visual_design": "A grayscale excavator rendering places the bucket against triangulated uneven terrain.",
+      "text_relationship": "The caption defines planar grading and emphasizes simultaneous soil interaction and edge tracking, matching the introduction’s problem definition.",
+      "scope_or_issue": "The rendering introduces the task; it does not measure accuracy."
+    },
+    {
+      "id": "14",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does better tracking leave a better surface?",
+      "visual_design": "Adjacent laser-scanned patches use one signed height-error scale, with gray context and white scan shadows.",
+      "text_relationship": "Section V.B explicitly distinguishes this five-pass surface-finish test from trajectory experiments and explains overlap and scanning.",
+      "scope_or_issue": "The nearby path-error RMSE must not be relabeled as a surface-scan statistic."
+    }
+  ],
+  "transferable_lesson": "When a controller promises a physical product, show that product with its own measurement, separately from the trajectory used to create it.",
+  "limits": "Architecture transfer still requires per-machine calibration. Evidence covers one load-sensing and one negative-flow-control excavator; positive-flow control remains untested. Extra same-page trajectory and setup figures were viewed, while other mechanism figures were caption-read.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      3,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "14",
+      "11",
+      "12",
+      "13"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "14"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "11",
+    "12",
+    "13"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p111.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p111.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p111.pdf",
+  "inventory_title": "High Precision Hydraulic Excavator Control for Heavy Duty Grading",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-162",
+  "title": "Natural Functional Gradients for Smooth Trajectory Optimization",
+  "pdf_sha256": "fc2b4f8ec8b7eaffba8b913eef7e89a88cf5cee1bfe930945511e2521695abc3",
+  "abstract_intro_pages": [
+    1
+  ],
+  "abstract_progression": "Narrow clearances motivate jointly feasible and smooth motion. The abstract introduces function-space geometry, Gaussian smoothing and a black-box estimator before constrained manipulation evidence.",
+  "introduction_argument": "The Introduction identifies a representation split: geometric planners find paths then smooth them, while local smooth optimizers struggle with fragmented feasibility. Intrinsic perturbation geometry is proposed to connect these goals without analytic gradients.",
+  "decisive_connection": "The argument concerns preserving temporal regularity during the search itself, so evaluation must inspect executed trajectories as well as collision-free outcomes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What controlled change makes planning harder?",
+      "visual_design": "Four matched cabinet views progressively reduce the opening while retaining the robot/task arrangement.",
+      "text_relationship": "Section VI-B fixes start/end configurations and describes common resampling and MuJoCo validation.",
+      "scope_or_issue": "This is an environment definition, not evidence that every feasible region has been explored."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How do competing feasible paths differ over time?",
+      "visual_design": "Seven joint columns pair position and velocity traces with consistent method colors.",
+      "text_relationship": "The body connects gradual configuration changes to regularity; nearby tables quantify success, runtime and jerk after shared execution processing.",
+      "scope_or_issue": "The plot is the fully open case. The caption identifies infeasible STOMP; visually smooth traces alone do not establish feasibility or uniformly lowest jerk."
+    }
+  ],
+  "transferable_lesson": "Align geometric difficulty, temporal traces and execution metrics, while preserving the computational cost of smoother feasible motion.",
+  "limits": "The theorem targets stationarity of a smoothed objective, not global optimality of the original task. Jerk excludes failed runs; cuRobo is faster and equally feasible here, while some easier-case baselines have lower jerk.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      7,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p162.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p162.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p162.pdf",
+  "inventory_title": "Natural Functional Gradients for Smooth Trajectory Optimization",
+  "source_kind": "official proceedings PDF"
+}

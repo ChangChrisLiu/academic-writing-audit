@@ -1,0 +1,74 @@
+{
+  "id": "iclr2026-171",
+  "title": "Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI",
+  "pdf_sha256": "533de863506ed03375f264eed3c6c29449e32e4a462d7a664ef5ed17c9672deb",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Image reconstruction from fMRI is reframed around the intermediate representation: text alignment and compositional generation motivate PRISM, followed by perceptual reconstruction gains.",
+  "introduction_argument": "The authors distinguish representation alignment from generator quality. They question modality matching, then trace object confusion to holistic representations. Comparative alignment measurements motivate structured descriptions, while object-specific generation and attribute search operationalize the compositional hypothesis.",
+  "decisive_connection": "The text representation becomes a concrete causal proposal through separate training and inference pathways, but successful reconstruction alone does not establish how the brain represents scenes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does brain-aligned structured text guide reconstruction?",
+      "visual_design": "Stacked annotation, training, and inference bands show keyword search, object descriptions, language supervision, and spatially combined attention outputs.",
+      "text_relationship": "Sections 3.2–3.3 unpack the arrows and restrict image-based annotation to training.",
+      "scope_or_issue": "The compact diagram needs the body to distinguish CKA-constrained prompt search from prediction at inference."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which visible failures does composition address?",
+      "visual_design": "Ground-truth scenes align row-wise with reconstructions from five methods, exposing category and scene-layout differences.",
+      "text_relationship": "The results text uses examples to illustrate object preservation alongside dataset metrics and module ablations.",
+      "scope_or_issue": "Examples retain categories but alter details, including the cat appearance; selected images cannot establish universal object recovery."
+    }
+  ],
+  "transferable_lesson": "Split the proposed explanation into measurable representation alignment and downstream reconstruction, and let qualitative examples show the particular error the method targets.",
+  "limits": "May 2026 author revision postdates the conference; author identity matches. Alignment depends on selected models and metrics; neuroscience interpretation remains tentative. Quantitative comparisons use matched generators and negative prompts.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=88ZLp7xYxw",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.16196v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.16196v2",
+  "author_version_updated": "2026-05-13T20:20:41Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      3,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.16196v2",
+  "inventory_title": "Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI",
+  "source_kind": "author version; accepted final text not verified"
+}

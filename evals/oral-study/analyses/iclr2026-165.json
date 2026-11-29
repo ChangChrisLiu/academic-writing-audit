@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-165",
+  "title": "SafeDPO: A Simple Approach to Direct Preference Optimization with Enhanced Safety",
+  "pdf_sha256": "1c03df9a016c766b51b7a40cbffee15faa8e0574301f991a75678263dd2855fa",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Safety-constrained preference learning is reformulated into direct optimization, avoiding auxiliary models. A safety-aware pair transformation and margin yield favorable evaluated safety–helpfulness tradeoffs.",
+  "introduction_argument": "The introduction separates helpfulness alignment from safety constraints, then identifies the complexity of existing safety pipelines. Revisiting the constrained optimum motivates a simpler training objective instead of adding another estimation stage.",
+  "decisive_connection": "Binary safety annotations reorder mixed safe/unsafe pairs and discard doubly unsafe pairs, connecting the theoretical preference transformation to a DPO-compatible implementation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which supervision remains when auxiliary training stages disappear?",
+      "visual_design": "Matched response-pair diagrams use blue for added safety information and red for reward/cost models and RL steps absent from SafeDPO.",
+      "text_relationship": "The caption explains the comparison’s color logic; Section 3 supplies the actual pair transformation.",
+      "scope_or_issue": "Pipeline simplicity does not itself establish an operational safety guarantee."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What safety is gained at what helpfulness level?",
+      "visual_design": "Four scatterplots separate safe-response proportion from average harmlessness under model-based and GPT-4 judges.",
+      "text_relationship": "Section 5.1 defines thresholds and normalization, then discusses judge-dependent helpfulness rankings.",
+      "scope_or_issue": "The judge panels are different measurement systems; comparable positions do not imply identical safety judgments."
+    }
+  ],
+  "transferable_lesson": "When simplifying an alignment pipeline, show retained supervision and evaluate the resulting tradeoff with explicitly distinct metrics.",
+  "limits": "The theoretical optimum assumes safe-response feasibility; finite training and benchmark scores are separate evidence. Human helpfulness judgments differ from automated ones, and XSTest shows 12.4% benign over-refusal. SACPO uses released checkpoints rather than the shared retraining setup. The March 2026 v2 is not verified against accepted-final text.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=PJdw4VBsXD",
+  "source_pdf_url": "https://arxiv.org/pdf/2505.20065v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2505.20065v2",
+  "author_version_updated": "2026-03-04T02:11:26Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Exact title and seven-author match. Local arXiv 2505.20065v2 dated 2026-03-04 carries an ICLR 2026 conference-paper label.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2505.20065v2",
+  "inventory_title": "SafeDPO: A Simple Approach to Direct Preference Optimization with Enhanced Safety",
+  "source_kind": "author version; accepted final text not verified"
+}

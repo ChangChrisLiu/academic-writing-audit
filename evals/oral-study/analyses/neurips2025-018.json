@@ -1,0 +1,41 @@
+{
+  "id": "neurips2025-018",
+  "title": "Analog In-memory Training on General Non-ideal Resistive Elements: The Impact of Response Functions",
+  "pdf_sha256": "38088fa87ca5de3b0b86d4bfb9f795043bf4ddf2dda560c0d45854e4fb23bc5b",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Energy cost motivates analog hardware; pulse-response asymmetry creates a training problem. An implicit-penalty analysis motivates residual learning, extensions address other imperfections, and simulations support the conclusions. Ten-sentence abstract and priority claim need not be copied.",
+  "introduction_argument": "Hardware cost narrows to in-memory computation, then training updates and state-dependent responses. A slightly perturbed linear example breaks an existing guarantee, making generic-response analysis necessary. Aligning physical symmetry with algorithmic stationarity addresses bias; precision/noise extensions follow.",
+  "decisive_connection": "A small change in a previously assumed response function produces a visible failure, turning a broad underexplored-area claim into a specific research question.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do ideal and asymmetric pulses differ?",
+      "visual_design": "Matched axes and polarity colors compare straight and curved conductance trajectories; local update increments mark the symmetric point.",
+      "text_relationship": "Makes the physical source of the update equation intelligible.",
+      "scope_or_issue": "Conceptual curves are explanatory, not measurements from fabricated hardware."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why does a previous convergence result not cover this setting?",
+      "visual_design": "Log-objective trajectories encode perturbation by color and method by line style.",
+      "text_relationship": "Directly supports the gap paragraph before the proposed solution.",
+      "scope_or_issue": "Plateau is linked to finite granularity in the caption; this controlled counterexample does not establish general hardware performance."
+    }
+  ],
+  "transferable_lesson": "Place a diagnostic visual where it makes a gap consequential. Separate simplified theory, added nonidealities and simulation evidence; retain convergence conditions.",
+  "limits": "Complete abstract/introduction including prior art pp.1–4, principal figures and convergence/extension text pp.8,10 read. Other plots/proofs not visually reviewed. Digital buffer here correctly denotes a moving-average state, not a dataset.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/97b5b0b91d34b84fc0951560e803caee-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Analog In-memory Training on General Non-ideal Resistive Elements: The Impact of Response Functions",
+  "source_kind": "official proceedings PDF"
+}

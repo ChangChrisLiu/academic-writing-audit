@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-121",
+  "title": "SparseWorld-TC: Trajectory-Conditioned Sparse Occupancy World Model",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Discrete occupancy bottlenecks motivate direct image-to-future prediction through sparse attention, followed by short-horizon benchmark and trajectory-conditioning claims.",
+  "introduction_argument": "World modeling requires environmental evolution. Quantized codes can discard detail and BEV restricts interactions; flexible attention therefore operates on point-group anchors, historical image features, and trajectory embeddings. Contributions link representation, conditioning, and forecast performance.",
+  "decisive_connection": "The same sparse output supports joint multi-frame prediction; supplying ego motion makes future occupancy viewpoint-dependent. Conditioning demonstrations should be distinguished from evidence of correct counterfactual reactions by other agents.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which representational bottleneck changes?",
+      "visual_design": "Stacked pipelines contrast occupancy/codebook/dense-BEV processing with images, sparse queries, and a transformer.",
+      "text_relationship": "Compresses the introduction’s architectural rationale into replaced intermediates.",
+      "scope_or_issue": "Input modality also changes; the diagram does not isolate each factor experimentally."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does a long forecast retain scene structure?",
+      "visual_design": "Two semantic point-cloud sequences span zero to ten seconds in two-second columns.",
+      "text_relationship": "Illustrates long-horizon consistency alongside the text’s single-ground-truth caveat.",
+      "scope_or_issue": "No aligned ground-truth row or semantic-color legend here."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can the same observation support different intended routes?",
+      "visual_design": "Six camera views precede straight-versus-left occupancy rows.",
+      "text_relationship": "Shows qualitative trajectory sensitivity at a branching road.",
+      "scope_or_issue": "No alternative-outcome ground truth or time labels."
+    }
+  ],
+  "transferable_lesson": "Separate evidence for representation, forecast stability, and controllability rather than letting one attractive sequence imply all three.",
+  "limits": "Figures 2–4 caption/text only. Method and discussion read. Avoiding BEV does not remove geometry: sampling uses calibration and ego pose. Arbitrary-trajectory accuracy exceeds the qualitative demonstration’s scope; stochastic initialization alone does not establish calibrated multimodal futures.",
+  "pdf_sha256": "20bc76337be53171d7b491e3e6315de8f5d01f413a7d8e5361526d227e7e4655",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Du_SparseWorld-TC_Trajectory-Conditioned_Sparse_Occupancy_World_Model_CVPR_2026_paper.pdf",
+  "inventory_title": "SparseWorld-TC: Trajectory-Conditioned Sparse Occupancy World Model",
+  "source_kind": "official proceedings PDF"
+}

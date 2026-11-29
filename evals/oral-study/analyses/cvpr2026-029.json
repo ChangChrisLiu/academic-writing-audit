@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-029",
+  "title": "Does YOLO Really Need to See Every Training Image in Every Epoch?",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Introduction ends page 2; 2. Related Work starts page 3"
+  },
+  "abstract_progression": "Inference/training asymmetry raises an explicit data-reuse question; a learning-sufficiency score drives differentiated sampling with review, followed by speed and accuracy evidence across detectors and domains.",
+  "introduction_argument": "Detector popularity and inference efficiency establish the setting. Training cost motivates inspecting repeated exposure. Diminishing returns on learned images create the need for adaptive allocation, while forgetting prevents permanent removal. Easy/moderate/hard policies answer both requirements and lead to benchmark evaluation.",
+  "decisive_connection": "An image's value changes during learning, so computation can be reduced through selective revisiting rather than treating importance as fixed.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does reduced exposure save time while retaining accuracy?",
+      "visual_design": "Matched method colors link declining per-epoch image usage to AP versus wall-clock time, with labeled endpoints and warm-up.",
+      "text_relationship": "Pairs the proposed resource saving with its outcome, directly answering the title question.",
+      "scope_or_issue": "One detector/dataset example; uncertainty and runtime variation are absent."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are skipping and remembering balanced?",
+      "visual_design": "Three difficulty columns show different retention rules, connected by numbered arrows to training and state updates.",
+      "text_relationship": "Body defines precision/recall thresholds and age-based review beyond the terse overview caption.",
+      "scope_or_issue": "Easy-image review is sampled, not a guarantee that every skipped image returns after ten epochs."
+    }
+  ],
+  "transferable_lesson": "For efficiency arguments, connect the resource actually reduced to a quality-versus-wall-time comparison, then explain the safeguard against quality loss.",
+  "limits": "Complete abstract/Introduction and policy references read. Figures 3–4 captions only; supplement uninspected. Faster inference does not inherently imply faster training; that contrast motivates rather than proves the proposed sampling explanation.",
+  "pdf_sha256": "f993671318e9068480fb94eeb8f4da73d40ff21c08b37fe6dc4d8844821b7ca3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xie_Does_YOLO_Really_Need_to_See_Every_Training_Image_in_CVPR_2026_paper.pdf",
+  "inventory_title": "Does YOLO Really Need to See Every Training Image in Every Epoch?",
+  "source_kind": "official proceedings PDF"
+}

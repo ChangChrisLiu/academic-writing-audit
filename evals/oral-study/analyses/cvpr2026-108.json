@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-108",
+  "title": "SDTrack: A Baseline for Event-based Tracking via Spiking Neural Networks",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Event-camera/SNN compatibility motivates replacing inefficient hybrids; trajectory aggregation and a spike-driven tracker lead to accuracy, size and energy claims.",
+  "introduction_argument": "The introduction separates information lost during event aggregation from missing template-search interaction and costly architecture. GTP, intrinsic position learning and spiking attention answer these distinct bottlenecks, with cross-tracker aggregation tests supporting portability.",
+  "decisive_connection": "Better event representation and sparse computation must work together: efficient spikes cannot recover motion cues already discarded by the input encoding.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is the accuracy-cost tradeoff?",
+      "visual_design": "AUC versus millijoules uses bubble area for model size, placing Tiny and Base near the upper-left frontier.",
+      "text_relationship": "Condenses the headline multi-objective claim.",
+      "scope_or_issue": "Axis says Power although mJ is energy. ODTrack appears near 34.7 AUC while Table 1 reports 24.7; discrepancy remains."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where are temporal cues and template relationships preserved?",
+      "visual_design": "The top flow joins template/search before convolution, then splits/tokenizes them; colored expansions expose trajectory cache, spiking blocks and center/size/offset outputs.",
+      "text_relationship": "Links introductory deficiencies to concrete processing stages.",
+      "scope_or_issue": "Three-channel aggregation is not lossless preservation of every event timestamp."
+    }
+  ],
+  "transferable_lesson": "Pair a compact tradeoff plot with a diagram locating both representation and computation changes.",
+  "limits": "Figures 3–8 caption/text only; method and energy calculation read. Energy is theoretical tracker inference cost using firing rates and 45nm operation constants, not measured end-to-end device consumption. Experiments use GPUs; first-frame template is required. Some extracted chart text is corrupted.",
+  "pdf_sha256": "1438dbb06241daabc12ffafae912764d7a60a35bd34664fb70b9958c8bb56e7d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shan_SDTrack_A_Baseline_for_Event-based_Tracking_via_Spiking_Neural_Networks_CVPR_2026_paper.pdf",
+  "inventory_title": "SDTrack: A Baseline for Event-based Tracking via Spiking Neural Networks",
+  "source_kind": "official proceedings PDF"
+}

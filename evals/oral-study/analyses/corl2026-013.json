@@ -1,0 +1,67 @@
+{
+  "id": "corl2026-013",
+  "title": "EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data",
+  "pdf_sha256": "39c691baf374a154e26ffc0098b97037875909495013d4017d97761716ff2735",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Eight sentences move from scalable human behavior and uncertain high-DoF transfer to dataset scale, loss scaling, alignment and robot outcomes. The ending connects measured tasks to a motor prior, but embodiment-agnostic and predictable-supervision language exceeds what a small set of adapted embodiments establishes.",
+  "introduction_argument": "Introduction pp.1–3 asks whether human behavior can be a primary dexterous training signal, identifies limited prior scale/hand articulation, then uses action supervision and aligned mid-training to connect scale to execution. It repeats findings in contributions. The useful conceptual split is broad data versus precise alignment, not simply bigger is better.",
+  "decisive_connection": "Human motion labels make pretraining relevant to control, while matched human/robot experience grounds the representation; downstream data and embodiment-specific adapters remain part of transfer.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does human pretraining reach dexterous tasks?",
+      "visual_design": "Pretraining and aligned mid-training galleries precede post-training examples.",
+      "text_relationship": "Separates data scale from sensing/action alignment.",
+      "scope_or_issue": "Caption says two-stage while the diagram and methods include task post-training as a third stage."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How do stages change performance?",
+      "visual_design": "Separate completion-score and success-rate panels with four training conditions.",
+      "text_relationship": "Makes partial progress distinct from full completion.",
+      "scope_or_issue": "Mean success.02→.56 is54 percentage points, not54% relative. No uncertainty shown despite two seeds."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What actually scales?",
+      "visual_design": "Validation curves, five-point log-data fit, and downstream completion bars.",
+      "text_relationship": "Links offline prediction and task performance within the measured range.",
+      "scope_or_issue": "Equation labels D in hours but its intercept matches thousands-of-hours scaling; resolve units before reuse. High fit is not out-of-range prediction; intro extrapolation conflicts with later stated restraint."
+    },
+    {
+      "id": "6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What does one-shot mean?",
+      "visual_design": "Related play motions, new-task examples and stage comparison bars.",
+      "text_relationship": "Demonstrates adaptation with little target-robot data.",
+      "scope_or_issue": "Each target also has100 human demonstrations. Human-only-pretrained shirt success is.35, so saying omitted stages fail is too categorical."
+    },
+    {
+      "id": "7–8",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What transfers across embodiments and action representations?",
+      "visual_design": "G1 outcomes and action-supervision ablations.",
+      "text_relationship": "Supports transfer after target play/post-training and value of richer labels.",
+      "scope_or_issue": "G1 lower-body control is a separate policy; two tasks do not establish embodiment independence."
+    }
+  ],
+  "transferable_lesson": "Explain the mechanism connecting scale to execution, then keep data budgets, adaptation stages and endpoints visible in the conclusion drawn from each figure.",
+  "limits": "February2026 v1 author report, final unverified. Complete abstract/Introduction pp.1–3; relevant methods/results pp.3–10 read; Figures1,4–8 viewed. Introduction says mid-training contains only folding behaviors while later says the evaluated folding task is absent; identity/protocol details need author clarification, not silent repair.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2602.16710",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "EgoScale: Scaling Dexterous Manipulation with Diverse Egocentric Human Data",
+  "source_kind": "author version; accepted final text not verified"
+}

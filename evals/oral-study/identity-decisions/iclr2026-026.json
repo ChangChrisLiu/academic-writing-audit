@@ -1,0 +1,5 @@
+{
+  "id": "iclr2026-026",
+  "status": "rejected-different-paper",
+  "basis": "Candidate2605.09833 explicitly cites target ICLR2026 work as reference4 and changes objective to minimum entropy coupling; cannot substitute."
+}

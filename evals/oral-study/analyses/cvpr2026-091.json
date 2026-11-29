@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-091",
+  "title": "PR-MaGIC: Prompt Refinement Via Mask Decoder Gradient Flow For In-Context Segmentation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after validation paragraph, before 2. Related Works."
+  },
+  "abstract_progression": "Automatic support-query prompting remains imperfect; decoder-driven embedding refinement improves prompts without weight training; top-1 mask selection stabilizes the theoretically motivated procedure.",
+  "introduction_argument": "The introduction traces annotation effort to automatic prompting, then identifies semantic mismatch as the remaining bottleneck. It explicitly qualifies convergence by proximity to an optimum and converts that fragile assumption into the reason for candidate selection.",
+  "decisive_connection": "The practical safeguard follows from a stated limitation of the theoretical argument, rather than appearing as an unexplained extra module.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What quantity moves when prompts are refined?",
+      "visual_design": "Cat outlines with moving prompt stars sit above a bowl-shaped distribution landscape and support/query/GT cartoons.",
+      "text_relationship": "The illustration connects embedding updates to a desired distribution and resulting segmentation.",
+      "scope_or_issue": "The landscape is schematic, not measured convergence; the GT target is conceptual and unavailable at query inference."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is the idealized update implemented without query labels?",
+      "visual_design": "Three compartments show frozen encoding, repeated decoder-logit updates with prompt resampling, and support-similarity selection across candidate masks.",
+      "text_relationship": "The pipeline resolves the teaser's ideal target into an implementable decoder proxy and makes the stabilizing selection explicit.",
+      "scope_or_issue": "The decoder approximates a density-ratio discriminator; top-1 similarity cannot guarantee the highest-IoU mask."
+    }
+  ],
+  "transferable_lesson": "State the assumption supporting a theorem, then motivate the practical safeguard by explaining when that assumption may fail.",
+  "limits": "Figures 2 and 4–7 caption/text only. Sections 3.1–3.2 read; proof not independently verified. Training-free refers to fixed model weights, not absence of inference-time gradients or iterative cost.",
+  "pdf_sha256": "880d1944dc8f10691b6ed6c3e91ace8c507850ee6f445ba89bd033c8c93533a0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_PR-MaGIC_Prompt_Refinement_Via_Mask_Decoder_Gradient_Flow_For_In-Context_CVPR_2026_paper.pdf",
+  "inventory_title": "PR-MaGIC: Prompt Refinement Via Mask Decoder Gradient Flow For In-Context Segmentation",
+  "source_kind": "official proceedings PDF"
+}

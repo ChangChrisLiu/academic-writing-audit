@@ -1,0 +1,69 @@
+{
+  "id": "rss2026-038",
+  "title": "KlaskTron: An Open-Source Platform for Physical Adversarial Multi-Agent RL",
+  "pdf_sha256": "5a9e0e8304300d7147eba71dcf4b36dc08b2c7f0d55fb587b230260cdab951bf",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Infrastructure limits physical adversarial learning; an accessible tabletop platform, digital twin, and actuator model provide a reproducible ecosystem with a transferred baseline.",
+  "introduction_argument": "The Introduction narrows digital MARL progress to missing physical infrastructure, then explains why this particular game combines adversarial control, rapid contact, low installation burden, and automatic resets. Contributions distinguish hardware and reproducibility from algorithmic novelty; baseline engineering is acknowledged explicitly.",
+  "decisive_connection": "Accessibility alone is insufficient: a useful learning testbed also needs simulation dynamics that transfer to its physical actuation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What physical apparatus makes the proposed benchmark tangible?",
+      "visual_design": "An isolated oblique hardware image exposes the board, gantry structure, motors, and overhead sensing.",
+      "text_relationship": "Hardware text later explains component choices and dynamic requirements.",
+      "scope_or_issue": "The image does not independently verify cost or assembly effort."
+    },
+    {
+      "id": "5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does simulated actuation reproduce measured response?",
+      "visual_design": "Three command/real/sim velocity traces share color conventions, followed by trajectory-wise error boxplots.",
+      "text_relationship": "Caption identifies identical commands and eight training seeds; body links actuator modeling to transfer.",
+      "scope_or_issue": "The caption’s global error differs from displayed trajectory-error levels; their aggregation relationship is not clarified here."
+    }
+  ],
+  "transferable_lesson": "Separate the contribution of a reusable platform from the engineering needed to supply its first credible baseline.",
+  "limits": "Complete abstract/Introduction and actuator passages read. Other figures and gameplay performance not visually reviewed; physical release and cost claims were not externally verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p038.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p038.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p038.pdf",
+  "inventory_title": "KlaskTron: An Open-Source Platform for Physical Adversarial Multi-Agent RL",
+  "source_kind": "official proceedings PDF"
+}

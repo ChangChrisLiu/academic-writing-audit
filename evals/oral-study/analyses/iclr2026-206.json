@@ -1,0 +1,81 @@
+{
+  "id": "iclr2026-206",
+  "title": "TTSDS2: Resources and Benchmark for Evaluating Human-Quality Text to Speech Systems",
+  "pdf_sha256": "ead793cbcf39af9cc5754fca002dc880cd472878bad6dfa586244f369e80a74e",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract moves from unreliable high-quality TTS evaluation to a robust distributional score, then releases human ratings, renewable test data, and multilingual benchmarking resources.",
+  "introduction_argument": "The full Introduction contrasts noncomparable listening studies with poorly validated objective metrics. Domain shift and multilingual coverage motivate matched-speaker evaluation. Its metric taxonomy explains why distribution-level, multifactor similarity is a plausible response to one-to-many synthesis.",
+  "decisive_connection": "The paper validates the evaluator against people before using it to rank systems; those two activities have different populations and evidence requirements.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why compare distributions rather than matching waveforms?",
+      "visual_design": "Three pitch-density curves contrast synthetic, reference, and noise distributions with distinct line styles.",
+      "text_relationship": "Section 2 generalizes the example into normalized Wasserstein distances across perceptual factors.",
+      "scope_or_issue": "One illustrative feature cannot establish perceptual validity."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do aggregate correlations conceal domain-specific behavior?",
+      "visual_design": "Three scatterplots use domain colors/markers and pooled versus domain-specific regression lines.",
+      "text_relationship": "Section 3.4 uses clustering to interpret metric behavior beyond coefficients.",
+      "scope_or_issue": "Caption reports Pearson r; adjacent Table 3 reports Spearman ranks. Axis says TTSDS although prose discusses TTSDS2."
+    }
+  ],
+  "transferable_lesson": "Pair summary validation coefficients with the underlying grouped observations, then state which populations the validation actually covers.",
+  "limits": "March 2026 author version. Human validation covers four English domains, not all 14 languages; multilingual checks use typological distances and score behavior. The metric can miss transcript errors and does not replace listening tests. Table 3 rounds one claimed above-0.50 cell to 0.50.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=uGai5lYHlV",
+  "source_pdf_url": "https://arxiv.org/pdf/2506.19441v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2506.19441v2",
+  "author_version_updated": "2026-03-02T10:00:13Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      5,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_tables": [
+    "2",
+    "3"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2506.19441v2",
+  "inventory_title": "TTSDS2: Resources and Benchmark for Evaluating Human-Quality Text to Speech Systems",
+  "source_kind": "author version; accepted final text not verified"
+}

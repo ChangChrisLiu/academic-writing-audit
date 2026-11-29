@@ -35,6 +35,8 @@ Read [section reasoning](references/section-reasoning.md) for any abstract, intr
 
 Read [findings and endings](references/findings-and-endings.md) for Results, Discussion, Limitations, or Conclusion. Adapt the reasoning to the discipline, study design, and supplied format instead of imposing section headings, universal sentence counts, or a benchmark narrative.
 
+When figures are part of the requested draft, read [figure and argument development](references/figure-argument.md). Plan what each principal visual makes understandable and how the body uses that observation. Separate an illustrative example from measured breadth, and keep training inputs, deployment operations and evaluation endpoints consistent across representations. Do not turn a prose-only request into unsolicited figure production.
+
 ## Keep the prose focused
 
 Read the [prose policy](references/prose-policy.md) when drafting or revising manuscript prose or audit explanations. Preserve scientific meaning, valid terminology, necessary conditions, and sound author choices. Neither the manuscript nor the audit may add an unreported property or mechanism.

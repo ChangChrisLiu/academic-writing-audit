@@ -1,0 +1,28 @@
+{
+  "source": "working-tree revision based on058b68d; frozen before behavioral trials",
+  "files": {
+    "figure-test-request.md": "995af4966de147d35730280a70c37556f9962ba4d4778ddab124b21f968736f2",
+    "figure-test-rubric.md": "af3aa3a57c177b5487d2bd0765d1c02004cf5c14412be79c1cd993ea2bdac89a",
+    "skills/figure-caption-audit/LICENSE": "d6116dc19369a08422d329c5358e961bbe0b40077e4530b68ad0996602109f0d",
+    "skills/figure-caption-audit/SKILL.md": "1e9ba2a0526b90a6d28b1f0e051051a177e351fa9a7044e90fe921f0aebcc618",
+    "skills/figure-caption-audit/agents/openai.yaml": "823a449367685d94858b11fba6502a0af1a5baad01a2995a38ebeb53b9b57d60",
+    "skills/figure-caption-audit/references/figure-argument.md": "af7c9dc5833684ed721bec3ad77e6311537cd3636fd9fabd892966a206f881c3",
+    "skills/figure-caption-audit/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6",
+    "skills/research-manuscript-writing/LICENSE": "d6116dc19369a08422d329c5358e961bbe0b40077e4530b68ad0996602109f0d",
+    "skills/research-manuscript-writing/SKILL.md": "ece428472287e947facce390debe54f644bfa1f0aa4fe483f730b9ae25e04e46",
+    "skills/research-manuscript-writing/agents/openai.yaml": "62a7ff375091baa65f15d69d4bf5a519bb5b0add273e1d00a067412617fb8112",
+    "skills/research-manuscript-writing/references/abstract-introduction-logic.md": "2507ef3e15f70c9b5948c1d424b662760f88924ec52dd6dde56a995dcd25d319",
+    "skills/research-manuscript-writing/references/figure-argument.md": "af7c9dc5833684ed721bec3ad77e6311537cd3636fd9fabd892966a206f881c3",
+    "skills/research-manuscript-writing/references/findings-and-endings.md": "114bc958341fe429641df4e206c91ffaa56378f0a9c55955d15b63c0def7fcb9",
+    "skills/research-manuscript-writing/references/latex-and-word.md": "b63a8585ae98b5ed23e2b0a07e9ee1708a8588e3316f5c894db45a17e6a74614",
+    "skills/research-manuscript-writing/references/literature-to-story.md": "298cd734ca75573a850418827fec65eb110044bee61aa7ef668ec32968d5a6ca",
+    "skills/research-manuscript-writing/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6",
+    "skills/research-manuscript-writing/references/section-reasoning.md": "0d7eae0906709d0045b3eb8ae72e382731ba04bd643186bbdfa12a7edb3dc834",
+    "skills/scientific-story-audit/LICENSE": "d6116dc19369a08422d329c5358e961bbe0b40077e4530b68ad0996602109f0d",
+    "skills/scientific-story-audit/SKILL.md": "e6d1eda4fd148598e02d9c834882785d72de5e55b151c3bbbc5d7cdc831af190",
+    "skills/scientific-story-audit/agents/openai.yaml": "9f506d62cf550225ca13f470868fa9068388d827ed53f1f8b287f12d3d2aef84",
+    "skills/scientific-story-audit/references/abstract-introduction-logic.md": "2507ef3e15f70c9b5948c1d424b662760f88924ec52dd6dde56a995dcd25d319",
+    "skills/scientific-story-audit/references/figure-argument.md": "af7c9dc5833684ed721bec3ad77e6311537cd3636fd9fabd892966a206f881c3",
+    "skills/scientific-story-audit/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-123",
+  "title": "Streaming Diffusion Model for Fast Infrared and Visible Video Fusion",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related work."
+  },
+  "abstract_progression": "Fusion needs thermal and texture information, independent frames flicker, and diffusion is costly; one-step generation plus temporal memory addresses fidelity, coherence, and speed.",
+  "introduction_argument": "Three numbered bottlenecks move from framewise fusion through insufficient temporal aggregation to slow diffusion. The proposed response separates image-level fusion training from flow-aligned memory adapters in a frozen denoiser, with temporal loss enforcing consistency.",
+  "decisive_connection": "Image fidelity and temporal continuity require distinct mechanisms and evidence. Motion-aligned propagation explains coherence more specifically than invoking a generative prior alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes in the processing schedule?",
+      "visual_design": "Paired cartoons contrast a burdened multi-frame pipeline with a light one-step streaming model; adjacent signed differences illustrate motion artifacts.",
+      "text_relationship": "Introduces latency and coherence together as the design targets.",
+      "scope_or_issue": "Cartoon speed comparison is conceptual, without measured axes."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Are changes concentrated on genuine motion?",
+      "visual_design": "Time columns align infrared/visible crops and baseline signed differences on a shared red–blue scale.",
+      "text_relationship": "Makes background variation and moving boundaries inspectable, supporting the coherence discussion.",
+      "scope_or_issue": "Raw differences mix motion, contrast, and flicker; whiteness alone is insufficient."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Is quality sustained across frames?",
+      "visual_design": "Three metric trajectories share method colors and frame axes.",
+      "text_relationship": "Extends the selected differences to a longer sequence.",
+      "scope_or_issue": "Framewise fusion metrics are indirect temporal-consistency evidence."
+    }
+  ],
+  "transferable_lesson": "For temporal claims, show both where change occurs and how quality evolves; explain what each diagnostic cannot distinguish.",
+  "limits": "Figures 2–3,6–9 caption/text only. Method and results read. Inputs require modality alignment. Streaming still uses the previous frame for optical flow plus memory. Real-time suitability needs a stated rate target; static pages cannot independently verify perceived flicker.",
+  "pdf_sha256": "f0306ffaf17140f5b225684f01c1e953945a5f68b904c1eaa885933ba99ac0e9",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_Streaming_Diffusion_Model_for_Fast_Infrared_and_Visible_Video_Fusion_CVPR_2026_paper.pdf",
+  "inventory_title": "Streaming Diffusion Model for Fast Infrared and Visible Video Fusion",
+  "source_kind": "official proceedings PDF"
+}

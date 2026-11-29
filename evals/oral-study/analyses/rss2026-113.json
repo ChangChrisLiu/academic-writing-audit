@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-113",
+  "title": "Social Human Robot Embodied Conversation (SHREC) Dataset: Benchmarking Foundational Models’ Social Reasoning",
+  "pdf_sha256": "29b596ea487e842e3fd2731cdbf5b1d78aac5f392403b19face88b026e028551",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces embodied social failures missing from human-only datasets, presents annotated robot interactions, translates them into eight tasks, and reports persistent model–human gaps.",
+  "introduction_argument": "The introduction grounds social reasoning in the capabilities and limitations of tabletop robots. Errors, competencies, attributes, temporal contingencies, and corrections become distinct diagnostic questions rather than a single conversational score.",
+  "decisive_connection": "An annotated interaction supplies the evidence unit; the task overview explains how different parts of that annotation become inputs and targets.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What makes a social failure observable and explainable?",
+      "visual_design": "A conversation timeline separates competence and error, then pairs verbal and nonverbal examples with annotation cards.",
+      "text_relationship": "Section III.A specifies the annotator’s progression from segment selection to attribute, rationale, and correction.",
+      "scope_or_issue": "Examples are human judgments about behavior, not direct observations of robot mental states."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What exactly does each reasoning task require?",
+      "visual_design": "Four dashed research-question groups contain eight input-to-answer schematics with supplied labels distinguished from outputs.",
+      "text_relationship": "Sections IV.A–D define classification and sampled multiple-choice answers, preventing the diagram’s reasoning language from implying unrestricted generation.",
+      "scope_or_issue": "The pre/post-condition schematics appear interchanged relative to the temporal definitions in Section IV.C."
+    }
+  ],
+  "transferable_lesson": "Show which annotations are given to a model and which it must infer; this makes the benchmark’s diagnostic interpretation reviewable.",
+  "limits": "Data come from Jibo in three conversational studies, with anonymization and sampled frames. Recognition accuracy does not demonstrate improved deployed social behavior. Human comparisons use segmented benchmark tasks rather than the original annotation process.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p113.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p113.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p113.pdf",
+  "inventory_title": "Social Human Robot Embodied Conversation (SHREC) Dataset: Benchmarking Foundational Models’ Social Reasoning",
+  "source_kind": "official proceedings PDF"
+}

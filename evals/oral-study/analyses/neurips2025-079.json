@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-079",
+  "title": "Task-Optimized Convolutional Recurrent Networks Align with Tactile Processing in the Rodent Brain",
+  "pdf_sha256": "69ab77bd151dca672802349b355ff9c45c941790dac47d2bfe8e23faf92262c2",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A tactile modeling gap motivates simulated sensory data and a structured architecture search. Classification and neural alignment results lead to an SSL interpretation and broad neuroscience/robotics implications. Seven sentences have a recognizable progression, but the closing robotics promise goes beyond measured robot behavior.",
+  "introduction_argument": "Animal whisker sensing narrows toward computational models constrained by tactile tasks and neural recordings. A substantial survey of robotic sensor hardware interrupts that line before the computational gap is recovered. Simulation enables broad training variation; neural comparison tests whether task performance also predicts biological alignment.",
+  "decisive_connection": "A tactile classifier can perform well without matching neural representations, so task performance and neural similarity need separate measurements and a direct comparison.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What sensory variation is generated?",
+      "visual_design": "Whisker geometry, sweep controls, force/torque grid and small SVM comparison share one panel sequence.",
+      "text_relationship": "Makes the data-generating intervention concrete.",
+      "scope_or_issue": "SVM checks up to four classes, not the full 117-category task; printed body contains an unresolved 30/33-whisker edit."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which architecture and objective choices are compared?",
+      "visual_design": "Encoder, attender and decoder stages accompany modality-specific augmentation cartoons.",
+      "text_relationship": "Operationalizes the architecture search and why image augmentations can be inappropriate.",
+      "scope_or_issue": "Encoder/attender are alternative modules, not all simultaneously required; tactile flips are acknowledged approximations."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How well do model representations match recorded responses?",
+      "visual_design": "Six real/simulated stimulus conditions sit above trained/untrained model bars and animal reference values.",
+      "text_relationship": "Separates architectural bias from training and defines the neural comparison.",
+      "scope_or_issue": "Noise-corrected RSA correlation is not raw explained variance; six stimuli and filtered neurons limit breadth. Mean and maximum inter-animal references differ."
+    },
+    {
+      "id": "Figure 5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does classification performance track neural alignment?",
+      "visual_design": "SSL/supervised scatter plots accompany augmentation ablations.",
+      "text_relationship": "Tests the link between the two evaluation objectives.",
+      "scope_or_issue": "Plot reports r=0.60 while caption/text say 0.59; correlation is not a causal neural mechanism or demonstrated robot capability."
+    }
+  ],
+  "transferable_lesson": "Connect interdisciplinary motivation through a shared measurable question. Keep model performance, representational alignment and biological or robotic implications distinct; remove hardware catalogs that do not advance that question.",
+  "limits": "Complete abstract/introduction pp.1–2, related work and relevant methods/results/discussion pp.3–9 read; Figures 1,2,4,5 viewed. Neural reliability correction, model selection and biological causal claims not independently validated.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/639fa41231488ce73d8c4d6bb2886e81-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Task-Optimized Convolutional Recurrent Networks Align with Tactile Processing in the Rodent Brain",
+  "source_kind": "official proceedings PDF"
+}

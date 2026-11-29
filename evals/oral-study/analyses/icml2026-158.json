@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-158",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from neural algorithmic reasoning to the gap between expressivity and learnability, then offers sufficient generalization conditions, architectural limits, a sharper shortest-path construction, and empirical support.",
+  "introduction_argument": "Applications motivate graph networks, while classical algorithms provide controlled primitives rather than replacement targets. Prior empirical and representation results leave worst-case extrapolation unresolved. A restricted earlier theorem motivates broadening the framework and making its regularizer trainable.",
+  "decisive_connection": "Finite covers plus controlled Lipschitz certificates extend small training error across the input space. Distinguishability constrains possible targets; failing the framework's covering condition alone does not prove unlearnability. The constructive shortest-path result concerns K relaxation steps, not unrestricted algorithm completion at fixed depth.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can finitely many examples constrain unseen graphs?",
+      "visual_design": "Covering neighborhoods, training samples, hypothesis functions, and loss arrows accompany a graph-to-computation-tree example.",
+      "text_relationship": "The picture links the abstract theorem to graph representations and its two error controls.",
+      "scope_or_issue": "A conceptual proof guide; constructing general covers and bounding certificates remain assumptions."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can optimization reach the sufficient regime in a concrete case?",
+      "visual_design": "A logarithmic plot overlays training loss and two graph-size test curves with a shaded certified band.",
+      "text_relationship": "Empirical convergence complements the conditional theorem without supplying an optimization guarantee.",
+      "scope_or_issue": "Smoothed curves illustrate fixed-step shortest-path experiments; adjacent tables add three-seed comparisons."
+    }
+  ],
+  "transferable_lesson": "Separate representability, a sufficient learning certificate, and whether optimization achieves it.",
+  "limits": "Complete opening and main argument read; both main figures viewed. Appendix proofs unverified. Cover construction, bounded certificates, fixed depth, and exponential training parameters restrict applicability.",
+  "title": "Which Algorithms Can Graph Neural Networks Learn?",
+  "pdf_sha256": "1bf8b84303ff87a9cb619f2df291bed10cdd80f69eab88319c4ff9a19884919e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wittig26a/wittig26a.pdf",
+  "inventory_title": "Which Algorithms Can Graph Neural Networks Learn?",
+  "source_kind": "official proceedings PDF"
+}

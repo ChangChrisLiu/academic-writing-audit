@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-033",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A training-regime mismatch motivates questioning AdamW; component analysis suggests SGD, experiments establish competitiveness, and unexpectedly sparse updates open a second explanatory question.",
+  "introduction_argument": "The introduction first distinguishes on-policy learning and sparse environmental feedback from supervised prediction. Prior geometric observations make inherited optimizer choices questionable. Removing momentum and adaptivity becomes a concrete test, followed by performance, update structure, and memory implications.",
+  "decisive_connection": "The same optimizer decomposition supports both the performance comparison and the explanation of sparse updates, linking a practical simplification to a mechanistic research question.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Can SGD actually learn comparably?",
+      "visual_design": "Four aligned training/validation curves cover mathematics and coding, retaining optimizer colors and explicit learning rates.",
+      "text_relationship": "Makes the surprising empirical premise visible before the hypothesis discussion.",
+      "scope_or_issue": "Single plotted trajectories have no uncertainty bands; benchmark tables carry broader comparisons."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why reconsider adaptive scaling?",
+      "visual_design": "Overlaid histograms compare log second-moment roots with raw-scale summary statistics.",
+      "text_relationship": "Motivates component ablation.",
+      "scope_or_issue": "Smaller absolute dispersion alone does not establish that relative parameter scaling is unnecessary."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Are sparse changes confined to selected layers?",
+      "visual_design": "Two layerwise sparsity plots preserve optimizer colors.",
+      "text_relationship": "Shows distributed sparsity across model depth.",
+      "scope_or_issue": "Truncated vertical axes emphasize differences; sparsity is threshold-dependent."
+    }
+  ],
+  "transferable_lesson": "Separate a striking empirical answer from its plausible mechanism, then choose ablations that interrogate both.",
+  "limits": "Full Abstract/Introduction and main pages 3–8 read; Figure 4 caption/text only, appendices unreviewed. Sparsity uses a 1e-5 threshold and bfloat16 rounding. Tested RLVR settings do not establish universal optimizer superiority.",
+  "title": "Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs",
+  "pdf_sha256": "ab40852e63d42bc716e13ca6334fe2712f988f0d7d28e705ac6ba014a53a2ed2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mukherjee26c/mukherjee26c.pdf",
+  "inventory_title": "Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs",
+  "source_kind": "official proceedings PDF"
+}

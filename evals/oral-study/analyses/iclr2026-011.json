@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-011",
+  "title": "AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "end": "p4 before Section 2 Related Work"
+  },
+  "abstract_progression": "Scientific agents proliferate, but five evaluation deficiencies obstruct comparison. Principles become a task suite, controlled environment, toolkit and baselines; broad evaluation shows substantial remaining gaps.",
+  "introduction_argument": "The reader's agent-selection problem motivates rigor. Each diagnosed confound maps to a released component: standard tools, cost accounting, decoupled interfaces, product-informed tasks and diverse baselines. The conclusion promises ongoing measurement rather than declaring scientific assistance solved.",
+  "decisive_connection": "An agent's score reflects information access and spending as well as reasoning. The contribution makes these conditions explicit so capability comparisons can be interpreted rather than merely ranked.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What must be controlled and recorded?",
+      "visual_design": "Agent/LLM cards connect to shared tools and task/rubric cards, ending in an accuracy-versus-cost schematic.",
+      "text_relationship": "Condenses the introduction's multiple artifacts into one evaluation contract.",
+      "scope_or_issue": "The schematic is an ideal controlled setup; actual agents include custom tooling categories."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which agents offer useful quality at a given cost?",
+      "visual_design": "Five category panels plot marked agents against logarithmic dollar cost, with error bars and dotted Pareto frontiers.",
+      "text_relationship": "Operationalizes cost-aware comparison and exposes differing strengths across research activities.",
+      "scope_or_issue": "Frontiers concern tested agents, not universal optima. Adjacent tooling metadata remains necessary; normalized model cost excludes engineering effort."
+    }
+  ],
+  "transferable_lesson": "Let evaluation principles determine the result axes, and retain metadata for conditions the plot cannot control.",
+  "limits": "Figures 3–10 caption-only; Tables 1 and 3 visually checked. Suite is weighted toward computer science; rubric judgments are operational measures. April 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "5bf79b03472bfb22b7826c62206bd0dfafaa849920888210c1ae31c0eed2df33",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.21652v2",
+  "inventory_title": "AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite",
+  "source_kind": "author version; accepted final text not verified"
+}

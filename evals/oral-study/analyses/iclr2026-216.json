@@ -1,0 +1,74 @@
+{
+  "id": "iclr2026-216",
+  "title": "WAFT: Warping-Alone Field Transforms for Optical Flow",
+  "pdf_sha256": "b1d180e91b4c9c8ca357471f04d9077ca8ca1734c255db34436f0533741ae4bf",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract challenges cost-volume necessity, introduces high-resolution warping as the replacement, and ties architectural simplicity to accuracy, memory, and speed evidence.",
+  "introduction_argument": "The Introduction converts a standard design choice into a bottleneck: costly similarity volumes force low-resolution indexing. Fetching the current correspondence’s feature reduces that cost, enabling finer spatial information. Standard pretrained components then make the simplified design useful beyond one backbone.",
+  "decisive_connection": "The argument is not simply fewer operations; saved memory permits higher-resolution indexing, which addresses the boundary errors motivating the change.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What remains after removing cost volumes?",
+      "visual_design": "An input encoder feeds two features into a warping node and recurrent flow-update loop.",
+      "text_relationship": "Caption and Section 4 specify iterative indexing and reuse of standard encoder/update components.",
+      "scope_or_issue": "The simplified diagram omits hidden-state and prediction-head details supplied in the body."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What information does warping retain compared with cost volumes?",
+      "visual_design": "Three matched pixel grids reduce all-pixel links to neighborhood links to one correspondence.",
+      "text_relationship": "Section 3.3 explains that explicit similarity search is traded for feature fetching and transformer-mediated long-range reasoning.",
+      "scope_or_issue": "The diagram explains computational structure, not a measured accuracy advantage."
+    }
+  ],
+  "transferable_lesson": "Trace a conventional module’s resource cost to a representational compromise, then show how removing it changes what information the model can retain.",
+  "limits": "February 2026 author version. Long-range attention remains crucial; warping alone is not the entire reasoning mechanism. Benchmark leaders vary with pretrained backbone and configuration. Qualitative result Figures 3–4 were caption-only; selected diagrams do not independently establish runtime ratios.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=HTqGE0KcuF",
+  "source_pdf_url": "https://arxiv.org/pdf/2506.21526v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2506.21526v3",
+  "author_version_updated": "2026-02-06T18:23:11Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2506.21526v3",
+  "inventory_title": "WAFT: Warping-Alone Field Transforms for Optical Flow",
+  "source_kind": "author version; accepted final text not verified"
+}

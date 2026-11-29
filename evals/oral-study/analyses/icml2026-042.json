@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-042",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Iterative diffusion cost motivates quantization, whose accumulating errors motivate a propagation model. A timestep-aware correction follows, ending with fidelity improvement and small runtime overhead.",
+  "introduction_argument": "The introduction separates expensive network evaluation from repeated denoising, then distinguishes local quantization error from trajectory drift. It argues that improving each step alone leaves a missing propagation problem. The proposed sequence is analytical recurrence, tractable approximation, and an online correction compatible with existing quantizers.",
+  "decisive_connection": "Estimate quantization error through calibrated timestep/channel coefficients and recent quantized outputs, making cumulative compensation possible without rerunning a floating-point model during inference.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does a local approximation become a trajectory-level error?",
+      "visual_design": "Aligned full-precision, quantized, and corrected chains share timestep notation; a second panel depicts diverging and redirected paths from noise to data.",
+      "text_relationship": "Separates immediate error, accumulated displacement, and correction in the same visual vocabulary as the equations.",
+      "scope_or_issue": "The trajectory drawing is conceptual; convergence toward the reference is not measured there."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What visible changes remain after quantization and compensation?",
+      "visual_design": "Two prompt rows align full-precision images with four quantization alternatives at equal display size.",
+      "text_relationship": "Illustrates content/fidelity effects alongside aggregate quantitative tables.",
+      "scope_or_issue": "Selected examples retain noticeable differences; captions supply prompts but not uncertainty or a representative sampling argument."
+    }
+  ],
+  "transferable_lesson": "For iterative systems, draw both the local operation and its accumulated consequence so the proposed intervention has a clear target.",
+  "limits": "Full Abstract/Introduction and pages 3–7 read; both main figures viewed, appendix visuals/proofs unreviewed. Practical correction uses first-order linearization, Jacobian neglect, temporal locality, and calibrated error proxies; it is not exact recovery of the nonlinear trajectory.",
+  "title": "Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion Models",
+  "pdf_sha256": "be9588f472c1c392953344724d8256c4bc3bef440258062d68d9dc349bf2396e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26fv/liu26fv.pdf",
+  "inventory_title": "Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion Models",
+  "source_kind": "official proceedings PDF"
+}

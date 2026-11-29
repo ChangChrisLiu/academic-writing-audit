@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-060",
+  "title": "From Markov to Laplace: How Mamba In-Context Learns Markov Chains",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Before Section 2 Problem Setup on page 3; includes Section 1.1 Related Work."
+  },
+  "abstract_progression": "Efficient architectures lack a mechanistic account; random Markov prediction reveals Laplacian smoothing, prompting representation theory that identifies convolution and connects experiments to an optimal statistical estimator.",
+  "introduction_argument": "The paper chooses a tractable distribution with known optimal predictions instead of making broad architectural rankings. Empirical estimator matching leads to component ablations, a first-order constructive theorem, higher-order limits, and broader-language probes.",
+  "decisive_connection": "Each sequence has its own transition law, requiring contextual counting. Convolution exposes local transitions, recurrence accumulates counts, and selective readout retrieves the relevant row before smoothing.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does the trained predictor resemble the known estimator?",
+      "visual_design": "A fixed-sequence probability trace overlays the optimal curve; adjacent grouped bars summarize L1 discrepancies across Markov orders with five-run deviations.",
+      "text_relationship": "Local behavior and aggregate error jointly motivate studying the implementation mechanism.",
+      "scope_or_issue": "Nonzero empirical deviations are not exact equality; these synthetic comparisons do not establish general architectural superiority."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which component and memory window matter?",
+      "visual_design": "Removal and simplification curves contrast with a window-by-order bar plot showing thresholds near order plus one.",
+      "text_relationship": "Ablations motivate the counting construction and distinguish recurrence from sufficient local context.",
+      "scope_or_issue": "The axis says test loss, but the body defines distance from optimal loss; near-zero values are not zero prediction entropy."
+    }
+  ],
+  "transferable_lesson": "Use a known statistical target to connect observed behavior, targeted ablation and constructive explanation, while keeping learnability distinct from representability.",
+  "limits": "June 2026 conference revision. Figure 2 caption-only; later visuals uninspected. The main exact construction uses simplified MambaZero and L1 normalization; minimax optimality is asymptotic.",
+  "pdf_sha256": "bf21d06c28a6a2d5cdc7ed11900dee8bb6940485f30c3415d24368c3d06310a0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2502.10178",
+  "inventory_title": "From Markov to Laplace: How Mamba In-Context Learns Markov Chains",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-075",
+  "title": "NitroGen: An Open Foundation Model for Generalist Gaming Agents",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Approach."
+  },
+  "abstract_progression": "Introduces a large vision-action model through three linked resources: mined action-labeled video, a common evaluation harness, and behavior cloning. Transfer gains and release scope close the abstract.",
+  "introduction_argument": "Generalist action learning lacks diverse labels; game-specific APIs, simulators, and costly demonstrations each restrict scaling. Input overlays supply recoverable actions, a common harness enables evaluation, and pretraining is tested through adaptation to held-out games.",
+  "decisive_connection": "The scalable supervision source makes the model feasible; held-out-game fine-tuning tests whether that source yields reusable skills rather than merely broad training coverage.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do data, agent, and evaluation fit together?",
+      "visual_design": "Three colored columns link game screenshots, a vision-encoder/action-DiT loop, and extracted controller overlays.",
+      "text_relationship": "Makes the three contribution dependencies explicit.",
+      "scope_or_issue": "The caption's zero-shot wording concerns no game-specific fine-tuning; it must not imply robust unseen-game play."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does pretraining improve adaptation under matched downstream budgets?",
+      "visual_design": "Paired bars compare fine-tuning and scratch across data quantities and combat/navigation/game-specific tasks.",
+      "text_relationship": "Directly supports transfer while showing gains vary by task.",
+      "scope_or_issue": "The 52% is a relative combat improvement, not percentage points or an all-task average. Two held-out games and no displayed uncertainty limit breadth."
+    }
+  ],
+  "transferable_lesson": "Separate training diversity, untuned performance on known environments, and adaptation to unseen environments in both prose and figures.",
+  "limits": "Figures 2–6 caption starts only; selected transfer/limitations prose read. No language following, long-horizon planning, or robust unseen-game zero-shot claim is supported. Overlay delays and gamepad/action-game bias remain. PDF syntax warnings did not prevent legible selected renders.",
+  "pdf_sha256": "0e7cd2c59cbe90d04326396cb277d52693577be753c190b339a844d617a91b76",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Magne_NitroGen_An_Open_Foundation_Model_for_Generalist_Gaming_Agents_CVPR_2026_paper.pdf",
+  "inventory_title": "NitroGen: An Open Foundation Model for Generalist Gaming Agents",
+  "source_kind": "official proceedings PDF"
+}

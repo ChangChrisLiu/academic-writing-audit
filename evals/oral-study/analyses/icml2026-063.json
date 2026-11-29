@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-063",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Architectural characteristics are proposed to predict output accessibility. Packing bounds yield prompt-length scaling and exponentially shrinking accessible fractions, followed by empirical threshold comparisons and implications for copying.",
+  "introduction_argument": "Abrupt failures on simple sequence tasks motivate an architectural explanation independent of training quality. The introduction shifts from universal approximation to bounded representations at finite precision, then uses soft-prompt optimization as an operational accessibility probe.",
+  "decisive_connection": "Greedy-output regions partition prompt space, while finite precision limits how many robustly distinct regions fit. Counting possible token strings gives an upper bound on their accessible fraction. The unlimited-prompt extension requires an additional, explicitly nontrivial Wasserstein-precision assumption; it is not a consequence of ordinary floating-point arithmetic alone.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is an output region?",
+      "visual_design": "A colored plane through three actual prompt embeddings labels next-token argmax cells.",
+      "text_relationship": "It makes the partition underlying the packing argument visible.",
+      "scope_or_issue": "One-token decoder geometry does not itself display whole-sequence prompt regions."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does accessible length scale with prompt budget?",
+      "visual_design": "Natural-text and random-target success curves share memory-length colors; fitted midpoint lengths are plotted against memory count.",
+      "text_relationship": "Sharp transitions and approximately linear midpoints support the predicted scaling pattern.",
+      "scope_or_issue": "Optimization failure is not proof that no prompt exists; twenty targets estimate each condition."
+    }
+  ],
+  "transferable_lesson": "Connect an abstract counting argument to a measurable threshold, while preserving the distinction between impossibility and unsuccessful search.",
+  "limits": "Figures 3–4 and appendix figures were not visually inspected; proofs beyond main statements unreviewed. Accessibility is robust greedy generation, not impossibility of every stochastic output. The text explicitly allows some arbitrarily long accessible sequences.",
+  "title": "How Many Different Outputs Can a Transformer Generate?",
+  "pdf_sha256": "f8bf26170b86d7173fdf924544bacba17098a601dabb926d4de0a56d74e3ecba",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/meyer26a/meyer26a.pdf",
+  "inventory_title": "How Many Different Outputs Can a Transformer Generate?",
+  "source_kind": "official proceedings PDF"
+}

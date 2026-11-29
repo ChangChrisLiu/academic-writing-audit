@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-125",
+  "title": "AxisGuide: Grounding Robot Action Coordinate System in RGB Observations for Robust Visuomotor Manipulation",
+  "pdf_sha256": "02db9e8015ebaf512200854b7baf76437d05808c3083aa10f2f2f46e325056ba",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Spatial failures despite stable task semantics motivate explicit image-space action coordinates. Projected base axes augment RGB inputs; simulation and hardware evaluations test improved execution.",
+  "introduction_argument": "The Introduction isolates object-position changes while holding the instruction and appearance stable, then interprets failure as missing coordinate grounding. Because the robot base can be invisible or ambiguous, rendered axes supply a reference that behavior cloning otherwise must infer.",
+  "decisive_connection": "The opening spatial success maps motivate the missing reference, while the method diagram explains exactly what additional information the policy receives.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where does the baseline fail under the proposed controlled shift?",
+      "visual_design": "Paired camera inputs lead to matched workspace maps with training squares, success dots, failure crosses, and a highlighted unseen region.",
+      "text_relationship": "The Introduction describes the location-only test; later text supplies rollout counts and numerical gains.",
+      "scope_or_issue": "The displayed failures support the motivation but do not uniquely diagnose internal action understanding."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are robot coordinates made visible to each camera?",
+      "visual_design": "Two camera branches transform base axes, project them at the gripper, and concatenate separate cue images before one policy.",
+      "text_relationship": "The caption identifies geometry inputs; equations specify normalized projected translations and six-channel observations.",
+      "scope_or_issue": "The cues encode translation directions; rotation understanding is not separately visualized."
+    }
+  ],
+  "transferable_lesson": "Make the motivating distribution shift observable, then show the exact information added to address it.",
+  "limits": "RGB operation still requires camera calibration and end-effector pose. Increased task success supports the intervention, while the stronger cognitive diagnosis remains an interpretation.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p125.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p125.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p125.pdf",
+  "inventory_title": "AxisGuide: Grounding Robot Action Coordinate System in RGB Observations for Robust Visuomotor Manipulation",
+  "source_kind": "official proceedings PDF"
+}

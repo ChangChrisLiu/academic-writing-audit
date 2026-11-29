@@ -1,0 +1,63 @@
+{
+  "id": "iclr2026-046",
+  "title": "Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Preliminaries on page 2."
+  },
+  "abstract_progression": "Generative bidding's feedback-free imitation motivates an evaluator, constrained policy improvement, a practical regularizer, and simulated/real-system validation.",
+  "introduction_argument": "Offline RL provides optimization but unstable bootstrapping; generative planning provides stability but unreliable extrapolation. The proposed combination requires both a reward signal and restrictions that keep its extrapolated scores credible.",
+  "decisive_connection": "The evaluator-bias decomposition motivates two distinct controls: fidelity near observed conditions and sensitivity to requested quality. This makes constraints consequences of the identified failure rather than arbitrary penalties.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where is exploration meant to remain reliable?",
+      "visual_design": "Offline points, nested neighborhoods, and divergent improvement arrows distinguish constrained exploration from evaluator-only extrapolation.",
+      "text_relationship": "Geometrizes the two terms of the preceding bound.",
+      "scope_or_issue": "The contour landscape is schematic, not measured trajectories."
+    },
+    {
+      "id": "3",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What failure do constraints prevent?",
+      "visual_design": "Three time-series overlays annotate concentration spikes, backward tilt, and low spending against an offline reference.",
+      "text_relationship": "Gives operational meaning to risky generations.",
+      "scope_or_issue": "Selected cases establish failure types, not their prevalence."
+    },
+    {
+      "id": "4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Is evaluator smoothness plausible?",
+      "visual_design": "A sampled-value histogram marks the reference Lipschitz value.",
+      "text_relationship": "Checks a theoretical premise empirically.",
+      "scope_or_issue": "Sampled tails exceed the reference; this is not a global certificate."
+    },
+    {
+      "id": "5",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does the planner meet its constraint?",
+      "visual_design": "A paired histogram marks data-derived and chosen thresholds.",
+      "text_relationship": "Extends the premise check to the planner.",
+      "scope_or_issue": "Reported maximum 0.56 exceeds the 0.50 setting."
+    }
+  ],
+  "transferable_lesson": "Pair a theoretical neighborhood diagram with concrete failures and measured assumption diagnostics, keeping their evidential strengths separate.",
+  "limits": "Figures 2 and 6–11 caption-only. June 2026 conference-labeled version; proofs and deployed-system safety not independently audited.",
+  "pdf_sha256": "e1be0d4e7c74760a6d336a520c9c05e3407d76f41509d81448fe6461261d4311",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.15927",
+  "inventory_title": "Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search",
+  "source_kind": "author version; accepted final text not verified"
+}

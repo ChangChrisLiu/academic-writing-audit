@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-128",
+  "title": "On the Reasoning Abilities of Masked Diffusion Language Models",
+  "pdf_sha256": "ee45f751658ba873ba67037a9c02763e5e8c3730b06db2a526d8f7263c36645a",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract moves from parallel text generation to the unknown reasoning capabilities, a formal comparison framework, equivalence results and classes with fewer sequential steps. It specifies finite precision and logarithmic width, which are essential scope rather than removable defensive detail.",
+  "introduction_argument": "The introduction begins with decomposable arithmetic, contrasts sequential generation, then distinguishes prior distribution-modeling limitations from computational expressivity. Connections to chain of thought and padded looped transformers organize the results. Five takeaways are connected by simulations, although their serial presentation is longer than the central dependency needs. The final paragraph usefully explains why discrete communication between rounds incurs output-space costs.",
+  "decisive_connection": "Parallel updates can reduce sequential depth only when intermediate information can be represented and carried between rounds; comparisons must account for output space, precision and the allowed unmasking planner.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which reasoning models can simulate which others, at what cost?",
+      "visual_design": "A directed graph labels inclusions with theorem references, extra steps or output space; colors distinguish source and target restrictions.",
+      "text_relationship": "Compresses several theorem relationships into an inspectable map.",
+      "scope_or_issue": "Arrow direction denotes expressivity inclusion, not data flow. Strict separation also uses the complexity assumption stated with Corollary3.7, not a universal empirical speed claim."
+    },
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do step and padding budgets change the computable problem class?",
+      "visual_design": "A second graph links models to circuit classes and regular languages with edge-specific budgets.",
+      "text_relationship": "Locates the model comparisons within standard complexity results.",
+      "scope_or_issue": "Conditions on output space and uniform finite-precision families must travel with the conclusion."
+    },
+    {
+      "id": "Figure 3",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can independent subexpressions be evaluated in parallel?",
+      "visual_design": "An arithmetic tree aligns with rows of masked symbols and a sequential trace below.",
+      "text_relationship": "Gives intuition for the opening’s parallelism claim before the formal model.",
+      "scope_or_issue": "Three versus eleven illustrated steps are not measured latency or a learned-model benchmark."
+    }
+  ],
+  "transferable_lesson": "Theory visuals should encode the relation and its conditions, while a small worked example supplies intuition. Keep expressivity, learnability and runtime as separate claims.",
+  "limits": "Full Abstract/Introduction pages1–3 and results6–8 read; Figures1–3 viewed. The idealization permits a planner, resampling and resource overheads; it does not show training finds the constructions. Strict separation relies on TC0 differing from NC1. No experimental speedup or full proof verification performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.13117v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "On the Reasoning Abilities of Masked Diffusion Language Models",
+  "source_kind": "author version; accepted final text not verified"
+}

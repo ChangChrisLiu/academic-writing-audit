@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-152",
+  "title": "Quantitative Bounds for Length Generalization in Transformers",
+  "pdf_sha256": "f3742da7cf5293d34a69661b0e9f1bb974d4805ff7a6498779d383598018a36f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract defines length generalization, identifies the absence of a quantitative threshold in prior existence results, and supplies bounds organized by attention precision and depth. A shared simulation principle explains the result before empirical support. Seven sentences end with broad significance rather than the most precise conditional answer.",
+  "introduction_argument": "The introduction moves from variable task behavior through a prior formal existence theorem to the missing training-length bound. It states agreement between two limit transformers on short inputs as the mathematical question, distinguishes regimes, and explains the simulation argument joining them. The proof idea provides continuity across a dense inventory of theorem settings.",
+  "decisive_connection": "If a long input can be simulated by a short input that preserves both models’ outputs, agreement on short inputs extends to long inputs under the stated model conditions.",
+  "figures": [
+    {
+      "id": "Figures 2 and 3",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "Do synthetic tasks exhibit the length trends and attention regime motivating the theory?",
+      "visual_design": "Loss curves vary test/training length and period; a separate attention plot compares relevant and irrelevant positions with a uniform-reference line.",
+      "text_relationship": "Separates predicted behavior from a check of the hard-attention approximation.",
+      "scope_or_issue": "Finite experiments support qualitative trends, not arbitrary-length guarantees or successful optimization for every training procedure."
+    },
+    {
+      "id": "Figure 4",
+      "page": 12,
+      "visually_inspected": true,
+      "reader_question": "How do vocabulary and task complexity affect two-layer generalization?",
+      "visual_design": "Three panels distinguish test-length plateau, vocabulary-size dependence and k-gram dependence.",
+      "text_relationship": "Connects a formal complexity measure to controlled synthetic task parameters.",
+      "scope_or_issue": "The caption calls trends monotonic, although individual empirical points fluctuate. Conditions exclude unrestricted deep transformers; the theorem presumes short-input agreement rather than guaranteeing training finds it."
+    }
+  ],
+  "transferable_lesson": "Build a theory opening around the unresolved quantitative question and a common proof idea. Use separate visuals for behavioral consequences and premise checks, retaining conditional scope.",
+  "limits": "Complete Abstract/Introduction pp1–2, theorem/proof sketch p9 and experimental interpretation pp10–12 read; Figures2–4 inspected. Full proofs and finite/infinite precision assumptions not independently proved. Author version arXiv2510.27015v1; accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.27015v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Quantitative Bounds for Length Generalization in Transformers",
+  "source_kind": "author version; accepted final text not verified"
+}

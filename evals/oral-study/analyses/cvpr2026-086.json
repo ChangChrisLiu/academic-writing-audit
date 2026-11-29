@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-086",
+  "title": "PixelDiT: Pixel Diffusion Transformers for Image Generation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2, before 2. Related Works."
+  },
+  "abstract_progression": "Lossy pretrained autoencoders constrain generation; dual-level transformers recover direct pixel modeling without full-resolution attention costs; class-conditioned and megapixel text results establish feasibility.",
+  "introduction_argument": "The introduction first makes reconstruction loss consequential for editing, then exposes the pixel alternative's compute/detail tradeoff. Patch semantics, pixel modulation, and token compaction each answer a different part of that tradeoff.",
+  "decisive_connection": "Removing an external autoencoder becomes credible only when the architecture explains how pixel fidelity survives affordable attention.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What practical information does the latent bottleneck lose?",
+      "visual_design": "A large generation gallery precedes matched bicycle-to-motorcycle edits, wall-text enlargements, and VAE reconstruction crops.",
+      "text_relationship": "The crops connect an intermediate reconstruction failure to background corruption after editing; the gallery separately establishes range.",
+      "scope_or_issue": "Same FlowEdit setting does not control model training differences; selected examples cannot establish universal editing superiority."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How is direct pixel modeling computationally possible?",
+      "visual_design": "Parallel patch/pixel paths converge through conditioning; an expanded PiT block places compression around attention and pixel-specific modulation around updates.",
+      "text_relationship": "The diagram assigns the introduction's semantic, detail, and cost problems to concrete operations; neighboring ablations report an uncompacted out-of-memory variant.",
+      "scope_or_issue": "End-to-end pixel modeling still contains learned internal compression; schematic arrows do not measure fidelity."
+    }
+  ],
+  "transferable_lesson": "Show the lost information at the intermediate bottleneck before showing downstream failure, then map each architectural choice to the constraint it resolves.",
+  "limits": "Figures 3–5 caption/text only. Method 3.1–3.2 read; appendix examples and benchmark protocols not audited. Equation extraction contains control characters; inspected diagrams are legible.",
+  "pdf_sha256": "689a8a4de1c51c72dee3bc90b3ea8fe6ee68c86c76ce364fbdf47dee65a494d1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yu_PixelDiT_Pixel_Diffusion_Transformers_for_Image_Generation_CVPR_2026_paper.pdf",
+  "inventory_title": "PixelDiT: Pixel Diffusion Transformers for Image Generation",
+  "source_kind": "official proceedings PDF"
+}

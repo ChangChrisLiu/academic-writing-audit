@@ -1,0 +1,30 @@
+{
+  "id": "icml2026-036",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Normative justification motivates expanding DPO beyond its specific choice model. The abstract previews a reconstructed framework, independent design freedoms, nonconvex losses, covered extensions, and a deliberately modest experiment.",
+  "introduction_argument": "DPO joins broad proper-loss theory to a narrow Bradley–Terry–Luce model. The introduction asks both how to generalize that human-choice connection and what algorithmic freedom follows. Lotteries replace an unsuitable solvability assumption; three independent components then support claims about loss design, abstention, margins, and length correction.",
+  "decisive_connection": "The proper loss hidden between a monotone training objective and a choice link can absorb their differences. Theorem 4.3 therefore decouples compatible analytical choices from a particular human-choice model; convexity is unnecessary, while monotonicity remains required.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can the enlarged design space produce a workable example beyond familiar DPO losses?",
+      "visual_design": "Nonconvex saturating loss curves are paired with a three-row win-rate table against exponential loss.",
+      "text_relationship": "Provides an existence-style practical illustration after the theoretical argument, rather than serving as its proof.",
+      "scope_or_issue": "Two settings exceed 50%, one does not. Two-run averages and a model judge support limited illustration, not general superiority; small grayscale curves require careful reading."
+    }
+  ],
+  "transferable_lesson": "For a theory paper, organize the introduction around the new freedom a theorem permits, then give an experiment proportionate to that claim.",
+  "limits": "Full Abstract/Introduction and main pages 3–9 read. Only one main figure exists; no second empirical visual is needed for the central theorem. Appendix proofs and larger plots were not audited. Normative compatibility is conditional on the stated axioms, not empirical validation of human behavior.",
+  "title": "DPO Unchained: Your Training Algorithm is Secretly Disentangled in Human Choice Theory (and Its Loss' Convexity is Dispensable)",
+  "pdf_sha256": "6a9c7805f48058f9984e0670414b325a10d1db5ecf63c58dddc3cea90c56ad01",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bi/zhou26bi.pdf",
+  "inventory_title": "DPO Unchained: Your Training Algorithm is Secretly Disentangled in Human Choice Theory (and Its Loss' Convexity is Dispensable)",
+  "source_kind": "official proceedings PDF"
+}

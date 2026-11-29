@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-068",
+  "title": "GLASS Flows: Efficient Inference for Reward Alignment of Flow and Diffusion Models",
+  "pdf_sha256": "f9cb2a1d064bca998f2ce0a86fdf38034a8ef83aa570816a90611ff40f89e352",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract locates inference alignment inefficiency in a shared transition-sampling operation, then proposes an inner flow derived from a pretrained model. It ends with text-to-image results, although eliminating a trade-off is broader than the particular tested settings.",
+  "introduction_argument": "After broad generative-model context, the introduction explains why stochastic branching is needed for alignment and why deterministic ODE trajectories cannot supply it directly. This dilemma motivates random initial conditions followed by an inner deterministic flow. The end repeats four contributions, while the later motivation section usefully shows the same primitive inside SMC, search and guidance.",
+  "decisive_connection": "The contribution is a better shared sampling primitive, so its relevance follows from the dependency of several alignment algorithms on that primitive.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can an ODE produce stochastic conditional transitions?",
+      "visual_design": "Several randomly initialized inner paths share a conditioned outer point; a denoiser/sufficient-statistic transformation sits beside prompt-alignment examples.",
+      "text_relationship": "Makes the apparent stochasticity-efficiency dilemma and its proposed resolution legible.",
+      "scope_or_issue": "Random initialization and deterministic subsequent evolution must remain distinct; the selected outputs do not establish a universal benefit."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does better posterior sampling improve the quantity alignment needs?",
+      "visual_design": "Image recoveries precede FID and value-estimation correlation curves against simulation steps with shared method colours.",
+      "text_relationship": "Tests the primitive first and then the downstream estimator, matching the method’s dependency argument.",
+      "scope_or_issue": "The reference value is a high-budget Monte Carlo estimate, not exact ground truth. Equal steps concern the sampling comparison; broader alignment runs use different total NFEs from the base model."
+    }
+  ],
+  "transferable_lesson": "When several algorithms share a bottleneck, introduce the common operation before enumerating applications. Design experiments in the same dependency order, from primitive quality to the quantity the application consumes.",
+  "limits": "Complete Abstract/Introduction pp1–2, motivation and relevant method/results pp3–4,7–10, Figures1–2 inspected. Author-version title differs from the official inventory title with an identity decision recorded. No proof audit; zero-cost phrasing should mean no retraining or matched relevant compute, not zero inference cost.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2509.25170v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "GLASS Flows: Efficient Inference for Reward Alignment of Flow and Diffusion Models",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-068",
+    "status": "matched-work-author-version",
+    "basis": "Matching abstract, GLASS mechanism and full author list, ICLR2026 label; changed subtitle retained.",
+    "accepted_final_text_verified": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-151",
+  "title": "Q-RAG: Long Context Multi‑Step Retrieval via Value‑Based Embedder Training",
+  "pdf_sha256": "5a201afbea342c6b0bbe9ac31f22878afdaa5abefdbb47a49cd79dccd692833f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long contexts create multi-step retrieval needs; single-pass embeddings miss dependencies and LLM-driven iteration is costly. Training the embedder with value-based reinforcement learning connects retrieval to future evidence utility before long-context answer results. The abstract has seven sentences and ends on availability; a tighter version could finish on the measured context/accuracy result.",
+  "introduction_argument": "The introduction starts with context limits, distinguishes one-shot retrieval from linked evidence, then explains the costs of graph construction and query-generating agents. Value-based embedder training follows this decision problem. The joint retrieval-and-generation motivation needs the later clarification that only the embedder is trained and the reported reward uses support facts, not generated-answer quality.",
+  "decisive_connection": "A chunk matters through the evidence it enables later, so learned retrieval values condition on the query and already retrieved chunks.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does selected evidence change the next retrieval decision?",
+      "visual_design": "A recurrent diagram links query/chunk state, two embedders, Q values and next-state feedback; colors identify query and evidence.",
+      "text_relationship": "Makes retrieval sequential rather than repeated independent similarity search.",
+      "scope_or_issue": "The reward/critic and gold answer belong to training; all experiments use support-fact reward, while answer-quality reward is only proposed. A reader should not infer gold-answer access at inference."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does answer accuracy persist as context grows and reasoning becomes harder?",
+      "visual_design": "Two accuracy-versus-context panels separate the task average and the longest reasoning task; line style distinguishes fine-tuned and zero-shot methods.",
+      "text_relationship": "Tests the downstream answer consequence of learned retrieval across context length.",
+      "scope_or_issue": "Some baselines are reported from prior work, others reproduced; training and generator conditions differ. Ten-million-token evaluation is not the generator consuming the whole input."
+    }
+  ],
+  "transferable_lesson": "Connect the learned component to its actual supervision and downstream endpoint, and visibly distinguish training-only feedback from inference inputs.",
+  "limits": "Complete Abstract/Introduction pp1–2, method/reward pp3–4 and experiment setup p6 read; Figures1–2 inspected. No code reproduction, all-task result audit or accepted-final equivalence verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2511.07328v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Q-RAG: Long Context Multi‑Step Retrieval via Value‑Based Embedder Training",
+  "source_kind": "author version; accepted final text not verified"
+}

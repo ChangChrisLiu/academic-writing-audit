@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-138",
+  "title": "Learning Point Cloud Geometry as a Statistical Manifold: Theory and Practice",
+  "pdf_sha256": "dcf998cda984f70700dd301df3f1683253d3f19a474b928f2a893f1ae74232e1",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sparse, uneven LiDAR samples motivate explicit local geometry estimation. Gaussian statistical modeling yields a self-supervised covariance predictor that can enter several existing perception pipelines.",
+  "introduction_argument": "The Introduction diagnoses observation artifacts in neighborhood statistics and annotation dependence in end-to-end learning. A probabilistic geometry model is presented as the bridge between transferable structure, trainable estimation, and compatible downstream outputs.",
+  "decisive_connection": "The paper first shows why point density is not geometry, then explains how different observations can share one local distribution.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What geometry is missing from sparse observations?",
+      "visual_design": "A matched four-panel scene compares raw points, PCA-derived samples, predicted samples, and dense reference geometry.",
+      "text_relationship": "The caption discloses 300 samples per distribution; related-work prose ties PCA artifacts to viewpoint and neighborhood dependence.",
+      "scope_or_issue": "The dense-looking prediction is sampled covariance visualization, not additional measured LiDAR returns."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do observations from different frames describe the same surface?",
+      "visual_design": "A bunny surface expands into a local Gaussian and two sensor-frame patches linked through rigid transforms.",
+      "text_relationship": "The caption gives the shared-distribution intuition; equations transform means and covariances and derive correspondence residuals.",
+      "scope_or_issue": "The derivation assumes matched local observations and shared geometry, rather than arbitrary point pairing."
+    }
+  ],
+  "transferable_lesson": "Connect a visual representation to its generative meaning before presenting it as a reusable module.",
+  "limits": "Self-supervision still uses scan correspondences and noisy relative-pose observations in training. The local Gaussian geometry and pose-noise model are assumptions; practical estimation uses an approximate marginal likelihood. Downstream plots were caption-read only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p138.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p138.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p138.pdf",
+  "inventory_title": "Learning Point Cloud Geometry as a Statistical Manifold: Theory and Practice",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-088",
+  "title": "POLAR: A Portrait OLAT Dataset and Generative Framework for Illumination-Aware Face Modeling",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after contribution bullets, before 2. Related Work."
+  },
+  "abstract_progression": "Physically consistent lighting data limit portrait relighting; calibrated OLAT captures train a direction-conditioned generator; real and generated responses are presented as a scalable illumination framework.",
+  "introduction_argument": "Linear light transport explains why OLAT is useful. Limited access motivates the dataset; capture's restriction to recorded identities then motivates predicting light bases from a portrait. This second bottleneck joins the data and model contributions.",
+  "decisive_connection": "Predicting reusable single-light responses makes environment relighting a controlled recombination problem, rather than an unconstrained image-editing instruction.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do captured and generated data serve the same task?",
+      "visual_design": "Upper strips show identity, viewpoint/expression, and HDR variation; lower arrows connect an outside portrait to predicted OLATs and composed environments.",
+      "text_relationship": "The two rows distinguish the measured resource from its proposed extension beyond captured subjects.",
+      "scope_or_issue": "Selected portraits demonstrate the workflow; they do not establish population coverage or physical correctness."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What changes during the learned illumination transition?",
+      "visual_design": "Paired portraits enter a shared latent encoder, direction-conditioned U-Net and decoder; adjacent cartoons contrast aligned endpoints with noise initialization.",
+      "text_relationship": "The diagram makes pairwise supervision and retained identity intuitive; equations supply interpolation, one-step inference, and auxiliary losses.",
+      "scope_or_issue": "A latent bridge is not measured physical light transport; learned bases can contain errors despite linear recombination."
+    }
+  ],
+  "transferable_lesson": "Connect dataset and model contributions through a second limitation the dataset alone cannot remove, and visually separate observed from synthesized evidence.",
+  "limits": "Figures 2–4 and 6–9 caption/text only. Section 4 read. Uniformly lit input is assumed; one step is per direction, not an entire OLAT sequence. Release availability and iterative self-improvement were not verified.",
+  "pdf_sha256": "35b57fdaf02ec9d78ab02dd2cca193351e9cf153bd7f2a75e6aa5a67551f25bf",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_POLAR_A_Portrait_OLAT_Dataset_and_Generative_Framework_for_Illumination-Aware_CVPR_2026_paper.pdf",
+  "inventory_title": "POLAR: A Portrait OLAT Dataset and Generative Framework for Illumination-Aware Face Modeling",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-173",
+  "title": "Picasso: Holistic Scene Reconstruction with Physics-Constrained Sampling",
+  "pdf_sha256": "2856e71a3b5110e507c05c495f144cc51b9065126256c27f27428554f40c6dd4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract starts from geometric fits that fail physically, proposes scene-level reasoning, then pairs a rejection-sampling corrector with a contact-rich dataset and plausibility metric.",
+  "introduction_argument": "The Introduction uses Jenga to motivate predicting consequences through support relations. It argues that independent estimates miss interactions and competing physics penalties create poor minima, motivating constraints and contact-guided sampling instead.",
+  "decisive_connection": "A VLM contact graph is approximated as a DAG; sequential SIM(3) sampling uses fixed parent estimates to make holistic constraints computationally manageable.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What interactions should a reconstruction benchmark contain?",
+      "visual_design": "Ten textured scenes show stacked, hanging, leaning and mutually contacting household objects.",
+      "text_relationship": "The caption and dataset section explicitly identify these as ground-truth digital twins of the ten scenes.",
+      "scope_or_issue": "They are benchmark annotations, not Picasso outputs; the attractive montage cannot demonstrate reconstruction accuracy."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does refinement remove physically implausible arrangements?",
+      "visual_design": "Three rows align real images, SAM3D estimates and corrected renderings, exposing floating or intersecting objects.",
+      "text_relationship": "Section V-B connects these comparisons to geometric and simulation-plausibility metrics in Table IV.",
+      "scope_or_issue": "The qualitative improvement does not prove full equilibrium; the implemented constraints enforce sampled non-penetration and contact proximity."
+    }
+  ],
+  "transferable_lesson": "A compelling first figure may define the benchmark rather than report performance; captions must make that role explicit before later comparisons establish outcomes.",
+  "limits": "Shapes come from pretrained hypotheses, with pose/scale correction. Greedy graph inference is not global MLE; if all sixteen checked candidates fail, the best-scoring pose is returned. SPS uses short simulated rollouts with canonical mass/inertia. Physics constraints slightly worsen aggregate YCB-V ADD-S versus unconstrained sampling while improving physical metrics.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p173.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p173.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p173.pdf",
+  "inventory_title": "Picasso: Holistic Scene Reconstruction with Physics-Constrained Sampling",
+  "source_kind": "official proceedings PDF"
+}

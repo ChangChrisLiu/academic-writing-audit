@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-202",
+  "title": "Transformers are Inherently Succinct",
+  "pdf_sha256": "f4731fe6aef2926e8dcc30955ba77252201fed32a3d52389379255206b1d051b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces description length as an alternative to language-class expressivity, states exponential and double-exponential separations, supplies matching translation bounds, and connects compactness to verification hardness.",
+  "introduction_argument": "The Introduction starts from a tension: fixed-precision RNNs recognize more languages, yet transformers perform strongly. Classical logic provides an analogy separating recognizability from representation cost. The argument then names witness families, constructive upper bounds, attention-encoded counters, and EXPSPACE-complete verification. It closes by distinguishing precision assumptions across results rather than treating every architecture as interchangeable.",
+  "decisive_connection": "The decisive shift changes the comparison from which languages exist to how large their smallest descriptions must be. Existential lower-bound families and universal translation bounds answer different questions; together they constrain the gap.",
+  "figures": [],
+  "transferable_lesson": "A theoretical opening can explain why an established comparison is incomplete, introduce a sharper quantity through a familiar analogy, and disclose the assumptions needed to connect its theorem to implementation.",
+  "limits": "May 2026 author version, later than the conference. No numbered figures or tables were found in the local text; rendered pages 1 and 5 contain prose, definitions, and equations. No figure analysis is claimed. UHAT abstraction, fixed precision, encoding-size conventions, and deterministic arithmetic order qualify applicability. Worst-case succinctness does not establish learnability or practical model superiority. Proofs were sampled, not audited in full.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=Yxz92UuPLQ",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.19315v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.19315v3",
+  "author_version_updated": "2026-05-15T08:20:00Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "selected_figure_analysis_ids": [],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [],
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "visual_coverage_note": "No numbered figures/tables located; rendered opening and definition layout inspected. Figure requirement is inapplicable to this source.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.19315v3",
+  "inventory_title": "Transformers are Inherently Succinct",
+  "source_kind": "author version; accepted final text not verified"
+}

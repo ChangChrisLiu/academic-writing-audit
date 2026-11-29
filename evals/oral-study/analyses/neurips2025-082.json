@@ -1,0 +1,58 @@
+{
+  "id": "neurips2025-082",
+  "title": "TransferTraj: A Vehicle Trajectory Learning Model for Region and Task Transferability",
+  "pdf_sha256": "ec9fb2ab9597d6181429dcc403e74ecc01e200fd10476de696720433df6260f3",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Trajectory applications lead to region/task transfer needs, separate barriers, a multi-module solution and generic evaluation. The long two-paragraph abstract repeats the two transfer axes and expands acronyms/module details before the result; it is a counterexample to concise abstract writing despite a clear underlying problem.",
+  "introduction_argument": "Repeated model training motivates reusable trajectory learning. Region variation and task input/output differences justify relative/context encoding and a shared masked-recovery formulation. The main connection is sound, but repeated benefit lists and component naming obscure the common principle of preserving transferable structure.",
+  "decisive_connection": "A transferable representation alone does not provide a reusable task interface; region invariance and unified missing-information prediction address different obstacles.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do data context and task masking enter one model?",
+      "visual_design": "Spatial-context inset feeds four modalities, relative attention and expert routing, followed by modality/point recovery.",
+      "text_relationship": "Maps the two transfer requirements into specific operations.",
+      "scope_or_issue": "Caption only names the framework and leaves its argument to the body; masking/recovery examples would better expose the task unification."
+    },
+    {
+      "id": "Tables 2–4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which outcomes require fine-tuning and which transfer directly?",
+      "visual_design": "Separate variant rows and directed source-to-target region columns report task and transfer errors.",
+      "text_relationship": "Makes transfer claims conditional on training regime and target task.",
+      "scope_or_issue": "Best full-model rows include fine-tuning; without-fine-tuning rows are distinct. Intro assigns 33.68% to zero-shot, whereas results assign it to few-shot."
+    },
+    {
+      "id": "Tables 5–6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do region transfer and component ablations support the same conclusion?",
+      "visual_design": "Transfer directions and component removals are tabulated separately.",
+      "text_relationship": "Separates system transfer from within-dataset component evidence.",
+      "scope_or_issue": "Zero-shot trajectory recovery is not evaluated. Ablation TP RMSE is 197.91 versus 187.91 in Table 1; MAPE is mislabeled minutes."
+    },
+    {
+      "id": "Figure 2 and Table 7",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What explains routing and efficiency?",
+      "visual_design": "Context-density groups display activated expert sets, followed by resource comparisons.",
+      "text_relationship": "Offers a mechanism diagnostic and cost evidence.",
+      "scope_or_issue": "Activation differences do not establish causal specialization; efficiency table lacks column metric labels/units. Caption says Expect instead of Expert."
+    }
+  ],
+  "transferable_lesson": "Explain distinct obstacles through a common task representation, then separate evidence by adaptation regime. A dense module catalog and generic result ending are not writing patterns to copy from an oral paper.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant method/evaluation pp.4,6–10 read; Figures 1–2 and central result tables pp.8–10 viewed. Detailed splits, preprocessing and appendix few-shot comparisons not independently reproduced.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/9f02b7c937447b6857b21d31d5c344e6-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "TransferTraj: A Vehicle Trajectory Learning Model for Region and Task Transferability",
+  "source_kind": "official proceedings PDF"
+}

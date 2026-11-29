@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-094",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "MAS successes expose dependence on handcrafted design; five functional/structural dimensions motivate a shared optimization procedure and iterative joint improvement.",
+  "introduction_argument": "Optimizing agents individually misses collaborative context, while structure-only search leaves capabilities fixed. The introduction answers both gaps with supervised, whole-system evaluation of prompt candidates and contrastive refinement.",
+  "decisive_connection": "An agent or controller receives credit through the resulting MAS score. Alternating dimensions holds other components fixed so the comparator can propose interpretable changes; this is coordinate-style search, not simultaneous optimization.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What closes the optimization feedback loop?",
+      "visual_design": "Initializer produces a candidate column; collaboration scores feed a positive/negative pair, comparator, and returning candidate.",
+      "text_relationship": "Shows that comparison depends on evaluated system performance rather than solely LLM judgment.",
+      "scope_or_issue": "The brief caption needs the surrounding text to identify supervision and stopping rules."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does revisiting multiple dimensions help?",
+      "visual_design": "Two alternating-dimension trajectories with uncertainty bars sit above single-dimension and DyLAN baselines.",
+      "text_relationship": "Supports cumulative improvement beyond one pass and compares functional versus mixed dimension pairs.",
+      "scope_or_issue": "Test accuracy is not monotone; successive points also consume additional search effort."
+    }
+  ],
+  "transferable_lesson": "Define the object being optimized, its system-level score, and the loop linking the two before presenting aggregate gains.",
+  "limits": "Read method and main results through page 8; Figures 2–3 caption/body only. Three-run comparisons chiefly use GPT-3.5. Comparator ablation also removes refinement evaluations, so does not isolate contrastive reasoning at matched search budget. No optimality guarantee is claimed.",
+  "title": "OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration",
+  "pdf_sha256": "14e3d79ab668ce88c40d21d32b3326be3dc189ec7bcdb3d7a40c43218eee971d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26bf/li26bf.pdf",
+  "inventory_title": "OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration",
+  "source_kind": "official proceedings PDF"
+}

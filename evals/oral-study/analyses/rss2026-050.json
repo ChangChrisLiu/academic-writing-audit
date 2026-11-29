@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-050",
+  "title": "Continuum Robot Localization using Distributed Time-of-Flight Sensors",
+  "pdf_sha256": "54b71bd609d15a7ef2eaffa49afef86ae30607f4937557fc82a45f2751ca8356",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Miniaturization makes dense sensing impractical; distributed low-resolution ToF fused with a shape prior enables full-body localization, tested against geometry degeneracy and map mismatch.",
+  "introduction_argument": "The Introduction derives the sensing problem from robot size and deformation, rather than treating localization as rigid-body pose estimation. Spatial distribution and continuous-time fusion offer complementary constraints when individual sensors are uninformative. The claim is demonstrated feasibility with sparse onboard sensing, not map-independent navigation.",
+  "decisive_connection": "Weak local measurements can become informative through their shared deformable-body model and temporal coupling.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can sparse sensors observe a deforming body’s surroundings?",
+      "visual_design": "A physical robot photograph overlays green measurements and sensing frusta at multiple body locations.",
+      "text_relationship": "Caption specifies rings and sensor types, connecting hardware size to the observability argument.",
+      "scope_or_issue": "The localized example still uses a robot shape prior and environmental map."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How does prior-map mismatch affect the recovered scene?",
+      "visual_design": "Real scene, prior map, and reconstructed points form aligned columns across matched and changed environments.",
+      "text_relationship": "Body links localization degradation to reconstruction error when a large object differs.",
+      "scope_or_issue": "Reflectance and incidence also distort measurements; reconstruction quality has several causes."
+    }
+  ],
+  "transferable_lesson": "Make prior information visible beside the observed scene when robustness to prior mismatch is central.",
+  "limits": "Full abstract/Introduction read. Figure 8 also viewed: worst-case shape estimates expose local minima after sign removal. Figure 6 caption only; remaining experiments unreviewed. Onboard sensing does not remove prior-map dependence.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "8"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "8"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p050.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p050.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p050.pdf",
+  "inventory_title": "Continuum Robot Localization using Distributed Time-of-Flight Sensors",
+  "source_kind": "official proceedings PDF"
+}

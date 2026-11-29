@@ -1,0 +1,69 @@
+{
+  "id": "rss2026-011",
+  "title": "RAG-Diff: Adapting Diffusion Policies to Dynamic Constraints with Retrieval-Augmented Guidance",
+  "pdf_sha256": "d410b6248ad4a57411fdb689ba23016391e3429c11d4ac56a1d5c6b05fbe7a66",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Changing constraints expose a runtime adaptation gap; memory supplies examples and explicit annotations, two guidance paths use them, and caregiving provides heterogeneous tests.",
+  "introduction_argument": "The opening makes change within execution concrete. Prior adaptation methods are compared by responsiveness, implicit preference handling, and repeated computation. Retrieval answers recurrence; attention and differentiable objectives address different constraint forms. Caregiving then motivates specific tests rather than serving as generic application decoration.",
+  "decisive_connection": "Recalling an appropriate behavior and penalizing an explicit violation are complementary operations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes while the task remains familiar?",
+      "visual_design": "Speech bubbles over task scenes link personal requests to colored constraint categories.",
+      "text_relationship": "Examples precede formal constraints; lower sampling cartoons depict adaptation.",
+      "scope_or_issue": "Cartoons are conceptual; scenes mix simulation and hardware."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does retrieved information alter a frozen policy?",
+      "visual_design": "Matched attention matrices expose added tokens; memory branches toward snippets and constraint sketches.",
+      "text_relationship": "Method separates approximate behavioral bias from explicit value guidance.",
+      "scope_or_issue": "Gradient guidance is not a formal safety guarantee."
+    }
+  ],
+  "transferable_lesson": "Introduce each mechanism through the distinct reader problem it resolves, then preserve that distinction in arrows and examples.",
+  "limits": "Full abstract/Introduction and selected method context read. User-study outcomes and remaining figures were not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p011.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p011.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p011.pdf",
+  "inventory_title": "RAG-Diff: Adapting Diffusion Policies to Dynamic Constraints with Retrieval-Augmented Guidance",
+  "source_kind": "official proceedings PDF"
+}

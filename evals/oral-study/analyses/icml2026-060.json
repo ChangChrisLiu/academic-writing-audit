@@ -1,0 +1,21 @@
+{
+  "id": "icml2026-060",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Discretization makes accurate diffusion sampling expensive. The abstract proposes low-degree approximation combined with collocation, then states polylogarithmic accuracy dependence and dependence on support radius rather than explicit ambient dimension.",
+  "introduction_argument": "The introduction imports the low-versus-high-accuracy distinction from sampling theory and asks whether diffusion can reach the latter using score access alone. It specifies compact support convolved with Gaussian noise before stating the guarantee, distinguishes stronger density-query alternatives, and explains why taking higher order in previous bounds is insufficient.",
+  "decisive_connection": "Bounds on time derivatives along the probability-flow trajectory enable polynomial interpolation over short windows. Picard iteration then solves each window to rapidly decreasing error, while posterior stability and score-error control justify following approximate trajectories. The core sampler yields Wasserstein proximity; an additional short underdamped-Langevin procedure upgrades this to total variation under further smoothness requirements.",
+  "figures": [],
+  "transferable_lesson": "When no empirical visual is appropriate, make the proof's bottleneck and the chain from structural lemma to algorithm to guarantee explicit. Here polynomial approximability supplies the missing reason that collocation improves accuracy dependence rather than merely parallel depth.",
+  "limits": "No numbered figures found across the PDF. Full main text, including Introduction through page 3, was read; rendered pages 5 and 8 inspected algorithms and the total-variation corollary. Appendix proofs unreviewed. The result assumes Lipschitz estimates with subexponential score-error tails and positive smoothing; radius can grow with dimension, logarithmic dimension factors are hidden, and oracle-call complexity is not wall-clock cost or empirical generative quality.",
+  "title": "High-accuracy and dimension-free sampling with diffusions",
+  "pdf_sha256": "e7b008d3628401bc311fcb48e3350282d57255fa0a0e319e03538abd00b1e8d5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gatmiry26a/gatmiry26a.pdf",
+  "inventory_title": "High-accuracy and dimension-free sampling with diffusions",
+  "source_kind": "official proceedings PDF"
+}

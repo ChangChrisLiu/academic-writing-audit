@@ -1,0 +1,64 @@
+{
+  "id": "iclr2026-118",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract asks how graph knowledge transfers across domains, proposes geometric gluing, then links a practical framework to transfer measurement and dataset scaling.",
+  "introduction_argument": "The Introduction distinguishes text-dependent models from text-free graph pretraining. Existing shared representations lack a common account of pretraining and adaptation. Local frames, compatible transport, and smoothing supply that account; prototypes make it computationally usable and prompts connect new domains.",
+  "decisive_connection": "The same geometric penalties organize pretraining, adaptation, and the transfer metric. This consistency is the central argument. However, theoretical smooth gluing assumes conditions stronger than finite second-order penalties; loss co-decrease during adaptation is not independent prediction of unseen-domain difficulty.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does integration mean?",
+      "visual_design": "Colored domain surfaces join into a common landscape.",
+      "text_relationship": "Makes the geometric proposal intuitive.",
+      "scope_or_issue": "Illustration does not prove transfer."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does geometry become training?",
+      "visual_design": "Frames, EMA prototypes, skeleton, and gluing precede a frozen-model target-adaptation lane.",
+      "text_relationship": "Maps mathematical constructs to learnable operations.",
+      "scope_or_issue": "Target prompts still require labeled adaptation."
+    },
+    {
+      "id": "Figure 5",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does more domain data help?",
+      "visual_design": "Paired accuracy/loss plots compare one-shot and five-shot settings.",
+      "text_relationship": "Supports stronger gains under scarce labels.",
+      "scope_or_issue": "Seven ordered corpus mixtures conflate quantity and composition; trends fluctuate."
+    },
+    {
+      "id": "Figure 6",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Are domains distinguishable?",
+      "visual_design": "Colored points overlay the manifold.",
+      "text_relationship": "Revisits the opening geometry.",
+      "scope_or_issue": "Embedding appearance does not verify smoothness."
+    }
+  ],
+  "transferable_lesson": "Reuse one explanatory object across motivation, implementation, and evaluation, while distinguishing illustrative geometry from measured utility.",
+  "limits": "Complete opening and main text through page 10 read. Figures 3–4 body/captions only; appendix proofs and construction details unverified. Leave-one-domain-out few-shot results are not universal transfer guarantees.",
+  "title": "Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models",
+  "pdf_sha256": "6efd6e1301c6911155c9540481cf6cb243abf1e46fc84112d5c0ea0e66a03bd1",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2603.00618v1",
+    "author_version_url": "https://arxiv.org/abs/2603.00618v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2603.00618v1",
+  "inventory_title": "Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models",
+  "source_kind": "author version; accepted final text not verified"
+}

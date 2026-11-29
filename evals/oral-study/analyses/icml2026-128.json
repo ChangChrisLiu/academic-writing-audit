@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-128",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract states selective rather than comprehensive suppression, distinguishes two head responses, presents intervention and attribution evidence, then tests persistent signals through detection.",
+  "introduction_argument": "The opening asks what remains internally when refusal fails. Persistent mid-layer activation motivates two subordinate questions: what enables failure and what sustains the surviving signal? Head classification, interventions, and token attribution answer different parts before detection establishes practical value.",
+  "decisive_connection": "Behavioral refusal and internal feature activation can dissociate; the argument therefore needs both behavioral interventions and representation measurements, rather than interpreting activation alone as safe behavior.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does attack success erase the measured feature?",
+      "visual_design": "Matched layer-by-component heatmaps share diverging scales, retaining visible mid-layer structure under attack.",
+      "text_relationship": "The observed mismatch generates the paper's mechanistic questions.",
+      "scope_or_issue": "Enlarged for labels; single-direction projections remain proxies."
+    },
+    {
+      "id": "Figures 3–5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Are heterogeneous head responses behaviorally consequential?",
+      "visual_design": "Aligned heatmaps and categorical maps precede intervention curves with confidence bands.",
+      "text_relationship": "Classification suggests candidates; the intervention supports a sufficient pathway.",
+      "scope_or_issue": "Random-head controls are in the table; sufficiency does not establish exclusive mediation."
+    },
+    {
+      "id": "Figures 6–7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What sustains and differentiates the surviving signals?",
+      "visual_design": "Three-condition heatmaps accompany token-group violin distributions.",
+      "text_relationship": "Ablation and attribution connect persistence to specialized responses.",
+      "scope_or_issue": "Mean activation falls only 14–18%; surviving structure remains despite stronger prose."
+    }
+  ],
+  "transferable_lesson": "Organize mechanistic evidence around distinct causal and observational questions, with explicit limits on what each intervention establishes.",
+  "limits": "Complete opening and main text read; Figure 2 caption/body only. Two small-model mechanistic studies, selected successful attacks, approximate linear tracing, and white-box detection limit generalization. Appendix unaudited.",
+  "title": "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models",
+  "pdf_sha256": "8815c59665c4bef47b19d9afb33384e4637bc7fad3d7561b8ad735fe08d2376b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yin26b/yin26b.pdf",
+  "inventory_title": "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "iclr2026-177",
+  "title": "Speculative Actions: A Lossless Framework for Faster Agentic Systems",
+  "pdf_sha256": "022eb41fc79c9bbc9e2cb89ac882be706778328090bee13f4fd2add778974911",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Sequential environment calls motivate speculative actions: fast predictions pre-launch likely next calls, verified branches reduce latency, and breadth introduces a cost tradeoff.",
+  "introduction_argument": "The authors relocate the bottleneck from model accuracy to waiting between interactions. Actor and Speculator roles separate authority from anticipation. Lossless execution requires matching calls plus reversible or invisible speculative effects; the operating-system example is explicitly a lossy extension.",
+  "decisive_connection": "The timeline explains saved overlap, while the paired bars show why prediction accuracy and realized runtime savings are different quantities.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does acceleration occur without changing the accepted action?",
+      "visual_design": "Sequential and speculative timelines align actor completion, rejected branches, a verified continuation, and a marked saved interval.",
+      "text_relationship": "The framework defines pending-call caching and the assumptions under which only the realized trajectory is committed.",
+      "scope_or_issue": "The diagram assumes usable concurrency and safe speculative effects; these properties are not automatic for every API."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does greater speculative breadth reduce elapsed time?",
+      "visual_design": "Paired accuracy and time-saved bars with error bars compare one, two, and three guesses.",
+      "text_relationship": "The chess experiment reports five runs of thirty steps; the body explains variable benefit even after a correct guess.",
+      "scope_or_issue": "Both roles use GPT-5 at different reasoning budgets; extra branches consume additional resources."
+    }
+  ],
+  "transferable_lesson": "Explain a speedup through the critical path, then report predictive success and actual elapsed-time benefit separately.",
+  "limits": "Local April 2026 title says Faster Agentic Systems versus inventory Faster AI Agents. Matched-work decision preserves quantitative version differences; local maximum latency reduction is about 20%, and OS results do not substantiate losslessness.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=P0GOk5wslg",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.04371v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.04371v2",
+  "author_version_updated": "2026-04-23T17:58:32Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "6"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Speculative Actions: A Lossless Framework for Faster AI Agents",
+  "title_discrepancy": "Local author-version PDF title differs from supplied inventory; record preserves both.",
+  "source_identity_note": "identity-decisions/iclr2026-177.json classifies matched-work-author-version; matching authors and abstract, title variant and quantitative latency difference retained; accepted-final equivalence unverified.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.04371v2",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-177",
+    "status": "matched-work-author-version",
+    "basis": "Matching abstract, authors and lossless/lossy experiment distinction; title variant and quantitative latency difference retained.",
+    "accepted_final_text_verified": false
+  }
+}

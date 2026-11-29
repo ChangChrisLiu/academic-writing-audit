@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-074",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies unmasking order as an efficiency–quality decision, exposes manually tuned heuristics' block-size sensitivity, and proposes learning a lightweight sampler while preserving the underlying diffusion model.",
+  "introduction_argument": "Parallel token generation promises efficiency, but confidence heuristics work best inside sequential blocks. Treating sampling as a decision process makes this restriction a learnable policy problem, with a deliberately modest claim: matching strong heuristics in blocks and improving full-sequence diffusion.",
+  "decisive_connection": "A small transformer observes confidences, masks, and time, then samples Bernoulli unmasking decisions with exact policy likelihoods. GRPO rewards correctness multiplied by a speed factor, preventing fast incorrect outputs from gaining positive relative advantage merely through a separate efficiency reward.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What specific limitation justifies replacing the heuristic?",
+      "visual_design": "Accuracy versus model evaluations overlays solid small-block and dashed full-diffusion curves for identical samplers.",
+      "text_relationship": "Confidence methods deteriorate outside their favorable regime and can fall below random unmasking.",
+      "scope_or_issue": "This diagnostic uses one model and math dataset; evaluations count calls rather than wall-clock cost."
+    },
+    {
+      "id": "Figure 4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does the learned sampler repair that regime-specific failure?",
+      "visual_design": "Four matched panels cross two math datasets with two block sizes and distinguish expert-steered policies.",
+      "text_relationship": "The comparison preserves parity in small blocks while showing larger full-diffusion gains.",
+      "scope_or_issue": "Best full-diffusion accuracy uses additional expert steering, which introduces training instability."
+    }
+  ],
+  "transferable_lesson": "Show the baseline's failure under a controlled regime change, then evaluate the proposed remedy using the same axes.",
+  "limits": "Read pages 1–8; other figures caption/text only. Model transfer is stronger than math-to-code transfer; fastest policies can overfit confidence patterns. Appendices and wall-clock plots uninspected.",
+  "title": "Learning Unmasking Policies for Diffusion Language Models",
+  "pdf_sha256": "cb79d95f723ac2f61ca4f337589985ad31fe0f0d978c17a58fd2d16576835f45",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jazbec26a/jazbec26a.pdf",
+  "inventory_title": "Learning Unmasking Policies for Diffusion Language Models",
+  "source_kind": "official proceedings PDF"
+}

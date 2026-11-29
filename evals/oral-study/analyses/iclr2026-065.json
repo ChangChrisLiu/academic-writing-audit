@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-065",
+  "title": "Generative Human Geometry Distribution",
+  "pdf_sha256": "c3a735326c00bc696066680ca12880ddad7575d201ee554ae04a5b1af15bb511",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Fine geometry and pose-dependent clothing motivate a scalable version of per-shape geometry distributions. The abstract lists two representation changes, explains two-stage generation, names two tasks and closes with a percentage improvement. Its repeated staging and list could be compressed while keeping the representational reason.",
+  "introduction_argument": "Human geometry fidelity narrows to representation choice, then the difficulty of scaling a single-shape flow to a dataset. Feature maps address per-shape parameter storage and an SMPL-derived source addresses learning complexity. The introduction links those choices to two generation tasks, but repeatedly enumerates challenges and solutions.",
+  "decisive_connection": "A high-fidelity representation for one shape is not automatically a learnable distribution across shapes; the paper’s central bridge is making that representation compact and aligned across human poses.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What can the representation generate?",
+      "visual_design": "A denoising row precedes same-pose identity variation and same-avatar pose variation.",
+      "text_relationship": "Makes the two evaluation tasks visible at the end of the introduction.",
+      "scope_or_issue": "Gallery examples show capabilities, not aggregate superiority."
+    },
+    {
+      "id": "Figure 4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What is generated at each stage?",
+      "visual_design": "Two panels separate conditional distribution encoding from feature-map generation, with dimensions and SMPL conditioning.",
+      "text_relationship": "Explains the distribution-of-distributions abstraction without treating every flow as the same operation.",
+      "scope_or_issue": "Optional image/text conditions shown in the diagram are an interface, not evidence that every modality was evaluated."
+    },
+    {
+      "id": "Figure 8 and Table 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Is improvement in the geometry or in the renderer?",
+      "visual_design": "Matched enhanced-rendering/raw-geometry columns, magnified surface details and a two-row FID table separate the two comparison outputs.",
+      "text_relationship": "Directly tests the introduction’s distinction between plausible rendering and generated geometry.",
+      "scope_or_issue": "The reported 57% is inconsistent with the displayed 42.90 to 16.16 change, about 62.3% relative reduction. FID on rendered normal maps remains a proxy, not a direct universal geometry-quality percentage."
+    }
+  ],
+  "transferable_lesson": "When representation and presentation can produce different apparent improvements, design the figure and table to expose both outputs. Recompute the headline arithmetic and name the actual metric.",
+  "limits": "Complete Abstract/Introduction pp1–2, relevant method/results pp4–5,7–8, and Figures2,4,8/Table4 inspected. Dataset-scale intermediate fitting is explicitly at a fixed training budget, not final convergence. No full method reproduction or appendix review.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2503.01448",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Generative Human Geometry Distribution",
+  "source_kind": "author version; accepted final text not verified"
+}

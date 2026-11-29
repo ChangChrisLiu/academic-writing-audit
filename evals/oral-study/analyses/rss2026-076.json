@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-076",
+  "title": "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison",
+  "pdf_sha256": "05bdd0446f407b10af64decca31536cffb622c5bb02a3630515f72b30a8e6e1a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract joins expensive hardware evaluation, richer progress measures, and anytime-valid sequential comparison, then reports reduced evaluation requirements.",
+  "introduction_argument": "The Introduction argues that design changes require counterfactual comparisons under uncertainty. Binary success discards progress, while fixed sample budgets waste separable trials; existing methods trade generality, rigor, and efficiency.",
+  "decisive_connection": "The contribution combines informative measurements with a stopping rule that controls false improvement claims.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does statistical comparison enter policy development?",
+      "visual_design": "Design alternatives lead to staged hardware trials and a comparison panel containing progress scores, stopping, and rigor.",
+      "text_relationship": "The introductory counterfactual question becomes an evaluation workflow rather than another policy architecture.",
+      "scope_or_issue": "The schematic probability shorthand needs the formal null and assumptions in the text."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How many trials are needed to separate policies?",
+      "visual_design": "Matched violin plots retain outcome distributions while showing method-specific trial counts and statistical grouping letters.",
+      "text_relationship": "The body defines ranking cost through all pairwise decisions; the caption specifies the global error correction.",
+      "scope_or_issue": "Overlapping distributions can still have distinguishable means; letters encode tests, not visual separation."
+    }
+  ],
+  "transferable_lesson": "Show uncertainty, the decision, and its acquisition cost together so a claimed evaluation saving remains interpretable.",
+  "limits": "The guarantees assume independent, identically distributed trials and bounded scores. Savings are measured on existing evaluation datasets; selecting a more detailed metric can change what performance means. The full mathematical proof was not rederived.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p076.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p076.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p076.pdf",
+  "inventory_title": "Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison",
+  "source_kind": "official proceedings PDF"
+}

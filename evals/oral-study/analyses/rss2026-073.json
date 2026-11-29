@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-073",
+  "title": "PointACT: Vision-Language-Action Models with Multi-Scale Point-Action Interaction",
+  "pdf_sha256": "bcfffaea9c22fe7d32b29399c8eea6cc38bb4702a90404cec3e48babdb93dbe7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies weak 3D grounding in VLAs, introduces dense multiscale point-action interaction, and reports manipulation improvements and generalization.",
+  "introduction_argument": "The Introduction separates semantic knowledge from precise geometry. Existing 3D routes either burden the language backbone or compress geometry before control. A pretrained point encoder and dedicated action expert address the location and granularity of interaction.",
+  "decisive_connection": "The claim is about how geometry reaches action generation, not simply whether depth is provided.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where should 3D information enter a VLA?",
+      "visual_design": "Three aligned block diagrams retain common inputs while changing the point-cloud pathway and its connection to action generation.",
+      "text_relationship": "The caption and preliminary-method text turn competing architectures into the specific design question motivating PointACT.",
+      "scope_or_issue": "Schematic limitations of alternatives require the separate empirical comparisons."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can dense points influence actions affordably?",
+      "visual_design": "The main diagram distinguishes frozen semantic modules and the trainable expert; an inset expands window attention, shared action tokens, and pooling.",
+      "text_relationship": "Body equations explain broadcasting actions into local point windows and averaging their updates across scales.",
+      "scope_or_issue": "The diagram specifies information flow; it does not establish benchmark superiority."
+    }
+  ],
+  "transferable_lesson": "Use an architectural comparison to isolate the design decision, then expand precisely the connection that distinguishes the proposed method.",
+  "limits": "Full abstract and Introduction plus the central method pages were read. Selected figures establish the proposed integration mechanism; benchmark claims were not independently reconstructed from every result table or appendix.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p073.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p073.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p073.pdf",
+  "inventory_title": "PointACT: Vision-Language-Action Models with Multi-Scale Point-Action Interaction",
+  "source_kind": "official proceedings PDF"
+}

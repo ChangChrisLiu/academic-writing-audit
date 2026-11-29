@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-127",
+  "title": "CLAMP: Contrastive Learning for 3D Multi-View Action-Conditioned Robotic Manipulation Pretraining",
+  "pdf_sha256": "d4213168b1c15188e0fd42d216f36b231b43753f429fd65263851879d6fe1740",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from inadequate 2D spatial representations to contrastive geometric/action pretraining, then adds policy initialization as a separate ingredient for efficient adaptation.",
+  "introduction_argument": "The Introduction asks which robot-relevant modalities should replace a direct analogy with internet image-text learning. Geometry supplies spatial structure, past actions supply recurring behavior, and simulator text supplies grounding unavailable at deployment.",
+  "decisive_connection": "The claimed efficiency belongs to an encoder-plus-policy pretraining design; the opening learning curve cannot attribute its entire gain to contrastive representations alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is aligned, and why does alignment matter downstream?",
+      "visual_design": "Three colored encoder branches converge above a two-method success-versus-training-step plot.",
+      "text_relationship": "The caption identifies the Mug on Plate example; the Introduction explains reusable action segments and geometry.",
+      "scope_or_issue": "The curve shows fine-tuning progress, not total data or compute including pretraining."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which training inputs and parameters survive deployment?",
+      "visual_design": "Separate pretraining and inference panels expose five virtual views, triplet losses, frozen embeddings, RGB features, and a diffusion decoder.",
+      "text_relationship": "The long caption identifies privileged text and parallel policy pretraining; body text confirms deployment omits simulator labels.",
+      "scope_or_issue": "Virtual wrist views are reconstructed from sensed point clouds, not extra omniscient observations."
+    }
+  ],
+  "transferable_lesson": "Draw the training-to-deployment boundary explicitly when privileged supervision and policy initialization both support a representation claim.",
+  "limits": "Results report maximum evaluated checkpoints, and hardware scores distinguish partial from full success. Text pretraining has small simulation effects; the stated real-world value is discussed separately.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      6,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p127.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p127.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p127.pdf",
+  "inventory_title": "CLAMP: Contrastive Learning for 3D Multi-View Action-Conditioned Robotic Manipulation Pretraining",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-112",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract broadens anomaly detection beyond accuracy, proposes nuisance-removing projections, adds weak facial guidance, and evaluates detection alongside sensitive-information suppression.",
+  "introduction_argument": "Features useful to a deployed detector can also retain irrelevant or identifying information. The Introduction moves from this tension to architectural filtering, then makes placement, removed content, and privacy–utility measurement explicit research questions.",
+  "decisive_connection": "QR-derived bases identify removed directions; a cosine objective aligns the removed component with face-derived features. Detection uses the orthogonal complement, linking a geometric operation to separate utility and leakage diagnostics without requiring identity-labelled training.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes in the information being removed?",
+      "visual_design": "Four UMAP panels color removed features by scenario or anomaly type, contrasting dispersed OPL with compact G-OPL clouds.",
+      "text_relationship": "The authors interpret overlap as targeted sensitive suppression rather than task separation.",
+      "scope_or_issue": "Compaction and label mixing do not establish identity removal; MSAD inputs are already face-blurred."
+    },
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does face guidance act?",
+      "visual_design": "Blue projection blocks interrupt a detector, while red face-feature paths enter cosine losses on removed components.",
+      "text_relationship": "The separate paths explain weak supervision during training and fixed projections during inference.",
+      "scope_or_issue": "Enlarged rendering confirmed the routing; no face detector is required at test time."
+    }
+  ],
+  "transferable_lesson": "Pair a representation intervention with measurements of both retained task function and residual sensitive information.",
+  "limits": "Figures 3–6 were caption/body-read only. Face-presence probes and linear identity retrieval test restricted leakage channels; they do not provide a formal DP guarantee or exhaustive resistance to re-identification.",
+  "title": "Privacy-Aware Video Anomaly Detection through Orthogonal Subspace Projection",
+  "pdf_sha256": "f8f38c372d8cacac0065ceb97b264908b3332bdbef369cabb35b447f6209cc8b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ao/wang26ao.pdf",
+  "inventory_title": "Privacy-Aware Video Anomaly Detection through Orthogonal Subspace Projection",
+  "source_kind": "official proceedings PDF"
+}

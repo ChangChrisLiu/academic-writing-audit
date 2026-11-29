@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-008",
+  "title": "Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Work"
+  },
+  "abstract_progression": "Agent SFT is uncommon despite available data. Fragmented representations motivate a common protocol; conversion breadth and downstream training gains demonstrate its proposed utility.",
+  "introduction_argument": "The contrast with abundant pretraining data establishes difficulty, but the catalogue of existing agent datasets redirects the explanation toward interoperability. ADP then progresses from schema to converters, shared corpus, cross-task benefits and community release.",
+  "decisive_connection": "Standardization makes heterogeneous trajectories jointly usable; training outcomes establish usefulness of the resulting corpus and pipelines, rather than isolating a causal benefit from serialization alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is standardized while agent frameworks remain different?",
+      "visual_design": "A source-to-protocol-to-harness pipeline sits above concrete API, code and message examples mapped into typed actions/observations and a trajectory bracket.",
+      "text_relationship": "Connects the interlingua analogy to explicit fields, showing what an implementer must preserve.",
+      "scope_or_issue": "Schema validation checks structure, not whether a trajectory's reasoning or actions are correct."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where does reusable conversion reduce work?",
+      "visual_design": "Matched dataset and harness columns contrast dense pairwise arrows with an ADP hub and sparse spokes.",
+      "text_relationship": "Makes the D×A versus D+A converter-count argument immediately countable.",
+      "scope_or_issue": "Converter counts are an architectural argument, not measured person-hours; semantic mappings and harness-specific adaptation remain necessary."
+    }
+  ],
+  "transferable_lesson": "For infrastructure contributions, move from one concrete conversion to the dependency structure that explains reuse, then evaluate what that reuse enables.",
+  "limits": "Figures 3–4 caption-only; Table 2 visually checked, performance tables text-read. Reported gains are percentage-point differences. March 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "76543f11aa8a9e9f30ae07f8a461e89a0c16b926130647d3cfcad8f9a8eee782",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.24702v2",
+  "inventory_title": "Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents",
+  "source_kind": "author version; accepted final text not verified"
+}

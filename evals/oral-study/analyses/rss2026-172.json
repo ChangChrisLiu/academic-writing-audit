@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-172",
+  "title": "VISION-SLS: Safe Perception-Based Control from Learned Visual Representations via System Level Synthesis",
+  "pdf_sha256": "c422bb30d37b3fe0df1853559a94e32bac277666158ca2a44970c9127e92d8e9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract joins reduced visual observations, calibrated uncertainty and output-feedback SLS to pursue scalable constraint satisfaction, then separates simulated visual tasks, partially observed humanoid dynamics and ground-robot hardware.",
+  "introduction_argument": "The Introduction argues that separating estimation and control forfeits information-seeking behavior, while direct pixels frustrate certification. It makes bounded reduced-observation error the bridge between learned perception and joint robust control.",
+  "decisive_connection": "State-dependent perception bounds influence trajectory choice and reachable-tube tightening, so seeking informative views changes the control solution rather than merely improving a detached estimator.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does the framework scale and transfer to hardware?",
+      "visual_design": "Humanoid timelapses and tube/rollout traces sit beside a TurtleBot path, office photo and onboard images.",
+      "text_relationship": "The caption contrasts feedback with open-loop deviation; Section VIII distinguishes simulated partial-state humanoid sensing from three camera-based hardware runs.",
+      "scope_or_issue": "The backflip is not vision-controlled hardware."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Why choose an apparently longer route?",
+      "visual_design": "Occluded scene, grayscale uncertainty map, colored paths, state traces and tube-width plots connect visibility to trajectory and final uncertainty.",
+      "text_relationship": "The caption and car experiment explain weighted tube-volume cost and avoidance of high-error regions.",
+      "scope_or_issue": "Example safe rollouts do not erase the reported 1.6% car constraint-violation rate; bounds are empirically calibrated."
+    }
+  ],
+  "transferable_lesson": "Show uncertainty in the same coordinates as the chosen action, then connect that choice to the exact conditional guarantee.",
+  "limits": "The PDF title differs from inventory. Guarantees require valid disturbance/remainder/perception bounds; calibration has finite empirical coverage. The constrained solver uses a heuristic coupling without optimality guarantees. Quadrotor prose inconsistently describes CE collisions despite its reported 100% success.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Seeing is Believing: Certified Perception-Based Control from Learned Visual Representations via System Level Synthesis",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "additional_visually_inspected_figures": [
+    "5"
+  ],
+  "extraction_limit": "Mathematical glyphs and embedded LaTeX metadata corrupt portions of extracted text; selected figure pages inspected visually; no independent proof verification claimed.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p172.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p172.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p172.pdf",
+  "source_kind": "official proceedings PDF"
+}

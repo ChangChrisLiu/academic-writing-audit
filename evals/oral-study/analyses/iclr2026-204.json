@@ -1,0 +1,72 @@
+{
+  "id": "iclr2026-204",
+  "title": "TROLL: Trust Regions Improve Reinforcement Learning for Large Language Models",
+  "pdf_sha256": "3513d58d623889851afe2e93ce7d95bfe67231bc99cf95126d1701d85a472d20",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract isolates clipping as a remaining weakness in RL post-training, replaces it with differentiable KL projection, introduces sparse logits for feasibility, and reports reasoning/code gains.",
+  "introduction_argument": "The Introduction traces clipping back to its trust-region motivation, then explains why direct categorical projection was expensive. A sparse representation resolves that bottleneck, enabling a component replacement across advantage estimators rather than another estimator-specific algorithm.",
+  "decisive_connection": "The same constraint that motivates the method becomes an explicit operation in the training diagram. Runtime curves then test whether enforcing it remains useful after computational overhead.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does projection change, and is it practically beneficial?",
+      "visual_design": "A three-token simplex illustrates old, proposed, and projected distributions beside two wall-clock success curves.",
+      "text_relationship": "The Introduction explains the geometric example; Section 5 interprets Qwen3-14B math/code timing.",
+      "scope_or_issue": "Illustration is schematic; the curves establish selected task/model evidence."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where is the trust region inserted into training?",
+      "visual_design": "Current sparse logits and buffered old probabilities converge on a constrained optimization box.",
+      "text_relationship": "Caption links the box to Equation 3 and the training objective; Sections 3.1–3.2 explain differentiation and sparsification.",
+      "scope_or_issue": "The diagram omits the regression loss pulling raw outputs toward their projections."
+    }
+  ],
+  "transferable_lesson": "Connect an intuitive constraint picture to its exact computational insertion and a cost-aware result.",
+  "limits": "February 2026 author version. The exact bound concerns projected distributions; raw network outputs can deviate and require regression. Sparsification introduces bounded approximation under assumptions. No inference-time projection is added.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=X9D5MVpPJ9",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.03817v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.03817v3",
+  "author_version_updated": "2026-02-23T18:54:13Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.03817v3",
+  "inventory_title": "TROLL: Trust Regions Improve Reinforcement Learning for Large Language Models",
+  "source_kind": "author version; accepted final text not verified"
+}

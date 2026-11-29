@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-113",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Graph ICL needs adaptation across incompatible encoded domains. MF-GIA uses gradient-derived domain descriptors to align features and labels, then episodic attention learns few-shot prediction with pretrained parameters fixed at inference.",
+  "introduction_argument": "The opening defines three requirements—no downstream training, cross-domain alignment, and independence from raw modalities—and positions existing methods against them. A shared encoder's response to support data becomes the proposed domain signal, avoiding conversion of existing vectors back into text.",
+  "decisive_connection": "Domain-conditioned feature and label transformations connect the alignment problem to prompt matching. Component ablations improve incrementally through feature alignment, label alignment, and episodic attention. Inference additionally uses graph-aware prototypes and label propagation, so results reflect that complete pipeline.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does domain alignment support frozen few-shot prediction?",
+      "visual_design": "Three panels show related-domain placement, episodic support/query training, and a new graph passing through frozen modules.",
+      "text_relationship": "Maps the introduction's requirements onto distinct processing stages.",
+      "scope_or_issue": "Separated colored clusters are conceptual; the stated upper bound alone does not prove distant-domain separation."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does the domain descriptor come from?",
+      "visual_design": "A graph passes through an initialized GNN and all-ones projection, with a one-gradient-step feedback arrow.",
+      "text_relationship": "Clarifies that inference computes a displacement without retaining an updated predictor.",
+      "scope_or_issue": "The all-ones classifier needs clarification: standard softmax cross-entropy through identical class columns yields zero encoder gradients."
+    }
+  ],
+  "transferable_lesson": "Define transfer requirements operationally, then show what information each stage supplies to the next.",
+  "limits": "Complete opening and main body read; Figures 3–4 caption/body-only, appendices uninspected. Modality-free still assumes encoded features and labeled support. The gradient issue is a reading-derived concern, not an implementation audit.",
+  "title": "Modality-free Graph In-context Alignment",
+  "pdf_sha256": "d57575730e7d2eccca0c7bef70ccf880ed87012a90b6066fd49bb0c6fda33400",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2603.13434v1",
+    "author_version_url": "https://arxiv.org/abs/2603.13434v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2603.13434v1",
+  "inventory_title": "Modality-free Graph In-context Alignment",
+  "source_kind": "author version; accepted final text not verified"
+}

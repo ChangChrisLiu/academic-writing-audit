@@ -1,0 +1,83 @@
+{
+  "id": "iclr2026-182",
+  "title": "SWINGARENA: Adversarial Programming Arena for Long-context GitHub Issue Solving",
+  "pdf_sha256": "23b56cb8ecdf3895752f39b292cae8f58cd06a2b8e4418339ce987b57622d6e6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Opens with repository repair evaluation, introduces competing patch and test agents with CI feedback, then adds common retrieval context and a multilingual issue corpus before contrasting patch assertiveness with reliability.",
+  "introduction_argument": "The opening moves from snippet benchmarks to real pull requests, arguing that fixed tests miss changing adversaries and project-wide checks. Standardized retrieval supports fairer agent comparison; the scientific object is the interaction between implementation and attempted falsification.",
+  "decisive_connection": "The arena diagram turns the critique of static evaluation into distinct validity gates and role changes, making a win different from unrestricted code correctness.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where do credible tasks originate?",
+      "visual_design": "A clockwise four-stage path links repository mining, CI, model filtering, and expert review.",
+      "text_relationship": "Section 3.1 explains each gate and the retained issue population.",
+      "scope_or_issue": "Popularity and merged patches are quality assumptions, not correctness proofs."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can an opponent expose a plausible patch?",
+      "visual_design": "Separate patch/test verifiers feed a final verdict, then role switching loops back to retrieval.",
+      "text_relationship": "The caption establishes alternating roles; adjacent prose specifies scoring and golden-patch validation.",
+      "scope_or_issue": "The schematic exposes invalid outputs but does not quantify reviewer sensitivity."
+    }
+  ],
+  "transferable_lesson": "Make each evaluation criticism correspond to a visible protocol operation, and explain what each success signal actually measures.",
+  "limits": "Author-version identity is matched, not accepted-final equivalence. Tables separate CI pass rates from adversarial wins; fixed retrieval can bottleneck repairs. Figure 3 was caption/text only. The PDF uses Z. Morley Mao where inventory names Zhuoqing Mao; the alias is not independently resolved.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=YuxgSGFaqb",
+  "source_pdf_url": "https://arxiv.org/pdf/2505.23932v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2505.23932v3",
+  "author_version_updated": "2026-03-08T15:22:15Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      3,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Local author version matched by SWINGARENA/RACG and 400-of-2300 issue framework; identity decision notes title/result wording differences. Accepted final not compared.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2505.23932v3",
+  "inventory_title": "SWINGARENA: Adversarial Programming Arena for Long-context GitHub Issue Solving",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-182",
+    "status": "matched-work-author-version",
+    "basis": "Matching SWINGARENA/RACG/400-of2300 issue framework; title and result wording differ.",
+    "accepted_final_text_verified": false
+  }
+}

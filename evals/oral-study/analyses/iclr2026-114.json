@@ -1,0 +1,58 @@
+{
+  "id": "iclr2026-114",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Household manipulation needs spatial layout, functional relations, and actionable parts. MomaGraph combines them in task-specific graphs, then supplies data, a benchmark, and graph-reward RL before reporting reasoning and robot results.",
+  "introduction_argument": "Navigation and manipulation expose complementary representational demands. Single-relation, static, task-agnostic graphs leave gaps; a unified state-aware representation motivates corresponding annotations, graph-alignment rewards, and graph-conditioned planning rather than direct visual planning alone.",
+  "decisive_connection": "Retrained spatial-only and functional-only variants test the representation's composition. Graph/no-graph comparisons test its planning role separately. The 71.6% benchmark score measures multiple-choice reasoning; physical execution requires a further controller and has its own denominator.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What information changes with the task?",
+      "visual_design": "A household scene connects four instructions to colored object/part subgraphs and mixed relation labels.",
+      "text_relationship": "Makes task relevance and spatial-functional integration concrete before formal definitions.",
+      "scope_or_issue": "An overview illustration does not demonstrate temporal updating."
+    },
+    {
+      "id": "Figure 6",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "Where does the physical pipeline succeed or fail?",
+      "visual_design": "A labeled tabletop setup accompanies a flow diagram splitting ten trials into eight correct graphs and seven successful plans/executions.",
+      "text_relationship": "Separates graph generation, conditional planning, and overall success.",
+      "scope_or_issue": "The 87.5% planning rate is seven of eight; overall success is seven of ten on one task."
+    }
+  ],
+  "transferable_lesson": "Evaluate the intermediate representation and downstream outcome separately, preserving conditional denominators.",
+  "limits": "Complete opening and main body read; other figures caption/body-only, appendices uninspected. Robot skills are scenario-specific teleoperation derivatives. Matched author version: PDF title uses singular Model versus inventory Models, with author-order differences; accepted-final equivalence is unverified.",
+  "title": "MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning",
+  "pdf_sha256": "6dea8043a4cdb28f260be865f6d0f0cfbe63c148c75ae5b6f476113f8ccfa896",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2512.16909v2",
+    "author_version_url": "https://arxiv.org/abs/2512.16909v2",
+    "acquisition_status": "Title/author variant candidate, NOT confirmed identity; compare official abstract and actual PDF before inclusion.",
+    "identity_decision": {
+      "id": "iclr2026-114",
+      "status": "matched-work-author-version",
+      "basis": "Matching task, benchmark/model names,71.6% result and project URL; ICLR2026 label. Model(s) title and name-order differences retained.",
+      "accepted_final_text_verified": false
+    },
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2512.16909v2",
+  "inventory_title": "MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-114",
+    "status": "matched-work-author-version",
+    "basis": "Matching task, benchmark/model names,71.6% result and project URL; ICLR2026 label. Model(s) title and name-order differences retained.",
+    "accepted_final_text_verified": false
+  }
+}

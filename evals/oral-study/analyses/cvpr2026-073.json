@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-073",
+  "title": "Natural Human Motion Recovery by Aligning High-Order Temporal Dynamics from Monocular Videos",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Accurate joint positions can conceal unnatural motion. Missing velocity/acceleration cues motivate direct prediction and constrained trajectory refinement, followed by cross-pipeline improvement claims.",
+  "introduction_argument": "The opening defines naturalness through temporal dynamics, explains why pose errors and low sampling rates damage them, and contrasts oversmoothing with costly generative priors. It then supplies explicitly predicted derivatives while retaining 2D evidence and initial motion constraints.",
+  "decisive_connection": "The desired correction is not simply less motion variation: target derivatives should preserve legitimate changes while suppressing erroneous ones.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why is low position error insufficient?",
+      "visual_design": "Overlaid TRAM/refined/ground-truth bodies sit beside separate position, velocity, and acceleration error traces.",
+      "text_relationship": "Makes the opening diagnostic concrete: similar position errors coexist with much larger derivative-error differences.",
+      "scope_or_issue": "One sequence illustrates the mismatch; static overlays cannot establish perceived motion naturalness. Axes use different units and scales."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where do refinement targets originate?",
+      "visual_design": "Frozen pose/camera initialization and a trained temporal prediction branch feed an iterative optimization loop with velocity, acceleration, reprojection, and jerk terms.",
+      "text_relationship": "Separates predicted targets from derivatives extracted from the current reconstruction.",
+      "scope_or_issue": "Ground truth appears for comparison, not as an inference input; camera estimates and initialization remain dependencies."
+    }
+  ],
+  "transferable_lesson": "Demonstrate the failure of the usual metric before introducing a new target, then visualize how that target enters inference.",
+  "limits": "Figures 3–4 caption starts only. Selected method context read; videos not viewed. Physical plausibility is supported through kinematic consistency, not a full force/contact simulation. Extraction contains mathematical control characters; selected renders checked.",
+  "pdf_sha256": "5a4123a6079d4b961f9d728269ffabe54a7a8749db86724ecbb0cd4921896d98",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wei_Natural_Human_Motion_Recovery_by_Aligning_High-Order_Temporal_Dynamics_from_CVPR_2026_paper.pdf",
+  "inventory_title": "Natural Human Motion Recovery by Aligning High-Order Temporal Dynamics from Monocular Videos",
+  "source_kind": "official proceedings PDF"
+}

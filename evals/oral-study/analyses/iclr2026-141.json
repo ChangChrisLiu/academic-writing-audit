@@ -1,0 +1,40 @@
+{
+  "id": "iclr2026-141",
+  "title": "ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models",
+  "pdf_sha256": "9b4f612695ed5e15662e1ff67a21250650decd49ff315ddc63aac74013f817cc",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Sequential recurrence motivates parallel alternatives, whose state-linearity restriction motivates recovering nonlinear recurrence through a joint equation system. Kernel acceleration and large-model language results close the technical argument, followed by a release promise. The headline speedup needs its sequential-cell baseline attached.",
+  "introduction_argument": "The introduction connects Transformer training parallelism to renewed interest in recurrent inference efficiency, then identifies linearity as the price of common scan implementations. Newton linearization and block structure explain how a different parallelization route becomes possible. Code, scale demonstrations, a contribution list and prior-work discussion repeat parts of the claim before Section2; the useful connection is numerical structure, not a chronology of architectures.",
+  "decisive_connection": "Nonlinear recurrence can be treated as a jointly solved system whose structured linearizations admit parallel reduction; this changes the implementation constraint without assuming the recurrence itself is linear.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Can sequence parallelization make recurrent language modeling practical?",
+      "visual_design": "Cell timing versus sequence length is paired with model-size-grouped perplexity bars.",
+      "text_relationship": "Separates the implementation barrier from language-model quality, supporting two parts of the motivation.",
+      "scope_or_issue": "The 665-fold comparison is against naive sequential cell application, not full-model training versus Transformers or Mamba."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which part of the implementation becomes faster?",
+      "visual_design": "Separate panels compare reduction kernels and full cell forward passes, using color for Jacobian structure and line weight for implementation level.",
+      "text_relationship": "Makes the numerical mechanism and hardware implementation costs interpretable.",
+      "scope_or_issue": "Kernel, full cell and autoregressive inference timings differ; reported ratios refer to a highlighted sequence length, not every length or architecture."
+    }
+  ],
+  "transferable_lesson": "Link a computational bottleneck to exploitable mathematical structure, then present throughput and task quality as separate evidence. Preserve the exact timed operation in headline compression.",
+  "limits": "Complete Abstract and Introduction including Previous work pp1–3 read; relevant implementation/results pp7–8 and Figures1–2 inspected. Author version2510.21450v2; no accepted-final equivalence, comprehensive model evaluation or appendix kernel audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.21450v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models",
+  "source_kind": "author version; accepted final text not verified"
+}

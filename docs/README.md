@@ -12,6 +12,7 @@ Choose a task guide for explanation and examples, then load the skill that match
 | --- | --- | --- |
 | Investigate an idea / 从想法开始 | [研究准备](research-preparation.md) · 中文 | 领域调查、gap 的历史与约束、独立核查、证据综合及写作交接 |
 | Draft or restructure / 起草或重组 | [论文结构与写作](manuscript-guide.md) · 中文 | 投稿对象、摘要与引言、关联文献、方法、结果和 LaTeX/Word 交付 |
+| Plan or audit figures / 规划与审查图表 | [图与正文共同论证](figure-guide.md) · 中文 | 主图的读者问题、图注与正文分工、信息路径、指标范围与实际版面检查 |
 | Improve a passage / 修改段落 | [自然表达与逻辑审查](prose-guide.md) · 中文 | 概念准确、专业用词、推理承接、句式、标点与冗余 |
 | Audit or compare drafts / 审查与版本对照 | [专业角色与修改前后对照](revision-guide.md) · 中文 | 学科与研究设计适配、逻辑预期、原问题是否解决、信息是否保留 |
 | Respond to reviewers / 审稿回复 | [审稿回复与正文写作](rebuttal-guide.md) · 中文 | 意见覆盖、证据范围、回复格式、修改状态与正文边界 |
@@ -38,7 +39,7 @@ The 18 folders below are independently installable. The [installation instructio
 | Ambiguous baselines, ablations, budgets, or data eligibility | [experiment-comparison-audit](../skills/experiment-comparison-audit/SKILL.md) | Operational definitions of what was actually compared. |
 | Results that merely repeat numbers or over-explain mechanisms | [results-interpretation](../skills/results-interpretation/SKILL.md) | Useful interpretation with attribution and uncertainty in scope. |
 | A formula or appendix pointer that never explains the operation | [method-definition-audit](../skills/method-definition-audit/SKILL.md) | Plain definitions consistent with the formal procedure. |
-| Arrows, captions, and endpoints that imply different things | [figure-caption-audit](../skills/figure-caption-audit/SKILL.md) | Aligned visual semantics, labels, and captions. |
+| A figure to plan, or a mismatch between visuals and text | [figure-caption-audit](../skills/figure-caption-audit/SKILL.md) | A visual plan or focused repair connecting the reader question, displayed evidence, caption and textual inference. |
 | Reviewer comments becoming scattered or repetitive edits | [reviewer-comment-triage](../skills/reviewer-comment-triage/SKILL.md) | Current-text diagnosis and a focused reader-facing repair. |
 | A rebuttal or response letter needing direct, supported answers | [reviewer-response-writing](../skills/reviewer-response-writing/SKILL.md) | Concise or point-by-point replies, with evidence and verified revision locations. |
 | A shorter revision that may have lost scientific meaning | [revision-integrity-audit](../skills/revision-integrity-audit/SKILL.md) | Before-and-after judgments on the intended repair, logical dependencies, and information preservation. |

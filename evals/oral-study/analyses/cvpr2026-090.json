@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-090",
+  "title": "PPISP: Physically-Plausible Compensation and Control of Photometric Variations in Radiance Field Reconstruction",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work."
+  },
+  "abstract_progression": "Photometric inconsistency harms reconstruction; interpretable camera transformations separate sensor and capture effects; a learned controller enables novel-view correction without target-image access.",
+  "introduction_argument": "Three prior-method limitations—capacity, interpretability, and assigning novel-view parameters—lead to a sharper evaluation objection: target-assisted color correction hides deployment difficulty. Constrained ISP modules and a trained controller jointly address modeling and evaluation.",
+  "decisive_connection": "A correction method is incomplete until it specifies how parameters are obtained for a view whose photograph is unavailable.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What becomes possible after separating radiance from camera appearance?",
+      "visual_design": "Varying input filmstrips lead to a consistent car reconstruction and two exposure-controlled novel views.",
+      "text_relationship": "The teaser links compensation during reconstruction with controllability at rendering time.",
+      "scope_or_issue": "It is an outcome illustration; it does not independently establish radiometric recovery or quantitative superiority."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which parameters are learned when, and what changes the rendered image?",
+      "visual_design": "Two aligned training rows mark frozen components with snowflakes; a lower image sequence shows exposure, vignetting, color correction, and response-function effects.",
+      "text_relationship": "The diagram makes the controller's separate training stage visible while the image strip gives physical meaning to each module.",
+      "scope_or_issue": "GT arrows supervise training views; novel-view inference uses rendered radiance. Intermediate images illustrate transformations, not isolated ablation gains."
+    }
+  ],
+  "transferable_lesson": "Make inference-time information availability part of the motivating argument, then show training phases clearly enough to prevent target-access ambiguity.",
+  "limits": "Figures 3–4 caption/text only. Controller and regularization sections read; detailed module equations and benchmark implementation not fully audited. Physical plausibility constrains a model but does not remove radiance/ISP identifiability ambiguities.",
+  "pdf_sha256": "079c884f33b901b0887779866b7f995d0327eeb00e467ffb4bd40a1cf529f73c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Deutsch_PPISP_Physically-Plausible_Compensation_and_Control_of_Photometric_Variations_in_Radiance_CVPR_2026_paper.pdf",
+  "inventory_title": "PPISP: Physically-Plausible Compensation and Control of Photometric Variations in Radiance Field Reconstruction",
+  "source_kind": "official proceedings PDF"
+}

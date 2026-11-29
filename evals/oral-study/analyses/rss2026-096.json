@@ -1,0 +1,77 @@
+{
+  "id": "rss2026-096",
+  "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+  "pdf_sha256": "2fa598532d86a54e28ae68eaf1179872b95a9dfa549a6a6940412117b25f16d7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract diagnoses saturation and train/evaluation overlap, states two questions about simulation-based understanding and behavioral sensitivity, then introduces task generation, competency axes, and diagnostic analysis.",
+  "introduction_argument": "The introduction turns expensive physical testing into a case for evaluation-only simulation. It separates extensibility, a curated benchmark, and analysis beyond binary outcomes, while using policies trained on real data to avoid simulation-specific fine-tuning overlap.",
+  "decisive_connection": "A benchmark becomes informative when controlled variation explains policy behavior and its ranking is checked against physical evaluation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do generated tasks support policy diagnosis?",
+      "visual_design": "An upper scene/task/environment workflow sits above evaluation axes, event metrics, sensitivity distributions, and real-world correlation.",
+      "text_relationship": "The introduction’s three contributions map onto these distinct construction and analysis functions.",
+      "scope_or_issue": "Overview correlation is benchmark-level, not per-episode physical prediction."
+    },
+    {
+      "id": "8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which forms of complexity expose performance loss?",
+      "visual_design": "Three aligned plots reuse policy colors for instruction specificity, object count, and subtask count.",
+      "text_relationship": "Section IV-B distinguishes full completion from partial progress and discusses nonmonotonic exceptions.",
+      "scope_or_issue": "Different y-scales and irregular curves qualify the caption’s broad degradation claim; these plots do not directly measure internal reasoning."
+    }
+  ],
+  "transferable_lesson": "Make diagnostic axes explicit, and interpret their observed behavior before attributing failures to a hidden capability.",
+  "limits": "Introduction difficulty counts total 121 despite the 120-task description. Physical rank agreement uses four policies; narrower sensitivity tests should remain distinct from whole-benchmark generalization.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "8"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "8"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p096.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p096.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p096.pdf",
+  "inventory_title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+  "source_kind": "official proceedings PDF"
+}

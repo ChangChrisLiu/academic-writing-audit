@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-015",
+  "title": "Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Sequential calibration creates linear overhead; embedded cameras preserve incident directions, enabling simultaneous correspondence recovery; offset compensation and comparable accuracy support nearly constant capture cycles.",
+  "introduction_argument": "Applications establish why projector arrays matter. Inverse-camera calibration introduces the observation problem. Overlapping reflected patterns explain sequential acquisition, then lost directionality identifies the actual bottleneck. Direct reception changes observability; practical optical-center offsets motivate the correction and hardware evaluation.",
+  "decisive_connection": "The target's diffuse reflection destroys projector identity, whereas an embedded camera maps incident directions to distinct sensor locations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can simultaneous patterns now be separated?",
+      "visual_design": "Matched optical layouts contrast an external-camera mixture with two distinct spots captured by an embedded camera.",
+      "text_relationship": "Illustrates the introduction's physical explanation using only the changed measurement geometry.",
+      "scope_or_issue": "Conceptual geometry assumes directionally separable projectors."
+    },
+    {
+      "id": "10",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does separability survive a large array?",
+      "visual_design": "Twenty-five-projector setup and decoded spots precede aligned projection outputs, with matched magnified crops for three calibration conditions.",
+      "text_relationship": "Body connects visible sharpness to compensation and reports 54 versus 1,100 patterns.",
+      "scope_or_issue": "Conventional camera distance affects resolution; the text explicitly explains that comparison condition."
+    }
+  ],
+  "transferable_lesson": "A concise physical counterexample can establish a bottleneck more clearly than a generic pipeline; carry the same distinction into a scaled demonstration.",
+  "limits": "Complete abstract/Introduction and selected experiment text read. Figures 2–9,11–12 caption starts only; supplement uninspected. Near-constant capture scaling assumes common projection coverage and separable incidence, not arbitrary arrays.",
+  "pdf_sha256": "13ac1703fe17eba9a474396d50b1fa6925b249f3764e1386711ab248f74c698e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kawano_Breaking_the_Scalability_Limit_of_Multi-Projector_Calibration_with_Embedded_Cameras_CVPR_2026_paper.pdf",
+  "inventory_title": "Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras",
+  "source_kind": "official proceedings PDF"
+}

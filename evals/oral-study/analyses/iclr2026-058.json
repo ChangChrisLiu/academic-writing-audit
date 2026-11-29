@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-058",
+  "title": "FlashWorld: High-quality 3D Scene Generation within Seconds",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Before Section 2 Preliminary on page 3."
+  },
+  "abstract_progression": "The speed-and-quality claim leads to competing multi-view and direct-3D paradigms; dual-mode pretraining and cross-mode distillation combine their strengths, followed by single-view/text co-training for broader inputs.",
+  "introduction_argument": "Scarce scene data motivates learned priors, but reconstructing generated views inherits inconsistency while directly generating 3D sacrifices sharpness. Ordinary distillation can amplify these weaknesses, so the teacher and student deliberately use different representations.",
+  "decisive_connection": "The multi-view teacher supplies appearance gradients while the Gaussian-rendering student constrains outputs to a shared scene; an additional cross-mode consistency loss addresses unstable floating artifacts.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What output and input breadth does the method promise?",
+      "visual_design": "A prompt-to-navigable-scene vignette sits beside realistic and stylized galleries, each with small alternate-view strips.",
+      "text_relationship": "It makes scene generation and input diversity tangible before technical exposition.",
+      "scope_or_issue": "Selected static views indicate possibilities; they do not measure unrestricted-view consistency or generation latency."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why are both generation modes necessary?",
+      "visual_design": "The same garden-table scene contrasts external methods with internal diffusion/distillation variants; visible blur and texture noise accompany timing labels.",
+      "text_relationship": "Internal variants illustrate the two failure modes that motivate cross-mode transfer.",
+      "scope_or_issue": "Baseline timings use A100 while internal variants use H20; selected views and estimated baseline cameras constrain causal comparisons."
+    }
+  ],
+  "transferable_lesson": "Use a common example to expose complementary failure modes, then state precisely what each component contributes rather than treating attractive outputs as mechanism evidence.",
+  "limits": "October 2025 preprint, accepted-final unverified. Figures 3–7 caption-only; other visuals and videos uninspected. WorldScore's strongest average does not mean best geometric-consistency score.",
+  "pdf_sha256": "4f9239a7ae5b2ee0ccdbe83750bfa7d29fa8aa1a5dd45d1627ac765ec3a70023",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.13678",
+  "inventory_title": "FlashWorld: High-quality 3D Scene Generation within Seconds",
+  "source_kind": "author version; accepted final text not verified"
+}

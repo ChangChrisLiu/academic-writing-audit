@@ -1,0 +1,57 @@
+{
+  "id": "icml2026-002",
+  "title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+  "pdf_sha256": "eb722d66682523e7aa3e9d50e833686b29eee36b164410ac3c29b42f94d7fffd",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A reasoning-versus-spatial capability mismatch motivates diagnosis; an alleged interface bottleneck motivates orthographic simulation, followed by benchmark gains and more stable descriptions.",
+  "introduction_argument": "After block-counting failure, separate encoder probing and supplied-view experiments narrow the explanation. The intermediate-representation hypothesis motivates two-stage training, RL refinement, a diagnostic dataset, and transfer evaluation.",
+  "decisive_connection": "If explicit views help an unchanged reasoner, learning to induce those views becomes a targeted intervention.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What information does the proposed interface expose?",
+      "visual_design": "A block scene, colored projections, structured text, and paired accuracy bars share one example.",
+      "text_relationship": "Combines representation definition and diagnostic evidence.",
+      "scope_or_issue": "Supplied hints differ from learned inference."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How is the representation learned and used?",
+      "visual_design": "Two colored stages link projection supervision to teacher traces and SFT/RL.",
+      "text_relationship": "Expands the introduction’s proposed bridge.",
+      "scope_or_issue": "Training schematic; inference requires body definitions."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do demonstrations and explicit views have equivalent effects?",
+      "visual_design": "Paired bars and baseline-to-hint segments separate interventions and tasks.",
+      "text_relationship": "Supports interface diagnosis; adjacent tables test transfer and stages.",
+      "scope_or_issue": "Hints do not uniquely identify the root cause; inspected enlarged."
+    },
+    {
+      "id": "5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does initialization affect RL stability?",
+      "visual_design": "Four reward trajectories cross initialization with reward choice.",
+      "text_relationship": "Motivates the reasoning warm start.",
+      "scope_or_issue": "Different axis ranges limit visual variance comparison."
+    }
+  ],
+  "transferable_lesson": "Make the diagnostic intervention visible, then distinguish its promise from the learned system’s measured transfer.",
+  "limits": "Complete Abstract/Introduction; body pages 3–5 and 7–9 read. Figure 2 caption-only; Table 2 and ablations visually checked. Appendices and uniqueness proof unreviewed; restricted synthetic geometry limits generality.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhan26b/zhan26b.pdf",
+  "inventory_title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+  "source_kind": "official proceedings PDF"
+}

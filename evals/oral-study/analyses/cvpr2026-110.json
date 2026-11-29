@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-110",
+  "title": "SEATrack: Simple, Efficient, and Adaptive Multimodal Tracker",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Works on page 2."
+  },
+  "abstract_progression": "Growing adaptation budgets motivate an efficiency problem; inconsistent matching attention and costly/local fusion become two diagnoses, answered by AMG-LoRA and hierarchical experts.",
+  "introduction_argument": "The introduction moves from single-modality vulnerability to full-tuning costs and PEFT parameter inflation. It then identifies response alignment, rather than feature fusion alone, as missing structure; efficient global mixing addresses the remaining expressiveness-cost compromise.",
+  "decisive_connection": "Spatiotemporally aligned sensors observe one target, so their matching responses provide mutual constraints before feature fusion. This assumption makes cross-modal guidance more specific than generic multimodal interaction.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What differs between one-stream, two-stream and proposed tracking?",
+      "visual_design": "Three stacked mini-pipelines pair freeze/train symbols with shifted, inconsistent and aligned attention overlays.",
+      "text_relationship": "Turns the introductory architectural diagnosis into a visual comparison.",
+      "scope_or_issue": "Selected heatmaps illustrate response behavior without establishing causal localization accuracy."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where is a small trainable intervention sufficient?",
+      "visual_design": "Blue/orange modality paths enter shared frozen encoders; expanded blocks show attention interpolation, low-rank bypasses and HMoE token grouping.",
+      "text_relationship": "Distinguishes matching alignment from subsequent fusion and marks training boundaries.",
+      "scope_or_issue": "Only RGB-guides-X is expanded; the reciprocal direction is supplied by text. Learned scaling factors are not described as an input-conditioned reliability estimator."
+    }
+  ],
+  "transferable_lesson": "State the alignment assumption before proposing mutual guidance, and visually separate alignment from fusion.",
+  "limits": "Figures 3–7 caption/text only; architecture and guidance equations read. Requires aligned modalities and initial target template. Small tunable parameter count is distinct from total inference size; the claimed FPS gain compares fusion alternatives, not every tracker.",
+  "pdf_sha256": "bc9ac646c1139ea576c0b248ce7a871bdc157b4b4f8e56bae6aee5c283037056",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Su_SEATrack_Simple_Efficient_and_Adaptive_Multimodal_Tracker_CVPR_2026_paper.pdf",
+  "inventory_title": "SEATrack: Simple, Efficient, and Adaptive Multimodal Tracker",
+  "source_kind": "official proceedings PDF"
+}

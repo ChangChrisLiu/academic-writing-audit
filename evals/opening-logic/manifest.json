@@ -84,7 +84,8 @@
         "scientific-story-audit/agents/openai.yaml": "9f506d62cf550225ca13f470868fa9068388d827ed53f1f8b287f12d3d2aef84",
         "scientific-story-audit/references/abstract-introduction-logic.md": "24f8d604a79f645db25623a6a9c189546f7bf8eff127235fac5e8b5c9f1cad53",
         "scientific-story-audit/references/prose-policy.md": "40defcebeac7e5a890504dbc44a9154e7aeb860ac1648961a514a322c6841ee6"
-      }
+      },
+      "git_commit": "058b68d82ac8ce04914f78d4474b8f0f8c22ec3e"
     }
   },
   "behavioral_scope": "Writer and focused auditor executed; umbrella shared-reference routing validated structurally. Not a general improvement claim."

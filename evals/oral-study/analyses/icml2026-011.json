@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-011",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A familiar reflective phrase becomes a testable question; image swapping supplies an intervention, benchmark results expose failure, and user instructions plus attention traces distinguish possible explanations.",
+  "introduction_argument": "Reasoning gains motivate asking whether reflection revisits visual evidence. The introduction explains what genuine re-examination would predict, constructs answer-changing image pairs, then advances from behavioral failure to model-size comparisons and attention-based interpretation. Contributions repeat this diagnostic chain.",
+  "decisive_connection": "Keeping prior reasoning while changing answer-critical pixels turns an unverifiable verbal claim into a discrepancy the model must resolve.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What would actual re-examination change?",
+      "visual_design": "A shared geometry example branches into unchanged-image, stale-answer, and corrected-answer paths, with aligned answer boxes.",
+      "text_relationship": "Operationalizes the introductory question before benchmark details.",
+      "scope_or_issue": "Illustrative alternatives, including an ideal outcome; not aggregate evidence."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Do external instructions change visual attention?",
+      "visual_design": "Two model-variant rows and four layer columns reuse baseline/probe/multi-turn colors across decoding traces.",
+      "text_relationship": "Adds a proposed explanation to the accuracy table above.",
+      "scope_or_issue": "Attention is a diagnostic proxy, not a causal mechanism proof; row decoding ranges differ."
+    }
+  ],
+  "transferable_lesson": "Define the observable consequence of a capability claim, then distinguish behavioral intervention results from mechanistic interpretation.",
+  "limits": "Full Abstract/Introduction and pages 3–6 read. Figures 3–4 caption-only; appendices unreviewed. The imposed swap and appended reflection probe do not cover every natural self-reflection event. Closed models are excluded.",
+  "title": "Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination",
+  "pdf_sha256": "813f0a95c0d0d7d8213bb4759071ca067d80aad24694511cb671092056adbc7f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shi26ad/shi26ad.pdf",
+  "inventory_title": "Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination",
+  "source_kind": "official proceedings PDF"
+}

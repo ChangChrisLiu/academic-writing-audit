@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-129",
+  "title": "Thinking with Drafts: Speculative Temporal Reasoning for Efficient Long Video Understanding",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 concludes contributions; Section 2 Related Work begins page 3."
+  },
+  "abstract_progression": "Iterative video reasoning accumulates expensive context; a small perception model and larger reasoning model cooperate, trained with dual-level evidence, to preserve accuracy while reducing latency.",
+  "introduction_argument": "Attention concentration motivates reducing redundant visual context. Inspired by speculative inference, the target identifies temporal regions, the draft selects sparse evidence, and the target decides whether another round is needed. Coarse/fine annotations train those complementary roles.",
+  "decisive_connection": "The saving comes from assigning dense visual exploration to the smaller model and limiting what reaches the larger one. This is semantic evidence selection, not exact token-distribution-preserving speculative decoding.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What bottleneck motivates the division of labor?",
+      "visual_design": "Paired interaction graphs accompany an accuracy/latency/memory bubble chart, attention matrix, and log-scale ranked attention curve.",
+      "text_relationship": "Links observed concentration to the proposed architecture and its reported tradeoff.",
+      "scope_or_issue": "Low attention does not prove dispensability; four sampled frames are limited evidence. Bubble-chart benchmark/configuration is not specified in its caption."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What persists across successive evidence requests?",
+      "visual_design": "A continuous target-model bar spans two draft-model rounds; colored thinking, clue, and history tokens distinguish information roles.",
+      "text_relationship": "Shows target history accumulation and draft-mediated evidence routing; adjacent algorithm defines early termination and iteration limits.",
+      "scope_or_issue": "Verification is the target’s sufficiency decision, not an external correctness guarantee."
+    }
+  ],
+  "transferable_lesson": "An efficiency diagram should identify who processes expensive information and what is retained, then tie measured latency to a reproducible configuration.",
+  "limits": "Figures 3–5 caption/text only. Method/training/evaluation read. GPT-generated supervision has partial manual validation. CLIP reward is a relevance/diversity proxy. Reported frame counts describe target-visible evidence, not all draft processing; brain analogy is motivational.",
+  "pdf_sha256": "48a1731b5a3432246654b74d195e45422c499c1263a72b361974e9b53f8f00b5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_Thinking_with_Drafts_Speculative_Temporal_Reasoning_for_Efficient_Long_Video_CVPR_2026_paper.pdf",
+  "inventory_title": "Thinking with Drafts: Speculative Temporal Reasoning for Efficient Long Video Understanding",
+  "source_kind": "official proceedings PDF"
+}

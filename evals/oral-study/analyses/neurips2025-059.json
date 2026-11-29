@@ -1,0 +1,58 @@
+{
+  "id": "neurips2025-059",
+  "title": "MokA: Multimodal Low-Rank Adaptation for MLLMs",
+  "pdf_sha256": "1b1dc0d2db01bfd9b871a99d63422e83cdd4d3d101929ecffa8f732a2a8adb21",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "A diagnostic limitation in borrowed adaptation methods motivates distinct unimodal and cross-modal updates. MokA implements both, followed by scenario and backbone coverage. The abstract spends several closing sentences naming evaluations and future possibilities instead of stating the decisive measured outcome.",
+  "introduction_argument": "Fine-tuning cost motivates LoRA, then a modality-routing intervention reveals unequal adapter contributions. That observation motivates modality-specific compression and explicit interaction. The diagnostic-to-design sequence is useful; the generic LLM opening and repeated claims that all components are essential add little.",
+  "decisive_connection": "Separate adaptation pathways address modality-specific updates, while a low-rank interaction module connects task text to non-text features.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does partial-modality inference actually remove?",
+      "visual_design": "Framework and adapter diagrams precede three intervention-result panels.",
+      "text_relationship": "Defines the observation motivating modality-specific adaptation.",
+      "scope_or_issue": "Only adapter routing is restricted; the frozen backbone still receives all modalities. These results do not demonstrate text-only task competence or independently establish the optimization cause."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which parameters are modality-specific and which are shared?",
+      "visual_design": "Colored A branches merge through attention and a shared B alongside the pretrained path.",
+      "text_relationship": "Maps the two adaptation requirements to computation.",
+      "scope_or_issue": "The compact overview leaves attention direction to the next figure."
+    },
+    {
+      "id": "Figure 3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which modality supplies attention queries, keys and values?",
+      "visual_design": "Visual queries attend text keys/values with a residual visual path.",
+      "text_relationship": "Resolves the actual direction of information exchange.",
+      "scope_or_issue": "This is not unrestricted symmetric all-pairs modality attention."
+    },
+    {
+      "id": "Figure 5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the diagnostic change after modality-specific adaptation?",
+      "visual_design": "Three modality-routing panels repeat the opening test.",
+      "text_relationship": "Returns to the initial problem after method evaluation.",
+      "scope_or_issue": "The tested variant omits cross-attention; it cannot by itself validate the full model’s interaction mechanism."
+    }
+  ],
+  "transferable_lesson": "Use a diagnostic figure to motivate design, then return to the same diagnostic with an explicitly identified variant. Preserve what information remains available during an intervention.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant method/results pp.3–4,7–8 read; Figures 1–3,5 viewed. Full efficiency and interaction ablations not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c8d606e3fd965d80c1dbfde63744cd2b-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "MokA: Multimodal Low-Rank Adaptation for MLLMs",
+  "source_kind": "official proceedings PDF"
+}

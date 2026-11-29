@@ -1,0 +1,102 @@
+{
+  "id": "rss2026-001",
+  "title": "One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation",
+  "pdf_sha256": "3e31972b20e8e068164f36d08992373984990d802ac2d4403564fb459d657756",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Data fidelity/scalability trade-off → single-example synthesis → invariant/variable decomposition → six-task generalization → few-shot and embodiment extensions.",
+  "introduction_argument": "Imitation success exposes demonstration dependence. Teleoperation and simulation leave opposing deficits. The next paragraph identifies reusable coordination versus geometry-dependent motion, assigns three processing stages, then connects generated data to policy generalization and contributions.",
+  "decisive_connection": "Preserve task coordination while adapting only object-dependent motion; this explains why one example might generate useful diversity.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes across demonstrations?",
+      "visual_design": "Central shared sequence; cyan/yellow arm paths fan toward object variations.",
+      "text_relationship": "Introduction grounds invariance/adaptation in pouring.",
+      "scope_or_issue": "Conceptual synthesis illustration."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is reuse operationalized?",
+      "visual_design": "Numbered teaching strip feeds decomposition, alignment, feasibility checks and collection.",
+      "text_relationship": "Method sections unpack those operations.",
+      "scope_or_issue": "Dense but shared stage identifiers preserve correspondence."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What is the efficiency/fidelity trade-off?",
+      "visual_design": "Aligned timing bars beside distorted edited observations.",
+      "text_relationship": "Results connect collection time with visual artifacts.",
+      "scope_or_issue": "Quality ordering is qualitative; no timing uncertainty shown."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does more synthesized data help?",
+      "visual_design": "Matched data-size groups compare policies.",
+      "text_relationship": "Scaling claim follows the trend.",
+      "scope_or_issue": "No uncertainty displayed."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does spatial coverage matter?",
+      "visual_design": "Position/orientation ablations use separate panels.",
+      "text_relationship": "Body explains equalized dataset sizes.",
+      "scope_or_issue": "That control is not apparent from x-axis alone."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does successful coordination look like?",
+      "visual_design": "Task columns with temporal rows and contact enlargements.",
+      "text_relationship": "Qualitative interpretation follows quantitative tests.",
+      "scope_or_issue": "Examples, not success-rate evidence."
+    }
+  ],
+  "transferable_lesson": "Show the proposed invariant and variable on the same task before formalizing the pipeline.",
+  "limits": "Full abstract/Introduction read; selected main-body references read. Figures 3 and 8 captions only; later supplement not comprehensively read. Extraction contained surrogate symbols, so inspected figures used rendered pages. Physical-fidelity and scaling claims exceed what illustrations alone establish.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      1,
+      4,
+      6,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "extraction_limit": "pages.json reports 265 surrogate characters; rendered selected pages used to resolve figure labels rather than trusting extracted glyphs.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p001.pdf",
+  "inventory_title": "One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation",
+  "source_kind": "official proceedings PDF"
+}

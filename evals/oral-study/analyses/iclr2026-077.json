@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-077",
+  "title": "Hubble: a Model Suite to Advance the Study of LLM Memorization",
+  "pdf_sha256": "bc2aa2eee346d2d953e55d0361adf1bf5143d83acd9b64b0d8162c1329ea948c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A resource-first abstract defines standard and controlled-perturbation models, links two model collections to dilution and ordering findings, then extends to downstream uses. The ending invites community adoption rather than closing on a bounded result; the seven-sentence abstract also packs many independent claims into long sentences.",
+  "introduction_argument": "The introduction moves from useful memorization and its risks to an experimental-identification problem. Small controlled studies permit intervention but lack scale, whereas large observational studies confound simplicity with repetition. Randomized insertion into larger models answers that specific gap. Subsequent release inventory and domain examples follow the design, but multiple roadmap paragraphs and aspirational branding could be shortened while preserving the core experimental argument.",
+  "decisive_connection": "The value of the model suite is controlled variation at a useful scale, not merely more released checkpoints: randomization makes previously confounded memorization questions estimable.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How is the intervention inserted while preserving the training sequence structure?",
+      "visual_design": "Aligned standard and perturbed token sequences show an EOS boundary, an inserted segment and a fixed 2048-token window.",
+      "text_relationship": "Makes the intervention and what is held approximately constant concrete beside the insertion procedure.",
+      "scope_or_issue": "The procedure avoids truncating inserted text, unlike ordinary documents; that difference belongs in the caption and matters to interpretation."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does identical duplicate count produce different memorization after larger-corpus training?",
+      "visual_design": "A domain-grouped small-multiple grid shares duplicate-count axes and uses shade for corpus size and line/marker style for standard versus perturbed models.",
+      "text_relationship": "Connects the dilution claim to multiple measured endpoints rather than one pooled score.",
+      "scope_or_issue": "Fixed insertion count with larger corpus changes relative frequency and spacing; this is not an equal-compute comparison or a universal privacy guarantee."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How does insertion timing affect final measured memorization?",
+      "visual_design": "Three matched domain panels compare quarter-training insertion windows with standard and continuously perturbed references.",
+      "text_relationship": "Tests a second intervention separately from corpus size, supporting the ordering argument.",
+      "scope_or_issue": "These are final evaluations on 1B/100B timing models; the stated evaluations give lower bounds on memorization, so low measured recall is not proof that no information remains."
+    }
+  ],
+  "transferable_lesson": "For a scientific resource, derive the resource design from the causal or measurement question it makes answerable. Distinguish intervention mechanics, measurement endpoints and the scope of practical recommendations.",
+  "limits": "Complete Abstract p1 and Introduction p2, intervention/evaluation text pp5–9 read; Figures1–3 inspected. Read source is arXiv2510.19811v1; accepted-final equivalence not established. No legal interpretation, privacy guarantee, appendix audit or external model replication.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.19811v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Hubble: a Model Suite to Advance the Study of LLM Memorization",
+  "source_kind": "author version; accepted final text not verified"
+}

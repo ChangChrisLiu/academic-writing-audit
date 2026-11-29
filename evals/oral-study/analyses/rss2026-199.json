@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-199",
+  "title": "A Super-Resolution and Multi-Axis Tactile Sensor with Soft Artificial Skin",
+  "pdf_sha256": "b6238c9adf9df8a68f94f7ad0b5c49a13bbad7c8b326cac3628d83b500f116df",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract joins sub-taxel localization with three-axis force sensing through compact cantilever units, hybrid decoding, compliant coupling, and robot demonstrations.",
+  "introduction_argument": "The Introduction distinguishes camera-based sensing, dense arrays, and super-resolution arrays. It identifies shear information as the missing capability, while mechanical coupling makes simultaneous localization and force decomposition difficult.",
+  "decisive_connection": "Coupling is used constructively across taxels after forces are decoupled within each taxel.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the physical architecture support both outputs?",
+      "visual_design": "A skin analogy and exploded array sit above indentation, localized normal-force, and shear-vector displays.",
+      "text_relationship": "The caption ties tissue, receptors, and support to silicone, sensing units, and base; the method defines their actual mapping.",
+      "scope_or_issue": "The plotted surface does not demonstrate arbitrary multi-contact reconstruction."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Is accuracy uniform across the sensing region?",
+      "visual_design": "Two spatial error maps retain evaluation dots and separate force/location scales.",
+      "text_relationship": "The results specify dense one-millimeter evaluation sampling and report aggregate errors alongside these maps.",
+      "scope_or_issue": "Interpolation between dots is visual presentation, not independently sampled evidence."
+    }
+  ],
+  "transferable_lesson": "Pair average accuracy with spatial error structure, and explain why mechanical coupling helps one inference stage while hindering another.",
+  "limits": "The inverse model assumes one contact and limited tilt during array calibration. The advertised spatial gain compares taxel pitch with localization error, not demonstrated two-point discrimination. End-to-end decoding is more accurate on the original device, whereas hierarchical decoding transfers better to a newly fabricated array.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p199.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p199.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p199.pdf",
+  "inventory_title": "A Super-Resolution and Multi-Axis Tactile Sensor with Soft Artificial Skin",
+  "source_kind": "official proceedings PDF"
+}

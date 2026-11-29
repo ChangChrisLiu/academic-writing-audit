@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-149",
+  "title": "Premise Selection for a Lean Hammer",
+  "pdf_sha256": "7fab87e7f3d9c6a5152176fe7163c6d5fe78a898a51b4eccbddd6f9f12f949f0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Practical verification motivates an integrated hammer, with premise selection defined as one component. Hammer-specific training and dynamic local premises explain the selector’s role before proof-rate results. The final accessibility claim is broader than the measured outcome; seven sentences could end more directly on the supported integration/transfer result.",
+  "introduction_argument": "The introduction moves from formal verification to the burden of spelling out small inferences and finding facts in large libraries. Defining the three hammer stages makes the integration problem understandable. The proposed selector and existing symbolic components answer that workflow need, with local user premises as a deployment requirement. The contribution list repeats this account; the important story is usable automation, not retrieval alone.",
+  "decisive_connection": "A useful retrieved premise must serve the downstream proof procedure and current user context; retrieval quality, proof completion and interface usability are related but different requirements.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which stages pass information, control execution or terminate with a proof?",
+      "visual_design": "Colored boxes distinguish failure/terminal capabilities, black arrows show control and red dashed arrows carry premises.",
+      "text_relationship": "Explains why the integrated system is not simply a linear retrieval-to-prover chain.",
+      "scope_or_issue": "Translation and external proof search do not alone establish a Lean proof; reconstruction remains a separate stage."
+    },
+    {
+      "id": "Tables 2 and 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How do selector improvements affect proof completion and library transfer?",
+      "visual_design": "A matrix separates recall@k from several pipeline proof rates; a second table uses external libraries.",
+      "text_relationship": "Connects the component to end-to-end outcomes while preserving the difference between in-library and transferred tasks.",
+      "scope_or_issue": "Cumulative success pools different configurations and differs from one full run; ground-truth human-proof premises are a reference set, not a universal upper bound on possible proofs."
+    }
+  ],
+  "transferable_lesson": "Define the practical workflow before narrowing to the learned component, then evaluate the component and complete task separately. Encode different arrow meanings explicitly.",
+  "limits": "Complete Abstract/Introduction pp1–2 and relevant pipeline/API/results pp3–4,6,8 read; Figure1 and Tables2–3 inspected. Official Accept(Oral) metadata has no scheduled oral event. Author PDF uses Albert Q. Jiang while program uses Qiaochu Jiang; exact author-string equality and accepted-final equivalence are not claimed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2506.07477v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Premise Selection for a Lean Hammer",
+  "source_kind": "author version; accepted final text not verified"
+}

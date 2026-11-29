@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-049",
+  "title": "Interactive Cross-modal Learning for Text-3D Scene Retrieval",
+  "pdf_sha256": "bbb035f301c92a43330a87a5fbcafb61ecf450803dacc6e22d8dbf367b844983",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Incomplete scene queries motivate interaction; question routing, information fusion and adaptation then occupy most of the abstract before generic superiority. The practical problem is clear, but ten sentences and nested module names obscure which result resolves it.",
+  "introduction_argument": "Natural-language agents narrow to scene retrieval and incomplete descriptions. Existing interaction can remain locally repetitive, while richer answers shift the retriever’s input distribution. Question routing and adaptation respond to these two issues, although extensive details and repeated contribution bullets slow the story.",
+  "decisive_connection": "Useful interaction must both acquire discriminating scene information and make that information usable by a retriever trained on different text.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can repeated questions fail to improve retrieval?",
+      "visual_design": "Contrasting dialogue examples show local repetition and query/answer domain mismatch.",
+      "text_relationship": "Makes two failure mechanisms concrete.",
+      "scope_or_issue": "Illustrative dialogue is not evidence for their population prevalence."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Who has which information and how is it combined?",
+      "visual_design": "Questioner/answerer/retriever loop includes a memory source and fusion insets.",
+      "text_relationship": "Operationalizes the two challenges.",
+      "scope_or_issue": "Answerer memory is an input assumption: query-generated coarse memory differs from extra fine-grained scene descriptions, and neither establishes a real-user evaluation."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "When does more interaction help, and what changes in a successful case?",
+      "visual_design": "Round-wise bars distinguish memory settings; annotated dialogues show rank changes.",
+      "text_relationship": "Connects the interaction claim to its saturation and examples.",
+      "scope_or_issue": "Truncated axes differ between conditions; gains can plateau or decline, so continuous improvement is not guaranteed. Table captions elsewhere disagree on the dagger memory definition."
+    }
+  ],
+  "transferable_lesson": "Make agent information access explicit and distinguish a simulated user from a deployed user. Let round-wise results bound interaction claims rather than treating more dialogue as inherently better.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected formulation/method/results pp.3–4,7,9 read; Figures 1–2,4–5 viewed. Full training losses, prompts and comparison fairness not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/8ce0b141fb61bb847898d0b6258f9acf-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Interactive Cross-modal Learning for Text-3D Scene Retrieval",
+  "source_kind": "official proceedings PDF"
+}

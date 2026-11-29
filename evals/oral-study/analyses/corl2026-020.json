@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-020",
+  "title": "RoboNaldo: Accurate, Stable and Powerful Humanoid Soccer Shooting via Motion-Guided Curriculum Reinforcement Learning",
+  "pdf_sha256": "ed587e3e719f3a7edb192786cafcc448e0b656e752967021c0077d361991bf49",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Nine content sentences plus a resource fragment introduce stability, aiming and impulse, explain why fixed tracking and task-only RL each fall short, then describe curriculum stages and report simulation/real outcomes. The complementarity argument is clear; interface detail and repeated capability adjectives can yield to a scoped closing result.",
+  "introduction_argument": "Introduction p.2 starts directly at the physical demands of a shot, identifies contact timing as the missing link between motion priors and outcome rewards, then stages what each learning signal can teach. Results and contributions repeat the same metrics. The research question is stronger when centered on the timing problem than on a checklist claiming every prior work misses every capability.",
+  "decisive_connection": "Stable coordination is learnable from a motion reference before sparse outcome rewards can teach aiming; moving balls additionally require explicit approach and kick timing. Curriculum ablations test that dependency.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What physical behavior is achieved?",
+      "visual_design": "Ghosted outdoor kick sequence shows whole-body movement and ball travel.",
+      "text_relationship": "Provides a memorable task anchor.",
+      "scope_or_issue": "One attractive shot cannot establish accuracy or reliability."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why are the stages ordered?",
+      "visual_design": "Training stages, decreasing tracking emphasis and an explicit locomotion/kick/stabilization interface.",
+      "text_relationship": "Maps the introduction’s learning-signal argument to implementation.",
+      "scope_or_issue": "High-level heuristic planning remains in the default system; a low-level learned policy is not autonomous soccer decision-making."
+    },
+    {
+      "id": "Table2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does each stage solve its proposed difficulty?",
+      "visual_design": "Separate free-kick/moving regimes and stage/mechanism removals with contact/alive/error columns.",
+      "text_relationship": "Tests stability, timing and aiming independently.",
+      "scope_or_issue": "0.899/1.850 is48.6% of baseline error, a51.4% reduction, whereas the abstract says48.6% lower; do not copy the headline arithmetic."
+    },
+    {
+      "id": "3–4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How are shots sensed and where do they miss?",
+      "visual_design": "Perception diagram plus trajectory, target-dispersion and regional-rate panels.",
+      "text_relationship": "Makes sensing assumptions and directional error visible.",
+      "scope_or_issue": "Retro-reflective ball and AprilTag target support onboard sensing. Regional26/34/25 and66/82/75 figures appear consistent with all-attempt denominators, unlike valid-shot Table3; reconcile labels before declaring contradiction."
+    },
+    {
+      "id": "5/Table3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How often does successful launching become accurate shooting?",
+      "visual_design": "Selected real sequences sit above explicit total/valid trial counts.",
+      "text_relationship": "Separates achieved behavior from prevalence.",
+      "scope_or_issue": "Free-kick124/136 and moving20/27 launches; accuracy conditional on launch. Peak13.10m/s differs from mean7.42/7.10; professional-speed comparison is not a matched trial."
+    }
+  ],
+  "transferable_lesson": "Explain a staged method through what becomes learnable at each stage. Pair spectacle with trial counts, retain conditional denominators, and check arithmetic before adopting an oral paper’s headline.",
+  "limits": "June2026 v3 author version. Complete abstract p.1/Introduction p.2, related work and methods/results pp.3–8 read; Figures1–5/Tables2–3 visually inspected. No full appendix audit or independent prior-system comparison.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2606.11092",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "RoboNaldo: Accurate, Stable and Powerful Humanoid Soccer Shooting via Motion-Guided Curriculum Reinforcement Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

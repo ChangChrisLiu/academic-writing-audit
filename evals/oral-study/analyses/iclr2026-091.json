@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-091",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "LatentFT introduces frequency-domain music control, explains training-time masking, and connects variations and blends to an equalizer analogy. Quantitative and listening evaluations precede interpretation of the latent spectrum.",
+  "introduction_argument": "Coarse-to-fine generation naturally supports coarse references but entangles finer features with them. Music supplies the practical need for independently selected timescales. Fourier orthogonality and a continuous frequency axis motivate the representation, while learned encoding captures musical patterns. Random masking during training makes the representation usable for synthesis under later user-selected masks.",
+  "decisive_connection": "A Fourier transform alone does not make pretrained audio latents coherently editable. Learning reconstruction under missing frequency bands trains the decoder to generate plausible content around selected temporal patterns.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What differs between training and user control?",
+      "visual_design": "A shared encoder–DFT–mask–inverse–decoder path uses red training and blue inference branches.",
+      "text_relationship": "The caption distinguishes random masks from user masks and noise-conditioned reconstruction from generation.",
+      "scope_or_issue": "Latent temporal frequency is distinct from the waveform's audible frequency."
+    },
+    {
+      "id": "Figures 3–5",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does control produce recognizable, preferred musical effects?",
+      "visual_design": "Preference bars accompany aligned spectrograms and per-song attribute-preservation curves.",
+      "text_relationship": "Spectrogram annotations expose temporal changes; listening results address qualities the images cannot establish.",
+      "scope_or_issue": "Attribute curves are smoothed examples from two songs, not universal semantic frequency assignments."
+    }
+  ],
+  "transferable_lesson": "Explain a new control through its user decision, then distinguish the representation axis from familiar physical axes.",
+  "limits": "Complete opening and main text through page 10 read; Figure 1 caption/body only. Audio and appendices unexamined. Reported study uses 29 musicians and short clips; orthogonal latent components do not guarantee independent semantic effects.",
+  "title": "Latent Fourier Transform",
+  "pdf_sha256": "5ef6bc25f1782cc2114871f3562767b271ae8fa79f720eebdf5f457c2a15272e",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2604.17986v1",
+    "author_version_url": "https://arxiv.org/abs/2604.17986v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2604.17986v1",
+  "inventory_title": "Latent Fourier Transform",
+  "source_kind": "author version; accepted final text not verified"
+}

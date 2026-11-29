@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-049",
+  "title": "BIEVR-LIO: Robust LiDAR-Inertial Odometry through Bump-Image-Enhanced Voxel Maps",
+  "pdf_sha256": "244b5f152788794297571a21233bafc7c8635613d9d697eadaa488d0b15bba1c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sparse geometry challenges odometry; detailed voxel height images and map-informed sampling preserve subtle constraints efficiently, with cross-platform and downstream mapping evidence.",
+  "introduction_argument": "The Introduction reframes apparent degeneracy as information lost by coarse representations. A second obstacle follows: storing fine detail is useless if scan downsampling never selects it. Accumulated map structure therefore guides where incoming points remain dense, joining representational capacity with computational allocation.",
+  "decisive_connection": "The map must both retain subtle geometry and cause the estimator to sample measurements that can use it.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What information exists in an apparently feature-poor tunnel?",
+      "visual_design": "Two enlarged colored bump images are anchored to wall cutouts and the track bed within a tunnel scan.",
+      "text_relationship": "The Introduction cites these details to challenge strict geometric degeneracy.",
+      "scope_or_issue": "The colors represent geometric deviations, not camera texture or LiDAR intensity."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where is the limited registration budget spent?",
+      "visual_design": "Orange dense points and green sparse points overlay a gray tunnel map with a photographic inset.",
+      "text_relationship": "Caption names salient regions; body explains map-derived scoring and two sampling resolutions.",
+      "scope_or_issue": "Selection depends on accumulated geometry and an IMU-based pose estimate."
+    }
+  ],
+  "transferable_lesson": "After introducing a richer representation, explain how the downstream computation actually accesses its added information.",
+  "limits": "Complete abstract/Introduction read; Figure 3 caption only. Performance and locomotion figures unreviewed. IMU aids initialization and undistortion, while registration determines pose without inertial residuals.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p049.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p049.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p049.pdf",
+  "inventory_title": "BIEVR-LIO: Robust LiDAR-Inertial Odometry through Bump-Image-Enhanced Voxel Maps",
+  "source_kind": "official proceedings PDF"
+}

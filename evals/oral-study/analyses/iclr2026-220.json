@@ -1,0 +1,73 @@
+{
+  "id": "iclr2026-220",
+  "title": "What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data",
+  "pdf_sha256": "0e90d7dc623da220a753d15ed20a74ae5b6161f7eab940e48b4cba5491139638",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from unpredictable alignment effects to automated feature discovery, distinguishes measurable from expressed preferences, and closes with curation and personalization applications.",
+  "introduction_argument": "The Introduction contrasts predictive but opaque reward models with restrictive predefined attributes. Learned differences between response pairs supply interpretable axes; labels then reveal which axes predict choices. Cross-dataset conflict motivates inspecting feedback before mixing it.",
+  "decisive_connection": "The conceptual separation is essential: response variation determines what feedback can reveal, while labels determine what annotators favor.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the method separate possible preferences from observed choices?",
+      "visual_design": "An example response pair feeds orange feature discovery, while blue labels feed regression and signed effects, followed by application icons.",
+      "text_relationship": "The caption names the two stages; Sections 2–3 define response distributions and length-controlled regression.",
+      "scope_or_issue": "Illustrative percentages explain the mechanism; they are not evidence for those particular example effects."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the same described feature predict different choices across datasets?",
+      "visual_design": "Colored estimates and confidence intervals share feature rows and a zero-centered win-rate axis.",
+      "text_relationship": "Section 4.3 explains cross-dataset LLM annotation and interprets sign reversals as potential mixture conflicts.",
+      "scope_or_issue": "Only sufficiently prevalent pairs appear; differences are associations, not causal effects of changing a feature."
+    }
+  ],
+  "transferable_lesson": "Let a precise conceptual distinction organize both the overview diagram and the comparison that makes it consequential.",
+  "limits": "April 2026 author version. Subjective queries are selected; feature descriptions are incomplete and LLM-assisted. Safety improvement concerns a trained reward model on RewardBench2, not demonstrated deployment safety of a generative assistant. Additional validation and application figures were not visually audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=sC6A1bFDUt",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.26202v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.26202v2",
+  "author_version_updated": "2026-04-11T19:11:10Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.26202v2",
+  "inventory_title": "What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data",
+  "source_kind": "author version; accepted final text not verified"
+}

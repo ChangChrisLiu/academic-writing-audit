@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-127",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies incomplete contextual information as a decision problem, replaces imputation with observation-compatible ambiguity sets, then promises tractability, finite-sample protection, and empirical reliability.",
+  "introduction_argument": "Applications motivate conditioning decisions on features. Missingness then introduces both information loss and selection bias. Preprocessing cannot automatically transfer estimation quality to decision quality, while ordinary robustness handles sampling variation without modeling missingness. These gaps motivate integrated estimation and optimization.",
+  "decisive_connection": "Candidate latent distributions must reproduce observed partial records under some admissible MAR mechanism. Optimizing worst-case conditional cost over this set turns uncertainty about missing information into a decision-level bound.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which dependencies does the missingness assumption permit?",
+      "visual_design": "A compact directed graph puts observable variables inside a shaded box and the latent covariate outside; arrows connect context and outcome to missingness.",
+      "text_relationship": "The diagram accompanies the conditional-independence assumption needed for identifiability.",
+      "scope_or_issue": "MAR and complete-case positivity are substantive restrictions, not properties established by the picture."
+    },
+    {
+      "id": "Figures 4–6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does protection improve decisions across sample sizes and missingness?",
+      "visual_design": "Relative-cost distributions and reliability curves complement absolute-cost sensitivity plots, with shared method colors and oracle reference lines.",
+      "text_relationship": "Comparisons support the integrated formulation while exposing variability and convergence of imputation baselines.",
+      "scope_or_issue": "Reliability uses holdout-selected radii here, not the theoretical calibration; gains are not universal across individual instances."
+    }
+  ],
+  "transferable_lesson": "Define reliability as an observable decision-level event, and show its relationship to cost rather than treating robustness as a synonym for accuracy.",
+  "limits": "Complete opening and main analysis read. Figures 2–3 captions only; appendix proofs and continuous-covariate extension unaudited. Main experiments are synthetic newsvendor settings; latent support remains a computational constraint.",
+  "title": "Robust Contextual Optimization with Missing Covariates",
+  "pdf_sha256": "386133013870619bb53296c125c6e60a70dfe2c17f7678b20f92c99fa958f7a3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26v/xu26v.pdf",
+  "inventory_title": "Robust Contextual Optimization with Missing Covariates",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-057",
+  "title": "FlashVID: Efficient Video Large Language Models via Training-free Tree-based Spatiotemporal Token Merging",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Before Section 2 Background and Motivation on page 3."
+  },
+  "abstract_progression": "Video token cost motivates compression; fixed-location temporal redundancy misses moving content, motivating representative selection and similarity-linked trees. Evaluation separates retained accuracy from gains obtained by processing more frames.",
+  "introduction_argument": "The argument narrows from generic token redundancy to an incorrect correspondence assumption. Joint spatiotemporal merging addresses motion, while attention and diversity protect informative content that redundancy-based merging alone could lose.",
+  "decisive_connection": "Representative tokens are preserved and residual tokens are merged through similarity trees; the resulting smaller LLM input can buy additional temporal coverage rather than merely reduce cost.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why change compression and what does it enable?",
+      "visual_design": "Fixed-location tracks illustrate failure; a frame-count curve shows relative accuracy; a multi-model radar summarizes benchmark comparisons.",
+      "text_relationship": "The three panels link motivating counterexample, practical use, and breadth of evaluation.",
+      "scope_or_issue": "The 8.6% gain is relative to 16 frames at a fixed token budget; this does not establish identical whole-pipeline runtime. Radar radii lack explicit numeric scales."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are important and redundant content treated differently?",
+      "visual_design": "Two adjacent operation stacks produce solid representative and hatched merged tokens, which join before the LLM.",
+      "text_relationship": "The algorithm clarifies the preserved-token union and residual-tree construction only suggested by the overview.",
+      "scope_or_issue": "Similarity edges are not verified physical tracks; the diagram cannot establish semantic preservation."
+    }
+  ],
+  "transferable_lesson": "Keep compressed-input accuracy and extra-context benefit as separate claims, and make preservation paths as explicit as removal paths.",
+  "limits": "February 2026 conference-formatted preprint. Figures 2–3 caption-only; appendix visuals uninspected. No video playback or runtime reproduction performed.",
+  "pdf_sha256": "a5496c4ffb59f8defc0683e9ee0b3f0e3e43b5c1f0a4853202f9feba455a98e8",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2602.08024",
+  "inventory_title": "FlashVID: Efficient Video Large Language Models via Training-free Tree-based Spatiotemporal Token Merging",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "iclr2026-170",
+  "title": "Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime",
+  "pdf_sha256": "d2b82fc0c490ca73e607d515807ea33a28817f9fc255c02f8bb8e136a7c10e56",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "abstract_progression": "Theoretical scaling beyond fixed features is developed for two shallow architectures, yielding risk regimes and a spectral interpretation of generalization.",
+  "introduction_argument": "The introduction first defines the teacher–student ERM problem, then maps diagonal and quadratic networks to LASSO and matrix sensing. Power-law targets make scaling analyzable; the claimed bridge concerns learned spectra and minimizers, not training dynamics.",
+  "decisive_connection": "The phase map joins error exponents to spectral shapes, and empirical spectral overlays let readers check the same regimes rather than treating heavy tails as an unexplained correlation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which combination of data and regularization determines risk?",
+      "visual_design": "Colored regions, symbolic boundaries, miniature spectra, and a rate legend share effective sample size and regularization axes.",
+      "text_relationship": "The following prose walks through trajectories across phases; Result 3 explains noise bulk, missing features, and learned outliers.",
+      "scope_or_issue": "This is a schematic regime map under specified assumptions, not a measured universal deep-network law."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do predicted spectral signatures appear in trained models?",
+      "visual_design": "Six phase-labelled histograms overlay simulation with theoretical bulk curves and spike histograms.",
+      "text_relationship": "Section 2.3 interprets the displayed structures as distinct error contributions.",
+      "scope_or_issue": "The zero-eigenvalue spike is omitted; the empty rank-collapse panel needs that caption qualification."
+    }
+  ],
+  "transferable_lesson": "Let a theoretical overview and a validation figure reuse the same phase labels so readers can connect formal cases to observable signatures.",
+  "limits": "August 2026 author revision postdates the conference and swaps Troiani/Erba ordering relative to inventory. Gaussian inputs, power-law targets, and shallow models restrict transfer; non-asymptotic state evolution is a numerically supported conjecture.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=Q3yLIIkt7z",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.24882v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.24882v3",
+  "author_version_updated": "2026-08-06T09:40:55Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      6,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Same eight authors with Emanuele Troiani and Vittorio Erba order reversed relative to inventory; author revision dated 6 August 2026, accepted-final equivalence unverified.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.24882v3",
+  "inventory_title": "Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime",
+  "source_kind": "author version; accepted final text not verified"
+}

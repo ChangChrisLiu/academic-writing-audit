@@ -1,0 +1,80 @@
+{
+  "id": "rss2026-188",
+  "title": "Exploit Agile Mobility of Steerable-Wheeled Mobile Robots: A Fast Motion Planning Approach",
+  "pdf_sha256": "d16978d71aed2259899b6ef6b914541f852c6de7e085b765ac4192108d2db97c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Existing steerable-wheel controllers restrict versatility; a general constrained MPC formulation needs a tailored solver; feasible contraction iterations provide descent and simulated tracking benefits.",
+  "introduction_argument": "The introduction distinguishes modal motion, nonlinear controllers, ICR planning, and MPC. Bounded steering rates and wheel-layout flexibility produce nonconvex coupling; therefore formulation flexibility alone does not secure timely executable commands.",
+  "decisive_connection": "Inner convex approximations preserve feasibility while improving the objective, allowing an iteration budget to interrupt computation with a usable solution.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What actuator freedoms create the planning problem?",
+      "visual_design": "A chassis rendering connects to an enlarged wheel module with separate steering and rotation arrows.",
+      "text_relationship": "The opening and subsequent kinematic model explain why independent wheel actuators must remain aligned.",
+      "scope_or_issue": "This is a mechanical illustration, not a hardware experiment."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can apparently smooth tracking violate actuator limits?",
+      "visual_design": "Three method rows align wheel steering-rate and speed traces against dashed bounds with consistent wheel colors.",
+      "text_relationship": "Section IV-D argues that alignment can fail despite plausible chassis paths.",
+      "scope_or_issue": "The axes expose constraint violations directly; trajectory shape alone would obscure them."
+    }
+  ],
+  "transferable_lesson": "When executable feasibility is the claim, visualize constrained actuator variables and their bounds alongside performance.",
+  "limits": "Validation uses one simulated four-wheel rectangular configuration despite broader formulation support. Guarantees require a feasible relative-interior initialization, convex auxiliary constraints, and a convex cost; tracking uses a local orientation approximation. The 8.306 ms median measures one iteration after initial outliers are removed, while refined tracking uses three. No hardware deployment is demonstrated.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6",
+    "7"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p188.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p188.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p188.pdf",
+  "inventory_title": "Exploit Agile Mobility of Steerable-Wheeled Mobile Robots: A Fast Motion Planning Approach",
+  "source_kind": "official proceedings PDF"
+}

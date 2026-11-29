@@ -1,0 +1,80 @@
+{
+  "id": "iclr2026-195",
+  "title": "ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models",
+  "pdf_sha256": "5eaeb807839ec7d51c7d93851367cc450a1bae09c9b2ea45f360cb31c6afe132",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Connects long reasoning outputs to cache growth, proposes thought-conditioned quantization and eviction, adds memory-slot reuse, and reports accuracy-preserving compression and throughput gains.",
+  "introduction_argument": "The introduction distinguishes output growth from long-input prefill, then identifies two coupled bottlenecks: token-level decisions ignore reasoning structure, while irregular eviction creates costly memory movement. Its four contributions connect thought detection, precision assignment, retention, and kernel support to those bottlenecks.",
+  "decisive_connection": "The overview ties a different compression unit to the accuracy/latency goal; sparsity traces supply the observable signal used to approximate that unit.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes in cache decisions and what benefit is sought?",
+      "visual_design": "Triangular token histories compare eviction patterns, then thought labels and quantization groups lead to an accuracy/TPOT scatterplot.",
+      "text_relationship": "The introduction points separately to baseline policies, the proposed scheme, and performance.",
+      "scope_or_issue": "The measured comparison names GPT-OSS-20B and LiveCodeBench; it is not a universal frontier."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Can thought categories be estimated during decoding?",
+      "visual_design": "Two attention-sparsity time traces overlay colored reasoning, execution, and transition regions.",
+      "text_relationship": "The following observations define the ordering and methods derive calibrated thresholds and periodic updates.",
+      "scope_or_issue": "Selected layers exhibit interpretable regimes; the body acknowledges ambiguous boundaries and extra modes elsewhere."
+    }
+  ],
+  "transferable_lesson": "For systems claims, connect the algorithm’s observable decision signal to both memory behavior and measured execution cost.",
+  "limits": "Thought names are operational interpretations of sparsity, not direct access to internal reasoning. Offline calibration and fixed refresh intervals remain; important transition outliers are acknowledged. Figure 2 was additionally viewed; Figures 4–6 were caption/text only. This May 2026 version postdates the conference.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=M3CeHnZKNC",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.01290v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.01290v2",
+  "author_version_updated": "2026-05-07T18:13:59Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.01290v2",
+  "inventory_title": "ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models",
+  "source_kind": "author version; accepted final text not verified"
+}

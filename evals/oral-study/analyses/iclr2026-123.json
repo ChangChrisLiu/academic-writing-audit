@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-123",
+  "title": "NextStep-1: Toward Autoregressive Image Generation with Continuous Tokens at Scale",
+  "pdf_sha256": "e0d69908d368a15322b9a062b735fa93183396466c3bb0d9c6347a41fd5869ab",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract moves from quantized image-token limitations to continuous autoregression, its tokenizer and flow-matching head, benchmark results, and release. Its five sentences are not themselves proof of good compression: the release ending and several performance claims compete with the central modeling distinction.",
+  "introduction_argument": "The introduction starts with the success of autoregressive language modeling, contrasts discrete image quantization with continuous alternatives, then introduces the system and outcomes. A large gallery interrupts the opening before its final mechanism paragraph. That paragraph supplies the crucial premise: high-dimensional continuous latents preserve detail but destabilize training, motivating normalization and noise. Moving that dependence earlier would explain the design before the benchmark inventory.",
+  "decisive_connection": "Continuous prediction avoids quantization loss only if the token distribution remains trainable; the flow head and robust latent space address different parts of that dependency.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What outputs and edits can the system produce?",
+      "visual_design": "A large gallery groups generation, paired edits and free-form manipulation, with varied panel sizes.",
+      "text_relationship": "Makes capabilities tangible, but precedes the detailed account of the continuous-token design.",
+      "scope_or_issue": "Selected successful examples establish neither frequency nor comparative superiority."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does one causal backbone predict discrete text and continuous image patches?",
+      "visual_design": "A shared token sequence feeds two output heads; an enlarged panel shows noise, target patch, flow and training loss.",
+      "text_relationship": "Separates the autoregressive context from the patch-wise flow objective and gives the method paragraph a concrete referent.",
+      "scope_or_issue": "Target flow belongs to training; iterative sampling remains at inference. A lightweight head does not mean the 14B backbone is cheap."
+    },
+    {
+      "id": "Figure 7",
+      "page": 15,
+      "visually_inspected": true,
+      "reader_question": "Does the tokenizer alter the latent distribution as claimed?",
+      "visual_design": "Three 16-channel histogram grids overlay a standard-normal reference.",
+      "text_relationship": "Supports the normalization premise independently of the output gallery.",
+      "scope_or_issue": "Marginal resemblance to a Gaussian is a diagnostic, not alone a causal proof of training stability or image quality."
+    }
+  ],
+  "transferable_lesson": "Give each visual a distinct job: capability illustration, information-flow explanation, or premise diagnosis. Introduce the design-driving difficulty before advertising its outcomes.",
+  "limits": "Full Abstract/Introduction pages1–3, method3–6 and limitations15–16 read; Figures1,2,7 visually inspected. Author arXiv v2, not verified identical to accepted final. Latency passage is a theoretical hardware decomposition; serial backbone and multi-step head remain costs. No full benchmark or all-gallery audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2508.10711v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "NextStep-1: Toward Autoregressive Image Generation with Continuous Tokens at Scale",
+  "source_kind": "author version; accepted final text not verified"
+}

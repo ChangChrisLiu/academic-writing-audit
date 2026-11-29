@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-087",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Conflicting effects of long context motivate an entropy-based account. Natural and synthetic experiments then support assumptions and deductions, including data-dependent optimal context lengths.",
+  "introduction_argument": "The opening separates extending context capacity from understanding its effect. Existing model/data scaling theories leave this variable underexplained. Loss decomposition supplies the central reconciliation: more context can lower ideal prediction risk while increasing the learned model's approximation difficulty. Intrinsic entropy links the ideal component to hidden representations, followed by experiments probing the resulting tradeoff.",
+  "decisive_connection": "Available information and usable information need not grow together. The proposed interior optimum depends on assumptions about approximation loss and competing derivatives; it is not implied by loss decomposition alone.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can additional context hurt?",
+      "visual_design": "A conceptual U-shaped sum sits beside measured training-loss gaps and downstream error curves.",
+      "text_relationship": "The schematic proposes a mechanism; the other panels establish settings where the phenomenon occurs.",
+      "scope_or_issue": "Per-dataset minimum subtraction removes absolute loss differences. Some measured curves are flat or irregular, unlike the schematic."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does measured hidden-state entropy track prediction loss?",
+      "visual_design": "Three model-specific scatter/line panels overlay linear fits with model labels and correlation statistics.",
+      "text_relationship": "The fits support the assumed entropy relationship in sampled settings.",
+      "scope_or_issue": "Three RecurrentGemma outliers are excluded explicitly; learned models only approximate the unobservable Bayes predictor."
+    }
+  ],
+  "transferable_lesson": "Place a proposed explanation beside observations while keeping conceptual curves distinct from measured quantities.",
+  "limits": "Complete opening and analysis through page 9 read; Figures 3–7 caption/body only. Appendices unverified. Correlations and finite-context experiments support conditional trends, not a universal optimal-context law; entropy estimates depend on representation and estimator choices.",
+  "title": "Intrinsic Entropy of Context Length Scaling in LLMs",
+  "pdf_sha256": "8ad42ee3c44778dee164038820c53bf8dd04a975b6ca182d44864123a8e3cdd1",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2502.01481v4",
+    "author_version_url": "https://arxiv.org/abs/2502.01481v4",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2502.01481v4",
+  "inventory_title": "Intrinsic Entropy of Context Length Scaling in LLMs",
+  "source_kind": "author version; accepted final text not verified"
+}

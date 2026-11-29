@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-015",
+  "title": "BioX-Bridge: Model Bridging for Unsupervised Cross-Modal Knowledge Transfer across Biosignals",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "p3 before Section 2 Related Works"
+  },
+  "abstract_progression": "Correlated biosignals permit more accessible sensing, but labels and distillation resources limit transfer. A lightweight bridge between foundation models addresses the computational bottleneck, with position selection and prototype projection supporting efficiency.",
+  "introduction_argument": "Everyday sensor practicality motivates modality substitution. Label scarcity motivates knowledge transfer; expensive distillation then narrows the problem to efficient reuse of existing models. The proposed bridge preserves pretrained components while learning only their interface.",
+  "decisive_connection": "New-modality representations supply signal encoding, while the old model's later layers and task head supply task knowledge. Unlabeled paired recordings train the connection, so unsupervised transfer still depends on paired modalities and an already supervised source task.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does bridging differ from translation or distillation?",
+      "visual_design": "Three aligned two-network diagrams move the learned component from raw-signal translation or a whole student to an intermediate bridge; fire/snowflake symbols distinguish trainability.",
+      "text_relationship": "Makes the resource argument about what is updated visually comparable.",
+      "scope_or_issue": "Reduced trainable parameters do not directly equal total memory or inference savings."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What remains necessary at training and deployment?",
+      "visual_design": "Separate training/inference panels retain the new encoder prefix and old suffix; a lower inset expands pooled features, low-rank weights and prototype aggregation.",
+      "text_relationship": "Exposes paired training inputs, output alignment and single-modality inference.",
+      "scope_or_issue": "Frozen old layers still transmit gradients to the bridge; the figure does not establish physiological equivalence."
+    }
+  ],
+  "transferable_lesson": "Use matched training and inference diagrams to state precisely which data and learned components a transfer claim requires.",
+  "limits": "Figures 3–4 caption-only; appendix uninspected. February 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "bab484761a786f5d33a576e76e7a3f9076583746cca3075cbd7329aca20b7526",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.02276",
+  "inventory_title": "BioX-Bridge: Model Bridging for Unsupervised Cross-Modal Knowledge Transfer across Biosignals",
+  "source_kind": "author version; accepted final text not verified"
+}

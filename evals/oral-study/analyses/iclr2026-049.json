@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-049",
+  "title": "Exploratory Causal Inference in SAEnce",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Treatment Effect Estimation on page 3."
+  },
+  "abstract_progression": "Hypothesis-first trials motivate discovering unknown effects from representations; multiple testing and entanglement motivate recursive search, evaluated synthetically and in ecology.",
+  "introduction_argument": "An ant-behavior example shows why deciding what to annotate can miss effects. Foundation features and sparse codes expose candidates, but weakly entangled codes also become significant with increasing power. Recursive stratification separates these signals before expert interpretation.",
+  "decisive_connection": "Statistical significance on a code does not identify its human-interpreted concept. The real trial explicitly retains background imbalance and imperfect grooming alignment, making expert follow-up part of the inference chain.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where does human interpretation enter discovery?",
+      "visual_design": "Images pass through foundation encoding, sparse features, selection, and retrieved examples; scientist icons bookend the pipeline.",
+      "text_relationship": "Places representation selection before semantic interpretation.",
+      "scope_or_issue": "Mixed-color codes visually acknowledge incomplete disentanglement."
+    },
+    {
+      "id": "5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does more statistical power solve discovery?",
+      "visual_design": "Matched precision, recall, and IoU panels vary sample and effect sizes; yellow dots add known-effect-count comparisons.",
+      "text_relationship": "Shows rising recall can coexist with collapsing baseline precision.",
+      "scope_or_issue": "Controlled semi-synthetic attributes and representation assumptions bound the result."
+    },
+    {
+      "id": "6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What do selected real-world codes mean?",
+      "visual_design": "Paired activating/nonactivating clip thumbnails accompany biologist judgments for grooming and background.",
+      "text_relationship": "Demonstrates interpretation and exposes a design artifact.",
+      "scope_or_issue": "Forty-four videos use no Bonferroni correction; grooming F1 is only 0.398."
+    }
+  ],
+  "transferable_lesson": "Let a discovered artifact clarify the method's scope instead of forcing every significant feature into the motivating scientific story.",
+  "limits": "Figures 2–4 and 7–37 caption-only. January 2026 preprint; no video playback or independent causal-proof audit.",
+  "pdf_sha256": "95819f72c1269f301e2ca734f04bc59d43ddbdcec1dd6a608f15a4fe91d8673a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.14073v2",
+  "inventory_title": "Exploratory Causal Inference in SAEnce",
+  "source_kind": "author version; accepted final text not verified"
+}

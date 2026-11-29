@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-137",
+  "title": "ViT$^3$: Unlocking Test-Time Training in Vision",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "TTT’s flexibility creates an unexplored design problem. Six empirical insights become an architecture tested across tasks; the ending claims competitive baselines and a narrower Transformer gap.",
+  "introduction_argument": "Quadratic attention motivates linear alternatives, whose limited states motivate learned context compression. Inner architecture and optimization become the central questions. Explicit design axes precede findings, an implemented baseline, and downstream evaluations.",
+  "decisive_connection": "Key/value pairs become an input-specific training set, so representational capacity and optimization quality must be studied together. Increasing inner capacity is not synonymous with increasing depth under the tested update regime.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does test-time training mean here?",
+      "visual_design": "Three aligned computations show uncompressed attention, a compressed linear state, and a two-stage update/query process; red backward arrows and orange updated weights mark adaptation.",
+      "text_relationship": "The long caption establishes shared tensor dimensions before the Introduction explores the new design space.",
+      "scope_or_issue": "This is per-sequence inner adaptation inside an end-to-end trained model, not generic domain adaptation."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why does a deeper inner model underperform?",
+      "visual_design": "Matched colored trajectories pair training loss with test accuracy over outer-training epochs for one, two, and three layers.",
+      "text_relationship": "Higher training loss supports the optimization-bottleneck hypothesis beyond a final accuracy table.",
+      "scope_or_issue": "These diagnostics under fixed settings do not prove depth inherently harms TTT."
+    }
+  ],
+  "transferable_lesson": "Pair unexpected outcomes with explanatory diagnostics, then bound each insight by its experimental regime.",
+  "limits": "Figures 2 and 4 were caption-only. Design tables and optimization discussion were read. Linear complexity assumes fixed inner architecture and update count; backward computation has substantial constants. Empirical design guidance is not universal across modalities or training regimes.",
+  "pdf_sha256": "84a71a09dd49f3b0033ca6b3e43e01d94faf5df913943b9fe433099f0e5321c1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_ViT3_Unlocking_Test-Time_Training_in_Vision_CVPR_2026_paper.pdf",
+  "inventory_title": "ViT$^3$: Unlocking Test-Time Training in Vision",
+  "source_kind": "official proceedings PDF"
+}

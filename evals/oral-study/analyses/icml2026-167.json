@@ -1,0 +1,30 @@
+{
+  "id": "icml2026-167",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract reframes alignment safeguards as dual-use techniques, links possible misuse to reported cases, explains why adoption and concentrated power increase stakes, and calls for mitigation without abandoning alignment.",
+  "introduction_argument": "An address to the alignment community begins with its protective mission and existing attention to unintended bias. The neglected question is deliberate misuse by those setting objectives. Timing, novelty, and scope are stated explicitly before the paper maps techniques, actors, institutional conditions, and responses.",
+  "decisive_connection": "Methods that enforce preferences do not determine whose preferences deserve enforcement. Access and control over different lifecycle stages therefore matter alongside technical robustness. The authors distinguish information suppression from manipulation and define misuse through rights violations and unaccountable private advantage, while acknowledging contested boundary cases.",
+  "figures": [
+    {
+      "id": "Table 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which actors can alter behavior at which stage, and with what constraints?",
+      "visual_design": "Three lifecycle columns align access, compute, expertise, modifiability, and intervention depth in a compact qualitative matrix.",
+      "text_relationship": "The table organizes the subsequent method-by-method discussion; each section separates capability reasoning from reported real-world cases.",
+      "scope_or_issue": "Qualitative categories are not measured costs or demonstrated effect sizes. Persistent versus superficial control is a simplifying comparison, not a guarantee."
+    }
+  ],
+  "transferable_lesson": "A dual-use argument becomes concrete when it specifies control points, actor capabilities, and the evidence linking a plausible mechanism to actual use.",
+  "limits": "Complete opening and main argument read; no numbered figures appear. The principal comparison table was visually inspected. Reported cases and legal sources were not independently verified. Proposed auditing, pluralism, and literacy measures are recommendations, without tested mitigation effects.",
+  "title": "Position: The Alignment Community is Unintentionally Building a Censor’s Toolkit",
+  "pdf_sha256": "76f762d43f14f5c8d89d45b2a5d42b26f6787c795ba8d7e559a90212f4abfc8e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ball26c/ball26c.pdf",
+  "inventory_title": "Position: The Alignment Community is Unintentionally Building a Censor’s Toolkit",
+  "source_kind": "official proceedings PDF"
+}

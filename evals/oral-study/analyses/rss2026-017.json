@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-017",
+  "title": "Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation",
+  "pdf_sha256": "7f8792d5030af550a3a2f26ba990a012e9ca2fea69c915fe89cc7279d1d08c2b",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Limited mixed-quality adaptation motivates modular world models; simulation supplies diverse supervision, and dynamics-only fitting preserves useful planning signals during real transfer.",
+  "introduction_argument": "The Introduction explains why end-to-end adaptation entangles prediction and credit assignment, then asks where broad counterfactual coverage comes from. Simulation answers scale but raises a transfer objection. A concrete peg example resolves it: state ranking can transfer even when action consequences require recalibration.",
+  "decisive_connection": "Accurate relative valuation is a weaker transfer requirement than exact dynamics, justifying different treatment of model components.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What must adaptation repair?",
+      "visual_design": "Failure snapshots align with successful temporal sequences across manipulation and locomotion rows.",
+      "text_relationship": "The body reuses peg insertion to explain invariant task structure.",
+      "scope_or_issue": "Before/after exemplars do not quantify adaptation reliability."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What transfers and what changes?",
+      "visual_design": "Numbered orange pretraining stages feed a green deployment/fitting loop; lock icons identify frozen modules.",
+      "text_relationship": "Caption and method specify perturbed rollouts and dynamics-only updates.",
+      "scope_or_issue": "Frozen components remain learned simulation priors, not independent truths."
+    }
+  ],
+  "transferable_lesson": "Address the obvious objection to the proposed data source before presenting implementation, using a task-level invariant.",
+  "limits": "Full abstract and Introduction through page 3 read. Figure 3 caption only; selected method references read, later ablation plots not inspected.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p017.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p017.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p017.pdf",
+  "inventory_title": "Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation",
+  "source_kind": "official proceedings PDF"
+}

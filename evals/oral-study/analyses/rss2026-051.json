@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-051",
+  "title": "VGGT-SLAM 2.0: Real-time Dense Feed-forward Scene Reconstruction",
+  "pdf_sha256": "aca346d9fd504c83c75a81809775fa72e99d51603524027dd65aafed2f6129da",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces a revised dense SLAM system, identifies alignment and retrieval changes, then gives accuracy, embedded runtime, and object-query applications.",
+  "introduction_argument": "The Introduction narrows from feed-forward geometry models to memory-limited submaps. It diagnoses projective drift, planar degeneracy, and uncorrectable within-submap errors before assigning a structural remedy to each limitation.",
+  "decisive_connection": "Changing the optimization variables and shared-frame constraints explains why better geometry can appear before loop closure, rather than attributing improvement vaguely to foundation models.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What can this reconstruction support?",
+      "visual_design": "An apartment map anchors numbered orange object-query insets and corresponding 3D boxes.",
+      "text_relationship": "The caption establishes uncalibrated phone input; the application section explains retrieval, segmentation, and lifting into the map.",
+      "scope_or_issue": "This demonstrates queryability, not query accuracy or the alignment mechanism."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does the alignment improvement arise?",
+      "visual_design": "Matched office reconstructions compare the predecessor, the revised system before closure, and its closed-loop result; a yellow enlargement exposes the correction.",
+      "text_relationship": "The caption and Introduction tie visible warping to the earlier projective formulation.",
+      "scope_or_issue": "The sequence separates local consistency from subsequent loop correction; it is one qualitative example."
+    }
+  ],
+  "transferable_lesson": "Pair each diagnosed failure with an observable consequence and a corresponding intervention; let an application overview and a mechanism comparison do different explanatory jobs.",
+  "limits": "Selected visual evidence does not establish all runtime or benchmark claims. Uncalibrated input does not remove monocular scale ambiguity.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p051.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p051.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p051.pdf",
+  "inventory_title": "VGGT-SLAM 2.0: Real-time Dense Feed-forward Scene Reconstruction",
+  "source_kind": "official proceedings PDF"
+}

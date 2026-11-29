@@ -1,0 +1,52 @@
+{
+  "id": "iclr2026-016",
+  "title": "BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "p3 before Section 2 Problem Definition"
+  },
+  "abstract_progression": "Single-turn success misses ambiguity, execution recovery and evolving requests. A controlled interactive environment, two interaction modes and CRUD task suite expose low completion rates and the value of interaction.",
+  "introduction_argument": "A concrete urgent-care database example establishes why a correct query depends on clarification and repair. Static transcripts erase agent choices; SELECT-only tasks omit state-changing work. The benchmark therefore changes both interaction dynamics and task scope.",
+  "decisive_connection": "Information is deliberately withheld and subsequent tasks depend on earlier success. Evaluation measures acquiring context and managing state as well as translating already specified requests into SQL.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What capability is absent from ordinary text-to-SQL evaluation?",
+      "visual_design": "Task/knowledge configuration sits beside a six-step dialogue with highlighted missing definitions, SQL errors, fixes and a dependent follow-up.",
+      "text_relationship": "The introduction narrates this same example to derive the benchmark requirements.",
+      "scope_or_issue": "Illustrative trace explains the task, not typical success; executable tests define bounded functional correctness."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How are conversation and autonomous interaction evaluated differently?",
+      "visual_design": "Shared environment, priced action list and two-stage simulator sit above a prescribed dialogue flow and an agent action-observation loop.",
+      "text_relationship": "Makes budgets, debugging penalties and simulator controls explicit before results are compared.",
+      "scope_or_issue": "Budget units are designed costs, not measured user patience; simulator realism requires separate validation."
+    }
+  ],
+  "transferable_lesson": "Use one worked interaction to derive benchmark design, then visualize the evaluation contract and its stopping conditions.",
+  "limits": "Figures 2 and 4–26 caption-only; appendix uninspected. Identity decision verifies the expanded-title author version through the official project. March 2026 conference-marked arXiv text; accepted-final equivalence unverified.",
+  "pdf_sha256": "cb07ae25601b0cacf19ff0e57a17a48fd4e73bf82b1a54b69d2df8b776641a04",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.05318v3",
+  "inventory_title": "BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-016",
+    "status": "matched-work-author-version",
+    "basis": "Official project links arXiv2510.05318; matching abstract, complete author list and ICLR2026 label; expanded title retained.",
+    "accepted_final_text_verified": false
+  }
+}

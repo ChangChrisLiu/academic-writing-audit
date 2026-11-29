@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-130",
+  "title": "On the Wasserstein Geodesic Principal Component Analysis of probability measures",
+  "pdf_sha256": "67619c7d55356322c859756435f23ef30bda829509c0f18de52dfb5b2c504c1d",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies modes of variation for probability distributions, moves from Gaussian to general measures, and ends with comparisons and illustrations. It states the computational agenda clearly but leaves the actual outcome generic. The duplicated title inside the abstract is a formatting defect, not prose to imitate.",
+  "introduction_argument": "The introduction begins directly with the mathematical object and why ordinary density-space PCA can leave valid distributions. Wasserstein geometry then motivates tangent versus geodesic PCA; curvature explains why their answers differ. Related work narrows the unresolved higher-dimensional problem before the Gaussian and general constructions. The distinction between minimizing projection residual and maximizing projected variance is a necessary premise, not background padding.",
+  "decisive_connection": "A geometrically valid component must stay within the distribution space; tangent linearization can change the projection problem, so exact geometry and numerical solution accuracy must be distinguished.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does a simpler lifted computation produce a Wasserstein geodesic?",
+      "visual_design": "A horizontal line above projects through fibers to a geodesic below.",
+      "text_relationship": "Makes the quotient-geometry construction visible next to its proposition.",
+      "scope_or_issue": "This is a geometric schematic, not evidence of numerical global optimization."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "When does the tangent approximation change the answer?",
+      "visual_design": "A cone view, planar component comparison and cost-improvement sweep share the same covariance example.",
+      "text_relationship": "Connects curvature to a concrete deviation and its objective-value consequence.",
+      "scope_or_issue": "Lower residual cost can coexist with worse separation at component boundaries; the paper acknowledges this. Ten-run variability is stated in the body, not a universal advantage."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What modes of variation do the learned components represent?",
+      "visual_design": "Rows of chair, lamp and color-distribution point clouds vary along two component coordinates.",
+      "text_relationship": "Interprets the components through traversals rather than a generic embedding claim.",
+      "scope_or_issue": "These are illustrative trajectories from selected datasets, not classification or clustering accuracy."
+    }
+  ],
+  "transferable_lesson": "Explain why a familiar operation violates the object’s structure, then use geometry, a controlled counterexample and interpretable traversals for separate argumentative roles.",
+  "limits": "Full Abstract/Introduction pages1–2, geometry3, numerical method6 and experiments/discussion8–10 read; Figures1,4,6 viewed, Figure5 also visible. Exact means no tangent-space linearization here; implementation uses Sinkhorn approximation, sampled Hessian checks and finite neural optimization, so exact global numerical recovery is not claimed. Full mathematical proofs and remaining figures unreviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2506.04480v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "On the Wasserstein Geodesic Principal Component Analysis of probability measures",
+  "source_kind": "author version; accepted final text not verified"
+}

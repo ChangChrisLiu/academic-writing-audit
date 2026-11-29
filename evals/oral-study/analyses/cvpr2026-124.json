@@ -1,0 +1,63 @@
+{
+  "id": "cvpr2026-124",
+  "title": "Structural Action Transformer for 3D Dexterous Manipulation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Embodiment heterogeneity motivates joint-wise trajectory tokens, a structural codebook, point-cloud-conditioned flow generation, and efficient downstream adaptation.",
+  "introduction_argument": "Time-indexed action vectors hide joint relations and fix action width. Transposing tokenization makes joint count variable; functional/kinematic embeddings identify otherwise unordered trajectories. Mixed human/robot/simulation pretraining supplies priors tested by fine-tuning.",
+  "decisive_connection": "The representation change only becomes useful with joint identity. Ablation supports that dependency, while embedding visualization complicates the initial claim that transfer follows directly from similar functional embeddings.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What exactly is being re-tokenized?",
+      "visual_design": "Matched grids swap time and action axes and replace time embeddings with joint embeddings.",
+      "text_relationship": "Makes the central conceptual change readable without the network diagram.",
+      "scope_or_issue": "Variable length does not alone prove transfer."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does adaptation improve with limited demonstrations?",
+      "visual_design": "Solid/dashed success curves compare methods and demonstration counts across epochs.",
+      "text_relationship": "Supports sample-efficiency claims.",
+      "scope_or_issue": "Axis says Top-5 Success, caption average success; uncertainty is absent."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What anatomical categories recur?",
+      "visual_design": "Stacked frequencies separate three rotation types across named joints.",
+      "text_relationship": "Explains the codebook vocabulary.",
+      "scope_or_issue": "Frequency is not evidence of hardware optimality."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What organizes learned embeddings?",
+      "visual_design": "Same t-SNE layout recolored by embodiment, function, and rotation.",
+      "text_relationship": "Body acknowledges weaker functional clustering and proposes compositional transfer.",
+      "scope_or_issue": "Projection does not establish a causal generalization mechanism."
+    }
+  ],
+  "transferable_lesson": "Use an axis-swap schematic for a representation contribution, then let diagnostics refine the proposed explanation.",
+  "limits": "Figures 2–3,7–8 caption/text only. Method/results read. Evaluations include in-domain fine-tuning; simulation pretraining overlaps downstream domains. Real baselines differ in pretraining. No zero-shot unseen-hand guarantee; occlusion/contact mismatch remain.",
+  "pdf_sha256": "4064fdeb0ba8383914dba66752dd7cb1fc0b43e985387bbfe19654b1851d6b14",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lei_Structural_Action_Transformer_for_3D_Dexterous_Manipulation_CVPR_2026_paper.pdf",
+  "inventory_title": "Structural Action Transformer for 3D Dexterous Manipulation",
+  "source_kind": "official proceedings PDF"
+}

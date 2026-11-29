@@ -1,0 +1,67 @@
+{
+  "id": "corl2026-006",
+  "title": "World Action Models are Zero-shot Policies",
+  "pdf_sha256": "cb91d24a04717a6c77fd39594af7f3f85a05317b7078b0d9c8d8b4ddd932f483",
+  "abstract_intro_pages": [
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Eight sentences narrow semantic versus physical-motion generalization to joint video/action modeling, then enumerate real-robot, speed and transfer outcomes. Concrete results improve specificity, but several distinct experimental regimes compete for the ending.",
+  "introduction_argument": "Full Introduction pp.2–4 contrasts identifying a target using language knowledge with executing an unseen motion, motivating video priors and aligned future-action prediction. It then expands into three advancements, architecture, speed optimizations and repeated contributions. The concrete semantic/motion distinction supplies a stronger spine than the repeated lists.",
+  "decisive_connection": "A prior for how the scene evolves could support action beyond previously demonstrated verbs; unseen-task evaluation tests this, while video-only transfer and new-robot adaptation answer separate questions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What generalization settings are proposed?",
+      "visual_design": "Central joint predictor surrounded by separately labeled data and capability panels.",
+      "text_relationship": "Provides a map of evaluation regimes.",
+      "scope_or_issue": "Photograph galleries illustrate instances; they do not measure success or establish physical understanding."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How are predictions grounded during execution?",
+      "visual_design": "Training/inference split, two output heads, and a real-observation feedback loop.",
+      "text_relationship": "Explains teacher forcing versus online cache refresh.",
+      "scope_or_issue": "Replacing predicted context reduces one accumulation route; it does not eliminate every control error."
+    },
+    {
+      "id": "9",
+      "page": 14,
+      "visually_inspected": true,
+      "reader_question": "What happens on unseen tasks?",
+      "visual_design": "Task-specific bars and separate aggregate progress/success groups by embodiment.",
+      "text_relationship": "Supports nontrivial transfer with visible task variability.",
+      "scope_or_issue": "AgiBot39.5 versus16.3 is over2x; DROID49 versus33 is not. Progress is not full success. Scratch still uses pretrained video/VLM priors."
+    },
+    {
+      "id": "12/Table2",
+      "page": 16,
+      "visually_inspected": true,
+      "reader_question": "What new data enables transfer?",
+      "visual_design": "Video-only progress table separate from a30-minute new-embodiment gallery.",
+      "text_relationship": "Distinguishes transfer of task videos from adaptation to new hardware.",
+      "scope_or_issue": "Video transfer includes co-training on demonstrated tasks; new-robot examples are qualitative, not an estimated success rate."
+    },
+    {
+      "id": "Tables3–4",
+      "page": 17,
+      "visually_inspected": true,
+      "reader_question": "Do speed and architecture claims retain their endpoint?",
+      "visual_design": "Denoising latency/progress table and controlled data/model/architecture rows.",
+      "text_relationship": "Shows trade-offs and scoped ablations.",
+      "scope_or_issue": "Flash74 versus83 progress does not establish lossless speedup; AR and bidirectional means both50. Main speed table depends on hardware."
+    }
+  ],
+  "transferable_lesson": "Build an introduction around a concrete capability boundary, then keep each figure and abstract result attached to its own data regime and endpoint.",
+  "limits": "February2026 v1 author report, conference-final unverified. Complete abstract/Introduction pp.2–4; relevant methods/setup/results pp.6,10,12–14,16–17 read. Selected Figures1,4,9,12 and Tables2–4 visually inspected; not a full report or provenance audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2602.15922",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "World Action Models are Zero-shot Policies",
+  "source_kind": "author version; accepted final text not verified"
+}

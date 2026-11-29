@@ -1,0 +1,48 @@
+{
+  "id": "corl2026-009",
+  "title": "What Are We Actually Benchmarking in Robot Manipulation?",
+  "pdf_sha256": "173a21fc44afbc6ba8fb7b1080eabc18650122bd4fe9e46ed08ad8169561afb0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Ten short sentences progress from score/capability mismatch to four diagnostics, five audited benchmarks, heterogeneous findings and released tools. The opening states the inferential problem directly; the diagnostic list is functional but could occupy less of a concise result-ending abstract.",
+  "introduction_argument": "Introduction pp.1–2 starts with a concrete prevalence observation, defines why proxy validity matters, explains why ideal external-ranking checks are impractical, and introduces feasible diagnostics. The four branches share one question about score-to-capability inference, although their labeled enumeration repeats later organization.",
+  "decisive_connection": "A counterexample policy can break an inference from a high score without proving that every high-scoring policy is incapable; retaining this distinction is logical precision, not defensive filler.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can a score fail as capability evidence?",
+      "visual_design": "Four panels pair probe bars, significance categories, pose-resampling drops and a schematic distribution gap.",
+      "text_relationship": "Provides an argument preview rather than a method architecture.",
+      "scope_or_issue": "Distribution curves are explicitly schematic; inconclusive comparisons are not proven null effects."
+    },
+    {
+      "id": "3/Table1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How broad are the diagnostic findings?",
+      "visual_design": "Protocol-specific table and pies with denominators and four significance classes.",
+      "text_relationship": "Makes probe comparisons and information limits inspectable.",
+      "scope_or_issue": "LIBERO Long and CALVIN do not match best reported scores; later discussion overgeneralizes CALVIN. Significance percentages depend on the stated Wald-envelope assumptions."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What changes under a controlled test perturbation?",
+      "visual_design": "Rendered starting conditions sit beside paired before/after scores.",
+      "text_relationship": "Connects the changed factor to measured vulnerability.",
+      "scope_or_issue": "Several policies improve on particular changes; finite-sample redraw is a different diagnostic and has small changes."
+    }
+  ],
+  "transferable_lesson": "For audit papers, make the invalid inference the story spine. Visuals should distinguish empirical findings, constructed counterexamples, schematic explanations and unresolved evidence.",
+  "limits": "June2026 author v1, final unverified. Complete abstract/Introduction pp.1–2 and relevant audit/discussion pp.3–8 read; Figures1,3,4/Table1 viewed. Probe uses learned task IDs despite no language encoder, and best checkpoints; absence of a found shortcut does not prove none exists. Appendix derivations/provenance not fully audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2606.04233",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "What Are We Actually Benchmarking in Robot Manipulation?",
+  "source_kind": "author version; accepted final text not verified"
+}

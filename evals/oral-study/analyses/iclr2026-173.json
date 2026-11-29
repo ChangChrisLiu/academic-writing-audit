@@ -1,0 +1,85 @@
+{
+  "id": "iclr2026-173",
+  "title": "Sequences of Logits Reveal the Low Rank Structure of Language Models",
+  "pdf_sha256": "c7b2c7c61bde391afedabfe5290fe81003f49746a842148613347fd4aa64d43d",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "abstract_progression": "An architecture-independent low-rank description of sequential language probabilities is supported empirically, used for generation, and connected to an analyzable recurrent abstraction.",
+  "introduction_argument": "The introduction asks for a tractable abstraction with testable predictions. It extends the familiar next-token bottleneck to histories and future sequences, then progresses from approximate rank to transferable linear relations and generation. Exact low-rank theory supplies a complementary idealization.",
+  "decisive_connection": "The early figure pairs structural compression with a behavioral consequence; subspace transfer provides the missing link explaining why coefficients can remain useful across different futures.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does sequence-level low rank have a predictive consequence?",
+      "visual_design": "Near-overlapping rank–KL curves across matrix sizes sit beside per-token generation divergence and baselines.",
+      "text_relationship": "Sections 3.1 and 3.3 connect matrix approximation to continuations from nonsensical histories.",
+      "scope_or_issue": "The finite sampled matrices support extrapolation but do not measure all histories; coefficient fitting still queries target-conditioned logits."
+    },
+    {
+      "id": "4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Are linear relations artifacts of the chosen continuations?",
+      "visual_design": "Principal-angle cosines for several ranks compare natural/nonsense future subspaces against dashed random-subspace controls.",
+      "text_relationship": "Section 3.2 explains high cosine as substantial shared column space, motivating generation transfer.",
+      "scope_or_issue": "Overlap is approximate and rank-dependent; Figure 5 on the same page separately tests in-distribution generation."
+    }
+  ],
+  "transferable_lesson": "Pair an abstract structural observation with a behavior it predicts, then include the intermediate test that makes the connection credible.",
+  "limits": "October 2025 author version matches identity; final equivalence unverified. Experiments subsample vocabulary and finite sequences; exact-rank guarantees and speculative safety implications exceed what the empirical panels directly establish.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=gdZ6J5hZzF",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.24966v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.24966v1",
+  "author_version_updated": "2025-10-28T20:55:58Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "5"
+    ],
+    "visually_inspected_pages": [
+      2,
+      10
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.24966v1",
+  "inventory_title": "Sequences of Logits Reveal the Low Rank Structure of Language Models",
+  "source_kind": "author version; accepted final text not verified"
+}

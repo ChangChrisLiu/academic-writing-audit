@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-057",
+  "title": "Learning Eigenstructures of Unstructured Data Manifolds",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Works."
+  },
+  "abstract_progression": "Replaces operator construction and eigensolving with probe reconstruction, explains the theoretical basis and derived metric/eigenvalues, then extends from surfaces to image-feature manifolds.",
+  "introduction_argument": "Operators matter mainly through spectral decompositions, but discretizations become awkward beyond surface meshes. Learning an optimal reconstruction basis moves the modeling choice to probe distributions, which implicitly determine the operator.",
+  "decisive_connection": "The first basis vector encodes metric weights while worst-case reconstruction estimates eigenvalues, connecting multiple outputs to one learned object rather than separate prediction heads.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is a basis trained without an explicit operator?",
+      "visual_design": "Smoothed random probes and network-predicted orthogonal bases converge on weighted projection and reconstruction loss.",
+      "text_relationship": "Exposes the supervision path and metric extraction branch.",
+      "scope_or_issue": "Schematic specifies computation, not proof that arbitrary probes recover the Laplacian."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does a surface-trained model transfer?",
+      "visual_design": "Paired oracle/predicted eigenfunctions and truncated reconstructions span unseen surfaces and volumes.",
+      "text_relationship": "Separates generalization evidence from single-shape fitting.",
+      "scope_or_issue": "Higher-frequency similarities visibly decline; the foundation-level caption is broader than these examples."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does probe choice change the learned operator?",
+      "visual_design": "Sampling-density, piecewise-probe and potential-conditioned examples show different basis behavior.",
+      "text_relationship": "Demonstrates the introduction's extension beyond Laplacians.",
+      "scope_or_issue": "These are overfitting experiments, not the generalization setting above."
+    }
+  ],
+  "transferable_lesson": "Explain what replaces an eliminated modeling choice, and label fitted examples separately from transfer evidence.",
+  "limits": "Figures 2–5 and 8–9 caption starts only. Dense page-7 labels inspected at 2600 pixels. High-dimensional tests use pretrained image embeddings; appendices and theoretical assumptions not fully audited.",
+  "pdf_sha256": "ba1efc3e1b008d8add3b17e86d904f8ba12ac624d7e43d4bdf9979d851f11cb0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Velich_Learning_Eigenstructures_of_Unstructured_Data_Manifolds_CVPR_2026_paper.pdf",
+  "inventory_title": "Learning Eigenstructures of Unstructured Data Manifolds",
+  "source_kind": "official proceedings PDF"
+}

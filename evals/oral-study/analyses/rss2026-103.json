@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-103",
+  "title": "Safe Large-Scale Robust Nonlinear MPC in Milliseconds via Reachability-Constrained System Level Synthesis on the GPU",
+  "pdf_sha256": "4976cde3d2482a3bb2dd742b1ce8ea7fd55ed1e71effec834b93544a0fbb4092",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract leads with joint real-time planning, feedback, and reachable-set computation, explains the shared GPU solver, then reports speed, empirical safety, and large-system scope.",
+  "introduction_argument": "The introduction distinguishes synthesis from verification before explaining why both become expensive with dimension and horizon. It identifies the missing combination of nonlinear inequalities, robustness, and GPU speed, then connects parallel scans and caching to a coupled nominal/control/reachability loop.",
+  "decisive_connection": "Reachable-set margins must feed back into nominal planning; accelerating an unconstrained trajectory solve alone cannot provide the intended robustness.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can the constrained controller operate on hardware at useful rates?",
+      "visual_design": "A robot time-lapse, reconstructed overhead path, and minimum-distance trace combine execution with a collision threshold.",
+      "text_relationship": "The caption labels reconstruction explicitly; Section V identifies this as the nominal trajectory-generator experiment.",
+      "scope_or_issue": "Robust tube-based hardware validation is separately presented in Figure 11."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do synthesis and verification inform each other?",
+      "visual_design": "Green nominal computations and blue controller/reachability blocks form a closed loop, with dual variables and tightenings on labeled arrows.",
+      "text_relationship": "The caption explains each exchanged quantity; the body relates parallel scans to the repeated QP bottleneck.",
+      "scope_or_issue": "Complexity labels describe parallel computation structure rather than hardware-independent wall-clock guarantees."
+    }
+  ],
+  "transferable_lesson": "A coupled optimization method benefits from arrows that identify exchanged mathematical objects, especially the feedback that turns verification into planning constraints.",
+  "limits": "Selected figures and captions were read despite corrupted mathematical extraction and embedded LaTeX metadata. Empirical collision-free rollouts remain distinct from guarantees under modeled bounded disturbances.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      5,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p103.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p103.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p103.pdf",
+  "inventory_title": "Safe Large-Scale Robust Nonlinear MPC in Milliseconds via Reachability-Constrained System Level Synthesis on the GPU",
+  "source_kind": "official proceedings PDF"
+}

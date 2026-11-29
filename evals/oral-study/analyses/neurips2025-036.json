@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-036",
+  "title": "FuXi-Ocean: A Global Ocean Forecasting System with Sub-Daily Resolution",
+  "pdf_sha256": "e5650ca2705ba78d899665eccf765c341c995199b04ce1c7fac51ebebdb2a20b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Operational needs narrow from expensive numerical models to daily-resolution learned models, then six-hour forecasting and temporal mixing. Seven sentences end in a qualitative performance claim; the mechanism is more informative than the generic final superiority statement.",
+  "introduction_argument": "Applications require fine temporal/spatial forecasts. Numerical cost and heterogeneous depth-dependent dynamics motivate adaptive temporal context. Architecture and MoT descriptions then repeat in a contribution list, weakening an otherwise useful physical-to-model connection.",
+  "decisive_connection": "Variables at different depths evolve on different time scales, so the temporal context should be selected per variable-depth channel.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are past states combined into a forecast?",
+      "visual_design": "Shared encoders and four decoder routes feed a detailed channel-selection inset.",
+      "text_relationship": "Connects temporal heterogeneity to the MoT operation.",
+      "scope_or_issue": "Equation 3 averages top-K selected branches equally; V is channel-by-time after spatial averaging. Avoid implying spatially varying MoT weights or continuous reliability-weighted averaging."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where and when do forecast errors grow?",
+      "visual_design": "Variable rows and lead-time columns share maps and per-variable color bars.",
+      "text_relationship": "Localizes error patterns that a global mean hides.",
+      "scope_or_issue": "Six-hour versus 24-hour lead-time errors do not alone compare temporal-resolution models at equal horizon."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does skill persist across depth and against operational systems?",
+      "visual_design": "Depth profiles use two variable-specific x-axes; operational comparison uses lead-time curves.",
+      "text_relationship": "Tests vertical coverage and observation-based forecast accuracy.",
+      "scope_or_issue": "Depth errors are not simply monotonic despite prose saying gradual degradation; operational curves use daily-averaged outputs and different zero-day errors."
+    }
+  ],
+  "transferable_lesson": "Let physical variation justify the design, then align each evidence plot with that specific claim. Distinguish temporal resolution, forecast horizon, initial-state accuracy and aggregation.",
+  "limits": "Complete abstract/introduction pp.1–2 and method/results passages pp.3–5,7–8 read; Figures 1–4 viewed. No full oceanographic validation or benchmark reproduction performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/2eea2b3ce7266e83785692cebbe1381d-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "FuXi-Ocean: A Global Ocean Forecasting System with Sub-Daily Resolution",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-153",
+  "title": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+  "pdf_sha256": "12cfbf494fbae70b7f57977d34353b17b8679c100c23efeb47c9fbd166c49d9b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "BC succeeds initially but online RL can discard useful behavior. The abstract introduces value extraction and separate-critic gating, then connects simulation efficiency to contact-rich hardware improvement.",
+  "introduction_argument": "The Introduction moves from covariate shift and costly interactive correction to preserving good cloned actions while improving weak ones. Frozen BC values provide a reference that an evolving RL critic otherwise loses.",
+  "decisive_connection": "The research question concerns selective preservation, so action-source usage alongside success is more explanatory than success alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does cloning become an online learning resource?",
+      "visual_design": "Value, likelihood and entropy feed a split into frozen and trainable critics; a max gate precedes interaction. Hardware photographs anchor the schematic.",
+      "text_relationship": "Section IV supplies the Boltzmann approximation, initial rollouts and separate scoring behind the arrows.",
+      "scope_or_issue": "The compact loop omits auxiliary BC regularization and operator-provided rewards/resets."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does successful improvement simply reuse cloning?",
+      "visual_design": "Matched task rows pair success curves with BC-action fractions; vertical references locate recovery of BC performance.",
+      "text_relationship": "Section V-E interprets early success with minority BC usage as useful RL behavior; adjacent Figure 6 isolates gating and initialization.",
+      "scope_or_issue": "Aggregate fractions cannot identify which particular actions are valuable; late Square performance does not uniformly dominate IBRL."
+    }
+  ],
+  "transferable_lesson": "Pair outcome and mechanism measurements at matching training times, then use ablations to distinguish components.",
+  "limits": "Requires accessible action likelihood/entropy and a Boltzmann approximation. Hardware evaluation selects the best checkpoint within up to 2.5 hours; observed smoothness is not a safety guarantee.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p153.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p153.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p153.pdf",
+  "inventory_title": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

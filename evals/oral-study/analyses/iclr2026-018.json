@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-018",
+  "title": "Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Work"
+  },
+  "abstract_progression": "Latent event streams undermine observed-only causal discovery. A continuous-to-discrete representation enables identification conditions, an alternating discovery algorithm and synthetic/real-data demonstrations.",
+  "introduction_argument": "The opening establishes event interactions as the scientific object. Missing entire subprocesses, unlike missing timestamps, can generate spurious observed edges. This distinction motivates discovering latent existence and number rather than prespecifying them; observed surrogates make that ambition conditional and operational.",
+  "decisive_connection": "Time-indexed count variables expose covariance-rank signatures that are unavailable from an observed-only summary graph. Surrogates let newly inferred latent components participate in subsequent structure discovery.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What does the representation change preserve?",
+      "visual_design": "Aligned event timelines, a compact cyclic graph, expanded lagged DAG and green latent-node example distinguish four representations.",
+      "text_relationship": "The theorem explains how summary edges become past-to-present links; the final panel introduces the hidden-source problem.",
+      "scope_or_issue": "Illustration establishes notation, not identifiability. Common decay, rank faithfulness and suitable symmetric paths constrain the guarantee."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does discovery survive finite event samples?",
+      "visual_design": "Four aligned F1-versus-sample plots distinguish discrete-generated and Hawkes-generated data from six baselines.",
+      "text_relationship": "The latent cases show larger gains and motivate the explanation that attenuated paths require more data.",
+      "scope_or_issue": "Ten-run averages lack visible uncertainty; selected synthetic structures and manually hidden real alarms limit generality."
+    }
+  ],
+  "transferable_lesson": "Make the representational bridge visible before stating what becomes identifiable; keep theorem assumptions attached to empirical interpretation.",
+  "limits": "Figures 2–3 and 5–10 caption-only; appendix proofs uninspected. March 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "365cd0a91a9b422b25593ba8986578a337f090533a604e35cc30cde598f02444",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2508.11727",
+  "inventory_title": "Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks",
+  "source_kind": "author version; accepted final text not verified"
+}

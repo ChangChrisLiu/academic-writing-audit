@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-082",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Outcome-trained monolithic agents and modular but static systems establish complementary limitations. AgentFlow combines modular execution with on-policy planner training; trajectory rewards, benchmark gains, and behavioral analyses explain the proposed benefit.",
+  "introduction_argument": "The introduction first grants tool-integrated RL its reasoning gains, then explains why modularization alone leaves coordination untrained. Sparse outcome feedback becomes the nested optimization question. Four roles and explicit memory define the system; broadcasting final reward across turns defines the training response. The closing experiments separately address comparative accuracy, planner training, scaling, and tool behavior.",
+  "decisive_connection": "Training on states produced by the current planner exposes it to downstream tool and verifier feedback. Broadcasting reward supplies a usable learning signal, but does not identify each action's causal contribution.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does training improve the modular system across domains?",
+      "visual_design": "A paired radar groups ten tasks by domain; six bar panels compare selected baselines.",
+      "text_relationship": "The radar isolates training while bars introduce broader comparisons.",
+      "scope_or_issue": "2Wiki radar reports 71.2 versus 77.2 in bars/Table 1; uncertainty is absent."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is optimized inside the interacting system?",
+      "visual_design": "Repeated turn rows expand into module inputs/outputs; color and flame symbols mark the trained planner.",
+      "text_relationship": "Memory links make the state transition underlying the objective concrete.",
+      "scope_or_issue": "System architecture, not proof of stable credit assignment."
+    }
+  ],
+  "transferable_lesson": "Separate the benefit of an architecture from the benefit of training it.",
+  "limits": "Complete opening and pages 4–8 read; Figures 3–9 captions read, with method/ablation body coverage through page 8. Appendices unverified. One SFT failure does not establish general impossibility; reward correctness uses an LLM judge.",
+  "title": "In-the-Flow Agentic System Optimization for Effective Planning and Tool Use",
+  "pdf_sha256": "a92f3012476e821b81beb86a1516edc9cd766cd38a0a65908e43247e88a6bfcb",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.05592v2",
+    "author_version_url": "https://arxiv.org/abs/2510.05592v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.05592v2",
+  "inventory_title": "In-the-Flow Agentic System Optimization for Effective Planning and Tool Use",
+  "source_kind": "author version; accepted final text not verified"
+}

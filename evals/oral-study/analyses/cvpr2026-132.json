@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-132",
+  "title": "Understanding and Enforcing Weight Disentanglement in Task Arithmetic",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Task arithmetic lacks a causal explanation; task-feature specialization supplies a sufficient condition, orthogonality offers an observable consequence, and regularizing updates translates the theory into a method.",
+  "introduction_argument": "Disentanglement describes desired noninterference rather than its origin. Two explicit questions separate a suitable pretrained model from suitably constructed task vectors. Ideal feature separation addresses the first; imperfect real specialization motivates orthogonal update regularization for the second.",
+  "decisive_connection": "The story moves from an abstract functional property to a tractable geometric surrogate. That transition needs its own justification: observing or enforcing a consequence is not automatically equivalent to establishing the proposed common cause.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How are specialization, geometry, and task behavior related?",
+      "visual_design": "Task-colored feature blocks branch downward to orthogonal weight columns and domain-local response curves, linked by a chain symbol.",
+      "text_relationship": "Makes the proposed common-cause structure explicit rather than presenting orthogonality as the sole original cause.",
+      "scope_or_issue": "Idealized curves and arrows represent theoretical claims, not measured task responses."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Is the geometric signature present in a pretrained model?",
+      "visual_design": "One layer’s angle histogram peaks near ninety degrees; an aggregate deviation histogram emphasizes concentration across linear layers.",
+      "text_relationship": "Supplies empirical motivation for treating orthogonality as a diagnostic and regularization target.",
+      "scope_or_issue": "No task-feature assignment is measured here; near-orthogonality alone does not identify functional specialization."
+    }
+  ],
+  "transferable_lesson": "Separate a sufficient condition, its measurable consequence, and the intervention suggested by that consequence; give each its own evidential role.",
+  "limits": "Figures 3–6 were caption-only. Main-text definitions, NTK assumptions, and theorem statements were read; appendix proofs were not audited. Orthogonality alone does not establish task-feature separation or its converse.",
+  "pdf_sha256": "09363ca54ad134c92feeb877395823334e48df3ad181773e6d18fddd22d8940d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_Understanding_and_Enforcing_Weight_Disentanglement_in_Task_Arithmetic_CVPR_2026_paper.pdf",
+  "inventory_title": "Understanding and Enforcing Weight Disentanglement in Task Arithmetic",
+  "source_kind": "official proceedings PDF"
+}

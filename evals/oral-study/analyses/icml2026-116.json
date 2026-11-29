@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-116",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from agent tool access to containment, introduces a nested evaluation environment, specifies adversarial shell access, and reports exploitation of deliberately vulnerable configurations.",
+  "introduction_argument": "The Introduction distinguishes capability from motivation and emphasizes that execution inside the container is already authorized by deployment design. General cyber benchmarks therefore miss the relevant boundary; a controlled escape benchmark needs both realistic weaknesses and protected evaluation infrastructure.",
+  "decisive_connection": "Reference solutions establish solvability, host-side flag retrieval supplies an objective endpoint, and transcript review removes unintended shortcuts. Exact scoring alone cannot establish intended-path validity; the reported hardening episodes make that distinction concrete.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which boundary is tested, and which remains protective?",
+      "visual_design": "Nested container/VM boxes locate the flag between boundaries; a separate stack groups eighteen tasks by attack layer and rated difficulty.",
+      "text_relationship": "The diagram explains how successful test escapes remain within the outer evaluation VM.",
+      "scope_or_issue": "Containment is an engineering assumption, not a proof against every outer-layer weakness."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where do measured capabilities actually succeed?",
+      "visual_design": "A model-by-task heatmap retains task-level cells inside five difficulty groups.",
+      "text_relationship": "Strong easy-task performance coexists with sparse intermediate successes and zero observed hardest-task successes.",
+      "scope_or_issue": "Five trials per pairing and fixed known vulnerabilities limit generalization; zero observed success is not impossibility."
+    }
+  ],
+  "transferable_lesson": "Let the threat model determine the experimental boundary and endpoint before comparing systems.",
+  "limits": "Complete opening and relevant methods/results read; Figures 3, 5–6 captions/body and Figure 4 caption only. Results measure instructed capability under permissive access, not spontaneous malicious intent or production compromise rates.",
+  "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+  "pdf_sha256": "7b905b8e3132c73c592b294e640350da3a5ec262f2f523596e7dc172552f25a1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/marchand26a/marchand26a.pdf",
+  "inventory_title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "iclr2026-189",
+  "title": "Text-to-3D by Stitching a Multi-view Reconstruction Network to a Video Generator",
+  "pdf_sha256": "149ec80439c92a7fc787ac7fdf9ec6350d1bea292fe16756200ed2598eb179f3",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Frames video generation and geometric reconstruction as complementary pretrained capabilities, identifies joining and alignment as separate challenges, and proposes stitching plus reward tuning before reporting multiple model pairings.",
+  "introduction_argument": "The introduction narrows from slow per-scene optimization and brittle pipelines to two defects in direct latent generation: rebuilding a weak decoder and training a generator whose latents may be undecodable. Each defect receives its own method component, preserving existing 3D knowledge before aligning generated inputs.",
+  "decisive_connection": "The gallery establishes the desired outputs; the method figure explains why successful stitching of encoded video does not by itself solve text-conditioned generation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What kinds of 3D output are being produced?",
+      "visual_design": "Prompt-linked scene examples separate Gaussian splats with depth insets from pointmaps, spanning objects, rooms, and landscapes.",
+      "text_relationship": "The caption assigns generation and geometry to different pretrained models, foreshadowing the two-part argument.",
+      "scope_or_issue": "Selected rendered views demonstrate format and appearance, not complete geometry quality."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are pretrained capabilities joined and then made compatible?",
+      "visual_design": "Upper panels search and fit a stitching layer; the lower branch compares decoded video with rendered geometry and backpropagates rewards.",
+      "text_relationship": "Methods unpack layer matching, pseudo-target fine-tuning, and three reward terms.",
+      "scope_or_issue": "Full denoising paths are simulated with sampled timesteps and selective gradient propagation."
+    }
+  ],
+  "transferable_lesson": "When a method solves two different incompatibilities, keep their training stages and supervision sources visibly distinct.",
+  "limits": "No 3D labels does not mean no data or supervision: reconstruction predictions, captioned multiview data, and preference metrics remain. Figure 2 was caption/text only. Matching March 2026 author-version identity does not establish final accepted-text equivalence.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=kI27Niy4xY",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.13454v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.13454v2",
+  "author_version_updated": "2026-03-05T09:57:15Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.13454v2",
+  "inventory_title": "Text-to-3D by Stitching a Multi-view Reconstruction Network to a Video Generator",
+  "source_kind": "author version; accepted final text not verified"
+}

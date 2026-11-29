@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-098",
+  "title": "Relightable Holoported Characters: Capturing and Relighting Dynamic Human Performance from Sparse Views",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after experiment/generalization paragraph, before 2. Related Work."
+  },
+  "abstract_progression": "Person-specific dynamic relighting needs efficient inference and suitable supervision; interleaved tracking/lighting captures support physics-informed features; a transformer predicts relit mesh-attached Gaussians in one pass.",
+  "introduction_argument": "Static-light decomposition, rigid-region capture, and recorded-performance replay each leave a different gap. Sparse driving images address unseen motion, while alternating natural illumination and tracking frames solves the data problem created by dynamic clothing.",
+  "decisive_connection": "The capture design is necessary because moving geometry breaks the static correspondence assumed when combining sequential OLAT observations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Along which axes can a captured person be changed?",
+      "visual_design": "A single subject appears along arrows for new poses, viewpoints, and lighting frequency, with sparse input images and skeletons shown separately.",
+      "text_relationship": "The teaser disentangles three generalization axes that the prose later attributes to the method.",
+      "scope_or_issue": "Novel motion/view/light concerns a trained person, not unseen identities; static examples cannot verify temporal consistency."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do sparse observations support controllable relighting?",
+      "visual_design": "Geometry, albedo, shading, and view paths converge in UV feature maps; environment cross-attention predicts Gaussians attached to an animated mesh.",
+      "text_relationship": "The diagram maps rendering-equation ingredients to approximate features and preserves the explicit geometry-to-image connection.",
+      "scope_or_issue": "Learned appearance approximates transport; one network pass does not include every tracking, feature-extraction, or capture cost."
+    }
+  ],
+  "transferable_lesson": "Derive a data-capture strategy from the failure of the representation's assumptions, and label generalization axes separately.",
+  "limits": "Figures 2 and 4–7 caption/text only; capture and feature overview read. Four calibrated neutral-light inference cameras and person-specific training are required; five subjects reported. Release is planned, not verified. PDF syntax warnings occurred, but selected renders are legible.",
+  "pdf_sha256": "f35c8cff1b5d4f8fc1efc54154392273d6b4b86a4089e3fe92faee650b28cd7d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Singh_Relightable_Holoported_Characters_Capturing_and_Relighting_Dynamic_Human_Performance_from_CVPR_2026_paper.pdf",
+  "inventory_title": "Relightable Holoported Characters: Capturing and Relighting Dynamic Human Performance from Sparse Views",
+  "source_kind": "official proceedings PDF"
+}

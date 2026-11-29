@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-012",
+  "title": "A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning",
+  "pdf_sha256": "8a2e0478b8bc0cec6e3d8395de15c1a9ff40e5361deb51b88c5d50f0665e6aef",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Online RL makes data attribution difficult because samples affect both updates and future collection. Local checkpoint attribution, behavioral targets and gradient similarity yield diagnostics, then filtering-based training improvements. Generic opening/closing claims could be shortened.",
+  "introduction_argument": "RL limitations motivate interpretability, but existing attribution assumes fixed data. The feedback loop identifies the specific incompatibility. Restricting attribution to one recent training round makes the problem tractable; diagnostics motivate an intervention and iterative algorithm.",
+  "decisive_connection": "A local update question can be answered without claiming to reconstruct the entire policy-dependent history of data collection.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is attributed, within which learning interval?",
+      "visual_design": "Collection/update cycle sits above a separate target-gradient and record-gradient computation.",
+      "text_relationship": "Visually bounds attribution to one PPO round.",
+      "scope_or_issue": "A rollout buffer is an actual temporary training store here; replacing the valid term with dataset would erase its lifecycle."
+    },
+    {
+      "id": "Figure 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does removing negatively scored data improve the next update?",
+      "visual_design": "Round-wise return-difference boxplots share a zero reference across two environments.",
+      "text_relationship": "Provides an intervention check that leads to iterative filtering.",
+      "scope_or_issue": "Each round is intervened on independently; three seeds and local comparisons do not establish global causal history."
+    }
+  ],
+  "transferable_lesson": "Make the scope reduction explicit, then test the consequence it predicts. Preserve valid domain terms and replace imagined-reader rebuttals with direct evidence when revising.",
+  "limits": "Full Abstract/Introduction pages1–2 plus local-intervention discussion read; Figures1,5 viewed. The paragraph beginning with an imagined reader objection is recorded as defensive framing, not a model to imitate. Other visuals unreviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/377d0752059d3d4686aa021b664a25dd-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

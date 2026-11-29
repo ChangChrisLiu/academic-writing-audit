@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-037",
+  "title": "Discount Model Search for Quality Diversity Optimization in High-Dimensional Measure Spaces",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3 before Section 2 Problem Formulation."
+  },
+  "abstract_progression": "Quality-diversity search meets high-dimensional distortion; histogram discounts collapse distinct candidates, motivating a continuous model, dataset-specified measures, and benchmark comparisons.",
+  "introduction_argument": "A hiker-image example separates objective quality from desired diversity. The same example introduces measure design, then distortion and tied discounts explain stagnation. Continuous discount prediction answers this failure, enabling an additional dataset-based interface rather than merely another benchmark improvement.",
+  "decisive_connection": "Similar measures need distinguishable improvement signals even when they occupy one archive cell; smoothing search guidance leaves discrete elite storage intact.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can histogram-based search lose its direction?",
+      "visual_design": "Matched step and smooth discount curves hold a flat objective and two candidates fixed; orange gaps change from equal to unequal. A neighboring empirical curve contrasts unique-cell visitation in two dimensions settings.",
+      "text_relationship": "The introduction explains the conceptual panels; Section 4 supplies sampling counts and the distortion experiment.",
+      "scope_or_issue": "Illustrated gradients are a conceptual ranking signal, not proof that every learned smooth model guides correctly."
+    },
+    {
+      "id": "8",
+      "page": 26,
+      "visually_inspected": true,
+      "reader_question": "What does learned discounting do as exploration progresses?",
+      "visual_design": "Five time-ordered rows align archive and discount heatmaps; blue sampled points and yellow empty-cell anchors expose training coverage.",
+      "text_relationship": "The caption explains why unexplored regions retain low values, directly supporting the method's empty-point construction.",
+      "scope_or_issue": "A two-dimensional example clarifies operation but does not visualize high-dimensional coverage or establish comparative superiority."
+    }
+  ],
+  "transferable_lesson": "Carry one concrete example from problem definition through failure diagnosis and new capability, while separating search representation from output representation.",
+  "limits": "Complete abstract/introduction and core method read. Figures 2–7,9–12 caption-only. Dataset-defined measures still require distance choices. April 2026 arXiv v5.",
+  "pdf_sha256": "a17b7ef7d3d42667860285924d645ab8640571558ba7975af43df834ceced2be",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2601.01082",
+  "inventory_title": "Discount Model Search for Quality Diversity Optimization in High-Dimensional Measure Spaces",
+  "source_kind": "author version; accepted final text not verified"
+}

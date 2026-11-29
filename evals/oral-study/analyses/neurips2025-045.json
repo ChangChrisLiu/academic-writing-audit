@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-045",
+  "title": "ImageNet-trained CNNs are not biased towards texture: Revisiting feature reliance through controlled suppression",
+  "pdf_sha256": "a85489585842f4278b44b417796df6b05df06995dc4ad7c42c00f2b133a258b4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A widely accepted texture-bias claim is reconsidered through limitations of cue conflict. Suppression supplies an alternative operational measure, yielding local-shape reliance and domain-dependent findings. The central distinction is clear, while the code sentence displaces a more focused result ending.",
+  "introduction_argument": "The introduction reconstructs how the accepted conclusion was inferred, identifies cue entanglement and preference-versus-reliance confusion, and motivates targeted suppression. Related work continues the same question through training, architecture and domain effects rather than a disconnected taxonomy.",
+  "decisive_connection": "A cue winning a forced conflict need not be the feature whose removal most impairs natural-image recognition.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do the two evaluation questions differ?",
+      "visual_design": "One cue-conflict image is contrasted with three suppressed variants and response illustrations.",
+      "text_relationship": "Shows the difference between preference and dependence before technical definitions.",
+      "scope_or_issue": "Illustrative percentages are not identified as a population estimate; suppression is only selective to the extent validated."
+    },
+    {
+      "id": "Figure 3 and Table 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which suppression most affects humans and model variants?",
+      "visual_design": "Class-wise scatter panels and a summary table compare relative accuracy.",
+      "text_relationship": "Supports local-versus-global shape distinctions and effects of training/architecture.",
+      "scope_or_issue": "Human similarity on these conditions is not overall human-like perception; class-wise scatter is not an uncertainty interval."
+    },
+    {
+      "id": "Figure 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does reliance vary across domains and training regimes?",
+      "visual_design": "Matched suppression curves retain domain colors and variability bars.",
+      "text_relationship": "Shows the qualified cross-domain conclusion.",
+      "scope_or_issue": "Here accuracy is chance-adjusted, unlike the simple accuracy ratio in Table 3; domain means must not erase dataset exceptions such as grayscale medical images."
+    }
+  ],
+  "transferable_lesson": "Reconstruct the inference behind a familiar claim, identify the confound, and design the next measurement around it. Carry operational definitions and normalization choices across captions and prose.",
+  "limits": "Complete abstract/introduction pp.1–2 and related work/method/results pp.3–4,7–9 read; Figures 1,3,5 and Table 3 viewed. Suppression selectivity, human study and all domain data not independently audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/57a9b97477b67936298489e3c1417b0a-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "ImageNet-trained CNNs are not biased towards texture: Revisiting feature reliance through controlled suppression",
+  "source_kind": "official proceedings PDF"
+}

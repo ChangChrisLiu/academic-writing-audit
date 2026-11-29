@@ -1,6 +1,6 @@
 ---
 name: figure-caption-audit
-description: Use when auditing a scientific figure, diagram, chart, or caption for agreement with the current manuscript, especially arrows, data support, stages, comparisons, and evaluation endpoints. Supports text-only diagram specifications without implying that an image was inspected.
+description: Plan or audit scientific figures, diagrams, charts and captions as part of a manuscript argument. Check what each visual lets the reader infer, its connection to the text, arrows, stages, comparisons and measured endpoints. Supports text-only specifications without implying image inspection.
 license: MIT
 ---
 
@@ -13,6 +13,12 @@ Check what the figure tells a reader before polishing how it looks. A visually c
 Identify the requested deliverable: findings, caption repair, diagram instructions, or an actual asset edit. Preserve the author's sound structure and source assets. Use the current manuscript and relevant protocol as evidence; an older figure approval or review memo does not establish agreement with today's source.
 
 Inventory the available representation: textual specification, editable source, exported image, or rendered manuscript page. These support different checks. A text specification supports a semantic review, not conclusions about pixels, legibility, cropping, color, or page layout. A source edit does not establish that an exported or embedded figure changed.
+
+## Plan the figure with the argument
+
+Read [figure and argument development](references/figure-argument.md) when planning a figure or auditing its role in the paper. Identify the reader question, the relationship the figure makes visible, the available evidence, and the conclusion the body can draw. Choose the form from that relationship; do not force a pipeline or a fixed panel count. The reference also covers information timing, conditional metrics, visual evidence limits, and the complementary work of figure, caption and body.
+
+For a planning request, deliver the smallest useful specification and caption, with its intended textual connection. Produce or edit an asset only within the requested scope and from supplied or verified content. A plan is not a rendered figure.
 
 ## Audit the scientific meaning
 

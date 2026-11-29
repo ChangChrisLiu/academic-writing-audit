@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-012",
+  "title": "AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Work"
+  },
+  "abstract_progression": "Expensive learned adaptation motivates a pretrained-LLM controller. Quantitative landscape feedback and decomposed reasoning supply the mechanism, followed by optimization benchmarks and open-model accessibility claims.",
+  "introduction_argument": "Exploration/exploitation establishes why parameters should change during search. Brittle rules and costly learned policies create the gap; pretrained optimization knowledge is proposed as the alternative. Contributions separately address control, empirical grounding, reasoning decomposition and outcomes.",
+  "decisive_connection": "The LLM controls solver hyperparameters rather than generating numerical solutions. Search statistics and recent outcomes connect qualitative strategic advice to a running optimizer, while avoiding task-specific weight training.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does AutoEP intervene in optimization?",
+      "visual_design": "A compact loop places AutoEP between observed objective behavior and a solver's dynamic parameter update, with exploration/exploitation symbols.",
+      "text_relationship": "Locates the controller inside an otherwise recognizable metaheuristic iteration.",
+      "scope_or_issue": "The schematic establishes intervention location, not control optimality or universal algorithm compatibility."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does feedback become a parameter decision?",
+      "visual_design": "Task inputs and an experience-pool column feed an LLM/solver loop; an enlarged panel decomposes task understanding, diagnosis and adjustment.",
+      "text_relationship": "Makes the sensing-reasoning-action explanation concrete and connects ELA measurements to successive decisions.",
+      "scope_or_issue": "Body text distinguishes one-time strategist setup from repeated analyst/actuator calls; diagram alone obscures timing. Grounded prompts do not establish hallucination elimination."
+    }
+  ],
+  "transferable_lesson": "Show both the intervention boundary and the feedback information that makes an adaptive controller plausible.",
+  "limits": "Figures 3–15 caption-only. Selected trajectory-interpretation prose asserts understanding more strongly than correlated parameter changes establish. March 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "d2cdcb748b9e22ab7c67631c4d3d7d90d80f5793536513de310de9f213cfe0c6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.23189v2",
+  "inventory_title": "AutoEP: LLMs-Driven Automation of Hyperparameter Evolution for Metaheuristic Algorithms",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "cvpr2026-002",
+  "title": "3DReflecNet: A Large-Scale Dataset for 3D Reconstruction of Reflective, Transparent, and Low-Texture Objects",
+  "pdf_sha256": "54aeb3cf0b284e4366f7a30ea53e95888d96d810a7237fb34126ec5f051e4140",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before 2. Related Works"
+  },
+  "abstract_progression": "Material-induced assumption failures motivate a benchmark gap; hybrid scale and variation define the resource; five tasks and baseline failures establish its use.",
+  "introduction_argument": "Moves from successful reconstruction to violated photometric and feature assumptions, then shows existing datasets miss these conditions. Synthetic control plus real capture motivate the resource; task coverage translates this motivation into evaluation.",
+  "decisive_connection": "A dataset is needed because current benchmark conditions conceal the physical causes of failure, not simply because more images are desirable.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which materials?",
+      "visual_design": "Three labeled asset clusters.",
+      "text_relationship": "Defines coverage visually.",
+      "scope_or_issue": "Not measured diversity."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why do poses matter?",
+      "visual_design": "Rotated views with artifact zoom.",
+      "text_relationship": "Motivates failure chain.",
+      "scope_or_issue": "Illustrative causality."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Material effect?",
+      "visual_design": "Fixed object, aligned render rows.",
+      "text_relationship": "Makes floaters observable.",
+      "scope_or_issue": "Five configurations."
+    },
+    {
+      "id": "4",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Across configurations?",
+      "visual_design": "PSNR-colored parallel coordinates.",
+      "text_relationship": "Extends material sweep.",
+      "scope_or_issue": "Dense crossings hinder isolation."
+    },
+    {
+      "id": "5",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How constructed?",
+      "visual_design": "Synthetic and capture branches converge.",
+      "text_relationship": "Maps sources to annotations.",
+      "scope_or_issue": "Annotation provenance needs prose."
+    },
+    {
+      "id": "11",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Pose failures?",
+      "visual_design": "Method camera plots beside truth.",
+      "text_relationship": "Supports SfM challenge.",
+      "scope_or_issue": "Small panels."
+    },
+    {
+      "id": "12",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Geometry failures?",
+      "visual_design": "Method-by-material grid, truth row.",
+      "text_relationship": "Connects materials to degradation.",
+      "scope_or_issue": "Selected object."
+    }
+  ],
+  "transferable_lesson": "Connect dataset axes to a controlled failure demonstration and then to task-specific comparisons.",
+  "limits": "Figures 6–10 caption-only; supplement unread, including real-data and two task results. Text alternates shapes/instances and its IOR interpretation conflicts with its stated PSNR direction. Extraction identity checked against title page.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liang_3DReflecNet_A_Large-Scale_Dataset_for_3D_Reconstruction_of_Reflective_Transparent_CVPR_2026_paper.pdf",
+  "inventory_title": "3DReflecNet: A Large-Scale Dataset for 3D Reconstruction of Reflective, Transparent, and Low-Texture Objects",
+  "source_kind": "official proceedings PDF"
+}

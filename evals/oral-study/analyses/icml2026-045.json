@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-045",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract turns hybrid architecture enthusiasm into an expressivity–memory question, establishes a separating task family, constructs successful hybrids, and then asks whether training recovers the advantage.",
+  "introduction_argument": "Attention retains costly context; recurrent state compresses information but may require large capacity. Function composition isolates a short essential input from a long-range control variable, exposing complementary bottlenecks under explicit injectivity and global-sensitivity assumptions.",
+  "decisive_connection": "An SSM carries the control variable forward, letting local attention combine it with essential tokens. Existence proofs and learned-model experiments are distinct evidential steps; parameter counts in experiments proxy the theoretical capacity quantities.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why split information from control?",
+      "visual_design": "A basketball question branches into interpretation and key-information extraction before composition.",
+      "text_relationship": "An everyday analogy introduces the formal task family.",
+      "scope_or_issue": "Illustrative language understanding, not an evaluated task."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do layers divide computation?",
+      "visual_design": "Stacked token rows show local input in peach, control in purple, and final output in red.",
+      "text_relationship": "The diagram mirrors the constructive SSM-to-attention argument.",
+      "scope_or_issue": "No training mechanism is depicted."
+    },
+    {
+      "id": "Figure 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does training realize the construction?",
+      "visual_design": "Accuracy curves and a matching table compare four layer orders across parameter counts.",
+      "text_relationship": "Only SSM followed by attention reaches near-perfect accuracy around 2,000 parameters.",
+      "scope_or_issue": "The reverse hybrid does not share that gain; shaded variability lacks explanation here."
+    }
+  ],
+  "transferable_lesson": "Pair an architectural decomposition with an order-sensitive experiment that could contradict it.",
+  "limits": "Figures 3 and 5–8 were caption-only; appendix proofs unreviewed. Conditional synthetic-task separations do not establish universal language-model superiority.",
+  "title": "Expressivity-Efficiency Tradeoffs for Hybrid Sequence Models",
+  "pdf_sha256": "354d3057cdf658c02008115009b38e586c855ef96dddfea55badb38da1b79840",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cooper26a/cooper26a.pdf",
+  "inventory_title": "Expressivity-Efficiency Tradeoffs for Hybrid Sequence Models",
+  "source_kind": "official proceedings PDF"
+}

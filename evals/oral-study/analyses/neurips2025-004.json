@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-004",
+  "title": "Envisioning Beyond the Pixels: Benchmarking Reasoning-Informed Visual Editing",
+  "pdf_sha256": "11828737717e9f5e1571ebd424e1c92b24fb24094e79ca5f2bc7ce781fd66791",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Editing limitations motivate a reasoning benchmark, task groups and scoring criteria. Nine-model evaluation culminates in a low success rate; generic future-work and release sentences weaken the result-focused ending.",
+  "introduction_argument": "Existing editing limits lead to observed proprietary-model capabilities, then the absence of systematic measurement. Test cases, judging dimensions and findings follow. Sweeping dismissal of open models and repeated contribution lists are poor transferable prose.",
+  "decisive_connection": "Plausible rendering, preserving the input and executing an implied transformation are separable abilities; one attractive output cannot establish all three.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can an editor infer a consequence while preserving the scene?",
+      "visual_design": "Shared input and instruction are paired with model outputs and criterion-specific icons.",
+      "text_relationship": "Introduces the scientific distinction through one tangible case.",
+      "scope_or_issue": "One example cannot establish model rankings."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which transformations are evaluated?",
+      "visual_design": "Four grouped galleries pair input images with instructions.",
+      "text_relationship": "Operationalizes the task categories.",
+      "scope_or_issue": "Examples illustrate breadth, not prevalence."
+    },
+    {
+      "id": "Figure 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How are the three abilities judged?",
+      "visual_design": "Parallel columns show reference text/image, paired images or output-only inputs and example scores.",
+      "text_relationship": "Turns abstract criteria into distinct evaluator information requirements.",
+      "scope_or_issue": "Caption says instruction following while figure/body say instruction reasoning; these should be reconciled."
+    }
+  ],
+  "transferable_lesson": "Let the opening example reveal the distinction the evaluation later measures; make each criterion’s information requirements visible.",
+  "limits": "Full Abstract/Introduction and relevant evaluation text read; Figures1,2,4 viewed. Abstract counts nine models while introduction says eight, so no single count silently accepted. No full benchmark replication.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fe79898dcf078ec54b6feeea10ebb751-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Envisioning Beyond the Pixels: Benchmarking Reasoning-Informed Visual Editing",
+  "source_kind": "official proceedings PDF"
+}

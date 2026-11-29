@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-017",
+  "title": "Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions",
+  "pdf_sha256": "4c496708f291e9cd21e7a185ca5f1f63e048b7de4ad9f392ea47bb0c4d0a12f0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Nine content sentences move from future feasibility and expensive continuous search to an explicit transfer question, then enumerate search and distillation components before a generic comparative ending. The question provides direction; combining mechanisms around their training-to-deployment role would leave room for a concrete held-out result.",
+  "introduction_argument": "Introduction p.2 turns shelf packing into a future-feasibility example, contrasts continuous noisy manipulation with discrete search, and motivates progressive widening plus policy/value distillation. The decisive shift is to use search as supervision. Evaluation and the contribution list repeat this answer rather than advancing it.",
+  "decisive_connection": "Actions that look locally feasible can block later objects; tree outcomes supply supervision that single-object demonstrations lack. The policy proposes candidates and the learned value ranks them at deployment.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is search needed?",
+      "visual_design": "Training schematic above a real packing sequence separates simulator search from deployment.",
+      "text_relationship": "Makes the computational relocation legible before method detail.",
+      "scope_or_issue": "Search-free means no MCTS or simulator at test time; candidate ranking and cuRobo motion planning remain."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does the search learn to improve its own proposals?",
+      "visual_design": "Colored tree stages connect policy-guided expansion and value-guided rollout to model updates.",
+      "text_relationship": "Explains the feedback loop underlying iterative distillation.",
+      "scope_or_issue": "A schematic is not measured evidence of self-improvement."
+    },
+    {
+      "id": "4/Table1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does more training search improve generalization?",
+      "visual_design": "Budget and object-count curves accompany a held-out metrics table.",
+      "text_relationship": "Separates training-search results from held-out policy evaluation.",
+      "scope_or_issue": "Budget counts offline simulator calls. Training success approaching100% differs from held-out80.0/66.7%; caption32seeds and prose15held-out instances need their nesting specified."
+    },
+    {
+      "id": "5–6/Table2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the policy preserve future placement space in reality?",
+      "visual_design": "Planner comparison, counted real trials and colored value-ranked tray poses.",
+      "text_relationship": "Joins a physical intuition to quantitative transfer.",
+      "scope_or_issue": "Real success2/3 and1/3 is not average reward88.9/83.3%; selected trajectory does not establish reliability."
+    },
+    {
+      "id": "7–8",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What does distillation learn beyond local placement?",
+      "visual_design": "Policy-only and value-guided bars pair with a future-support search-tree example.",
+      "text_relationship": "Tests incremental learning and illustrates why an early object can enable a later placement.",
+      "scope_or_issue": "Same shelf task; one tree illustrates a dependency rather than proving all long-horizon reasoning."
+    }
+  ],
+  "transferable_lesson": "An introduction can motivate moving computation between training and deployment. Figures must preserve that boundary and separate training-search success, held-out policy success and real-world progress.",
+  "limits": "October2026 v1 with CoRL footer. Complete abstract p.1/Introduction p.2 and relevant methods/results pp.3–9 read; Figures1,2,4–8 and Tables1–2 inspected. Shared models are trained per task; real evaluation has three trials per task. No complete appendix audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2610.25785",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-047",
+  "title": "Global-Aware Edge Prioritization for Pose Graph Initialization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Expensive verification makes sparse initialization consequential. Independent retrieval ignores graph utility; learned global edge ranks, multiple spanning trees, and connectivity modulation improve reconstruction under limited budgets.",
+  "introduction_argument": "The introduction establishes an early irreversible bottleneck: downstream pruning cannot restore omitted connections. Pairwise nearest-neighbor selection can create chains and weak components, so global reasoning must govern both edge scoring and selection, especially when few pairs can be verified.",
+  "decisive_connection": "An individually plausible match is not necessarily the most useful next graph connection. The contribution aligns candidate ranking with reconstruction-level utility and complementary connectivity rather than similarity alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is changed before reconstruction begins?",
+      "visual_design": "Input image pairs are reordered by edge prioritization, then passed through pose-graph construction to a reconstructed landmark.",
+      "text_relationship": "The introduction cites it to connect ranking and pair selection to the final SfM output.",
+      "scope_or_issue": "The compact teaser omits actual graph topology, leaving coverage guarantees to the method."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does globally informed ranking matter most under sparse budgets?",
+      "visual_design": "Six panels compare pose accuracy, registered/inlier cameras, and mapping time while varying the number of spanning trees.",
+      "text_relationship": "Shared MST selection across descriptors helps isolate ranking quality; body defines all-pair pose evaluation and camera denominators.",
+      "scope_or_issue": "Registration-rate axis is tightly truncated; gains vary by metric and budget, with no uncertainty intervals shown."
+    }
+  ],
+  "transferable_lesson": "When improving initialization, explain why later stages cannot repair its omissions and evaluate the downstream system over realistic resource budgets.",
+  "limits": "Full abstract/Introduction and evaluation context read. Figures 2 and 4 caption starts only; appendix uninspected. Mapping time excludes preprocessing; connectivity does not guarantee correct geometry.",
+  "pdf_sha256": "4c74a6621bd196c57176b898126413815c4282fcfae44159f4264112f9d094ca",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wei_Global-Aware_Edge_Prioritization_for_Pose_Graph_Initialization_CVPR_2026_paper.pdf",
+  "inventory_title": "Global-Aware Edge Prioritization for Pose Graph Initialization",
+  "source_kind": "official proceedings PDF"
+}

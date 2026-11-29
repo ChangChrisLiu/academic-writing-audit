@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-017",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Three questions define the paper: characterize reasoning quality, evaluate long traces, and use that signal for optimization. A two-axis principle, graph-based preferences, and a reward model answer them in sequence.",
+  "introduction_argument": "Long traces can waste computation or contain invalid reasoning even when final responses appear useful. Existing local process scores and outcome preferences address different fragments. The authors connect global/local structure and efficiency/effectiveness, build DAG abstractions, and train a scalable evaluator on answer-correct pairs before testing selection and reinforcement learning.",
+  "decisive_connection": "Restricting preference training to correct answers lets supervision distinguish alternative reasoning processes beyond the binary outcome signal.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do quality criteria become a usable optimization signal?",
+      "visual_design": "Three panels map four criteria to graph-based comparison, then to reward-model training and two deployment uses.",
+      "text_relationship": "Mirrors the introduction’s three-question progression.",
+      "scope_or_issue": "Dense overview; correctness filtering and gated rewards need the body text."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What information survives the graph abstractions?",
+      "visual_design": "A numbered branching/merging graph sits between structural summaries and an extracted dominant-step sequence.",
+      "text_relationship": "Explains how the evaluator separates organizational and local content judgments.",
+      "scope_or_issue": "Micro-evaluation prioritizes the dominant trajectory; auxiliary branches receive less direct content scrutiny."
+    }
+  ],
+  "transferable_lesson": "If a paper has several contributions, connect them as prerequisites and consequences, then reuse that order in the overview figure.",
+  "limits": "Full Abstract/Introduction and pages 3–7 read. Figures 2 and 4–6 caption/selected-text only; appendices unreviewed. Correct-answer filtering does not make latent reasoning observable or independently validate the automated preference rubric.",
+  "title": "Characterizing, Evaluating, and Optimizing Complex Reasoning",
+  "pdf_sha256": "6dd493149cf5acbcd42edb03c78640b011621eabd556b8a039bdeef1c4171f69",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26cr/zhang26cr.pdf",
+  "inventory_title": "Characterizing, Evaluating, and Optimizing Complex Reasoning",
+  "source_kind": "official proceedings PDF"
+}

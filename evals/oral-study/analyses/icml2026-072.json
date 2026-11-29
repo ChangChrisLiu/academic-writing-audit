@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-072",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links diverse human behavior to heterogeneous multi-agent training, identifies disagreement between independent and team updates, and proposes Lyapunov-constrained gradient projection before reporting simulated and physical collaboration benefits.",
+  "introduction_argument": "Scripted partners restrict encountered interactions, while adaptive heterogeneous partners introduce unstable learning dynamics. The proposed remedy acts on policy updates, with a disagreement potential providing a mathematical bridge from optimizer design to coordination.",
+  "decisive_connection": "HALO minimally adjusts an independent update toward a half-space that decreases squared gradient disagreement. Double backpropagation computes the constraint normal without materializing a Hessian. The certificate concerns this parameter-space potential under smoothness and step-size conditions; it does not itself establish physical safety or globally optimal teamwork.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does the stability constraint enter collaborative learning?",
+      "visual_design": "A training/execution schematic feeds two gradient fields through a disagreement potential, derivative, and analytic projection.",
+      "text_relationship": "The lower mathematical pipeline makes the intervention's location explicit.",
+      "scope_or_issue": "The distinct practical objectives underlying the two fields need precise specification."
+    },
+    {
+      "id": "Figures 4 and 5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Do measured optimization dynamics match the claimed stabilization?",
+      "visual_design": "Learning curves show disagreement and alignment; endpoint plots compare convergence and conflict metrics.",
+      "text_relationship": "Lower final disagreement accompanies improved alignment and task success.",
+      "scope_or_issue": "HALO's disagreement visibly rises initially, contradicting the caption's unqualified monotonic-decay description; Figure 5 swaps the caption's middle-panel identities."
+    }
+  ],
+  "transferable_lesson": "Keep a mathematical certificate's target distinct from downstream behavioral benefits, and let mechanism plots expose deviations from ideal assumptions.",
+  "limits": "Read pages 1–8. Other figures caption/text only; appendix proofs unverified. Physical results use MoCap and five trials per condition, with residual drops during halting.",
+  "title": "Learning Human-Robot Collaboration via Heterogeneous-Agent Lyapunov Policy Optimization",
+  "pdf_sha256": "ec9789b356bd93cd8ac241802a841dfd99083a7d47ecbe6c03f8b0f3b0846d2d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ep/zhang26ep.pdf",
+  "inventory_title": "Learning Human-Robot Collaboration via Heterogeneous-Agent Lyapunov Policy Optimization",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-115",
+  "title": "QuickLAP: Quick Language-Action Preference Learning for Semi-Autonomous Agents",
+  "pdf_sha256": "6a22306352c83efc4c8c17d84f3f527b0ee61061fdbf17d4dda6c077826d982a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract presents complementary ambiguities in physical corrections and language, interprets language probabilistically, derives a fast reward update, and tests inferred preferences and user experience.",
+  "introduction_argument": "The introduction maintains one construction-zone example to show why the same steering change can imply several preferences. Language selects relevant features and suggests shifts, while action supplies context; their joint interpretation motivates the Bayesian formulation.",
+  "decisive_connection": "The initial ambiguity example becomes a controlled feature-coupling experiment, allowing reward-weight error to test whether correction intent was recovered.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why is a physical correction insufficient?",
+      "visual_design": "A steering-wheel study photograph precedes matched road schematics contrasting correlated weight changes and future trajectories.",
+      "text_relationship": "The caption maps colors to correction methods; the introduction explains cone, puddle, and lane confounding.",
+      "scope_or_issue": "Future trajectories are illustrative, not a safety certificate."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does joint interpretation improve reward recovery across ambiguity levels?",
+      "visual_design": "Grouped environment bars pair with error-versus-intervention curves using consistent method colors.",
+      "text_relationship": "The caption specifies different SEM populations; Sections V.A–B explain that the language-only update still receives physical feature-change context.",
+      "scope_or_issue": "Near-overlapping full and language-only curves do not establish universal superiority of the physical update term."
+    }
+  ],
+  "transferable_lesson": "Use one concrete ambiguity throughout motivation, schematic, and controlled evaluation, while stating precisely what information each ablation retains.",
+  "limits": "The official PDF title differs from the inventory and includes semi-autonomous agents. Closed-form update speed excludes audio capture, transcription, and sequential language-model calls. The pilot’s Figure 5 reference appears to point to Figure 3(b).",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "QuickLAP: Quick Language–Action Preference Learning for Autonomous Driving Agents",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p115.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p115.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p115.pdf",
+  "source_kind": "official proceedings PDF"
+}

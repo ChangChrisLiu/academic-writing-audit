@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-062",
+  "title": "Gaia2: Benchmarking LLM Agents on Dynamic and  Asynchronous Environments",
+  "pdf_sha256": "d777d8a33f9a646ac982aa845071775424c404759d208c14bdd9ea488a27ab67",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces the benchmark directly, explains independent environmental change and action verification, and gives a capability-cost trade-off with concrete scores. Two infrastructure/release sentences follow the useful result, diluting its ending.",
+  "introduction_argument": "RL from verifiable rewards and deployed interactive agents converge on a mismatch: synchronous benchmarks omit events that continue during reasoning. The proposed smartphone-like scenarios and write-action verifier answer that mismatch. Concrete findings follow, then a three-item contribution list repeats the framework, benchmark and evaluation.",
+  "decisive_connection": "If time advances while the model reasons, reasoning quality alone cannot determine task success; evaluation must preserve both event dynamics and action validity.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How much success is available under a spending ceiling?",
+      "visual_design": "A log-budget axis and consistent model-coloured curves show successful scenarios whose incurred cost falls below each threshold.",
+      "text_relationship": "Establishes capability and cost as joint dimensions before the introduction.",
+      "scope_or_issue": "These are thresholded outcome curves, not proof that allocating more compute would improve any given task; plateau interpretations must retain that distinction."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How can the environment change independently?",
+      "visual_design": "Separate user, agent and environment clocks surround an event loop, queue, tools, notifications and verification.",
+      "text_relationship": "Makes the asynchronous premise operational and distinguishes environment dynamics from agent interfaces.",
+      "scope_or_issue": "The architecture establishes execution semantics, not downstream success."
+    },
+    {
+      "id": "Figure 8",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does temporal delay change what the ranking means?",
+      "visual_design": "Nested instant/default bars show the same model under timing conditions; a second panel contrasts execution and time scores.",
+      "text_relationship": "Tests the introduction’s missing evaluation dimension through a timing intervention.",
+      "scope_or_issue": "Scores concern this benchmark and common scaffold; cross-model reasoning strength is not a randomized causal variable."
+    }
+  ],
+  "transferable_lesson": "Define a benchmark around a missing real constraint, show the machinery that enforces it, then use a controlled condition change to demonstrate why the constraint matters.",
+  "limits": "Complete Abstract p1 and Introduction p2, relevant environment/verifier/results pp3–6 and9, and Figures1,2,8 inspected. The 1,120 total contains 800 base scenarios plus 320 augmented scenarios. No full verifier replication or all-figure review.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2602.11964",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Gaia2: Benchmarking LLM Agents on Dynamic and  Asynchronous Environments",
+  "source_kind": "author version; accepted final text not verified"
+}

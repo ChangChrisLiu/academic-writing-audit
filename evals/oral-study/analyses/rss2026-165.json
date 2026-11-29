@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-165",
+  "title": "Structured Learning for Electromagnetic Field Modeling and Real-Time Inversion",
+  "pdf_sha256": "e184cae4ab0ac3bf15aa231cb6bc9721b98de4848d05a57f8c7037f2e583f41c",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract motivates an alternative to initialization-sensitive analytic field calibration. Structured neural maps retain current linearity for fast inversion, with dense datasets, comparable prediction fidelity and closed-loop tracking evidence.",
+  "introduction_argument": "The Introduction extends through page 3. It explicitly answers why unconstrained nonlinear forward models and directly learned inverses are unsuitable: useful predictive accuracy must preserve tractable, adaptable minimum-norm control inversion.",
+  "decisive_connection": "The contribution is a carefully retained algebraic structure, not merely a more accurate regressor; model choice follows from downstream inversion requirements.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is the evidence for the field model collected?",
+      "visual_design": "Point locations overlay two differently scaled coil systems, showing workspace coverage rather than just apparatus photographs.",
+      "text_relationship": "Section II specifies tracked sensor arrays and per-coil current sweeps; the opening links spatial density to evaluation.",
+      "scope_or_issue": "Positions are not independent current combinations, and the acquisition does not directly measure spatial gradients."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does structure improve fidelity or mainly robustness to sparse data?",
+      "visual_design": "Mirrored system groups separate model-capacity sweeps from data-percentage sweeps, pairing test RMSE with train–test gaps.",
+      "text_relationship": "Sections IV-A/B distinguish a shared accuracy floor from structure-dependent overfitting; the caption preserves MPEM’s low-density advantage.",
+      "scope_or_issue": "Complexity ranks are defined within model families, not equal parameter budgets; error-floor causation remains a hypothesis."
+    }
+  ],
+  "transferable_lesson": "Explain why a model must retain a mathematical property, then use separate plots for accuracy, overfitting and data efficiency.",
+  "limits": "Claims apply to the tested pre-saturation regime. PotentialNet enforces curl-free fields but not divergence-free fields; positional splitting prevents current-sweep leakage. Clinical-grade apparatus does not imply clinical validation.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p165.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p165.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p165.pdf",
+  "inventory_title": "Structured Learning for Electromagnetic Field Modeling and Real-Time Inversion",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "iclr2026-180",
+  "title": "Steering the Herd: A Framework for LLM-based Control of Social Learning",
+  "pdf_sha256": "b11afd179558c2e19c130a15f2dbc283c5e81838720ffc9c9603a5e18196c603",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Information mediation is modeled jointly with sequential social learning; optimal precision-control policies are characterized, then LLM simulations show related strategies and welfare effects.",
+  "introduction_argument": "The restaurant example exposes an information externality: a recommendation affects both its recipient and later observers. Distinguishing altruistic from action-biased objectives motivates a dynamic control problem even under shared information and transparent signals. Formal policies precede simulation-based behavioral comparisons.",
+  "decisive_connection": "The simulation first measures deviations from Bayesian belief updating, then uses those deviations to interpret policy differences rather than treating similarity as exact optimality.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How does information reach agents, and do their beliefs follow the formal model?",
+      "visual_design": "A Planner–Oracle–Agent feedback loop is paired with prior-to-posterior change curves for positive and negative signals.",
+      "text_relationship": "Section 6 explains role-specific information and interprets asymmetric updating as non-Bayesian behavior.",
+      "scope_or_issue": "Self-reported LLM beliefs are operational measurements; they are not observations of human populations."
+    },
+    {
+      "id": "2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do mediated precision choices resemble theory and change welfare?",
+      "visual_design": "Policy overlays, a deviation histogram, and expenditure/welfare bars move from strategy to consequence.",
+      "text_relationship": "Sections 6.2–6.3 distinguish qualitative policy correspondence, adaptation to agent biases, and misaligned welfare losses.",
+      "scope_or_issue": "The welfare panel fixes the adverse true state; broad policy similarity does not identify why an LLM chose a policy."
+    }
+  ],
+  "transferable_lesson": "When theory meets simulated behavior, show the assumption check before the policy comparison and separate structural agreement from explanatory interpretation.",
+  "limits": "February 2026 author version matches identity; final equivalence unverified. Binary states/signals, observable precision, prescribed costs, and LLM-only populations bound applicability. Human validation is absent, and welfare conclusions concern the specified simulation.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=RtS4UqSmNt",
+  "source_pdf_url": "https://arxiv.org/pdf/2504.02648v4",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2504.02648v4",
+  "author_version_updated": "2026-02-04T17:11:05Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      8,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2504.02648v4",
+  "inventory_title": "Steering the Herd: A Framework for LLM-based Control of Social Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

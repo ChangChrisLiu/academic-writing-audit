@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-047",
+  "title": "Every Language Model Has a Forgery-Resistant Signature",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Language model ellipses are signatures on page 2."
+  },
+  "abstract_progression": "API forensics motivates an architectural ellipse signature, four distinguishing properties, small-model extraction experiments, scaling obstacles, and an authentication analogy.",
+  "introduction_argument": "Previously usable linear constraints are forgeable. Final normalization adds an elliptical constraint whose extraction is costly under known methods. The introduction defines a specific verification niche while explicitly declining to claim universal superiority or mathematical unforgeability.",
+  "decisive_connection": "Useful authentication requires easy checking and difficult fabrication. Geometry supplies checking, while measured extraction costs and complexity arguments support only practical resistance under the stated access assumptions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can one output identify its source?",
+      "visual_design": "Two model boxes send circle and cross outputs toward one ellipse; only one source's points lie on its boundary.",
+      "text_relationship": "Condenses the constraint-membership idea before formal normalization and projection.",
+      "scope_or_issue": "Illustrative geometry; a generation step means the vocabulary probability vector, not one emitted word."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why is extracting the signature impractical at scale?",
+      "visual_design": "A minutes-scale inset isolates measured small dimensions; an outer years-scale polynomial curve labels extrapolated large models.",
+      "text_relationship": "Connects the sixth-order fitting cost to an intuitive operational burden.",
+      "scope_or_issue": "Measurements cover dimensions 8–256; centuries and millennia are extrapolations, explicitly cautioned in a footnote."
+    }
+  ],
+  "transferable_lesson": "State the qualified threat model near a strong title, and visibly distinguish measured runtime from projections supporting a practical argument.",
+  "limits": "Figures 2–5 and 7–11 caption-only. March 2026 conference-labeled version. Applies to final-normalization architectures; unseen attacks, parameter access, and transformed outputs constrain the claim.",
+  "pdf_sha256": "0a45f283f72de8c93bbb30ef7bd2a2f5ac630f907fc4a323b3f9a8a579ef8bb6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.14086",
+  "inventory_title": "Every Language Model Has a Forgery-Resistant Signature",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-076",
+  "title": "NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Post-capture watermark vulnerability motivates optical encoding plus learned reconstruction. Null-space projection enables localization; quality, degradation tolerance, and adversarial resistance complete the claim.",
+  "introduction_argument": "The authors distinguish robust copyright tracing from fragile integrity checking, then identify optical systems' blur and spoofing exposure. A phase mask, constrained reconstruction, and learned signature detector jointly address usability and authentication.",
+  "decisive_connection": "The relevant evidence is a model-specific residual structure, not visible image distortion; reconstruction must preserve a detectable signature while producing a usable image.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where is protection introduced and verification performed?",
+      "visual_design": "A blue capture/reconstruction path loops through an edit into a green projection/detection path, ending in a localized face mask.",
+      "text_relationship": "Separates optical measurement, protected reconstruction, and digital verification.",
+      "scope_or_issue": "The equations describe a learned null-space component; the cartoon does not demonstrate that unmeasured scene information is physically recovered."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can visual imitation reproduce the signature?",
+      "visual_design": "Three scene rows pair protected/attacked images with their null-space projections for three attacks.",
+      "text_relationship": "Shows similar appearance alongside different residual structure, motivating detector-based verification.",
+      "scope_or_issue": "Residual differences alone do not quantify detection; reported attack F1 values are finite, not an unforgeability proof."
+    }
+  ],
+  "transferable_lesson": "Define the threat model beside the mechanism and distinguish empirical resistance from absolute security language.",
+  "limits": "Figures 2–3 and 5 caption starts only; selected equations, attacks, and limitations read. Large paired capture/reconstruction attacks remain untested. Calibration and aperture constraints matter. Optical authenticity does not establish scene truth or ownership; real-capture examples were not visually inspected.",
+  "pdf_sha256": "d95d0a9c48aa8789b139ffc224bec866e315d0411d6c6c9645d2ec3882db369a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.pdf",
+  "inventory_title": "NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization",
+  "source_kind": "official proceedings PDF"
+}

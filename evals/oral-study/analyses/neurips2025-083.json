@@ -1,0 +1,67 @@
+{
+  "id": "neurips2025-083",
+  "title": "Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference",
+  "pdf_sha256": "137615528d553ff4e4dc7a00b6abc90b4cfde202cac1a18076d89131f4a650a5",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Broad LLM success leads to evaluation reproducibility, a surprising configuration-dependent failure, its numerical mechanism and a precision remedy. Eleven sentences repeat the investigation/importance claims; the quantified failure is useful, but the ending describes the pipeline without its measured stability/cost tradeoff.",
+  "introduction_argument": "Benchmark reliability narrows to the assumption that greedy decoding and fixed seeds guarantee identical outputs. A concrete counterexample motivates numerical analysis and a storage/compute precision separation. Repeated significance paragraphs and contribution lists could be compressed around that single violated assumption.",
+  "decisive_connection": "Small rounding differences can change the winning next token when probabilities are close, after which autoregressive generation follows a different path even under greedy decoding.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Can an apparently irrelevant runtime change alter an answer?",
+      "visual_design": "Accuracy boxplots accompany the same prompt and seed under two batch sizes, with highlighted divergent text.",
+      "text_relationship": "Turns the reproducibility problem into a concrete controlled contrast.",
+      "scope_or_issue": "The example establishes possibility, while the configuration-level distribution establishes breadth."
+    },
+    {
+      "id": "Tables 3–4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How large is configuration sensitivity?",
+      "visual_design": "Precision columns align accuracy and output-length dispersion across models and tasks.",
+      "text_relationship": "Quantifies the abstract failure claim.",
+      "scope_or_issue": "Reported quantities are standard deviations across configurations, not maximum pairwise differences; 9% should not silently become a 9% relative drop."
+    },
+    {
+      "id": "Figures 3–5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where does small numerical variation become behavioral divergence?",
+      "visual_design": "Top-token comparison, probability-variation bars and divergence-position histogram link three stages.",
+      "text_relationship": "Provides a mechanism-oriented evidence sequence.",
+      "scope_or_issue": "2.2% of FP32 examples still diverge; reduced variability is not a deterministic guarantee."
+    },
+    {
+      "id": "Figure 7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How are storage and computation precision separated?",
+      "visual_design": "Dashed BF16 stored weights upcast into solid FP32 operations, with explicit legend.",
+      "text_relationship": "Makes the actual intervention visible.",
+      "scope_or_issue": "Omitted residual/position operations are declared; weight upcasting does not recover precision lost during storage."
+    },
+    {
+      "id": "Figure 8",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed pipeline reduce output divergence?",
+      "visual_design": "A matched divergence histogram compares BF16, FP32 and LayerCast.",
+      "text_relationship": "Returns to the failure metric introduced earlier.",
+      "scope_or_issue": "Memory reduction requires separate resource evidence; random-sampling variance is not uniformly smallest in FP32."
+    }
+  ],
+  "transferable_lesson": "A strong problem-driven story can begin with an assumed invariant that fails under a controlled change. Connect failure, mechanism and remedy with comparable evidence, retaining metric definitions and residual failures.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant setup/results/method pp.5–10 read; Figure 1, Tables 3–4 and Figures 3–5,7–8 viewed. Kernel mechanisms, resource appendix and causal variance decomposition not independently reproduced.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f80094a824ba5912d4a2de169c404a40-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-109",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Biomedical coding needs executable training environments. MedAgentGym packages diverse tasks, verifiable outcomes, and interactive feedback; benchmarking exposes model gaps, and trajectory-based post-training demonstrates the infrastructure's usefulness.",
+  "introduction_argument": "The introduction separates biomedical coding from medical knowledge QA and generic programming. Privacy/cost motivations lead to two infrastructure gaps: comprehensive diagnosis and interactive improvement. Task breadth, reproducible execution, and trainable trajectories are presented as complementary answers.",
+  "decisive_connection": "Reference-code outputs become verification targets, allowing multiple valid implementations. The same execution loop yields successful and erroneous trajectories for SFT and preference learning. Table 4 shows most 7B improvement already follows SFT; headline RL gains include that stage rather than isolating RL's contribution.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is the capability gap, and can training narrow it?",
+      "visual_design": "A task radar exposes uneven capabilities beside grouped horizontal leaderboard bars and category averages.",
+      "text_relationship": "Introduces both the diagnostic need and Med-Copilot's improvement.",
+      "scope_or_issue": "Selected model snapshots and aggregate scores are not privacy, cost, or clinical-outcome measurements."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What makes this a training environment rather than a static test set?",
+      "visual_design": "Task/data sources connect an agent to commands, feedback, and a sandbox; a lower strip traces coding, errors, debugging, and reward.",
+      "text_relationship": "Makes executable feedback the bridge from benchmarking to trajectory generation.",
+      "scope_or_issue": "Containerization alone does not prove every security claim."
+    }
+  ],
+  "transferable_lesson": "Choose an outcome representation that supports both fair evaluation of alternative solutions and automatic training feedback.",
+  "limits": "Complete opening and body through page 8 read; later figures caption-only, appendices uninspected. Some open-ended ML tasks reuse task datasets across training/evaluation. Biomedical code scores do not establish clinical safety or general deployment readiness.",
+  "title": "MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science",
+  "pdf_sha256": "21bc969656cea1e17e6bb538865e6a38550c0add5f1f15b5a29c7ec955b49eae",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2506.04405v2",
+    "author_version_url": "https://arxiv.org/abs/2506.04405v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2506.04405v2",
+  "inventory_title": "MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "icml2026-008",
+  "title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+  "pdf_sha256": "c648d5f32f194faf332bc335b0c47525010c7e8c1d0e463b3227f823ec9c2485",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Supervision limits motivate self-rewarding; unreliable textual evaluation motivates tools in verification and repair; shared solver/verifier roles support iterative RL, ending in average gains.",
+  "introduction_argument": "The opening moves from external-feedback dependence to self-evaluation’s computational and grounding failures. Tool use answers both, followed by separate within-trajectory repair and across-iteration optimization. Benchmark performance and independent verifier use are the two payoffs.",
+  "decisive_connection": "Tools provide evidence to critique intermediate steps, turning self-evaluation into a source of training feedback rather than only textual reflection.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What evolves and does it help?",
+      "visual_design": "Repeated solver/verifier cycles beside grouped benchmark bars.",
+      "text_relationship": "Pairs the thesis with selected outcomes.",
+      "scope_or_issue": "Truncated bar axis; relative gains require care."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does verified feedback enter learning?",
+      "visual_design": "Two role blocks connect tool calls, pass/fail repair, reward, and policy-update arrows.",
+      "text_relationship": "Makes nested feedback paths traceable.",
+      "scope_or_issue": "Diagram and equations leave some reward definitions underspecified."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the verifier help other policies?",
+      "visual_design": "Grouped bars compare pass@1 and two best-of-eight scorers.",
+      "text_relationship": "Tests standalone verifier utility; adjacent tables address iterations and ablations.",
+      "scope_or_issue": "Selection gains do not directly measure step-level correctness."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What is repaired in practice?",
+      "visual_design": "Geometry input leads through error, critique, patch, and corrected tool calculation.",
+      "text_relationship": "Illustrates the feedback mechanism.",
+      "scope_or_issue": "Dense text and one training example, not frequency evidence."
+    }
+  ],
+  "transferable_lesson": "Distinguish inner repair from outer learning visually, and evaluate the proposed verifier both inside and outside the training loop.",
+  "limits": "Complete Abstract/Introduction and main pages 1–8 read; all main figures viewed. Appendices unreviewed. Zero-external-reward claims apply to the evolution stage: teacher-generated supervised cold-start data are used. Three iterations do not establish indefinite improvement.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26fa/liu26fa.pdf",
+  "inventory_title": "Agent0-VL: Exploring Self-Evolving Agent for Tool-Integrated Vision-Language Reasoning",
+  "source_kind": "official proceedings PDF"
+}

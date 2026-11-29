@@ -1,0 +1,20 @@
+{
+  "id": "icml2026-052",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract begins with symmetry, distinguishes geometric from topological organization, and proposes a common order-equivariant framework. It then lists linear characterization, architecture construction, and approximation theorems before locating broader categorical connections in the appendix.",
+  "introduction_argument": "Incidence and hierarchical domains require more structure than an unadorned index set. The introduction translates this motivation into feature bundles over finite posets, then carefully separates ordinary relation-based message passing, source-labeled pair states, and unrestricted orbital layers. That hierarchy prevents universality from being attributed to every familiar graph or sheaf architecture.",
+  "decisive_connection": "Transporter compatibility determines admissible linear blocks; stabilizer-aware Reynolds averaging supplies compatible nonlinearities. Universal approximation follows through global broadcasting, or through diameter-depth local propagation that retains each source identity. Ordinary anonymous aggregation loses that identity and therefore does not inherit the same theorem. The main formal setting still uses a finite group acting by order automorphisms; non-invertible categorical transformations are treated through the appendix connection.",
+  "figures": [],
+  "transferable_lesson": "A unification paper can organize its argument through definitions, inclusion relationships, constructive reductions, and explicit exceptions. No empirical plot or invented architecture schematic is necessary when the evidence is a carefully scoped theorem and its specialization.",
+  "limits": "No numbered figures were found in the PDF. Rendered theorem and sheaf-specialization pages 6 and 9 were inspected; complete main text was read. Appendix proofs and categorical construction were not audited. Guarantees concern fixed finite domains and compact invariant sets; pair-state width and Reynolds averaging may be costly, and universality does not establish training efficiency.",
+  "title": "Foundations of Equivariant Deep Learning: Unifying Graph and Sheaf Neural Networks",
+  "pdf_sha256": "bc4c675b0e1a61d5a58b79d41750a3f09ba1607c6a526cb480b2be9b0afb575d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/maruyama26a/maruyama26a.pdf",
+  "inventory_title": "Foundations of Equivariant Deep Learning: Unifying Graph and Sheaf Neural Networks",
+  "source_kind": "official proceedings PDF"
+}

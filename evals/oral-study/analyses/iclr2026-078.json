@@ -1,0 +1,55 @@
+{
+  "id": "iclr2026-078",
+  "title": "Huxley-G\\\"odel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine",
+  "pdf_sha256": "06cbf326c605e59777d3f8550e01d41e6b49f78bf0d850f2d173c9f06f6cc254",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract contrasts current coding score with future self-improvement potential, introduces a descendant-based measure, then connects an oracle theorem to an estimated practical search. Efficiency and transfer results follow. Its ten sentences and human-level headline exceed the concise default; the actual comparison is with human-engineered agents on specified benchmarks, not human coding performance.",
+  "introduction_argument": "A broad evolution-and-innovation opening narrows to accepting useful self-modifications. The concrete mismatch between a strong current agent and productive descendants earns a longer-horizon selection criterion. A conditional oracle result motivates the estimator, and asynchronous evaluation is introduced as an operational consequence. Empirical claims and a contribution list repeat earlier material. The story is strongest at the mismatch, while the analogy and grand optimality language require careful scope.",
+  "decisive_connection": "Current task performance is an imperfect proxy for the value of expanding a search node; distinguish the ideal long-horizon quantity, a feasible estimator and the assumptions connecting them.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does the selection score track useful descendants, and what outcome is obtained per allocated resource?",
+      "visual_design": "Grouped correlation bars sit beside best-found accuracy versus allocated CPU-hours curves.",
+      "text_relationship": "Separates diagnostic alignment from practical search performance, directly supporting the introduction’s proposed change of criterion.",
+      "scope_or_issue": "Bars use weighted correlations and the SWE result is the 60-task subset in the body; SICA stops after repeated errors. CPU-hours are not a complete cost or latency measure."
+    },
+    {
+      "id": "Assumption 1 and Theorem 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What does access to the true oracle establish?",
+      "visual_design": "Boxed assumptions precede definitions and a compact boxed theorem on the same page.",
+      "text_relationship": "Keeps terminal-only utility, repeatable trials, free proofs and unit modification costs visible beside the theoretical claim.",
+      "scope_or_issue": "An empirical descendant-score estimator is not an exact oracle, and this restricted theorem is not global optimality of the deployed method."
+    },
+    {
+      "id": "Table 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which performance and resource comparisons underlie the overview?",
+      "visual_design": "Two benchmark groups pair accuracy with allocated CPU-hours, and the failed baseline is explicitly labelled infinite loop.",
+      "text_relationship": "Lets readers recover the actual denominators and failure condition behind the overview curves.",
+      "scope_or_issue": "The 60-task result and 800-evaluation budget must not be silently replaced by the later full 500-task experiment or leaderboard transfer setting."
+    }
+  ],
+  "transferable_lesson": "Build the opening around the mismatch that changes the decision rule. Carry the operational meaning of attractive headlines through the abstract, overview plot, table and theorem.",
+  "limits": "Complete Abstract p1 and Introduction pp2–3, relevant assumptions/method/results pp4–9 read; Figure1, formal objects p5 and Table2 viewed. Matched author version arXiv2510.21614v3; accepted-final text unverified. No appendix proof or contemporary leaderboard verification.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.21614v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Huxley-G\\\"odel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-078",
+    "status": "matched-work-author-version",
+    "basis": "Matching full title modulo escaped diacritics, authors, CMP mechanism and official code URL; author version retains date.",
+    "accepted_final_text_verified": false
+  }
+}

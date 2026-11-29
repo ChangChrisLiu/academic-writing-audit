@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-019",
+  "title": "Characterizing the Discrete Geometry of ReLU Networks",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p3 begins Section 2 Preliminaries"
+  },
+  "abstract_progression": "Known piecewise-linear structure leaves regional arrangement poorly understood. Connectivity graphs permit degree and diameter bounds despite enumeration difficulty; experiments probe their tightness and additional geometric regularities.",
+  "introduction_argument": "Counting regions does not describe how nonlinear boundaries connect. Applications motivate studying this missing middle between counts and intractable exact geometry. Graph terminology then makes the question measurable, and separate theoretical/empirical contribution columns distinguish guarantees from observations.",
+  "decisive_connection": "Region faces become graph edges, translating a geometric arrangement question into degree and shortest-path quantities that admit architectural bounds.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is being bounded?",
+      "visual_design": "Matching colored surface pieces become planar regions, labeled graph nodes and a degree histogram with marked mean.",
+      "text_relationship": "The introduction walks through this exact transformation before stating results.",
+      "scope_or_issue": "An example defines the statistic; the mean bound does not bound every region's degree."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How close are trained networks to the degree bound?",
+      "visual_design": "Faceted log-count histograms show distributions; adjacent mean-versus-neuron points share dimension-specific bound lines.",
+      "text_relationship": "Separates distribution shape from convergence toward 2d.",
+      "scope_or_issue": "Synthetic low-dimensional enumeration illustrates rather than proves general bounds."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Is diameter strongly dimension-dependent?",
+      "visual_design": "Width-separated curves compare dimensions against an architecture-derived horizontal scale, with enclosing dashed limits.",
+      "text_relationship": "Overlapping trends support the empirical dimension comparison.",
+      "scope_or_issue": "Plotted diameters are algorithmic bound midpoints; enclosing lines are not confidence intervals."
+    }
+  ],
+  "transferable_lesson": "Teach the measured object visually, then distinguish proven bounds, finite observations and estimation uncertainty.",
+  "limits": "Figures 2–3 and 6–14 caption-only. Results assume nondegenerate weights almost everywhere; shallow-width convergence is proved, broader depth behavior observed. June 2026 conference-marked preprint; accepted-final equivalence unverified.",
+  "pdf_sha256": "569699d41dcbf635aa8d07570afffc4758342c366c81857c2c5458fc3543312f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2606.07728",
+  "inventory_title": "Characterizing the Discrete Geometry of ReLU Networks",
+  "source_kind": "author version; accepted final text not verified"
+}

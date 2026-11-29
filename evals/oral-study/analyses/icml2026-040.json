@@ -1,0 +1,31 @@
+{
+  "id": "icml2026-040",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "A strategic data-pricing problem yields a nonexistence result, motivating richer prices and restricted deviations. A two-factor stability guarantee is followed by simulations with stronger observed behavior.",
+  "introduction_argument": "The introduction defines buyers’ informational value, budgets, seller prices, and equilibrium before explaining why data’s non-rivalry defeats a familiar competitive-market analogy. Contributions then follow a logical sequence: impossibility, a justified relaxation, computational evidence, and extensions through monotone utility transformations.",
+  "decisive_connection": "Relax the deviation benchmark as well as the pricing representation: piecewise-linear convex prices are evaluated against unilateral uniform-price changes. Randomized-revenue equilibrium and a factor-two revenue comparison provide the stated existence argument.",
+  "figures": [
+    {
+      "id": "1 (panels a–b; referenced in text, no overall caption)",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are simulated stable outcomes computationally accessible and structurally simple?",
+      "visual_design": "Two line plots use buyer-count colors to compare convergence iterations and positive-shard counts over seller counts.",
+      "text_relationship": "Complements worst-case theory with observed convergence and motivates the subsequent sparsity argument.",
+      "scope_or_issue": "The panels use different seller ranges and no uncertainty display. The sparsity curve is nonmonotone; near-linearity does not establish a universal simplicity theorem."
+    }
+  ],
+  "transferable_lesson": "An impossibility result becomes constructive when the introduction explains exactly which requirement is relaxed and why that relaxation remains meaningful.",
+  "limits": "Full Abstract/Introduction and main argument through page 9 read; the sole two-panel figure was viewed. Full-version deferred proofs were not available in this supplied PDF. Equilibrium claims concern uniform-price deviations, discretized prices, stated tie-breaking, and modeled valuations; empirical convergence is tolerance-based, not proof of exact unrestricted Nash equilibrium.",
+  "title": "Equilibrium Pricing in Oligopolistic Data Markets",
+  "pdf_sha256": "6ac38b56134809adf17928f16dff6b8059b809422333d330743b32e377f610e2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ray-chaudhury26a/ray-chaudhury26a.pdf",
+  "inventory_title": "Equilibrium Pricing in Oligopolistic Data Markets",
+  "source_kind": "official proceedings PDF"
+}

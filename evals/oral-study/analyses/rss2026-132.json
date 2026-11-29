@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-132",
+  "title": "Beyond Isolation: A Unified Benchmark for General-Purpose Navigation",
+  "pdf_sha256": "68d2af7ed31fe6380b9d88c723db468850c899336209994a590662c0dc81b79e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Fragmented skill and morphology evaluations motivate composite navigation episodes, flexible simulated embodiments, and human demonstrations. Baseline failures are used to expose coordination demands.",
+  "introduction_argument": "The Introduction argues that broad task coverage is insufficient when skills are tested separately. Ordered task changes, concurrent social constraints, viewpoint variation, and human-like demonstration behavior define distinct requirements for the proposed benchmark.",
+  "decisive_connection": "The benchmark’s unit of difficulty is a composite episode; its figures must show transitions and composition, not merely a catalog of supported skills.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What makes a unified episode different from several isolated tests?",
+      "visual_design": "A skill wheel leads through simulator and human collection to a mapped example, colored instruction, staged frames, and continuous filmstrip.",
+      "text_relationship": "The caption distinguishes sequential primitives from concurrent constraints, grounding the Introduction’s coordination claim.",
+      "scope_or_issue": "The example’s staged SocialNav display can obscure that its formal role is episode-wide."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which skill combinations and sequence lengths are represented?",
+      "visual_design": "A Sankey diagram shows compositional pathways; concentric rings separate task proportions from episode complexity.",
+      "text_relationship": "Dataset text supplies proportions and the return-navigation subset, converting breadth into inspectable coverage.",
+      "scope_or_issue": "Distribution diversity does not itself establish balanced difficulty or naturalistic behavior quality."
+    }
+  ],
+  "transferable_lesson": "For a benchmark, visualize the evaluation unit and its distribution separately; they answer different questions.",
+  "limits": "Demonstrations and evaluations occur in simulation. Language variants expand instructions, not independent trajectories. Same-page Figure 3 swaps row/column descriptions relative to its displayed morphology and environment grid.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p132.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p132.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p132.pdf",
+  "inventory_title": "Beyond Isolation: A Unified Benchmark for General-Purpose Navigation",
+  "source_kind": "official proceedings PDF"
+}

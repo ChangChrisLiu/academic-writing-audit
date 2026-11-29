@@ -1,0 +1,77 @@
+{
+  "id": "rss2026-206",
+  "title": "Mimic Intent, Not Just Trajectories",
+  "pdf_sha256": "856b40e225c844c0ff6125b435bf4d8dd13ca7548c85ac0e2d184d893f0470af",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Trajectory imitation is framed as entangling behavioral structure and execution. Spectral multiscale tokens enable coarse-to-fine prediction, robust manipulation, and demonstration-conditioned transfer.",
+  "introduction_argument": "The introduction asks why strong action models still adapt poorly. Compression alone need not organize behavioral meaning; supervising progressively reconstructed frequency content is proposed to give the coarsest token a reusable role.",
+  "decisive_connection": "The strongest functional connection is injecting a demonstrated coarse token into a trained policy and generating finer actions for changed conditions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the tokenizer acquire its proposed hierarchy?",
+      "visual_design": "Action frames feed an encoder, multiscale tokens, spectral decoder, and reconstruction losses; a colored embedding links clusters to illustrated motions.",
+      "text_relationship": "The caption names coarse intent and fine execution, while Section IV defines reconstruction and residual quantization.",
+      "scope_or_issue": "Embedding clusters illustrate organization; they do not independently establish semantic intent."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the representation support transfer rather than only compression?",
+      "visual_design": "Three scenario rows align instruction and demonstration with failed finetuning and successful injection rollout strips.",
+      "text_relationship": "Section VI-C defines held-out LIBERO scenes and Table III supplies aggregate success rates beyond these examples.",
+      "scope_or_issue": "Transfer modes differ in task specification as well as adaptation; the figure is illustrative."
+    }
+  ],
+  "transferable_lesson": "Pair a latent-space interpretation with an intervention that uses the representation to solve the motivating problem.",
+  "limits": "One-shot injection evidence here is simulated. Separate hardware experiments use task demonstrations and BridgeDataV2 pretraining. Low-frequency structure operationalizes intent without measuring human intentions. Figure 4’s setup was also viewed; other selected-caption figures were not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p206.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p206.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p206.pdf",
+  "inventory_title": "Mimic Intent, Not Just Trajectories",
+  "source_kind": "official proceedings PDF"
+}

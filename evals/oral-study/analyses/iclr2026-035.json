@@ -1,0 +1,60 @@
+{
+  "id": "iclr2026-035",
+  "title": "Diffusion Language Model Knows the Answer Before It Decodes",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Parallel generation remains slow; early answer emergence motivates confidence-based commitment, then decoding-step savings and compatibility with other accelerators.",
+  "introduction_argument": "The opening separates parallelism's promise from refinement cost. An observed answer-region property changes the question from faster steps to fewer necessary steps; contributions separate observation, stopping heuristic, and benchmark consequences.",
+  "decisive_connection": "Answer tokens can stabilize before the surrounding explanation, motivating a stopping criterion restricted to identifiable answer regions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "When do correct answers become available?",
+      "visual_design": "A two-by-two histogram grid crosses remasking strategy with suffix prompting; annotated vertical thresholds expose early-emergence fractions.",
+      "text_relationship": "Section 3.2 supplies the crucial denominator: only finally correct samples.",
+      "scope_or_issue": "First emergence is not guaranteed persistent correctness; caption thresholds incorrectly say 50/70%, while plots mark 25/50%."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does answer stability differ from other tokens?",
+      "visual_design": "Position-by-step change maps distinguish changes, commitments, and a green answer region.",
+      "text_relationship": "The caption identifies one GSM8K example and the suffix intervention.",
+      "scope_or_issue": "A selected trajectory illustrates dynamics, not population reliability."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How is stability used operationally?",
+      "visual_design": "Matched timelines replace later refinement with a green threshold-triggered jump.",
+      "text_relationship": "The method defines mean top-two logit gaps and staged thresholds.",
+      "scope_or_issue": "Schematic confidence is not correctness certification; its 55% annotation is not justified by the displayed 6-of-10 timeline."
+    }
+  ],
+  "transferable_lesson": "Separate an oracle retrospective observation from the deployable proxy that attempts to exploit it.",
+  "limits": "Full abstract/introduction and method read. Figures 4–5 caption-only. Identifiable-answer tasks; step savings differ from latency. Identity decision matches pluralized-title/author-omission version; accepted-final text unverified.",
+  "pdf_sha256": "83f108319ed14bbeb8f460d52034511bf9546c0d23a76c66366c65d669e0f679",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2508.19982v5",
+  "inventory_title": "Diffusion Language Model Knows the Answer Before It Decodes",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-035",
+    "status": "matched-work-author-version",
+    "basis": "Matching Prophet abstract and official code URL; pluralized title and author omission retained.",
+    "accepted_final_text_verified": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-112",
+  "title": "SegMoTE: Token-Level Mixture of Experts for Medical Image Segmentation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Heterogeneous modalities and expensive masks motivate adaptive tokens and selective data curation; automatic prompting adds a usability claim before broad performance statements.",
+  "introduction_argument": "The introduction attributes weak transfer to undifferentiated adaptation and redundant/noisy data, then proposes token experts with frozen SAM components and a curated dataset. A separate foreground-background ambiguity argument motivates automatic prompting for sparse-class tasks.",
+  "decisive_connection": "Adaptation is moved into routed tokens so specialization can be learned while preserving the pretrained processing path; the data-quality argument supplies complementary supervision rather than merely more examples.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How should specialization avoid wholesale representation drift?",
+      "visual_design": "Modality examples feed colored feature groups; matched branches contrast decoder tuning with routed expert tokens, balancing histograms and distribution cartoons.",
+      "text_relationship": "Compresses the proposed diagnosis and remedy.",
+      "scope_or_issue": "Distribution curves and preservation checkmarks are conceptual claims, not measured proof of retained generalization."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where are trainable tokens introduced and masks produced?",
+      "visual_design": "Blue frozen SAM and peach trainable regions separate original outputs from expert predictions; an enlarged router selects and weights two branches.",
+      "text_relationship": "Explains how token adaptation coexists with the original decoder interface.",
+      "scope_or_issue": "The top-two illustration and text's maximum-expert indexing leave routing details requiring implementation clarification."
+    }
+  ],
+  "transferable_lesson": "When adding automation to an interactive model, state which task structure makes prompt removal possible.",
+  "limits": "Figures 3–7 caption/text only; routing, PPT and dataset construction read. PPT is evaluated for binary foreground/background tasks, not unrestricted automatic multi-organ segmentation. Curating existing annotated datasets reduces training data, not necessarily proportional human annotation effort; segmentation gains do not establish clinical deployment benefit.",
+  "pdf_sha256": "d07db6a6d55c1f68f88639fa2e7228798c07d0a26625d969af6779b6f2175a33",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_SegMoTE_Token-Level_Mixture_of_Experts_for_Medical_Image_Segmentation_CVPR_2026_paper.pdf",
+  "inventory_title": "SegMoTE: Token-Level Mixture of Experts for Medical Image Segmentation",
+  "source_kind": "official proceedings PDF"
+}

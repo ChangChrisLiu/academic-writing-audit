@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-026",
+  "title": "Generalizing from References using a Multi-Task Reference and Goal-Driven RL Framework",
+  "pdf_sha256": "49fadc7e46bc10a235b20b04a2ea55b188f681276bc7b0c657d67925610d2809",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract frames naturalness versus adaptability, assigns references to reward shaping rather than inputs, and introduces joint imitation/generalization tasks before parkour and composition evidence.",
+  "introduction_argument": "The Introduction develops the trade-off through tracking, distillation, adversarial, and other formulations. The decisive change concerns how references are used, not their removal from training. Shared observations allow dense imitation supervision and independently sampled goals to train compatible behavior. Hardware sensing and state-machine composition are explicitly qualified.",
+  "decisive_connection": "Reference-informed rewards can teach motion structure without making a particular trajectory a deployment command.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What reusable behaviors are learned?",
+      "visual_design": "Three task rows align hardware execution over a shared left-to-right time direction.",
+      "text_relationship": "Introduction names these as the building blocks for composition.",
+      "scope_or_issue": "Rows show examples, not autonomous selection."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How far beyond the reference configuration does behavior work?",
+      "visual_design": "Matched task columns plot position heatmaps and yaw/height response curves, marking nominal and training ranges.",
+      "text_relationship": "Body holds other variables fixed and defines success.",
+      "scope_or_issue": "Single-variable sweeps do not establish joint perturbation robustness; uncertainty is absent."
+    }
+  ],
+  "transferable_lesson": "Mark the training region inside a generalization figure so the claimed extension has an observable reference boundary.",
+  "limits": "Complete Introduction extends through page 3. Figure 3 also inspected: paired hardware starts illustrate adaptation. MoCap supplies global pose and a state machine supplies composition goals; later figures not reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p026.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p026.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p026.pdf",
+  "inventory_title": "Generalizing from References using a Multi-Task Reference and Goal-Driven RL Framework",
+  "source_kind": "official proceedings PDF"
+}

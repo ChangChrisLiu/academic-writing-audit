@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-032",
+  "title": "Differentiable Model Predictive Control on the GPU",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Background."
+  },
+  "abstract_progression": "Differentiable control's promise meets a sequential-computation bottleneck; structure-aware GPU optimization leads to timing gains, learning benchmarks, and a drifting application.",
+  "introduction_argument": "Applications establish why differentiation matters. The obstacle spans both solving and gradients. A parameterized control problem fixes scope before the proposed PCG solver and two contributions separate computational acceleration from practical controller learning.",
+  "decisive_connection": "Forward and backward passes share structured linear systems, so one parallel-friendly solver and reusable matrices address both costs.",
+  "figures": [
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which computation is shared across differentiation?",
+      "visual_design": "Blue forward and red backward boxes expose the same banded matrix pattern; a downward arrow transfers solved quantities, while the forward loop includes line search.",
+      "text_relationship": "Adjacent algorithms supply the exact steps omitted from the compact dataflow diagram.",
+      "scope_or_issue": "PCG remains iterative; parallelism concerns operations across time and instances, not elimination of iteration."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where does GPU acceleration appear?",
+      "visual_design": "Paired forward/backward bars repeat CPU and GPU solver groups with numeric times and error bars.",
+      "text_relationship": "Caption states backward timings include a forward pass; body distinguishes CPU and GPU winners.",
+      "scope_or_issue": "Theseus CPU bars exceed the displayed range; the caption's confidence language and 2σ notation need care."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does speed translate to learning?",
+      "visual_design": "Aligned imitation/model-loss plots use elapsed time, matching colors and shaded variation.",
+      "text_relationship": "Both stop after 200 epochs.",
+      "scope_or_issue": "One nonlinear benchmark, distinct from aggregate solver timing."
+    }
+  ],
+  "transferable_lesson": "Separate algorithmic speed, training efficiency, and downstream robustness as successive evidence obligations.",
+  "limits": "Full abstract/introduction read. Figures 1,5–11 caption-only; hardware claims not visually audited. Dynamics-curvature approximation can affect gradient accuracy; arXiv v1.",
+  "pdf_sha256": "50cb568fcd88b39aa1011c6304481d2e5b0cd4bee427b6dae9725f9ef40fd912",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2510.06179",
+  "inventory_title": "Differentiable Model Predictive Control on the GPU",
+  "source_kind": "author version; accepted final text not verified"
+}

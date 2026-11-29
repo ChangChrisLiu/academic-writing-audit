@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-048",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Random sparsity first appears as a mathematical strength, then as a hardware liability. The abstract resolves this tension through joint sketch/kernel design, a tunable mixing parameter, theoretical guarantees, and quality–speed comparisons.",
+  "introduction_argument": "Arithmetic savings alone do not ensure GPU savings: irregular writes and global atomics obstruct locality. Restricting the sketch distribution creates block ownership, while multiple permutations preserve enough mixing to protect approximation quality.",
+  "decisive_connection": "Each output tile belongs to one thread block, so accumulation uses shared-memory atomics and one global write. Increasing permutation count expands neighborhoods and improves potential coherence, but also increases input reads. Thus the algorithmic parameter has both statistical and hardware meanings.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Is speed purchased by losing quality?",
+      "visual_design": "Log-scale runtime and Gram-error axes plot colored method curves with marker shapes encoding sketch dimension; a horizontal arrow identifies a matched-error speedup.",
+      "text_relationship": "The introductory preview makes the claimed Pareto improvement inspectable.",
+      "scope_or_issue": "One GPT-2 weight matrix and one GPU illustrate the claim; the 4.43× annotation is not the aggregate 1.73× result."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What structure enables local ownership?",
+      "visual_design": "A sparse block matrix colors four disjoint permutations while retaining fine sparsity inside each selected block.",
+      "text_relationship": "This connects the mathematical sketch family to kernel scheduling.",
+      "scope_or_issue": "The image depicts connectivity, not actual memory transfers or a measured mixing sweep."
+    }
+  ],
+  "transferable_lesson": "Make a tradeoff parameter explain both the mathematical guarantee and implementation cost.",
+  "limits": "Figures 3–4 were text/caption-only; appendix proofs unreviewed. Independent-permutation theory differs from lightweight practical wiring; tuning uses empirical frontiers. GraSS timing isolates projection rather than total pipeline time.",
+  "title": "FlashSketch: Sketch-Kernel Co-Design for Fast Sparse Sketching on GPUs",
+  "pdf_sha256": "5210c759cd380d24960f0cdb663b54dc97f57489c3235c1d742c8c74d06d1c28",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dwaraknath26a/dwaraknath26a.pdf",
+  "inventory_title": "FlashSketch: Sketch-Kernel Co-Design for Fast Sparse Sketching on GPUs",
+  "source_kind": "official proceedings PDF"
+}

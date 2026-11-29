@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-134",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames trajectory fidelity under latency constraints, proposes continuous physical evolution as an alternative, names three architectural additions, and ends with large speed and energy claims.",
+  "introduction_argument": "Applications motivate timely trajectories rather than equilibrium solutions. Discrete stepping introduces a fidelity-cost tension; existing dynamical machines offer continuous evolution but insufficient temporal order and state-dependent coupling. The three components are presented as complementary responses to these limitations.",
+  "decisive_connection": "A trained spatial operator drives a configurable integrator chain, mapping higher-order equations onto continuous hardware dynamics while boundary nodes enforce prescribed conditions.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why should this physical substrate solve the stated bottleneck?",
+      "visual_design": "A left-to-right argument contrasts fine/coarse trajectories, identifies existing machine limitations, and maps three components to a final continuous trajectory and performance badges.",
+      "text_relationship": "The overview visually repeats the introduction's problem-opportunity-design chain.",
+      "scope_or_issue": "Conceptual curves and speed badges do not reveal the mixed simulation and characterization evidence behind the claims."
+    },
+    {
+      "id": "Figure 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where does the latency advantage occur?",
+      "visual_design": "Five aligned logarithmic bar groups compare GPU solvers and dynamical machines, beneath the accuracy table.",
+      "text_relationship": "The comparison supports lower estimated sample-production latency than ML baselines, while prior dynamical machines remain similarly fast.",
+      "scope_or_issue": "Normalized bars lack absolute timings and uncertainty; the same output-sampling points do not establish complete deployed-system latency."
+    }
+  ],
+  "transferable_lesson": "When computation moves to a different substrate, make measurement provenance and endpoint as prominent as the claimed acceleration.",
+  "limits": "Complete opening and relevant main text read; Figures 2–4 and 6–7 captions/body only. Spatial discretization remains. Global evolution is software-simulated, with circuit-characterized components and estimated power, not a fabricated full-system demonstration. Appendix unaudited.",
+  "title": "Solving Time-Dependent Differential Equations with Physical Dynamical Systems",
+  "pdf_sha256": "e2ce6b6f88b6492294408daed793a57f9577eeb1170fdca0ea28185d9ad5b861",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26s/liu26s.pdf",
+  "inventory_title": "Solving Time-Dependent Differential Equations with Physical Dynamical Systems",
+  "source_kind": "official proceedings PDF"
+}

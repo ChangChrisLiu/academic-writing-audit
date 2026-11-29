@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-098",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract turns opaque model relationships into a representation problem, supplies a geometric definition and existence result, then presents extraction, relationship prediction, and phylogenetic visualization.",
+  "introduction_argument": "Task-specific embeddings and architecture-dependent fingerprints motivate an independently extractable behavioral representation. Biological inheritance and determination become two-sided distance preservation, leading to random projection and a practical response-embedding pipeline.",
+  "decisive_connection": "The existence theorem concerns finite model sets and specified functional distances. Actual extraction substitutes sampled textual responses and a sentence encoder for complete output distributions. Preserving this empirical geometry can support relationship screening, but does not identify causal ancestry or validate the biological analogy by itself.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is actually measured as DNA?",
+      "visual_design": "Prompts lead through responses, sentence embeddings, concatenation, and a Gaussian projection to a compact vector.",
+      "text_relationship": "The pipeline exposes the practical approximations between the definition and extraction.",
+      "scope_or_issue": "Representation depends on the shared prompt set, encoder, and projection."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does the representation retain relationships after adaptation?",
+      "visual_design": "A fine-tuning heatmap retains vertical patterns above a distance-based branching tree with family colors and dates.",
+      "text_relationship": "The first illustrates local behavioral changes; the second organizes broader similarity.",
+      "scope_or_issue": "Figure 5 distances are not monotonic at 100 versus 1000 examples despite the text. Tree branches measure functional distance, not independently verified descent or elapsed-time rates."
+    }
+  ],
+  "transferable_lesson": "Translate an appealing metaphor into a measurable definition, then mark the gap between that measurement and causal interpretation.",
+  "limits": "Complete opening and main body read; Figures 2–4 caption/body only. Appendix proofs unverified. Relationship negatives are randomly assumed independent; classification uses a trained SVM although extraction is training-free.",
+  "title": "LLM DNA: Tracing Model Evolution via Functional Representations",
+  "pdf_sha256": "b56f4f2938ceda7b06c6905064840963b9c80e3820ab51cd93891db041915096",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2509.24496v3",
+    "author_version_url": "https://arxiv.org/abs/2509.24496v3",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2509.24496v3",
+  "inventory_title": "LLM DNA: Tracing Model Evolution via Functional Representations",
+  "source_kind": "author version; accepted final text not verified"
+}

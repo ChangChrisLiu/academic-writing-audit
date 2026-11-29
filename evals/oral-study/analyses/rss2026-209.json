@@ -1,0 +1,82 @@
+{
+  "id": "rss2026-209",
+  "title": "Action-to-Action Flow Matching",
+  "pdf_sha256": "8f2817dd8e4706c5a99294640307e08f098a0de940cde493ef34360eb6598444",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Random-noise initialization is challenged as an unnecessary cost for continuously sensed robots. Transporting encoded execution history to future actions supports efficient generation and improved robustness in evaluated settings.",
+  "introduction_argument": "The introduction moves from denoising latency through better noise priors to a more basic question: why start from noise when proprioceptive history is available? Distributional proximity motivates changing the flow source, rather than merely adding another conditioning input.",
+  "decisive_connection": "The proposal is testable through the number of integration steps needed for useful control, while history perturbations expose the cost of relying on that source.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes relative to familiar policy families?",
+      "visual_design": "Three parallel block diagrams distinguish direct regression, noise-initialized diffusion, and history-initialized flow; distribution cartoons compare transport paths.",
+      "text_relationship": "The introduction’s central distinction becomes a change in source input, with vision retained as conditioning.",
+      "scope_or_issue": "The shorter path is explanatory intuition, not a general mathematical guarantee."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can the proposed source support fast useful inference?",
+      "visual_design": "Separate plots vary inference steps, training epochs at one step, and measured runtime across methods.",
+      "text_relationship": "Section IV-B separates convergence from hardware timing and credits both initialization and the lightweight MLP.",
+      "scope_or_issue": "Close Box evidence is specific; architecture differences contribute to timing advantages."
+    }
+  ],
+  "transferable_lesson": "When proposing a changed computational starting point, distinguish iteration savings, training requirements, and measured runtime.",
+  "limits": "History means executed states inferred through proprioception, not prior commands. Main comparisons use six steps; single-step visual robustness is weaker. Figures 8–9 were also viewed: latent projections are descriptive, and initial-state sensitivity improves with injected noise. Two hardware tasks use ten trials each.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "10",
+      "11"
+    ],
+    "body_pages_consulted": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "8",
+      "9"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "8",
+    "9"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p209.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p209.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p209.pdf",
+  "inventory_title": "Action-to-Action Flow Matching",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-083",
+  "title": "BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation",
+  "pdf_sha256": "20dd5704f64d7cd5ae83cefb1bc9a6b9275f97002125a32e96576604fc5c8d74",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract combines linguistic planning, visual forecasting, and action generation, then introduces a low-latency visual-conditioning mechanism for long-horizon manipulation.",
+  "introduction_argument": "The Introduction assigns complementary jobs to language and prediction, explains why unified multimodal pretraining is promising, and makes embodied data alignment and inference cost the obstacles to realizing that promise.",
+  "decisive_connection": "Interleaving is useful only if predicted visual context can reach the action expert without requiring expensive full image generation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What data teaches the three linked capabilities?",
+      "visual_design": "Four data sources converge around the model; a mathematical block task illustrates textual subgoals, a visual keyframe, and action output.",
+      "text_relationship": "The data-engine section explains differing annotation and preservation roles for robot, human-video, and general multimodal data.",
+      "scope_or_issue": "The donut summarizes sources, not evidence that each source causes a performance gain."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can visual prediction guide actions efficiently?",
+      "visual_design": "Three compact diagrams compare sequential, synchronized, and one-step visual denoising before action generation.",
+      "text_relationship": "The body defines their conditioning differences, then specifies observation-centered noise for residual flow guidance.",
+      "scope_or_issue": "This diagram distinguishes schedules; RFG’s initialization requires the accompanying equation."
+    }
+  ],
+  "transferable_lesson": "After motivating complementary capabilities, expose the computational dependency that could prevent their joint use in a real controller.",
+  "limits": "Figure 2 was also inspected. Figures 4–6 were caption-only. The inference paragraph says pure image noise although the stated default RFG centers noise on the current observation; this textual inconsistency is unresolved here.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p083.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p083.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p083.pdf",
+  "inventory_title": "BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation",
+  "source_kind": "official proceedings PDF"
+}

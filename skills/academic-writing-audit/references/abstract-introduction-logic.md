@@ -8,6 +8,8 @@ Start privately with the most informative answer the study actually supports, in
 
 The decisive connection is often missing from otherwise fluent writing. State which property, relationship or condition makes the proposed move relevant. More data, a new model, or combining two modules does not explain this by itself. A design rationale makes a choice plausible; the study's evidence determines what was achieved. Do not turn compatibility into necessity or an intended component role into an isolated causal effect.
 
+Sometimes an observation supplies this premise. A familiar metric may hide a different capability, a small perturbation may invalidate a proof step, or an available representation may omit the relationship needed by a task. State the observation at its tested scope, explain what it leaves unresolved, then connect the study's operation to that uncertainty. Do not replace the observation with a broad assertion that existing work fails. A diagnostic result can belong early when it makes the question intelligible.
+
 The unresolved question need not be an algorithmic deficiency. It may concern whether an effect transports to a new setting, which explanation fits an observation, what becomes measurable, whether an established principle works at scale, or whether others can use and adapt a resource. Successful prior work can enable the next question. Do not manufacture failure or field-wide absence to obtain a gap sentence. When the premise is genuinely missing, identify it outside the passage and draft only the supported account.
 
 ## Choose an opening that makes the answer meaningful
@@ -35,6 +37,8 @@ Use the question, scientific move and decisive answer to select what survives co
 For an ordinary draft, normally use at most six sentences and finish on the principal supported answer, with the scope or interpretation needed to understand it. These are this library's drafting defaults, not universal properties of prestigious papers. Do not pad to six or hide a list inside long clauses. Author instructions and required structured formats govern. A closing interpretation may explain what the result establishes; omit detached promises, generic importance and future-work slogans.
 
 Select the result that resolves the opening question, not automatically the largest numerical improvement. Preserve the comparison, endpoint and population needed to interpret it. A theoretical result retains its assumptions; an interpretive result retains its corpus and inferential scope. A resource study may establish a research capability rather than algorithmic superiority. Missing results permit a clearly provisional outline, not a completed-result abstract.
+
+Trace each headline back to its operational meaning before compressing it. One-shot robot adaptation may still use human demonstrations; synthetic-only task data may sit on a pretrained model; search-free deployment may retain motion planning; one final response may require repeated internal sampling. A comparison with human-designed systems does not directly measure human ability. Keep the consequential qualifier in a natural clause, without a defensive aside. Likewise, an improved estimate is not an intervention on the estimated phenomenon, and a failed proof premise is not proof that every algorithm in the family fails.
 
 ## Learn relationships from exemplars
 

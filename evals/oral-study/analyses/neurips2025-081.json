@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-081",
+  "title": "Tighter CMI-Based Generalization Bounds via Stochastic Projection and Quantization",
+  "pdf_sha256": "080d22d0959d63b62a472747564b2c294fe1de2d04f383062b66999c449f5dfd",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Stochastic projection and compression introduce a new bound, which resolves specified counterexamples and supports a memorization result. Six sentences end in a scientific implication, but the opening starts with technique before the limitation; the broad ending needs the precise problem and performance notion.",
+  "introduction_argument": "Generalization theory narrows through information bounds, MI failures, CMI repairs and remaining counterexamples. Compression then targets the dimension dependence responsible for those failures. This creates an intelligible historical problem progression, although long prior-work lists and repeated assertions of resolving limitations could be shortened.",
+  "decisive_connection": "Reducing the information retained by an auxiliary model can tighten the bound only if the induced distortion in the relevant generalization quantity is controlled.",
+  "figures": [
+    {
+      "id": "Theorem 1 and displayed distortion criterion",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What exactly is bounded and what changes under compression?",
+      "visual_design": "A displayed CMI bound is followed immediately by its distortion constraint and loss-difference definition.",
+      "text_relationship": "Provides the central mathematical result in place of a schematic figure.",
+      "scope_or_issue": "No numbered main-text figure was found; this is a formal display, not an empirical plot. The one-sided distortion criterion should not be paraphrased as unrestricted prediction equivalence."
+    },
+    {
+      "id": "Theorems 2–3 and excess-risk decomposition",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does the new result repair the cited counterexample?",
+      "visual_design": "The prior constant-order bound and new inverse-square-root bound appear on the same page with assumptions.",
+      "text_relationship": "Makes the precise before/after mathematical comparison inspectable.",
+      "scope_or_issue": "The problem class, bounded domain and sample complexity matter; generalization gap differs from total excess risk."
+    },
+    {
+      "id": "Recall-game definitions and Theorem 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What does memorization mean here?",
+      "visual_design": "Numbered game, soundness and recall definitions precede the comparison theorem.",
+      "text_relationship": "Pins the rhetorical memorization claim to an operational adversary.",
+      "scope_or_issue": "The later auxiliary model relaxes the original bounded-model condition; comparable expected generalization is not automatically comparable population risk."
+    }
+  ],
+  "transferable_lesson": "Theory papers can carry their story through a well-placed formal comparison without an invented overview figure. Preserve quantifiers, domain restrictions and the metric whose closeness is proved when compressing the abstract.",
+  "limits": "Complete abstract/introduction pp.1–2 and main mathematical argument pp.3–10 read; formal displays pp.4,6,8 visually inspected. Appendix proofs and the separately stated population-risk extension were not independently audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0a5fbe6b94e9f246a8d32b631957be09-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Tighter CMI-Based Generalization Bounds via Stochastic Projection and Quantization",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "iclr2026-176",
+  "title": "Softmax Transformers are Turing-Complete",
+  "pdf_sha256": "ac6cb51c33ff37f87f1554ca9817ca8265a7c97bb3292c4e83bcdf57633491ee",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The paper closes a softmax expressivity gap through counting-based CoT constructions, distinguishes restricted from arbitrary languages, and tests arithmetic length generalization.",
+  "introduction_argument": "Hard-attention proofs depend on locating a simulated tape head. The authors instead exploit softmax counting to simulate counter machines. Restricted languages need no positional encoding; arbitrary strings require an encoding mechanism, while learnability is defined through an idealized selection procedure.",
+  "decisive_connection": "The small state machine makes the proof construction tangible; the empirical comparison separately tests the predicted importance of input representation and positional information.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What computation can counted CoT transitions implement?",
+      "visual_design": "Two states and a decrement-by-two self-loop lead to an accepting zero-test transition.",
+      "text_relationship": "Example 1 translates this parity machine into initial and subsequent C-RASP output rules.",
+      "scope_or_issue": "This pedagogical machine illustrates the reduction; it is not itself the full arbitrary-language construction."
+    },
+    {
+      "id": "Table 2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does positional information affect finite length extrapolation?",
+      "visual_design": "Grouped unary, binary-with-RPE, and binary-without-RPE columns align five arithmetic tasks across three length ranges.",
+      "text_relationship": "Section 5 contrasts near-perfect extrapolation with collapse after removing RPE.",
+      "scope_or_issue": "Finite trained tasks illustrate the distinction; they cannot validate unbounded Turing completeness.",
+      "visual_kind": "table"
+    }
+  ],
+  "transferable_lesson": "Use a minimal worked construction to explain a proof idea, then keep empirical illustrations distinct from the theorem they motivate.",
+  "limits": "November 2025 preprint matches identity. Only one numbered figure exists; the second selected visual is Table 2, with Table 1 also viewed. Guarantees permit unbounded CoT and use length-scaled attention, threshold units, special RPEs, and idealized learning.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=FdkPOHlChS",
+  "source_pdf_url": "https://arxiv.org/pdf/2511.20038v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2511.20038v1",
+  "author_version_updated": "2025-11-25T08:08:39Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "selected_figure_analysis_ids": [
+      "1"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1"
+    ],
+    "visually_inspected_table_ids": [
+      "1",
+      "2"
+    ],
+    "selected_table_analysis_ids": [
+      "2"
+    ],
+    "visually_inspected_pages": [
+      6,
+      10
+    ],
+    "source_images_redistributed": false
+  },
+  "visual_scope_note": "Only Figure 1 is present; Table 2 supplies the additional central result visual. Table 1 was also viewed.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2511.20038v1",
+  "inventory_title": "Softmax Transformers are Turing-Complete",
+  "source_kind": "author version; accepted final text not verified"
+}

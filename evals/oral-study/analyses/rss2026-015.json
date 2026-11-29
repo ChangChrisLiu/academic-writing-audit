@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-015",
+  "title": "Act2Goal: From World Model To General Goal-conditioned Policy",
+  "pdf_sha256": "b6a27e91d7076e58e587a9d99432fd6edb99c626c7ada015b0bba4e6648d518f",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Visual goals specify outcomes precisely, but direct action prediction lacks progress structure. Imagined states and two temporal scales connect planning to reactive execution; optional hindsight adaptation extends offline learning.",
+  "introduction_argument": "The Introduction first motivates the interface, then exposes its long-horizon limitation. World modeling addresses missing intermediate structure but creates a subordinate control question: how to retain intent while reacting locally. Dense near-term and sparse distant predictions answer that tension; online learning follows as an extension.",
+  "decisive_connection": "A visual plan becomes useful control only when temporal abstraction preserves both feedback and distant intent.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does a terminal image become behavior?",
+      "visual_design": "Goal image, imagined sequence, and acting robot form an arrow-linked conceptual loop.",
+      "text_relationship": "Caption gives a simple narrative before the temporal-control explanation.",
+      "scope_or_issue": "Illustration does not demonstrate real execution."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does imagined structure influence actions?",
+      "visual_design": "Parallel video/action blocks share depth; cross-attention connects their latent representations.",
+      "text_relationship": "Method specifies proximal execution versus distal guidance.",
+      "scope_or_issue": "Diagram alone does not explain the temporal sampling schedule."
+    }
+  ],
+  "transferable_lesson": "Explain the insufficiency of an initial solution before introducing the second mechanism that makes it operational.",
+  "limits": "Complete Introduction extends to page 3. Figure 2 caption only. Selected method references read; online improvement plots not visually inspected.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "extraction_limit": "Text extraction reports 1 surrogate characters; selected rendered pages checked directly.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p015.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p015.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p015.pdf",
+  "inventory_title": "Act2Goal: From World Model To General Goal-conditioned Policy",
+  "source_kind": "official proceedings PDF"
+}

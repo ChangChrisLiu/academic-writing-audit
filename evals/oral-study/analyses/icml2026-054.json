@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-054",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Finding one feasible synthesis route is contrasted with practitioners' competing objectives. Multi-objective search, scalarization, sampling, conditional optimality, and benchmark quality then form the response.",
+  "introduction_argument": "Single-step chemistry prediction and multi-step search solve different problems. Optimizing practical criteria only after route generation can miss attractive routes entirely, motivating condition-aware objectives inside exploration rather than post-hoc ranking.",
+  "decisive_connection": "Multiple weight vectors guide expansions of one shared AND-OR graph, while non-dominated routes are retained. A separate componentwise lower bound permits safe pruning. Exact-front recovery requires admissibility and bound-dominance termination; experiments instead use finite expansion budgets and practical, non-admissible guidance with zero lower bounds for pruning.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does a tradeoff mean to a chemist?",
+      "visual_design": "Red non-dominated points in a three-objective scatter connect to two branching molecular routes for the same product; gray points denote dominated alternatives.",
+      "text_relationship": "The figure converts an abstract Pareto front into selectable synthesis plans.",
+      "scope_or_issue": "Axes are generic objectives; displayed routes are examples, not wet-lab validation."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do different preferences change exploration?",
+      "visual_design": "Selection, expansion, and update graphs distinguish molecular circles from reaction squares, with blue changes and an enclosing resampling loop.",
+      "text_relationship": "The shared graph and separate weight choices explain efficient exploration of alternatives.",
+      "scope_or_issue": "The diagram shows search mechanics, not the admissible stopping certificate."
+    }
+  ],
+  "transferable_lesson": "Show why optimizing after generation misses choices, then visualize how the objective enters generation itself.",
+  "limits": "Figures 3–5 were text/caption-only; appendix proofs unreviewed. Sustainability and scale-up are predicted proxies; optimality is relative to a fixed reaction model. Improved fronts accompany slightly lower route-finding success.",
+  "title": "From Feasible to Practical: Pareto-Optimal Synthesis Planning",
+  "pdf_sha256": "31d087198d923a2d9fd030fea5bdb058d43c8b79b2a0c6f272d4952fdf8b6eb6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hastedt26a/hastedt26a.pdf",
+  "inventory_title": "From Feasible to Practical: Pareto-Optimal Synthesis Planning",
+  "source_kind": "official proceedings PDF"
+}

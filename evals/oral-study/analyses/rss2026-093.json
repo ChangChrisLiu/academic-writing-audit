@@ -1,0 +1,80 @@
+{
+  "id": "rss2026-093",
+  "title": "GS-Playground: A High-Throughput Photorealistic Simulator for Vision-Informed Robot Learning",
+  "pdf_sha256": "ec3793c25a4c7df38beec7e47628b3e090f95d85d9879c00dca2268b1e124e90",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract contrasts visual learning demand with rendering cost, asset labor, and physical mismatch. It introduces an integrated simulator, specifies aggregate throughput, adds scene reconstruction, and closes with task-level transfer evidence.",
+  "introduction_argument": "The introduction starts from dynamics-intensive tasks that need parallel simulation, then separates rendering contention from asset preparation. Three contributions map to physics, memory-efficient rendering, and Real2Sim creation. The validation plan follows those dependencies before reaching learned behaviors.",
+  "decisive_connection": "Photorealism becomes useful for on-policy learning only when rendering and interacting physics remain affordable together.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What range of observations and robots can the platform support?",
+      "visual_design": "Sensor insets flank an embodiment lineup, with repeated environments below and task examples alongside.",
+      "text_relationship": "The caption supplies the measured resolution, batch count, and aggregate FPS absent from the montage itself.",
+      "scope_or_issue": "Supported scope is illustrated; the robot crowd is not a comparative experiment."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does photorealistic rendering scale across hardware and image sizes?",
+      "visual_design": "Three resolution panels group batch sizes, distinguishing framework by color and hardware by shade/hatching.",
+      "text_relationship": "Section IV-B relates throughput gaps and missing baseline configurations to memory pressure; nearby quality metrics address pruning costs.",
+      "scope_or_issue": "Panel y-scales differ, and aggregate FPS must not be read as per-environment speed."
+    }
+  ],
+  "transferable_lesson": "Pair infrastructure scope with the bottleneck measurement that enables its intended learning regime; keep quality, speed, and transfer as separate evidentiary steps.",
+  "limits": "Figure 6 was also viewed. Selected reading does not independently validate every physics or transfer experiment; cross-platform physics support differs from Linux CUDA rendering.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p093.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p093.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p093.pdf",
+  "inventory_title": "GS-Playground: A High-Throughput Photorealistic Simulator for Vision-Informed Robot Learning",
+  "source_kind": "official proceedings PDF"
+}

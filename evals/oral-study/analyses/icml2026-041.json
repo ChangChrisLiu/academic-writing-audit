@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-041",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "An existing vanilla-transformer equivalence is extended to Gemma, deep networks, and finally a controllability framework covering modern architectural variations.",
+  "introduction_argument": "The apparent ability to adapt without training motivates an implicit-weight perspective. The gap is concrete: prior proofs require biases and omit gating/normalization. Contributions progress from an explicit construction to induction, architectural generalization, and numerical validation.",
+  "decisive_connection": "Separate two effects of context: altered MLP inputs and the residual difference. Input-controllable parameters reproduce internal computation; output-controllable parameters absorb the remaining residual, allowing layerwise equivalence.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which parameters can compensate for each contextual effect?",
+      "visual_design": "A vertical Gemma computation graph separates the core function, two input projections, output scale, and residual path with equation-matched colors.",
+      "text_relationship": "Provides the structural map needed to follow the adjacent constructive proof.",
+      "scope_or_issue": "The caption explicitly separates the RMSNorm scale for analytical convenience; this is not a new architecture."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does exact algebra survive finite-precision execution?",
+      "visual_design": "Aligned token-indexed logit-error and distribution-distance plots compare precisions and stabilized updates; crosses mark token disagreements.",
+      "text_relationship": "Distinguishes theoretical equivalence from numerical implementation.",
+      "scope_or_issue": "Each token receives recomputed patches; divergent predictions are forced back to the baseline history for subsequent comparisons."
+    }
+  ],
+  "transferable_lesson": "A proof-oriented figure should expose the decomposition used by the proof, and validation should reveal where implementation departs from exact arithmetic.",
+  "limits": "Full Abstract/Introduction and pages 3–8 read; Figures 2, 4–5 caption/text only, appendices unreviewed. Patches are token-dependent, require contextual activations, and assume nonzero quantities. This is an existence/equivalence result, not reusable prompt compression or evidence of actual gradient learning.",
+  "title": "Equivalence of Context and Parameter Updates in Modern Transformer Blocks",
+  "pdf_sha256": "e8482a1c8751cc01bdd1e14f23cd4b80405094b2361f95bd1a71715be41a7f1d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/goldwaser26a/goldwaser26a.pdf",
+  "inventory_title": "Equivalence of Context and Parameter Updates in Modern Transformer Blocks",
+  "source_kind": "official proceedings PDF"
+}

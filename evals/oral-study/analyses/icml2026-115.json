@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-115",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract connects inadequate benchmark scale and model efficiency, introduces TEDBench, then offers heavily masked structural pretraining and experimental-structure transfer as complementary contributions.",
+  "introduction_argument": "The Introduction moves from abundant predicted structures to missing standardized supervision. Domain hierarchies supply labels, TED supplies scalable annotation, and clustered structures supply a tractable benchmark. Baseline weaknesses then motivate MiAE rather than treating dataset creation alone as sufficient.",
+  "decisive_connection": "Heavy masking simultaneously removes locally redundant cues and reduces encoder computation. Reconstruction quality is not the final objective: the masking ablation trades higher RMSD for stronger classification representations, while fine-tuning and linear probing answer different questions.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does this benchmark predict and how is it distributed?",
+      "visual_design": "Protein examples point toward a hierarchical sunburst beside a long-tail plot, split sizes, and illustrative functional roles.",
+      "text_relationship": "The figure makes scale and imbalance motivate macro-F1.",
+      "scope_or_issue": "The actual target is the largest domain’s topology, not all functions. Its eight-sample label conflicts with the stated ten-sample minimum."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where does masking save computation?",
+      "visual_design": "Sparse visible frames enter the large encoder; gray mask tokens return only before the smaller decoder.",
+      "text_relationship": "Token removal operationalizes the efficiency argument.",
+      "scope_or_issue": "The reconstruction objective also includes inverse-folding sequence supervision; this is not exclusively coordinate supervision."
+    }
+  ],
+  "transferable_lesson": "Define the supervised object and evaluation population before presenting a strong reference method.",
+  "limits": "Full opening and main benchmark/method/results read; Figures 2 and 4–6 captions/body only. Random stratified clustered splits do not establish unseen-fold generalization. External experimental structures have different diversity and label fidelity.",
+  "title": "Protein Fold Classification at Scale: Benchmarking and Pretraining",
+  "pdf_sha256": "fc3cf02b6b4db40c0990a06cc59001f3cd2cc3b6755fd55eca10cafbb9f9c25e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26db/chen26db.pdf",
+  "inventory_title": "Protein Fold Classification at Scale: Benchmarking and Pretraining",
+  "source_kind": "official proceedings PDF"
+}

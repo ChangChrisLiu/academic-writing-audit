@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-042",
+  "title": "High-dimensional neuronal activity from low-dimensional latent dynamics: a solvable model",
+  "pdf_sha256": "67e67e5039eb0ffae3bb3b5d0af13c3b79c2c889327f4421c470fc7756018403",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Low-dimensional computation appears inconsistent with high-dimensional recordings. A solvable model reconciles them, spectral non-identifiability motivates a nonlinear estimator, and stimulus-dependent results delimit the conclusion. Seven sentences form a genuine question-to-resolution chain rather than a component list.",
+  "introduction_argument": "Two bodies of evidence establish a precise apparent contradiction. Disambiguating pre- and post-activation linear dimensions resolves the conceptual conflict but leaves an empirical identification problem. That problem motivates NCE and the comparison across grating, spontaneous and natural-image conditions.",
+  "decisive_connection": "A nonlinear readout can increase linear embedding dimension, so an observed covariance spectrum cannot by itself identify latent dimension.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How can a rank-two dynamical system generate a high-dimensional response?",
+      "visual_design": "Ring connectivity, matrix factorization, latent vector field and output spectrum form a linked explanation.",
+      "text_relationship": "Shows the construction underlying the conceptual reconciliation.",
+      "scope_or_issue": "Vector field and spectrum are theoretical values for the specified large-network/step-activation model, not cortical measurements."
+    },
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can the proposed estimator recover a known low-dimensional case?",
+      "visual_design": "Architecture, known/inferred latent traces and reconstruction curves validate a toy case.",
+      "text_relationship": "Bridges the analytical ambiguity to an empirical tool.",
+      "scope_or_issue": "Successful recovery in this controlled model does not guarantee identifiability in all recordings."
+    },
+    {
+      "id": "Figure 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the conclusion depend on stimulus condition?",
+      "visual_design": "Matched activity rasters and dimension-response curves retain the three conditions; session-level points show the 95% threshold.",
+      "text_relationship": "Returns directly to the opening contradiction with a qualified result.",
+      "scope_or_issue": "Different panels use standard deviations versus min/max; inferred dimension depends on model family and explainable-variance definition, not an unconditional biological ground truth."
+    }
+  ],
+  "transferable_lesson": "Use an apparent contradiction to motivate a needed conceptual distinction, then ask what evidence can resolve the remaining uncertainty. A negative condition-specific result belongs in the central story.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected model/empirical passages pp.3,8–9 read; Figures 1,3–4 viewed. Full spectral theory, recording methods and statistical validation not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/aba2ac76b4b5df7a7b833c87c9012860-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "High-dimensional neuronal activity from low-dimensional latent dynamics: a solvable model",
+  "source_kind": "official proceedings PDF"
+}

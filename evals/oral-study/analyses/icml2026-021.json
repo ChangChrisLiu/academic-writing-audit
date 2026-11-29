@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-021",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sparse coverage of combinations motivates asking what successful representations must contain. Three desiderata yield geometric necessities and dimension bounds; pretrained-model measurements show partial alignment with those predictions.",
+  "introduction_argument": "Strong zero-shot performance coexists with failures on unusual combinations. Rather than propose another training method, the authors reverse the question: assume transfer succeeds and derive required geometry. Divisibility, transferability, and stability specify success; linear readouts and training assumptions connect that definition to factorization and orthogonality.",
+  "decisive_connection": "Stability across valid retraining supports constrains how one concept may alter decisions about another, producing additive concept changes and orthogonal difference directions under the stated learning regime.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What must stay usable when familiar concepts recombine?",
+      "visual_design": "Common and rare images flank a training-support diagram, feeding identical encoder and concept-query structures.",
+      "text_relationship": "Makes transfer of the same readouts the introductory problem.",
+      "scope_or_issue": "The relational illustration is broader than recognizing concept presence alone."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What would the predicted geometry look like in an actual encoder?",
+      "visual_design": "PCA views, conditioned subsets, per-concept factors, and paired-factor projections progressively unpack one highlighted embedding.",
+      "text_relationship": "Turns linearity and orthogonality into inspectable geometric patterns.",
+      "scope_or_issue": "DINOv3/dSprites illustration; projections and approximate grids do not prove the necessity theorem."
+    }
+  ],
+  "transferable_lesson": "Distinguish a necessary-condition argument from a sufficient recipe, and translate abstract properties into observable geometry.",
+  "limits": "Full Abstract/Introduction; pages 3–5 and 7–8 read. Figures 2–6 and 8–10 caption/selected-text only; appendix proofs unreviewed. Necessity depends on ideal stability, linear heads, specified support families, and learning assumptions; empirical correlations are weaker evidence.",
+  "title": "Compositional Generalization Requires Linear, Orthogonal Representations in Vision Embedding Models",
+  "pdf_sha256": "bc479a6dc5d1be6eed67f4aa28ea6282dc30978451b464904160fba980047a18",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/uselis26a/uselis26a.pdf",
+  "inventory_title": "Compositional Generalization Requires Linear, Orthogonal Representations in Vision Embedding Models",
+  "source_kind": "official proceedings PDF"
+}

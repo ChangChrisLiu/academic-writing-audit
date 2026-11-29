@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-078",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract interprets binary terminal success as an implicit likelihood, positions expected-reward learning as its first-order approximation, and proposes a sampling-budget-indexed objective with improved training and inference scaling.",
+  "introduction_argument": "Both objectives optimize success, but averaging probabilities and averaging log probabilities allocate gradients differently across prompts. The introduction makes underweighted low-success inputs the reason to approximate likelihood despite nondifferentiable generation.",
+  "decisive_connection": "Averaging gradients over successful rollouts, rather than all rollouts, exactly estimates a finite harmonic mixture of pass-at-k objectives. More rollouts therefore change the optimized objective as well as estimation quality. The practical baseline-subtracted implementation targets truncation order N−1, not the raw estimator's N, and zero-success groups still supply no update.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which inputs receive greater learning weight?",
+      "visual_design": "Logarithmic axes overlay likelihood, GRPO, and multiple truncation-order weighting curves.",
+      "text_relationship": "The curves expose finite-budget saturation and convergence toward inverse-success weighting.",
+      "scope_or_issue": "These are population weighting functions, not measured optimization trajectories."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the weighting difference matter when compute or repeated training grows?",
+      "visual_design": "Maze panels vary rollout counts; GSM8K panels trace epochs separately for pass-at-one and larger sampling budgets.",
+      "text_relationship": "Together they distinguish scaling with new samples from resistance to degradation on fixed data.",
+      "scope_or_issue": "MAXRL's high-k curves eventually decline too; reduced degradation is not immunity to overfitting."
+    }
+  ],
+  "transferable_lesson": "Connect a small implementation change to its exact population objective before interpreting scaling curves.",
+  "limits": "Read pages 1–7 and 9; other figures text/caption only. Binary verified rewards, on-policy sampling, and successful exploration bound the result. Headline inference gains assume a perfect verifier; appendix proofs uninspected.",
+  "title": "Maximum Likelihood Reinforcement Learning",
+  "pdf_sha256": "f7627604393c065473154ac92a70133f3d8cf6ae509b93f18a1abe33f45aaa46",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/tajwar26a/tajwar26a.pdf",
+  "inventory_title": "Maximum Likelihood Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

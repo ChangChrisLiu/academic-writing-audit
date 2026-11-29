@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-092",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract presents unsupervised scene decomposition, stochastic particle dynamics, flexible conditioning, and downstream imitation learning as a connected world-model contribution.",
+  "introduction_argument": "The introduction contrasts expensive pixel modeling with compact object structure, then identifies the scaling and deterministic-dynamics limits of earlier particle models. Language-token and visual-patch analogies motivate entities, while independent uncertain interactions motivate per-particle latent actions.",
+  "decisive_connection": "The context module separates a future-informed inverse posterior during training from a past-conditioned action prior at inference. Preserving patch-origin identities permits parallel frame encoding but restricts free object tracking. Downstream control requires additional paired action trajectories; actionless video training alone does not produce executable controls.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does object-centered modeling preserve?",
+      "visual_design": "Aligned decomposition columns precede language-guided and latent-action rollout comparisons, with colored object arrows.",
+      "text_relationship": "Examples connect learned particles to coherent multi-object predictions.",
+      "scope_or_issue": "Selected stills illustrate structure; they cannot establish stochastic coverage or temporal reliability."
+    },
+    {
+      "id": "Figure 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where does uncertainty enter?",
+      "visual_design": "Paired frame encoders and reconstruction paths feed dynamics; an enlarged context block separates prior, posterior, conditioning, and KL.",
+      "text_relationship": "The diagram locates the distinction that makes unconditioned sampling possible.",
+      "scope_or_issue": "The caption clarifies which head operates during inference."
+    }
+  ],
+  "transferable_lesson": "Connect a representation choice to the particular ambiguity it resolves, then show how training information disappears at deployment.",
+  "limits": "Complete opening and main text through page 10 read; Figures 2 and 4 caption/body only. Appendices and videos uninspected. Small camera motion and recurring scenes limit scope; mixed imitation results include severe task failure despite strong selected successes.",
+  "title": "Latent Particle World Models: Self-supervised Object-centric Stochastic Dynamics Modeling",
+  "pdf_sha256": "571c8e3a42b9c35317a30910707f525af1ab1c98256cc513f0a98a2dff5677b7",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2603.04553v1",
+    "author_version_url": "https://arxiv.org/abs/2603.04553v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2603.04553v1",
+  "inventory_title": "Latent Particle World Models: Self-supervised Object-centric Stochastic Dynamics Modeling",
+  "source_kind": "author version; accepted final text not verified"
+}

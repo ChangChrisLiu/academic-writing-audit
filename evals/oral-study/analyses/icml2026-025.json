@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-025",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Post-training leaves a static-to-interactive distribution gap. Two complementary trajectory sources motivate earlier agent training; matched comparisons support efficiency and performance, followed by broader transfer and resource release.",
+  "introduction_argument": "Environment and trajectory yield limit post-training data. The authors therefore move agent preparation earlier, then argue that isolated localization/editing samples omit their procedural dependence. Context-preserving reconstructions provide breadth, while executed rollouts provide authentic feedback, including unsuccessful attempts.",
+  "decisive_connection": "The two data sources solve different bottlenecks; neither breadth nor execution authenticity alone constitutes the proposed supervision recipe.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do the two sources connect to the claimed benefit?",
+      "visual_design": "PRs branch into contextual and executable trajectories, reconverge in training, and sit beside two performance bars.",
+      "text_relationship": "Compresses rationale, recipe, and headline result.",
+      "scope_or_issue": "Bars start at 40%; the best-recipe comparison does not isolate mid-training effects."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What information does each training paradigm preserve?",
+      "visual_design": "Four aligned example columns progress from static files and separated tasks to contextual edits and real feedback loops.",
+      "text_relationship": "Defines the paper's central distinction concretely.",
+      "scope_or_issue": "Its exact-context wording exceeds reconstruction fidelity: relevant files are identified retrospectively from diffs."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are those data types constructed?",
+      "visual_design": "Parallel reconstruction and rollout paths expose sources, filters, and corpus sizes.",
+      "text_relationship": "Operationalizes Figure 2's categories.",
+      "scope_or_issue": "Describes construction, not component effectiveness."
+    }
+  ],
+  "transferable_lesson": "Define complementary data properties before presenting aggregate scale or benchmark gains.",
+  "limits": "Full Abstract/Introduction and pages 3–6 read; later figures unreviewed. Strong-SFT ablations reduce headline gains; the 72B rollout increment is within reported uncertainty. Prior-recipe checkpoint availability limits perfect matching.",
+  "title": "daVinci-Dev: Agent-native Mid-training for Software Engineering",
+  "pdf_sha256": "4b5e687f89995271cceb20e551efe0231e478bd59828c8cedc3a11f79b65463a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zeng26d/zeng26d.pdf",
+  "inventory_title": "daVinci-Dev: Agent-native Mid-training for Software Engineering",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-021",
+  "title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
+  "pdf_sha256": "a9786a045ba2d0b102f68b7d8095666ce96e2daaf84aa81206fbf92afa82f0d0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Eleven sentences move from scaling cost to shared dynamics, differentiable learning, compute and failure counts, scaling behavior, and real transfer. The same efficiency point recurs several times; a tighter opening would connect one reusable dynamics model to the key measured result without claiming compute is universally no longer a bottleneck.",
+  "introduction_argument": "Introduction pp.1–2 narrows general humanoid control to repeated motion-tracking computation. Its decisive premise is that diverse reference motions share the same body dynamics, motivating amortization through a learned model. Evidence follows, but contributions repeat the compute result and introduce a preliminary downstream interface that competes with the main story.",
+  "decisive_connection": "More motion clips need not imply a new dynamics problem. The method learns the shared dynamics once per evolving training loop and uses its derivatives for policy updates; scaling and update ablations test separate parts of that explanation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is the headline computational change?",
+      "visual_design": "Imagined motion sequence beside cluster-versus-single-GPU icons.",
+      "text_relationship": "Makes a cost comparison immediately legible.",
+      "scope_or_issue": "L40 andH100 hardware and611h versus264.56h training data differ; GPU-hours are not hardware-normalized FLOPs or a matched causal estimate."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What trains and what stays fixed at each stage?",
+      "visual_design": "Collection, model fitting and policy improvement panels with solid data arrows, dashed gradients and frozen/trainable icons.",
+      "text_relationship": "Matches the alternating optimization described in the method.",
+      "scope_or_issue": "Fixed model parameters during a policy update still transmit gradients through model inputs; replay buffer is the correct technical term."
+    },
+    {
+      "id": "3–4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do scaling and controlled comparisons support the headline?",
+      "visual_design": "Benchmark return/cost/data-size plots paired with controlled PPO and horizon sweeps.",
+      "text_relationship": "Separates published-checkpoint comparison from matched local ablations.",
+      "scope_or_issue": "Training return in horizon panels differs from checkpoint evaluation; online prediction error is policy-distribution state error, not arbitrary OOD accuracy. No seed variation is plotted."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Is the gain only faster rollout?",
+      "visual_design": "Throughput versus batch size and imagined-step learning curves.",
+      "text_relationship": "Tests rollout speed and update sample efficiency separately.",
+      "scope_or_issue": "64x fewer imagined steps is on walk/run/sprint motions; the62x throughput maximum lies outside the shaded practical batch range. Neither alone measures total end-to-end speedup."
+    },
+    {
+      "id": "6–7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What transfers and what downstream extension is tested?",
+      "visual_design": "Timed physical motion sequences and command-space error rings over data-density backgrounds.",
+      "text_relationship": "Distinguishes real tracking examples from simulated velocity-interface evaluation.",
+      "scope_or_issue": "Four real examples do not establish a reliability rate. Velocity reward updates only its encoder, not shared decoder; concurrent benefit remains untested."
+    }
+  ],
+  "transferable_lesson": "Make the reusable structure the introduction’s hinge, then design figures that separately test scaling, mechanism and deployment. Use exact cost units and distinguish a derivative path from a trainable parameter path.",
+  "limits": "November19,2026 v3 with CoRL footer, later author version. Complete abstract/Introduction pp.1–2 and relevant methods/results pp.4–9 read; Figures1–7 inspected. World model uses simulator transitions and flat ground; no full appendix or independent failure-count reproduction.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2610.28480",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
+  "source_kind": "author version; accepted final text not verified"
+}

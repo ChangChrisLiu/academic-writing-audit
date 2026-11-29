@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-055",
+  "title": "Learning Convex Decomposition via Feature Fields",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Announces a feature-field formulation, motivates convex proxies through simulation, derives supervision from convexity, and expands from single-shape optimization to learned generalization across representations.",
+  "introduction_argument": "Growing generated-asset pipelines make manual proxies impractical. Classical search is expensive and learned primitive generators generalize narrowly. Continuous features replace discrete primitive prediction; geometric pair relations supply scalable supervision and clustering recovers the decomposition.",
+  "decisive_connection": "The representation changes what can be learned: convexity supplies pairwise supervision without requiring authored decompositions, while clustering preserves control over component granularity.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is predicted before the convex parts appear?",
+      "visual_design": "Rib-cage and character examples repeat as gray input, smoothly colored feature field and discrete colored convex proxies.",
+      "text_relationship": "Makes the intermediate representation visible, supporting the distinction from direct primitive prediction.",
+      "scope_or_issue": "Feature colors illustrate embeddings; attractive decompositions do not establish approximation quality."
+    },
+    {
+      "id": "7",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does quality improve simply because more parts are used?",
+      "visual_design": "Two curves plot concavity and reconstruction error against component count for three methods.",
+      "text_relationship": "Controls the central granularity trade-off behind the quality claim.",
+      "scope_or_issue": "Evidence is on the VHACD dataset; curves do not establish universal dominance or runtime improvement."
+    }
+  ],
+  "transferable_lesson": "Show the learned intermediate object, then compare quality at the resource or complexity that otherwise confounds the claim.",
+  "limits": "Figures 2–6 and 8–11 caption starts only. Feed-forward feature prediction still requires recursive clustering and hull computation; reported feature/decomposition times are 5/13 seconds. Solid-boundary assumptions and sampled geometric supervision limit literal guarantees; simulation videos unviewed.",
+  "pdf_sha256": "ac47719f3fd8e95aa4c97fe6ecffc9f855de4f72be478957d287441c003d2a04",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Learning_Convex_Decomposition_via_Feature_Fields_CVPR_2026_paper.pdf",
+  "inventory_title": "Learning Convex Decomposition via Feature Fields",
+  "source_kind": "official proceedings PDF"
+}

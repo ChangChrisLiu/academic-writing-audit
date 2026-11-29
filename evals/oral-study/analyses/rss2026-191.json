@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-191",
+  "title": "Parallel Differentiable Reachability for Learning and Planning with Certified Neural Dynamics and Controllers",
+  "pdf_sha256": "85e80dba08a931c0f1d3f3ae49d1bf417a976672328c4b9138f80f5818bf724d",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from certification bottlenecks to a differentiable reachability engine, then training and planning applications with manipulation and flight demonstrations.",
+  "introduction_argument": "The Introduction argues that offline verification causes repeated training–certification failures. A shared Taylor-model/CROWN representation makes uncertainty propagation usable during learning and online control.",
+  "decisive_connection": "Reachable sets become optimization inputs rather than merely post-training reports.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does reachability-guided behavior look like?",
+      "visual_design": "Three aligned eight-step strips juxtapose simulated pushing, hardware pushing, and quadrotor navigation with colored uncertainty footprints.",
+      "text_relationship": "The caption promises certified sets; the experiment text explains projections and sampled configurations used to display them.",
+      "scope_or_issue": "The hardware strip illustrates execution, not an empirical coverage study."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does one engine serve training and planning?",
+      "visual_design": "Three columns connect the bound interface, prediction/set losses with curriculum, and trajectory costs with refinement.",
+      "text_relationship": "The method supplies the sound enclosure construction and the planning section defines reachable-set penalties.",
+      "scope_or_issue": "Penalty-based selection does not itself establish hard constrained feasibility."
+    }
+  ],
+  "transferable_lesson": "Use the same uncertainty representation to connect the motivating failure, method diagram, and deployment visualization.",
+  "limits": "Guarantees concern the learned dynamics. The authors explicitly leave calibrated model-error bounds to future work; smoothness and long horizons limit applicability. Hardware evidence is qualitative.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p191.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p191.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p191.pdf",
+  "inventory_title": "Parallel Differentiable Reachability for Learning and Planning with Certified Neural Dynamics and Controllers",
+  "source_kind": "official proceedings PDF"
+}

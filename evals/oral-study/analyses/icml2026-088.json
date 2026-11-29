@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-088",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Unexplained training-data effects on motion motivate masked-gradient attribution, efficient ranking, targeted fine-tuning, and motion-quality evaluation.",
+  "introduction_argument": "Image attribution emphasizes appearance; videos add temporal localization, sequence cost, and motion-specific failure modes. MOTIVE weights denoising errors with optical-flow saliency, projects shared-noise gradients, and aggregates query-specific rankings to select a small fine-tuning subset.",
+  "decisive_connection": "Fine-tuning interventions test whether the ranking is useful beyond visual resemblance. Dynamic degree improves over random and unmasked selection, while motion smoothness is unchanged for Wan2.1 and slightly improved for Wan2.2. Human comparisons add a perceptual endpoint.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where is motion separated from the general attribution calculation?",
+      "visual_design": "Two green-framed pipelines first create loss masks, then project train/query gradients into an influence matrix and selection.",
+      "text_relationship": "The layout distinguishes motion-sensitive measurement from computational approximation; masking leaves generation itself unchanged.",
+      "scope_or_issue": "Flow-weighted regions still contain appearance and camera motion; separation is an emphasis, not proven disentanglement."
+    },
+    {
+      "id": "Figure 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What motion differences should the reader look for?",
+      "visual_design": "Four scenario columns compare paired frames from base, random-selected, and MOTIVE models with prompts.",
+      "text_relationship": "Compression, coin rotation, sliding, and falling illustrate the intended improvements alongside Table 1.",
+      "scope_or_issue": "Still frames cannot verify continuous dynamics; supplementary videos were not watched."
+    }
+  ],
+  "transferable_lesson": "Make the attribution target explicit and validate the selected data through downstream changes, not ranking examples alone.",
+  "limits": "Full abstract/introduction and pages 1–8 read; other figures caption/text only. Experiments use 10k subsets and curated motion prompts. Scalar frame normalization cancels under ideal cosine normalization; frame standardization is a distinct intervention. Scores approximate influence rather than certify causal contribution.",
+  "title": "Motion Attribution for Video Generation",
+  "pdf_sha256": "e641957148e8d75d846632fcb01ba956d5553c31058353c7f05d2e8a270f4537",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26aq/wu26aq.pdf",
+  "inventory_title": "Motion Attribution for Video Generation",
+  "source_kind": "official proceedings PDF"
+}

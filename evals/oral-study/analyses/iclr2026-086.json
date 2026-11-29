@@ -1,0 +1,59 @@
+{
+  "id": "iclr2026-086",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Rhythmically synchronized but semantically shallow avatars motivate contextual planning. The abstract introduces textual guidance and multimodal fusion, then reports quality, naturalness, and broader subject coverage.",
+  "introduction_argument": "The opening expands the avatar goal from physical likeness to contextually plausible behavior. A dual-process analogy separates reactive rendering from deliberative planning. Adding semantic guidance creates a second problem: conflicts among audio, text, and identity cues. Agent-generated schedules, symmetric modality branches, and pseudo-last-frame conditioning address these linked concerns.",
+  "decisive_connection": "Better planning is useful only if the renderer retains its conditioning signal. Resetting pretrained branches after audio warm-up and moving identity conditioning beyond generated frames are designed to preserve that signal while avoiding static-reference artifacts.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What behavior differs beyond lip synchronization?",
+      "visual_design": "A matched gesture strip introduces the contrast; a larger montage groups audio-only and joint-conditioning examples.",
+      "text_relationship": "The comparison makes the proposed semantic gap visible before the mechanism.",
+      "scope_or_issue": "Selected stills cannot establish temporal naturalness or cognitive simulation."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does semantic planning reach video synthesis?",
+      "visual_design": "Orange planning and blue rendering paths expand into analyzer/planner, branch warm-up, and indexed pseudo-frame details.",
+      "text_relationship": "The diagram explains the otherwise abstract modality-conflict argument.",
+      "scope_or_issue": "Operational analogy, not a model of human cognition."
+    }
+  ],
+  "transferable_lesson": "Follow an attractive analogy with observable mechanisms and evaluations appropriate to the claimed behavior.",
+  "limits": "Complete opening and pages 5–12 read; Figures 3–5 caption/body only. Videos and appendix unexamined. Naturalness evidence includes 40-person preference studies. Available author version adds OmniHuman-1.5 and omits two inventory authors; accepted-final text remains unverified.",
+  "title": "Instilling an Active Mind in Avatars via Cognitive Simulation",
+  "pdf_sha256": "e99c47f2d3c768e8f994b84a3c65a6d31960975595b6ed60fe60448c92944935",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2508.19209v1",
+    "author_version_url": "https://arxiv.org/abs/2508.19209v1",
+    "acquisition_status": "Title/author variant candidate, NOT confirmed identity; compare official abstract and actual PDF before inclusion.",
+    "identity_decision": {
+      "id": "iclr2026-086",
+      "status": "matched-work-author-version",
+      "basis": "Same semantic avatar framework, Pseudo Last Frame and official project URL; title prefix and author omissions retained.",
+      "accepted_final_text_verified": false
+    },
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2508.19209v1",
+  "inventory_title": "Instilling an Active Mind in Avatars via Cognitive Simulation",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-086",
+    "status": "matched-work-author-version",
+    "basis": "Same semantic avatar framework, Pseudo Last Frame and official project URL; title prefix and author omissions retained.",
+    "accepted_final_text_verified": false
+  }
+}

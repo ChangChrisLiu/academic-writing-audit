@@ -1,0 +1,20 @@
+{
+  "id": "icml2026-130",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract poses a simulator-call efficiency problem, identifies first-order approximation as the existing bottleneck, states a general remainder-order complexity law, supplies an OT-based second-order construction, and explicitly separates fixed-parameter guarantees from regularization bias.",
+  "introduction_argument": "Root-state planning motivates state-space-independent oracle complexity. Smooth Bellman backups explain the existing estimator and its quadratic error. A higher-order approximation suggests a better exponent, but only if its correction can be estimated economically. The OT construction supplies an analytic operator and a variance identity, while the scope paragraph protects the distinction between regularized and unregularized objectives.",
+  "decisive_connection": "The quadratic Taylor term is an expectation of local action-value variance. Independent cross-products estimate this term without forming a Hessian, connecting smoothness to an implementable recursive estimator rather than leaving curvature as an abstract property.",
+  "figures": [],
+  "transferable_lesson": "For a theory contribution, expose the dependency chain from assumption through estimable quantity to complexity consequence. The comparison tables do useful work by aligning remainder order, recursive calls, and total oracle calls; a decorative empirical figure is unnecessary.",
+  "limits": "Complete Abstract and Introduction and main argument read. No manuscript figures identified. Tables 1–2 on page 3 and Algorithm 3 on page 7 were actually rendered and visually inspected: separate linear/quadratic blocks make the estimator legible. Claimed exponent improvement assumes fixed smoothing, finite actions, and controlled estimator variance. Dense local arithmetic remains quadratic in action count. Gap-dependent extensions introduce separate assumptions; full appendix proofs and claimed rates were not independently validated, and no empirical speedup is established.",
+  "title": "Second-Order Smooth Planning with Optimal-Transport Bellman Smoothing",
+  "pdf_sha256": "34f90dbe1652b294a1ade2541724d7e976c7b362d01af9fa8d8681a613a6fc72",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dam26a/dam26a.pdf",
+  "inventory_title": "Second-Order Smooth Planning with Optimal-Transport Bellman Smoothing",
+  "source_kind": "official proceedings PDF"
+}

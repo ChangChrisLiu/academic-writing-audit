@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-062",
+  "title": "MAMMA: Markerless Accurate Multi-person Motion Acquisition",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Introduces accessible markerless capture, diagnoses occlusion and interaction weaknesses, connects dense landmark prediction to synthetic training data, and closes with commercial-pipeline comparison and real evaluation settings.",
+  "introduction_argument": "The practical question is whether video can replace costly marker workflows for close interactions. Synthetic contact-rich data, per-landmark queries, visibility/contact estimates and person masks address distinct correspondence ambiguities before calibrated multi-view body fitting.",
+  "decisive_connection": "The claim concerns accuracy of inferred SMPL-X bodies, not camera-level marker localization. Held-out markers provide a comparison endpoint shared by the video and marker-fitting pipelines.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is captured and what intermediate evidence is used?",
+      "visual_design": "Synchronized views carrying dense landmarks surround a reconstructed interacting pair.",
+      "text_relationship": "Links person-specific observations to a shared 3D body result.",
+      "scope_or_issue": "A single pose cannot establish temporal quality or marker-system equivalence."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Where do estimated body fits improve?",
+      "visual_design": "Four dataset rows align input images, reference meshes and competing fitted overlays, including extreme poses and hand contact.",
+      "text_relationship": "Makes image-fit and contact differences visible while raising the fallibility of dataset reference fits.",
+      "scope_or_issue": "Better silhouette alignment is not definitive 3D ground truth; the caption's superiority claim needs independent measurements."
+    }
+  ],
+  "transferable_lesson": "When replacing a measurement workflow, compare the final object users need and define the independent evaluation endpoint explicitly.",
+  "limits": "Figures 2–6 caption starts only. Held-out evaluation uses 3 subjects, 4 sequences, 37 additional markers: errors 21.619 versus 22.481 mm, not submillimeter absolute accuracy. Videos/supplement unviewed. PDF syntax warnings occurred, but selected pages rendered legibly.",
+  "pdf_sha256": "ed01bb97dae95c1460e4ce7bc9cf1efb1c3ba3e05484faf336d6d87ae801db70",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Velasquez_MAMMA_Markerless_Accurate_Multi-person_Motion_Acquisition_CVPR_2026_paper.pdf",
+  "inventory_title": "MAMMA: Markerless Accurate Multi-person Motion Acquisition",
+  "source_kind": "official proceedings PDF"
+}

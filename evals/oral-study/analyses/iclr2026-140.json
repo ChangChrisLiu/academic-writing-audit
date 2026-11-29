@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-140",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Fixed preference descriptions miss situational changes; sparse feedback complicates personalization. The abstract proposes adaptive evaluation chains and inference scaling across both repeated judgments and similar users, then reports preference prediction and transfer gains.",
+  "introduction_argument": "The opening connects context dependence to dynamic rubrics, and limited individual evidence to collaborative information. Persona induction, criterion-aware reinforcement learning, and harder examples train the judge before prototype retrieval supplies additional viewpoints.",
+  "decisive_connection": "Individual averaging reduces judgment variability; prototype averaging adds another information source. Their separate controls matter: prototype-only judgments and excessive neighbors perform worse, so collaboration complements rather than replaces personal evidence.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does personalization enter evaluation?",
+      "visual_design": "Offline clustering sits above history and optional stated criteria; an evaluation chain branches into individual and prototype scoring before aggregation.",
+      "text_relationship": "The diagram connects inferred personas to situational rubrics and distinguishes training-derived prototypes from inference sampling.",
+      "scope_or_issue": "Generated persona descriptions are hypotheses, not validated psychological properties."
+    },
+    {
+      "id": "Table 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does cross-user scaling add value?",
+      "visual_design": "Individual/prototype sample combinations share two benchmark columns with five-run standard errors.",
+      "text_relationship": "Sixteen individual plus eight prototype judgments gives the highest means, exceeding thirty-two individual judgments with fewer evaluations.",
+      "scope_or_issue": "Uncertainty overlaps; increasing neighbors is not monotonically beneficial."
+    }
+  ],
+  "transferable_lesson": "When inference uses additional information as well as computation, separate those contributions experimentally.",
+  "limits": "Complete opening and main text read; selected appendix pages 12, 16, 19–20 read. Figures 2–4 body/caption only. LaMP-QA measures agreement with LLM-constructed rankings, using three historical interactions, not new-user satisfaction. Accepted final version unverified.",
+  "title": "P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling",
+  "pdf_sha256": "27f3d7671b718e41724f9a41fe465c6b0700479c1759094c18a2e2c255d7b2ef",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2602.12116v1",
+    "author_version_url": "https://arxiv.org/abs/2602.12116v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2602.12116v1",
+  "inventory_title": "P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling",
+  "source_kind": "author version; accepted final text not verified"
+}

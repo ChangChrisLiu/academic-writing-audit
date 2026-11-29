@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-062",
+  "title": "PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies",
+  "pdf_sha256": "9c0c2f333a9160d83b3c0a5c1997a07d2cf8870c845891e5ef18266dcc0a4488",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract motivates scalable evaluation, identifies simulation’s domain gap, combines scene reconstruction with co-training, and validates the approach through paired real/sim rankings.",
+  "introduction_argument": "The Introduction distinguishes broad benchmark coverage from predicting performance in a particular deployment scene. It then makes adaptation on separate simulation tasks the bridge to evaluating previously unseen reconstructed environments.",
+  "decisive_connection": "Evaluation validity rests on correlation with original real-world policies, while simulated policies receive limited alignment training on disjoint scenes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is delivered, and where does adaptation enter?",
+      "visual_design": "Four numbered blocks connect scene-building tools, a simulation co-training dataset, evaluation correlation, and a sharing hub.",
+      "text_relationship": "The caption explicitly says unseen environments after co-finetuning, preserving the Introduction’s qualified zero-shot claim.",
+      "scope_or_issue": "The schematic correlation panel previews the result; it is not its statistical validation."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does simulated performance preserve useful policy distinctions?",
+      "visual_design": "Marker shapes identify policies and colors identify scenes; an outlined cluster highlights saturated LIBERO scores against varied real performance.",
+      "text_relationship": "The caption emphasizes ranking rather than equality to the diagonal; the body describes paired rollouts and progress scoring.",
+      "scope_or_issue": "Figure 6 alongside reports correlation and rank violations with bootstrap uncertainty; neither establishes universal simulation fidelity."
+    }
+  ],
+  "transferable_lesson": "Define the evaluation target before presenting correlations, and distinguish rank agreement, absolute calibration, and adaptation conditions in both figure and prose.",
+  "limits": "Evidence covers five policies and six paired rigid-object environments. The authors retain real-world evaluation for broader contact and deformable capabilities; Figure 4 was caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p062.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p062.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p062.pdf",
+  "inventory_title": "PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies",
+  "source_kind": "official proceedings PDF"
+}

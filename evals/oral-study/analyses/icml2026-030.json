@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-030",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Rare outcomes and shared risk factors require more than independent prediction. Latent hyperedges organize overlapping disease groups; repulsion and structured inference support parsimonious, uncertainty-aware estimates, evaluated through simulation and cohort data.",
+  "introduction_argument": "Different risk factors organize diseases differently, so generic sharing can obscure the desired structure. The authors define that object before choosing hypergraphs, then explain why redundant pathways and logically inconsistent posterior approximations would undermine it. Representation, prior, and inference each answer a specific requirement.",
+  "decisive_connection": "A pathway's existence gates membership and feature effects. Preserving this dependency prevents impossible configurations, while feature-specific repulsion discourages redundant explanations without banning all overlapping pathways.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is inferred, and how does it connect covariates to predictions?",
+      "visual_design": "Patient inputs lead to overlapping latent disease sets and effect propagation; lower panels unpack conditional structure and repulsion.",
+      "text_relationship": "Unifies the representational argument and inference requirements visually.",
+      "scope_or_issue": "Illustrative uncertainty shapes are not measured posteriors; brief overlap wording needs the feature-specific qualification in text."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the fitted model yield selective, uncertain, overlapping organization?",
+      "visual_design": "Aligned membership and feature-activation probability matrices pair with four degree/count histograms.",
+      "text_relationship": "Shows the proposed latent object in cohort data, beyond predictive accuracy.",
+      "scope_or_issue": "Inspected enlarged. Inclusion probabilities and thresholded counts describe fitted associations, not validated biological mechanisms."
+    }
+  ],
+  "transferable_lesson": "When structure discovery is the contribution, evaluate structure separately from prediction and make its uncertainty visible.",
+  "limits": "Full Abstract/Introduction and pages 3–9 read; Figures 2 and 4 caption/text only, appendix derivations unreviewed. Structural recovery uses simulations; UKB has no true pathway labels. The discussion explicitly limits the model to associative structure learning.",
+  "title": "Disentangling Latent Risk Pathways via Bayesian Hypergraph Inference",
+  "pdf_sha256": "a4b83256a4eea565120fa86cc86cde3a5b8605bb94ae2b7b595308157f64f60d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ding26c/ding26c.pdf",
+  "inventory_title": "Disentangling Latent Risk Pathways via Bayesian Hypergraph Inference",
+  "source_kind": "official proceedings PDF"
+}

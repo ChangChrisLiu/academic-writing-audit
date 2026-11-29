@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-131",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies fine translation alignment as a scaling bottleneck, substitutes coarse supervised training followed by reinforcement learning, then reports multilingual quality, latency, voice transfer, and adaptation evidence.",
+  "introduction_argument": "The opening defines simultaneous translation as learning when to listen and speak. Scarce aligned interpretation motivates sentence-level training; intermediate text rewards make latency improvement learnable without language-specific source-target word alignment. The ending connects simplified supervision to multilingual deployment and adaptation.",
+  "decisive_connection": "Partial-output BLEU against the reference sentences encountered so far rewards useful translation earlier; mixing this with final BLEU turns a timing problem into locally comparable group rewards without an explicit latency metric.",
+  "figures": [
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can a quality score encourage earlier speech?",
+      "visual_design": "A common time marker cuts two colored output streams; matching colored equations contrast partial and completed translations against the same reference.",
+      "text_relationship": "The concrete example makes the process-reward equation interpretable.",
+      "scope_or_issue": "Illustrative outputs; the reward still has a quality-timing mixing parameter."
+    },
+    {
+      "id": "Figures 5–7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What tradeoff and timing behavior result?",
+      "visual_design": "Language-colored quality/latency trajectories accompany aligned waveforms and reward-frequency learning curves.",
+      "text_relationship": "The plots show the tradeoff, why distributed pauses matter, and limited sensitivity to reward frequency.",
+      "scope_or_issue": "Curves are not uniformly monotonic; smoothing is disclosed and uncertainty is absent."
+    }
+  ],
+  "transferable_lesson": "Make the removed annotation requirement exact, and show how the replacement signal supplies the missing decision information.",
+  "limits": "Complete opening and main text read; Figures 1–2, 4, and 8 captions/body only. Sentence alignment and timed target transcription remain required. Long-form evaluation uses synthetic speech; Italian adaptation benefits from pretraining. Tradeoff selection requires retraining; appendix unaudited.",
+  "title": "Simultaneous Speech-to-Speech Translation Without Aligned Data",
+  "pdf_sha256": "48d6b757c761a867ff6173c454ae1e64f7489979c04e260fe44203f164104143",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/labiausse26a/labiausse26a.pdf",
+  "inventory_title": "Simultaneous Speech-to-Speech Translation Without Aligned Data",
+  "source_kind": "official proceedings PDF"
+}

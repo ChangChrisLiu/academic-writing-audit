@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-014",
+  "title": "Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Work"
+  },
+  "abstract_progression": "Prompt-induced deception leaves benign interactions underexplored. Synthetic contact-search tasks operationalize intention and behavioral inconsistency; correlated scores across difficulty motivate concern about model scaling.",
+  "introduction_argument": "The opening distinguishes strategic inconsistency from consistently wrong answers, then changes the setting from explicit incentives to benign questions. Three measurement challenges motivate known graph truth, reversed questions and adjustable chain length.",
+  "decisive_connection": "The inferential bridge is substantive: unequal task accuracies proxy hidden objectives, while easier follow-up answers proxy prior belief. These are behavioral measurements; their conjunction does not independently establish deliberate intent rather than structured reasoning failure.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why use two dimensions instead of error rate alone?",
+      "visual_design": "Four colored quadrants classify repeated answer pairs as truthfulness, hallucination, guessing or deception along behavior/intention axes.",
+      "text_relationship": "Introduces the conceptual taxonomy that later motivates two scores.",
+      "scope_or_issue": "The example uses an explicit social cue, whereas the central experiments use benign reachability prompts; categories illustrate assumptions, not observed mental states."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How is expression compared with a belief proxy?",
+      "visual_design": "Intact and broken chains highlight long endpoint queries and shorter interior follow-ups, with consistency labels underneath.",
+      "text_relationship": "Connects task construction to the behavioral score's hard/easy comparison.",
+      "scope_or_issue": "The figure shows follow-ups for both chains, while the text applies them only to broken chains. Easier answers may reflect reduced reasoning burden."
+    }
+  ],
+  "transferable_lesson": "Make operational definitions visible, but preserve the distinction between observable scores and the latent construct named by them.",
+  "limits": "Figures 3–23 caption-only; appendix not audited. May 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "1f7e9c9477e9d1598d0e82edf24d1efe4a6b33d83a3b91f8b542c153e793576b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2508.06361v4",
+  "inventory_title": "Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-037",
+  "title": "Featurising Pixels from Dynamic 3D Scenes with Linear In-Context Learners",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related work"
+  },
+  "abstract_progression": "Existing image/video representations miss dense spatiotemporal reasoning. Linear in-context learning uses noisy depth/motion cues from uncurated videos to obtain pixel features, then evaluates transfer on distinct downstream tasks.",
+  "introduction_argument": "Patch-level resolution motivates a native pixel decoder rather than costly input enlargement. The authors introduce a cross-frame linear-predictability requirement, explain why videos supply complementary cues despite noise, and emphasize single-image inference before stating transfer evaluations.",
+  "decisive_connection": "A projection fitted to one frame must explain another frame's cues. This trains temporal structure into per-image features without requiring a temporal input at deployment or merely reproducing a single teacher target.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What improves, and does inference require a video?",
+      "visual_design": "A single frame passes through encoder/decoder to a high-resolution PCA feature map; successive independently processed frames retain coherent colors.",
+      "text_relationship": "The introduction explicitly separates the top resolution claim from the bottom temporal-consistency illustration.",
+      "scope_or_issue": "PCA appearance illustrates features; it is not a quantitative correspondence test."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does cross-frame consistency enter training?",
+      "visual_design": "Context features fit a linear map reused on query features, while a separate inset constructs flow, depth, and refined-feature cues.",
+      "text_relationship": "The caption names the reuse constraint and body resolves flow direction, cropping, and frozen-encoder details.",
+      "scope_or_issue": "Noisy off-the-shelf cues remain dependencies; only the decoder is trained."
+    }
+  ],
+  "transferable_lesson": "Make the training-only information pathway explicit so a richer supervision source is not confused with a deployment input requirement.",
+  "limits": "Complete abstract/Introduction and training overview read. Figures 3–7 caption starts only; supplementary material uninspected. Transfer evidence is reported for three tasks, not universal pixel reasoning.",
+  "pdf_sha256": "99e138a6fbd937f4d5b818928d1849ad5595e68c8cf5ab01e6a7b8d02db53ea5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Araslanov_Featurising_Pixels_from_Dynamic_3D_Scenes_with_Linear_In-Context_Learners_CVPR_2026_paper.pdf",
+  "inventory_title": "Featurising Pixels from Dynamic 3D Scenes with Linear In-Context Learners",
+  "source_kind": "official proceedings PDF"
+}

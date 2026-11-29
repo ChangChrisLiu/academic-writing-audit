@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-044",
+  "title": "Safe Multi-Agent Navigation via Constrained HJB-Informed Learning",
+  "pdf_sha256": "3be232d4bf440e39ef71b5a073640880a5d2ffaca5f228e40b5cd4bafbb71f2c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Dense navigation makes safety and goal progress conflict; jointly learned barrier, value, and policy functions use constrained-HJB multipliers to adapt their balance.",
+  "introduction_argument": "The Introduction distinguishes short-horizon safety filtering from longer-horizon methods with heuristic or indirect tradeoffs. It argues that analytical optimal-control structure can guide the learned interaction-dependent balance. GNNs then support variable local neighborhoods and distributed execution.",
+  "decisive_connection": "The safety intervention should change with the current interaction graph instead of applying a fixed penalty to every encounter.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can the learned policy negotiate moving obstacles on hardware?",
+      "visual_design": "Five overhead snapshots label eight drones and indicate velocity directions around static and moving boxes.",
+      "text_relationship": "Body identifies this as an unseen dynamic-obstacle test after static-obstacle training.",
+      "scope_or_issue": "Selected success frames are an instance, not a guarantee for arbitrary dynamic obstacles."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What does an adaptive safety intervention look like internally?",
+      "visual_design": "A trajectory panel and barrier contour accompany multiplier and controller time traces.",
+      "text_relationship": "The analytical discussion predicts a nonzero multiplier when goal motion threatens safety; the illustrated agent shows that activation.",
+      "scope_or_issue": "This four-vessel simulation explains mechanism; it is distinct from the drone experiment."
+    }
+  ],
+  "transferable_lesson": "Pair an external behavior example with an internal variable whose change is predicted by the proposed mechanism.",
+  "limits": "Complete abstract/Introduction and selected interpretation passages read. Large-team result figures and theorem assumptions were not exhaustively reviewed; hardware and simulated mechanism evidence remain explicitly separate.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p044.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p044.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p044.pdf",
+  "inventory_title": "Safe Multi-Agent Navigation via Constrained HJB-Informed Learning",
+  "source_kind": "official proceedings PDF"
+}

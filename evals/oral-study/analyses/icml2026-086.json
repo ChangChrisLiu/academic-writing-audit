@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-086",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Opaque long reasoning trajectories motivate six-state abstraction, transition analysis, then Q-guided activation steering with fewer interventions.",
+  "introduction_argument": "Local behavior controls lack a policy for the next reasoning move. Outcome-conditioned transition differences supply a planning reward; state classifiers and sentence-boundary steering convert the descriptive graph into an inference-time controller. Cognitive labels are explicitly functional descriptions.",
+  "decisive_connection": "The learned transition advantage links interpretation to control, but association with successful traces is not a causal action-value estimate. Q iteration treats next-state selection as an action; confidence and stagnation gates decide when its suggested transition merits intervention.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does a labeled trace become a controller?",
+      "visual_design": "An upper annotation-to-graph-to-matrix pipeline feeds a lower branch for vector extraction, classifier training, policy selection, and conditional injection.",
+      "text_relationship": "It makes offline preparation and online steering explicit despite the training-free label.",
+      "scope_or_issue": "Base-model weights stay fixed; auxiliary classifiers are trained and layers selected."
+    },
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What behavioral change can intervention produce?",
+      "visual_design": "Two paired trace excerpts color deduction/augmentation and connect predicted transitions to policy choices.",
+      "text_relationship": "The sales example changes a mistaken relational reading into the correct arithmetic path.",
+      "scope_or_issue": "Selected examples are not aggregate causal attribution; Table 1 supplies performance and intervention counts."
+    }
+  ],
+  "transferable_lesson": "Make the operational bridge from a representation to a decision visible, and report intervention count separately from output length.",
+  "limits": "Full abstract/introduction and pages 1–8 read; taxonomy figure text only and appendix unverified. Memoryless states compress contextual history. Holdout sourcing sometimes uses test data; strict evaluation separation needs checking. Fewer interventions do not guarantee fewer tokens or universally highest accuracy.",
+  "title": "Modeling Hierarchical Thinking in Large Reasoning Models",
+  "pdf_sha256": "0e357a7ec77d0bd1421567739423fb5617f3a91dbf6dab8cebf0bd981d0d352d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shahariar26a/shahariar26a.pdf",
+  "inventory_title": "Modeling Hierarchical Thinking in Large Reasoning Models",
+  "source_kind": "official proceedings PDF"
+}

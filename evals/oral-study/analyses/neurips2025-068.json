@@ -1,0 +1,58 @@
+{
+  "id": "neurips2025-068",
+  "title": "PRIMT: Preference-based Reinforcement Learning with Multimodal Feedback and Trajectory Synthesis from Foundation Models",
+  "pdf_sha256": "c0779c3b01ae6844c89779c18456c87260b091c300fcc42fe65fe5d19adca90f",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Human preference cost leads to synthetic feedback, but feedback quality, ambiguous early queries and temporal credit remain distinct bottlenecks. Six content sentences connect these to multimodal evaluation and trajectory synthesis before task results; a code sentence follows. Nested module detail could be reduced while preserving these causal roles.",
+  "introduction_argument": "Reward engineering motivates preference learning, whose labeling cost motivates foundation models. Their modality limits then lead to a deeper question: can they improve the learning data as well as label it? This is a coherent progression, weakened by repeated enumerations of components and contributions.",
+  "decisive_connection": "Reliable trajectory-level preferences alone do not identify which decision deserves credit; changing how comparison trajectories are formed addresses a different problem from improving the annotator.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where do feedback and trajectory synthesis enter learning?",
+      "visual_design": "A colored loop separates bootstrapping, modality fusion, counterfactual generation and reward optimization.",
+      "text_relationship": "Maps each proposed operation to its learning-stage purpose.",
+      "scope_or_issue": "Trajectory buffer is legitimate RL terminology; LLM-edited counterfactuals are not automatically validated causal interventions."
+    },
+    {
+      "id": "Figures 2–3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do the components affect early learning and final outcomes differently?",
+      "visual_design": "Task learning curves and selected ablations show means, standard errors and stated smoothing.",
+      "text_relationship": "Tests policy outcomes and separates convergence from final performance.",
+      "scope_or_issue": "Environment steps are not wall-clock cost; oracle preference labels do not guarantee an upper-bound policy."
+    },
+    {
+      "id": "Figure 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do label quality and local reward alignment support the proposed explanation?",
+      "visual_design": "Label composition bars accompany normalized reward trajectories.",
+      "text_relationship": "Adds intermediate diagnostics beyond success curves.",
+      "scope_or_issue": "Agreement with scripted rewards is not human-preference validity or causal identification."
+    },
+    {
+      "id": "Figure 5",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Was the policy demonstrated on hardware?",
+      "visual_design": "Time-ordered lifting and stacking photographs show deployment examples.",
+      "text_relationship": "Grounds the real-robot claim.",
+      "scope_or_issue": "Example sequences alone do not establish aggregate reliability."
+    }
+  ],
+  "transferable_lesson": "Preserve the chain from supervision quality to information content to credit assignment. Pair final task curves with intermediate diagnostics, while retaining the distinction between synthetic causal language and verified intervention evidence.",
+  "limits": "Complete abstract/introduction pp.1–3 and main method/results pp.4–10 read; Figures 1–5 viewed. Counterfactual feasibility, real-world trial statistics and appendix cost analysis not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e0d760e4495abf701b97c8acda111372-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "PRIMT: Preference-based Reinforcement Learning with Multimodal Feedback and Trajectory Synthesis from Foundation Models",
+  "source_kind": "official proceedings PDF"
+}

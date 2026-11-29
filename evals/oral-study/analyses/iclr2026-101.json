@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-101",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sequential decoding latency motivates parallelism, pairing a flexible architecture with a spatial schedule and quality-preserving step reductions.",
+  "introduction_argument": "The authors seek fast generation while retaining flat tokens useful for multimodal integration. Decoupling context tokens from position queries permits arbitrary groups; observed local attention motivates placing concurrent targets apart while keeping them near available context.",
+  "decisive_connection": "Architectural flexibility creates the freedom that locality-aware scheduling exploits. Concurrent position queries see one another, while only generated image tokens enter the cache. This is awareness of target positions, not access to their yet-unsampled values. Separate architecture and schedule ablations support their complementary roles.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does fewer-step generation improve the measured quality–latency tradeoff?",
+      "visual_design": "A log-latency/FID scatter uses marker size for model scale and colored LPD series with horizontal speed annotations.",
+      "text_relationship": "The plot makes the opening efficiency claim comparative rather than presenting step count alone.",
+      "scope_or_issue": "Annotations compare selected operating points; batch-one A100 timing does not imply universal hardware speedup."
+    },
+    {
+      "id": "Figure 8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does the proposed ordering do spatially?",
+      "visual_design": "Four aligned grid sequences distinguish new dark-green positions from previously generated pale-green context.",
+      "text_relationship": "LPD's growing local frontier and separated concurrent targets visualize both scheduling principles.",
+      "scope_or_issue": "The schedule illustrates geometry; quality benefits require the reported ablations, not visual inspection alone."
+    }
+  ],
+  "transferable_lesson": "Explain why an architectural capability is needed before showing the policy that uses it.",
+  "limits": "Complete opening, method, experimental setup, and ablation text read. Other encountered figures caption/body only; page 8 table and appendices uninspected. Main evidence is ImageNet generation; compatibility motivation does not itself demonstrate unified multimodal understanding.",
+  "title": "Locality-aware Parallel Decoding for Efficient Autoregressive Image Generation",
+  "pdf_sha256": "4cd333c574da2a5062a8fe0e4ee1c9ddf654bb75a9ac6c1892c962227a1cdcce",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2507.01957v2",
+    "author_version_url": "https://arxiv.org/abs/2507.01957v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2507.01957v2",
+  "inventory_title": "Locality-aware Parallel Decoding for Efficient Autoregressive Image Generation",
+  "source_kind": "author version; accepted final text not verified"
+}

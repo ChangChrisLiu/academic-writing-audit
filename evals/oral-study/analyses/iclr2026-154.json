@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-154",
+  "title": "Radiometrically Consistent Gaussian Surfels for Inverse Rendering",
+  "pdf_sha256": "1b5e980c4c5b9743c29bf8c6eec05badeeea6a5eb2659aec178a06fd030098a5",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract traces indirect-illumination errors to unobserved directions, introduces a consistency residual supplying physical supervision, then integrates it into surfels and relighting. It preserves the causal chain but repeats the constraint and framework across eight sentences. The result could end more precisely by separating adaptation time from per-frame rendering.",
+  "introduction_argument": "Inverse rendering narrows to Gaussian efficiency, then the inability of camera-only supervision to constrain indirect radiance. The resulting material–lighting ambiguity motivates a physically based residual. The framework and relighting extension follow this premise; the final contribution list largely repeats the preceding account.",
+  "decisive_connection": "View-constrained radiance and physically rendered radiance supervise one another, extending constraints to directions that camera reconstruction does not directly observe.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where does additional supervision enter, and which directions are otherwise unconstrained?",
+      "visual_design": "A computation/gradient diagram accompanies a small occlusion example; solid and dashed arrows separate forward and backward flow.",
+      "text_relationship": "Connects the physical residual to the missing-view premise and the joint optimization.",
+      "scope_or_issue": "Physical consistency is an additional constraint, not observed ground-truth radiance for every direction or a proof of unique decomposition."
+    },
+    {
+      "id": "Figures 5 and 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the constraint improve the decomposition where indirect light is difficult?",
+      "visual_design": "Matched image crops compare albedo and indirect radiance; ablation crops/error maps sit beside NVS, albedo and relighting metrics.",
+      "text_relationship": "Links the predicted local failure to both visual correction and component ablation.",
+      "scope_or_issue": "The ground-truth indirect-radiance panel is explicitly unavailable. Appearance and proxy errors do not independently identify every physical property; removing gradients is a computational ablation, not direct causal evidence about nature."
+    }
+  ],
+  "transferable_lesson": "Use an observable failure, a supervision diagram and a matched ablation to carry one argument across introduction, method and results. Keep adaptation cost distinct from rendering latency.",
+  "limits": "Complete Abstract/Introduction pp1–2 and method/ablation text pp5–6,9 read; Figures2,5,6 inspected. No rendering reproduction or complete benchmark audit; author version accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2603.01491v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Radiometrically Consistent Gaussian Surfels for Inverse Rendering",
+  "source_kind": "author version; accepted final text not verified"
+}

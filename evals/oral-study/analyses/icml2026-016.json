@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-016",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Scientific discovery requires causal thinking; existing evaluations omit observational pitfalls. Interactive games with hidden mechanisms create controlled tests, revealing failures across evaluated agents.",
+  "introduction_argument": "Research automation successes establish interest, then historical confounding examples distinguish executing research tasks from discovering mechanisms. A direct capability question motivates SCM-governed games. Budgeted interventions, censored observations, and explanation scoring are introduced as complementary requirements, followed by scenario breadth and failure findings.",
+  "decisive_connection": "Known simulator mechanisms permit deliberate misleading correlations and evaluation of explanations, so a lucky final design need not be mistaken for causal understanding.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can a plausible association mislead an agent?",
+      "visual_design": "Three illustrated columns contrast observed correlation, naive action, and experiment-informed action with opposing outcomes.",
+      "text_relationship": "Supplies the motivating intuition before the benchmark description.",
+      "scope_or_issue": "A medical analogy, not measured evidence or the actual game."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What hidden mechanism makes the games deceptive?",
+      "visual_design": "Two scenario panels connect signal emission or deployment zones to contrasting outcomes using spatial diagrams and check/cross markers.",
+      "text_relationship": "Grounds the SCM discussion in concrete scenario mechanisms.",
+      "scope_or_issue": "Does not depict all causal variables; structural equations remain in the appendix."
+    }
+  ],
+  "transferable_lesson": "Explain why task success alone misses the target capability, then introduce a second evidence channel that addresses that ambiguity.",
+  "limits": "Full Abstract/Introduction; pages 3–5 and 8 read. Figures 2 and 4–12 caption/selected-text only; appendices unreviewed. Game performance and rubric judgments are bounded proxies for scientific discovery; judge agreement alone cannot establish rubric validity.",
+  "title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+  "pdf_sha256": "5c618e02213a4e8384b991cf1b7d03e4316ae0501eb6d58c0d6ee8c5cc495fb9",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26l/chen26l.pdf",
+  "inventory_title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+  "source_kind": "official proceedings PDF"
+}

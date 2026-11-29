@@ -1,0 +1,82 @@
+{
+  "id": "rss2026-182",
+  "title": "ELVIS: Ensemble-Calibrated Latent Imagination for Long-Horizon Visual MPC",
+  "pdf_sha256": "51c3954c509e7596705b8597cd16f5a371a9bbf4030bd2314e699de43c023dd2",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long latent rollouts suffer branching futures and accumulated error; mixture proposals preserve alternatives while critic-gated returns regulate distant predictions; visual-control and sand-spraying results test the combination.",
+  "introduction_argument": "The introduction first establishes world-model efficiency, then explains why short MPC horizons and stacked observations fail under occlusion. Recurrent belief tracking supplies memory; multimodal search and shared uncertainty-dependent returns address two remaining long-horizon weaknesses.",
+  "decisive_connection": "The same modulated return trains the policy/value prior and scores candidate plans, aligning imagined learning with online trajectory selection.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What memory supports planning when images are incomplete?",
+      "visual_design": "Repeated latent-state blocks align observations, recurrence, actions, reconstructions, rewards, and value icons; a legend defines arrows and symbols.",
+      "text_relationship": "The preliminary RSSM equations supply the exact recurrent belief represented by the diagram.",
+      "scope_or_issue": "This establishes the inherited world-model substrate, not the distinctive mixture planner alone."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which components sustain aggregate learning gains?",
+      "visual_design": "Four learning curves share axes; shaded 95% intervals and separate markers distinguish removed components.",
+      "text_relationship": "Section V-A relates horizon, uncertainty, and mixture ablations to the original failure mechanisms.",
+      "scope_or_issue": "Averages over fourteen tasks and five seeds do not establish every task benefits equally."
+    }
+  ],
+  "transferable_lesson": "Give memory, proposal diversity, and return reliability distinct explanatory jobs, then ablate those same jobs.",
+  "limits": "Soft truncation changes return propagation within a fixed horizon. UCB combines value and disagreement, not a calibrated model-error bound. Hardware evidence comprises five trials per method using geometric heightmaps; raw scene images are illustrative. Dense rewards and additional planning compute limit scope.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "8"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "2",
+      "6",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2",
+    "6",
+    "7"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p182.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p182.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p182.pdf",
+  "inventory_title": "ELVIS: Ensemble-Calibrated Latent Imagination for Long-Horizon Visual MPC",
+  "source_kind": "official proceedings PDF"
+}

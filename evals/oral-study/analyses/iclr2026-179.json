@@ -1,0 +1,83 @@
+{
+  "id": "iclr2026-179",
+  "title": "Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
+  "pdf_sha256": "40238586bafa3a24d1ab1b21a059f13dbab7732bcc30dec82e8de176da039df3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long-video drift is attributed to clean-training versus corrupted-inference inputs. Error-recycling fine-tuning injects, estimates, stores, and reuses model errors, with consistent, creative, and conditional evaluations.",
+  "introduction_argument": "The introduction contrasts drift mitigation with error correction. Restoration models motivate training on degraded inputs; predictive and cross-clip errors explain why the mismatch compounds. A replay bank supplies realistic perturbations without adding inference modules.",
+  "decisive_connection": "The opening analogy predicts resistance to accumulating corruption; length-dependent quality curves directly test that consequence over a finite horizon.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why should restoration-style training improve autoregressive generation?",
+      "visual_design": "Three matched columns compare generation, restoration, and SVI through input assumptions, train/test differences, and capability checks.",
+      "text_relationship": "The introduction uses this comparison to motivate recycling self-generated errors rather than only changing sampling.",
+      "scope_or_issue": "The categorical checks simplify a comparative argument; they do not prove that the train/test mismatch disappears entirely."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does quality deteriorate as generation continues?",
+      "visual_design": "Four line charts share frame-count positions and method colors while separating subject/background consistency and aesthetic/image quality.",
+      "text_relationship": "Section 5.2 uses the nearly level SVI curves to support drift resistance.",
+      "scope_or_issue": "The plotted range is 800–4000 frames, so stable measured curves cannot establish infinite-duration quality."
+    }
+  ],
+  "transferable_lesson": "Choose a result axis that exposes the claimed failure process over time, and retain the measured horizon when interpreting an ambitious title.",
+  "limits": "October 2025 preprint matches identity; final equivalence unverified. Figure 6 additionally viewed. Metrics and selected frames are finite evidence; scene-changing and single-scene variants have different objectives, so consistency alone does not establish narrative quality.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=X96Ei9n34a",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.09212v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.09212v1",
+  "author_version_updated": "2025-10-10T09:45:46Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6"
+    ],
+    "visually_inspected_pages": [
+      2,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.09212v1",
+  "inventory_title": "Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
+  "source_kind": "author version; accepted final text not verified"
+}

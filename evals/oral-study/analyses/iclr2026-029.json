@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-029",
+  "title": "Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "End of page 2; Section 2 Related Work begins page 3."
+  },
+  "abstract_progression": "Medical time series need temporal and channel structure; a biological centralization analogy motivates core-token aggregation, then dual tokenization and classification/efficiency results.",
+  "introduction_argument": "Applications establish importance; temporal/channel distinctions organize prior limitations. The authors turn shared biological origins into a proposed mismatch with dense attention, introduce a star communication pattern, then accommodate dataset-dependent tokenization.",
+  "decisive_connection": "A global aggregation-and-redistribution token makes the architectural proposal concrete. Biological origin supplies motivation, not evidence that learned attention necessarily loses synchronized patterns.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why change token communication?",
+      "visual_design": "Annotated EEG/ECG traces distinguish within-channel time from across-channel relationships; organ-centered arrows lead to matched triangular versus star token graphs.",
+      "text_relationship": "The introduction maps each panel onto one step of its rationale.",
+      "scope_or_issue": "Equal graph connectivity is not equal attention weight; the caption's equality language overstates the comparison."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the replacement improve efficiency and noise tolerance?",
+      "visual_design": "Accuracy/time bubbles encode memory; four matched curves cross embedding type with attention mechanism under increasing noise.",
+      "text_relationship": "Caption specifies datasets, batch size, and single-channel Gaussian perturbation; body interprets robustness through centralized communication.",
+      "scope_or_issue": "Channel tokenization dominates much of the robustness separation. Curves lack uncertainty and do not establish biological fidelity or general clinical robustness."
+    }
+  ],
+  "transferable_lesson": "Connect an analogy to an operational change, then choose comparisons that can distinguish the proposed mechanism from accompanying representation choices.",
+  "limits": "Complete abstract/introduction; method and relevant result text read. Figures 2,3,5 caption-only. Five medical datasets plus activity benchmarks; no clinical outcome validation. Author PDF arXiv v2, accepted-final identity unverified.",
+  "pdf_sha256": "7fb222a29109910f76ce659a8c6358f50c66a0ec64ac0d339021a6d955827e6d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2602.18473",
+  "inventory_title": "Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series",
+  "source_kind": "author version; accepted final text not verified"
+}

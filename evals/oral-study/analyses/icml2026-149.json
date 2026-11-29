@@ -1,0 +1,38 @@
+{
+  "id": "icml2026-149",
+  "abstract_intro_pages": [
+    1
+  ],
+  "abstract_progression": "Particle filtering handles nonlinear systems but scales poorly. Pretrained diffusion emulators make an otherwise difficult fully adapted proposal practical, with demonstrations extending to atmospheric states.",
+  "introduction_argument": "Simulation progress leaves initial-state uncertainty unresolved, especially for chaotic dynamics. After explicitly defining filtering using past and current observations, the opening connects available generative transitions to an established particle-filter variant.",
+  "decisive_connection": "Observation-conditioned diffusion supplies the proposal that classical solvers cannot readily sample. Practical posterior moment matching, mean-based weight approximation, and effective-sample-size inflation introduce approximations and bias, so theoretical exactness of ideal particle filters should not be transferred wholesale to this implementation.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does the proposal reduce the required ensemble size?",
+      "visual_design": "Logarithmic particle counts and RMSE curves compare six methods on Lorenz dynamics.",
+      "text_relationship": "The low FA-APF curve supports the claimed advantage at fixed particle count.",
+      "scope_or_issue": "Thirty-two runs are averaged without displayed uncertainty; equal particle counts need not mean equal compute."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the argument survive atmospheric scale and uneven observations?",
+      "visual_design": "Aligned wind maps compare reference, filtered, and unconditional ensembles; two error plots distinguish observation regimes.",
+      "text_relationship": "Qualitative preservation accompanies lower errors, while realistic observations visibly degrade more than idealized coverage.",
+      "scope_or_issue": "Maps lack a color scale. Observations are simulated from ERA5; filtering receives ongoing information unavailable to unconditional forecasts."
+    }
+  ],
+  "transferable_lesson": "Use a small-system scaling study and a large-system stress test to connect mathematical opportunity to practical scope.",
+  "limits": "Complete opening and main text read. Figure 2 caption/body only; appendix unverified. Training-free means no additional emulator training. Atmospheric evidence does not establish operational superiority or uniformly calibrated posterior uncertainty.",
+  "title": "Training-Free Bayesian Filtering with Generative Emulators",
+  "pdf_sha256": "846cd9a5db417e33c4e0cd11eb7b0c056568ec80250cd6f677d9181af6c7c0cb",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/savary26a/savary26a.pdf",
+  "inventory_title": "Training-Free Bayesian Filtering with Generative Emulators",
+  "source_kind": "official proceedings PDF"
+}

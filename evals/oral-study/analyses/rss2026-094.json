@@ -1,0 +1,83 @@
+{
+  "id": "rss2026-094",
+  "title": "High Fidelity Capture, Reconstruction, and Transfer of Human Demonstrations for Robot-Assisted Bathing",
+  "pdf_sha256": "0c41c35f95271574ba0e869bcda8b89fba9f60a1758e69ea5220680193c8e3f2",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from bathing-assistance need to the difficulty of capturing sustained interaction, proposes contact regions as a common primitive, and follows the resulting dataset into hand design, control, and mannequin transfer.",
+  "introduction_argument": "The introduction establishes care demand, then explains why idealized bathing metrics omit caregiver motion, adaptation, contact evolution, and pressure. The proposed capture/reconstruction pipeline answers that missing observational basis; downstream design and retargeting demonstrate its usefulness at multiple system levels.",
+  "decisive_connection": "Contact regions connect what clinicians physically do with both a corrected digital reconstruction and a realizable robot interaction.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does observing clinicians lead to robot bathing?",
+      "visual_design": "Four labeled stages connect human photographs, reconstructed bodies, a soft hand/robot model, and mannequin deployment.",
+      "text_relationship": "The neighboring contribution list names the artifacts and transfer methods represented by those transitions.",
+      "scope_or_issue": "The final photographs depict a mannequin, preserving the deployment boundary."
+    },
+    {
+      "id": "5",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why is ordinary motion reconstruction insufficient?",
+      "visual_design": "Matched upper/lower film strips expose finger contortion and hand-body gaps through the same bathing motion.",
+      "text_relationship": "Section III-B diagnoses gloved-capture mismatch, then introduces joint-constrained shape matching and tactile-contact matching.",
+      "scope_or_issue": "The comparison explains a failure mode; it is not itself an aggregate accuracy statistic."
+    }
+  ],
+  "transferable_lesson": "Show the concrete artifact that makes a proposed representation necessary, then follow that representation through its downstream uses.",
+  "limits": "Same-page Figure 6 was inspected. Human capture involved able-bodied adults; robotic transfer was on a mannequin, not demonstrated clinical safety. Other selected captions do not establish visual review.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p094.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p094.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p094.pdf",
+  "inventory_title": "High Fidelity Capture, Reconstruction, and Transfer of Human Demonstrations for Robot-Assisted Bathing",
+  "source_kind": "official proceedings PDF"
+}

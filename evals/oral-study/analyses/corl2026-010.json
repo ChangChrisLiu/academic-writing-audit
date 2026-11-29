@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-010",
+  "title": "Driving, Fast or Slow? Neuro-Symbolic Guidance for Motion Prediction in Multi-Modal Ground Mobility",
+  "pdf_sha256": "4f686e4909df2c08096b428bdd9b675e939a1efb29c73edb198063e12af877a6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Seven sentences move from motion prediction and absent explicit norms to a symbolic module, coding pipeline, streaming inference, learned confidence and a generic improvement claim. The gate has a clear reason, but the ending would benefit from specifying the actual forecasting endpoint.",
+  "introduction_argument": "Introduction pp.1–2 starts with traffic rules but widens twice to general social systems before returning to candidate reweighting and trust gating. This detour weakens narrowing. The useful local chain is uncertain compliance information, existing candidate trajectories, and selective reweighting when rules are informative.",
+  "decisive_connection": "Rules need not describe actual behavior, so a learned gate is part of the prediction mechanism; ungated fusion and gate-transfer ablations directly test this dependency.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do rules influence a frozen predictor?",
+      "visual_design": "Coder/judge/compiler loop feeds probabilistic compliance and learned gating beside an existing prediction path.",
+      "text_relationship": "Shows that the method changes candidate weights, not trajectory geometry.",
+      "scope_or_issue": "Formal executability and an LLM judge do not guarantee correct legal semantics."
+    },
+    {
+      "id": "2/Table1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What improves and what is validated?",
+      "visual_design": "Code-quality radar and per-class forecasting metrics.",
+      "text_relationship": "Separates program-generation quality from downstream outcomes.",
+      "scope_or_issue": "bMinADE improves broadly but other metrics have regressions; Table1 overall differences do not exactly match prose/Table2 values."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where are gains concentrated?",
+      "visual_design": "Smoothed change versus backbone-error percentile.",
+      "text_relationship": "Connects small overall gains to larger conditional high-error gains.",
+      "scope_or_issue": "Prediction error tails are not measured downstream collision or planner risk."
+    },
+    {
+      "id": "4–5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How are probabilities changed in an example and selected population?",
+      "visual_design": "Trajectory heatmaps followed by class/backbone conditional densities.",
+      "text_relationship": "Example makes reweighting visible; distributions characterize gate-fired cases.",
+      "scope_or_issue": "Heatmap color scales differ. Conditioning on gate firing cannot establish that abstention leaves other cases intact."
+    },
+    {
+      "id": "Tables2–3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Is gating necessary and transferable?",
+      "visual_design": "Always-fuse, shuffled and oracle controls plus cross-backbone transfer matrix.",
+      "text_relationship": "Shows harmful unconditional fusion and need for backbone-specific fitting.",
+      "scope_or_issue": "Plug-and-play does not mean training-free; fusion6060Hz is not full reasoning1.86Hz."
+    }
+  ],
+  "transferable_lesson": "Keep an introduction inside the problem it can test, and carry population, conditioning and component cost into visual claims.",
+  "limits": "October2026 v2 author version. Complete abstract/Introduction pp.1–2, methods/results pp.3–9 read; selected figures/tables pp.3,6–9 viewed. No legal-rule, statistical-code or safety-performance validation performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2606.15251",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Driving, Fast or Slow? Neuro-Symbolic Guidance for Motion Prediction in Multi-Modal Ground Mobility",
+  "source_kind": "author version; accepted final text not verified"
+}

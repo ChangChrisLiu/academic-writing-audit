@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-118",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract motivates deployment-scale rare behavior and offers a complete analysis workflow spanning sampling, probability estimation, and error analysis rather than another generation-quality benchmark.",
+  "introduction_argument": "The Introduction separates defining an event, estimating its frequency, and exploring its structure. TinyStories deliberately occupies a tractable middle ground between a solvable toy and an expensive frontier model; readability and completion likelihood provide concrete observables without pretending to measure safety directly.",
+  "decisive_connection": "Biased transition-path sampling reaches tail completions; MBAR reweighting estimates their original-model frequencies. Exploration then reveals repetitive high-readability-score text, showing why an observable’s numerical extremity requires semantic inspection.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are rare completions sampled while holding the prompt fixed?",
+      "visual_design": "Colored proposed text edits distinguish acceptance and rejection beside a stepwise observable trace and cumulative average.",
+      "text_relationship": "The example makes the Markov-chain state a complete response, not a token-generation timestamp.",
+      "scope_or_issue": "Rejected steps repeat states; samples are correlated and cannot be treated as independent completions."
+    },
+    {
+      "id": "Figure 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does reweighting recover tails inaccessible to direct sampling?",
+      "visual_design": "Raw counts sit above log-density estimates; direct and MBAR curves overlap centrally but separate in sparsely sampled tails.",
+      "text_relationship": "The layout distinguishes sampling enrichment from estimated original probabilities.",
+      "scope_or_issue": "Wide extreme-tail intervals remain visible; shaded training rarity is observable-level rather than a comprehensive OOD definition."
+    }
+  ],
+  "transferable_lesson": "Separate event discovery from prevalence estimation, and make uncertainty part of the central result.",
+  "limits": "Full opening and relevant main text read; Figures 2, 4–5 captions/body only. Fixed prompt, 100-token completions, capped readability and imperfect chain convergence restrict extrapolation; frontier deployment remains prospective.",
+  "title": "Rare Event Analysis of Large Language Models",
+  "pdf_sha256": "64cc018de0e8d1c8243f9b44a8541e77ef460196accb6637a96a4ad0c3e6eb90",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dorman26a/dorman26a.pdf",
+  "inventory_title": "Rare Event Analysis of Large Language Models",
+  "source_kind": "official proceedings PDF"
+}

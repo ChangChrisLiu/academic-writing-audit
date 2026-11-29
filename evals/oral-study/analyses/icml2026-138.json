@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-138",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies a missing Bayesian connection for SVRG, derives it through posterior correction, and uses richer posterior families to generate Newton-like and scalable adaptive extensions. It emphasizes conceptual unification more than experimental detail.",
+  "introduction_argument": "Historical variance-reduction work establishes the gap. Posterior correction is introduced as knowledge transfer, making old-gradient replacement interpretable as adaptation. Full and diagonal Gaussians then motivate Hessian corrections and IVON variants. The opening candidly distinguishes convex acceleration from deep-learning results that improve per-step progress without runtime gains.",
+  "decisive_connection": "Natural-parameter updates transfer correction to both gradients and curvature. Recovering ordinary SVRG additionally replaces posterior expectations by evaluation at the mean; isotropic covariance alone is insufficient.",
+  "figures": [
+    {
+      "id": "Figures 1–2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does the Bayesian algorithm generalize SVRG, and where is acceleration visible?",
+      "visual_design": "Line-aligned pseudocode isolates substitutions and red update differences; dataset curves use gradient counts, refresh bands and a full-batch reference.",
+      "text_relationship": "The algorithm correspondence carries the central derivation; logistic-regression plots demonstrate its practical consequence.",
+      "scope_or_issue": "The caption's special-case statement needs the theorem's zero-noise approximation."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does better progress per update mean cheaper deep learning?",
+      "visual_design": "Paired plots reuse colors while changing horizontal units from steps to gradients or examples.",
+      "text_relationship": "The apparent advantage shrinks under matched computation, supporting the explicit negative efficiency finding.",
+      "scope_or_issue": "No uncertainty bands; megabatch evaluation intervals are disclosed in the caption."
+    }
+  ],
+  "transferable_lesson": "A paired change of horizontal denominator can make an important limitation immediately visible without undermining the conceptual contribution.",
+  "limits": "Full opening/main text read; Figure 3 caption/body-only; appendix derivations and figures not fully inspected.",
+  "title": "SVRG and Beyond via Posterior Correction",
+  "pdf_sha256": "e358d037234ea08a2c39cd05cc72f4deb3f9fc855b3bde1fefc000132b2c066c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/daheim26a/daheim26a.pdf",
+  "inventory_title": "SVRG and Beyond via Posterior Correction",
+  "source_kind": "official proceedings PDF"
+}

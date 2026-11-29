@@ -34,6 +34,15 @@
         "skills/scientific-story-audit/references/abstract-introduction-logic.md",
         "skills/academic-writing-audit/references/abstract-introduction-logic.md"
       ]
+    },
+    {
+      "source": "shared/figure-argument.md",
+      "targets": [
+        "skills/figure-caption-audit/references/figure-argument.md",
+        "skills/research-manuscript-writing/references/figure-argument.md",
+        "skills/scientific-story-audit/references/figure-argument.md",
+        "skills/academic-writing-audit/references/figure-argument.md"
+      ]
     }
   ]
 }

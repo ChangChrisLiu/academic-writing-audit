@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-037",
+  "title": "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free",
+  "pdf_sha256": "d91e10f09397010b124a29be3c26ba2782cc2026472c3156f3aba5e99a40eb8b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Widespread gating but limited isolation of its effects motivates controlled variants. The abstract identifies a simple effective location, then stability and mechanistic findings; release/adoption statements and repeated experiment-scope language dilute the ending.",
+  "introduction_argument": "A specific confound in prior architectures motivates disentangling gating from routing and sparse attention. A single-expert example makes that confound concrete. Position/variant comparisons lead to nonlinearity and input-dependent sparsity, then attention behavior and a practical recommendation.",
+  "decisive_connection": "If the gain remains without expert selection, routing alone cannot explain it; gate location and behavior must be investigated separately.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where is the intervention and what changes?",
+      "visual_design": "Gate locations on a common attention graph align with baseline-referenced metric bars and smoothed loss curves.",
+      "text_relationship": "Integrates experimental design, downstream effect and training stability.",
+      "scope_or_issue": "Truncated axes and smoothing require labels; the 0.265 PPL bar is more precise than the introduction’s approximate 0.2 description."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does attention still concentrate on the first token?",
+      "visual_design": "Layer-wise first-token proportions and matched attention heatmaps compare baseline/gated models.",
+      "text_relationship": "Makes the claimed behavioral mechanism observable.",
+      "scope_or_issue": "Mean first-token mass falls from 46.7% to 4.8%, not literally zero; attention-sink-free denotes reduced pathological concentration, not absent attention."
+    },
+    {
+      "id": "Figure 3 and Table 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which gate properties track improved behavior?",
+      "visual_design": "Matched distribution histograms accompany intervention-specific outcomes and activation statistics.",
+      "text_relationship": "Separates location, head sharing, input dependence and score sparsity.",
+      "scope_or_issue": "Sigmoid values are generally nonzero; near-zero or threshold sparsity is distinct from exact structural sparsity, and association alone is not a full causal account."
+    }
+  ],
+  "transferable_lesson": "A concrete counterexample to a prevailing explanation can supply the opening gap. Follow it with discriminating interventions, while keeping measured reductions distinct from absolute labels.",
+  "limits": "Complete abstract/introduction pp.1–2 and related mechanism passages pp.3,8 read; Figures 1–3 and Table 4 viewed. Full model training, appendix and release claims not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/904e89bb4e632e75fb47f093b620b257-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free",
+  "source_kind": "official proceedings PDF"
+}

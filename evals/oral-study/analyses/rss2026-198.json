@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-198",
+  "title": "Continuum Robot Modeling with Action Conditioned Flow Matching",
+  "pdf_sha256": "b8f71a2ad955359f5dbc520be8840de2379efc010289949bf3dad7b7bf83d534",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract defines steady-state shape prediction, describes hardware/data collection and conditional flow matching, then separates simulation, hardware, and payload evaluations.",
+  "introduction_argument": "The Introduction motivates dense observed geometry through the calibration burden of mechanics models and the information lost by sparse shape coordinates. It explicitly defines flow time as generative transport, preventing confusion with physical deformation.",
+  "decisive_connection": "The prediction target is the settled observed shape under an actuation condition, which determines both supervision and evaluation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is learned from the physical robot?",
+      "visual_design": "Hardware capture feeds paired command/point-cloud collections, then a conditioned noise-to-shape model.",
+      "text_relationship": "The caption specifies task-independent collection; the opening limits queried actions to the studied design family and range.",
+      "scope_or_issue": "The diagram does not imply unseen-morphology transfer."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where do reconstruction methods differ?",
+      "visual_design": "A six-column comparison repeats simulated and real robot configurations across methods and ground truth.",
+      "text_relationship": "The results identify distal diffusion and thin-body reconstruction failures; tables quantify geometric error.",
+      "scope_or_issue": "The displayed proposed architecture is selected by validation error, and grayscale/color differences are not the geometric metric."
+    }
+  ],
+  "transferable_lesson": "Define the modeled quantity before presenting an impressive generative pipeline, and keep the result grid aligned with that definition.",
+  "limits": "Real evidence covers two- and three-module robots. Five-module and scalar gravity-aligned payload tests are simulated. Contact, transient dynamics, unknown loads, and unseen designs are outside the demonstrated scope.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      4,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p198.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p198.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p198.pdf",
+  "inventory_title": "Continuum Robot Modeling with Action Conditioned Flow Matching",
+  "source_kind": "official proceedings PDF"
+}

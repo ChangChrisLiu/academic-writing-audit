@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-040",
+  "title": "EditBench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Opening paragraph page 3 before Section 2 Related Work."
+  },
+  "abstract_progression": "An emerging editing interaction lacks realistic evaluation; collected instructions and context yield a multilingual benchmark, followed by model difficulty and context-sensitive performance.",
+  "introduction_argument": "Concrete edit requests distinguish editing from generation. Artificial task sources and costly live voting motivate a reusable benchmark. Collection provenance then supports three dimensions of realism before model/category/context findings establish what the benchmark reveals.",
+  "decisive_connection": "Developer intent resides partly in highlighted code and cursor location, so evaluation must preserve the interaction context used to interpret instructions and construct tests.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What information enters an edit task, and what counts as success?",
+      "visual_design": "Instruction/context card leads to a code diff and named test checklist; one failing test visibly makes overall task success fail.",
+      "text_relationship": "The introduction invokes this task definition; construction text explains human-written, independently reviewed tests.",
+      "scope_or_issue": "The diagram includes cursor position, but main evaluations omit it after context ablations; realistic collection and evaluation configuration differ."
+    },
+    {
+      "id": "5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does aggregate performance hide differences across edit types?",
+      "visual_design": "Seven aligned model panels repeat four category colors and a shared vertical range, exposing different within-model profiles.",
+      "text_relationship": "The body contrasts bug fixing, modification, additions, and optimization.",
+      "scope_or_issue": "Bars start at 0.2 and show no uncertainty or category counts; selected models cannot substantiate all-model ranking claims."
+    }
+  ],
+  "transferable_lesson": "Connect benchmark realism to the information needed for task interpretation, then report collection, curation, evaluation inputs, and scoring separately.",
+  "limits": "Full abstract/introduction and construction/results read. Figures 2–4,6–15 caption-only. 540 includes translations; source reports 109 core tasks and inconsistent Polish/Portuguese lists. November 2025 preprint; accepted-final equivalence unverified.",
+  "pdf_sha256": "a8fecf8cd375ffb0c9b6cb132de93c2521fedb95215f5aee3876f15cbc230888",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2511.04486",
+  "inventory_title": "EditBench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits",
+  "source_kind": "author version; accepted final text not verified"
+}

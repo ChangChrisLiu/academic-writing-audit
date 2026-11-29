@@ -1,0 +1,84 @@
+{
+  "id": "rss2026-210",
+  "title": "LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion",
+  "pdf_sha256": "8a3ee7abc2688a54f8ea57ac47e55c4efab05150380e43b8bcd645210cd2190a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Behavior cloning leaves mixed-quality interaction knowledge unused. Role-specific objectives, standardized heterogeneous data, DINO-space prediction, and multimodal architecture together enable scaling latent dynamics and policy learning.",
+  "introduction_argument": "The introduction identifies three linked barriers: treating unequal data alike, fragmented representations, and appearance-heavy prediction. It assigns each proposed ingredient to a barrier before arguing for broader data use through manipulation results.",
+  "decisive_connection": "Noisy actions can teach consequences without becoming action targets. This distinction connects the data-ingestion story to objective ablations and mixed-quality finetuning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can different data qualities contribute to one model?",
+      "visual_design": "Three source bands feed task objectives and a latent-model center, then branch to manipulation categories and compact comparisons.",
+      "text_relationship": "The caption and introduction connect data roles, representation, scale, and deployment evidence in one narrative.",
+      "scope_or_issue": "Compact result bars summarize different evaluations; they are not a common controlled comparison."
+    },
+    {
+      "id": "10",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does scaling work because data roles and objectives are matched?",
+      "visual_design": "Objective-specific error curves accompany model-size bubbles across increasing data hours and changing source composition.",
+      "text_relationship": "Section V-C defines held-out Agibot action L1 error and interprets degradation of policy-only training with lower-quality data.",
+      "scope_or_issue": "Data quantity and composition change together; prediction error is a proxy, not robot success."
+    }
+  ],
+  "transferable_lesson": "Give heterogeneous inputs explicit learning roles, then test the promised benefit where an added data source would otherwise hurt.",
+  "limits": "Hardware comparisons use differing usable finetuning subsets; Table IV separately tests adding low-quality trajectories. Its ten-point gain is percentage points. Figures 8–9 were also viewed; latent forecasts do not independently prove causal understanding. Frozen DINO features and predominantly egocentric views limit scope.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "11",
+      "12"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "10",
+      "8",
+      "9"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "10"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "8",
+    "9"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p210.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p210.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p210.pdf",
+  "inventory_title": "LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion",
+  "source_kind": "official proceedings PDF"
+}

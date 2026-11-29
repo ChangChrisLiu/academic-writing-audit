@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-131",
+  "title": "Learning to Localize Reference Trajectories in Image-Space for Visual Navigation",
+  "pdf_sha256": "bf9dab8d11104c2dfe92bdfbf22c295ea0b8a255dcc0bfdb28da9072aa8bca19",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "LoTIS replaces embodiment-specific actions with image-space trajectory localization. Cross-trajectory training supports camera changes and backward traversal, while downstream planners convert guidance into motion.",
+  "introduction_argument": "The Introduction connects three limitations—action-space dependence, same-trajectory training, and brittle subgoal selection—to one representation change. Predicting every reference pose permits both new training pairs and flexible controllers.",
+  "decisive_connection": "The representation is consequential because it changes what supervision is possible, not merely the coordinates of a policy output.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can one recorded route guide different robots and travel directions?",
+      "visual_design": "Reference images form a spatial sequence, with projected colored points and forward/backward arrows feeding a local-planning box.",
+      "text_relationship": "The caption names position, distance, and visibility outputs; the Introduction explains their controller-independent role.",
+      "scope_or_issue": "The spatial arrangement is explanatory; deployment references are unposed RGB sequences."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does distance from the route reveal the proposed subgoal bottleneck?",
+      "visual_design": "Paired plots align relative success and baseline localization accuracy against initial distance, retaining method colors.",
+      "text_relationship": "The body defines localization as retrieving the nearest reference image and connects its decay to navigation failure.",
+      "scope_or_issue": "LoTIS is absent from the discrete-localization panel because it solves a different prediction problem."
+    }
+  ],
+  "transferable_lesson": "Connect a new output interface to the training examples it enables, then evaluate the specific failure avoided.",
+  "limits": "Navigation still needs visual overlap and a controller. The best rates add obstacle avoidance; drone MPPI additionally uses predicted depth. Relative curves should not be read as absolute success rates.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p131.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p131.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p131.pdf",
+  "inventory_title": "Learning to Localize Reference Trajectories in Image-Space for Visual Navigation",
+  "source_kind": "official proceedings PDF"
+}

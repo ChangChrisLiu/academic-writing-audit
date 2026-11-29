@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-069",
+  "title": "MetaSpectra+: A Compact Broadband Metasurface Camera for Snapshot Hyperspectral+ Imaging",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "States two operating modes, explains independently controlled optical channels, contrasts bandwidth/compactness with prior systems, and ends with prototype outputs from one exposure.",
+  "introduction_argument": "Chromatic aberration limits multifunctional metasurfaces. Separating refractive image formation from metasurface splitting, then compensating dispersion in a second layer, permits broader bandwidth and lower F-number. Achromatic channels supply either exposure bracketing or orthogonal polarization measurements.",
+  "decisive_connection": "The same controlled channel diversity supports spectral reconstruction plus another modality; the extra output follows from physical channel roles rather than an unconstrained software inference.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which optical trade-off is the design trying to improve?",
+      "visual_design": "A hybrid optical schematic sits beside bandwidth-versus-F-number points for prior systems.",
+      "text_relationship": "Connects the two-layer rationale to an explicit comparison space.",
+      "scope_or_issue": "The scatter does not encode compactness or reconstruction quality; those require separate measurements."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do real captures recover the promised complementary signals?",
+      "visual_design": "Scene/measurement/reconstruction columns align with reference spectral slices and sampled spectra; HDR rows and a polarization case expose different outputs.",
+      "text_relationship": "Checks spatial detail and spectral behavior together instead of displaying only attractive RGB reconstructions.",
+      "scope_or_issue": "Selected spectra are imperfect matches; tone mapping alone is insufficient evidence for dynamic-range accuracy."
+    }
+  ],
+  "transferable_lesson": "For computational imaging, show raw encoded measurements, reconstructed outputs and an independent reference in a common visual sequence.",
+  "limits": "Figures 2–4 caption starts only. Demonstrated band is 450–700 nm. HDR and polarization are reconfigured modes, not all outputs simultaneously; two orthogonal channels yield horizontal–vertical polarization contrast, not full polarimetry. Supplement uninspected.",
+  "pdf_sha256": "b6990cd5a4466c3db52b0268d67c6143ca4f258bb76b52a95e559459eefba376",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_MetaSpectra_A_Compact_Broadband_Metasurface_Camera_for_Snapshot_Hyperspectral_Imaging_CVPR_2026_paper.pdf",
+  "inventory_title": "MetaSpectra+: A Compact Broadband Metasurface Camera for Snapshot Hyperspectral+ Imaging",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-053",
+  "title": "Learning Linear Attention in Polynomial Time",
+  "pdf_sha256": "0c0d960f7c843dcf8722ea33bf19b8571578d0635570b163614045d75bbe86d8",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Expressivity does not settle learnability. A polynomial learning result leads to its kernel reformulation, a separate identifiability certificate and synthetic validation. Seven sentences establish both results, but the generic closing gap claim repeats the opening instead of sharpening the answer.",
+  "introduction_argument": "Prior expressivity and distribution-dependent learning results motivate learning a specified attention class efficiently. A cubic feature map and matrix relaxation provide the constructive idea. A second question then distinguishes fitting data from recovering a computation beyond those inputs.",
+  "decisive_connection": "Efficient fitting and function identification are different achievements; each needs its own assumptions and evidence.",
+  "figures": [
+    {
+      "id": "Algorithm 1 and Theorem 2.2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does a nonconvex parameterization yield a polynomial learner?",
+      "visual_design": "Feature extraction, regression and SVD are followed by the class and theorem statement.",
+      "text_relationship": "Shows the constructive bridge rather than an architecture cartoon.",
+      "scope_or_issue": "The output may use up to d-squared heads; this is not a guarantee for a fixed small-head or multilayer softmax model."
+    },
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does adding heads help SGD on a realizable synthetic task?",
+      "visual_design": "Log-error trajectories separate head count, depth and full-transformer variants in two settings.",
+      "text_relationship": "Tests an optimization implication of the relaxation.",
+      "scope_or_issue": "Epochs are not wall-clock time; three-run standard errors and synthetic generators limit the scope."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the certificate track recovery of the same computation?",
+      "visual_design": "Eigenvalue-versus-feature-distance curve and rank-conditioned bars compare learners.",
+      "text_relationship": "Connects data identifiability to parameter equivalence classes.",
+      "scope_or_issue": "Distance is in polynomial coefficient space, not raw parameters or a direct language-task accuracy measure. SGD must reach empirical minima for the theorem to apply."
+    }
+  ],
+  "transferable_lesson": "Sequence related questions by what the previous answer leaves unresolved. Preserve model-class and realizability distinctions when compressing a theory abstract.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected theory/experiments pp.3–8 read; algorithm/theorem display and Figures 1–2 viewed. Proofs and universal-machine construction not fully audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e033b7666615284bba1db00f4f029322-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Learning Linear Attention in Polynomial Time",
+  "source_kind": "official proceedings PDF"
+}

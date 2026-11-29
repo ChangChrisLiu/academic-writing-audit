@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-067",
+  "title": "PlayerOne: Egocentric World Simulator",
+  "pdf_sha256": "3a7358f8aa0db6dcb7c3f1ff193a0f15410a0b7973a25f48add4f95129625a39",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A capability-first opening introduces egocentric motion-conditioned video generation, followed by training and two modules, then generic results and a promotional future-facing ending. The seven-sentence abstract would gain clarity by stating the control limitation and ending with measured alignment evidence.",
+  "introduction_argument": "World modeling narrows to realistic environments and human motion control, but broad gaming claims and a long implementation paragraph delay the central distinction. Part-specific control and scene reconstruction answer identifiable requirements; repeated contributions and guarantees overstate what selected video examples establish.",
+  "decisive_connection": "Human motion provides richer conditioning than directional commands, while preserving the surrounding scene remains a separate generation requirement.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What inputs produce an egocentric sequence?",
+      "visual_design": "Rows align an initial image, externally observed human motion and generated frames.",
+      "text_relationship": "Defines the input-output task concretely.",
+      "scope_or_issue": "Rendered frames are generated video, not physical interaction or a verified persistent world."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are motion and scene supervision combined?",
+      "visual_design": "Frozen/trainable icons and two expanded branches trace part-wise motion and point-map latents.",
+      "text_relationship": "Explains distinct controls and scene regularization.",
+      "scope_or_issue": "Ground-truth point maps are training-only; inference uses initial image and motion. This boundary needs explicit reading beyond arrows."
+    },
+    {
+      "id": "Figure 5 and Table 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which control pathways improve alignment?",
+      "visual_design": "Shared motion sequences accompany variant outputs and quantitative ablations.",
+      "text_relationship": "Links the motion decomposition to observable view and hand differences.",
+      "scope_or_issue": "Still frames cannot establish temporal quality; pose errors use estimates from reference videos."
+    },
+    {
+      "id": "Figures 6–7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do scene supervision and varying actions change the outputs as intended?",
+      "visual_design": "Repeated scenes compare reconstruction variants and different conditioning motions.",
+      "text_relationship": "Separates consistency and controllability.",
+      "scope_or_issue": "Selected examples do not guarantee unrestricted interaction or long-horizon scene persistence."
+    }
+  ],
+  "transferable_lesson": "Use aligned input-output examples to define a new generation task, then separate controllability from consistency evidence. Replace guarantees with the measured endpoint and disclose inference information.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant method/evaluation pp.3–9 read; Figures 1,2,5–7 viewed. Videos, latency implementation and exact Nymeria train/test sample separation not independently verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d607a260b3bc0b9a704a1a04dd64040a-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "PlayerOne: Egocentric World Simulator",
+  "source_kind": "official proceedings PDF"
+}

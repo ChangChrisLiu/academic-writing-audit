@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-065",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Fair rewards can still invite manipulated submissions. A hidden-validation Bayesian valuation is combined with semivalues to obtain truthful equilibrium, followed by budget and validation-availability relaxations and empirical checks.",
+  "introduction_argument": "Three questions organize the paper: make valuation truthful, preserve truthfulness while accounting for others' contributions, and accommodate practical constraints. This progression distinguishes fairness from honesty instead of treating a standard Shapley allocation as sufficient for both.",
+  "decisive_connection": "Log predictive likelihood on unknown validation data rewards truthful knowledge in expectation. Positive coalition weights preserve the incentive when sources share the Bayesian model and believe others submit draws from it. This yields a truthful equilibrium, not unconditional dominant-strategy honesty or guaranteed convergence to that equilibrium.",
+  "figures": [
+    {
+      "id": "Figure 4",
+      "page": 14,
+      "visually_inspected": true,
+      "reader_question": "Why are two properties needed?",
+      "visual_design": "A two-by-two matrix contrasts source-only versus coalition rewards and known versus hidden valuation information.",
+      "text_relationship": "The target cell combines the introduction's two missing ingredients.",
+      "scope_or_issue": "Hidden information alone is insufficient without the stated probabilistic assumptions."
+    },
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How sensitive is truthfulness to validation data?",
+      "visual_design": "Six strategy curves compare validation size and added noise with confidence shading.",
+      "text_relationship": "Noise-induced ranking reversals expose model-misspecification limits.",
+      "scope_or_issue": "Panel e repeats a validation-fraction axis despite its noise caption."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does coalition allocation preserve the incentive?",
+      "visual_design": "Three-source scatter distributions and mean bars compare six submission strategies.",
+      "text_relationship": "Truthful source-zero rewards are highest while other sources' values respond.",
+      "scope_or_issue": "A finite strategy set illustrates, rather than proves, the theorem."
+    }
+  ],
+  "transferable_lesson": "Organize a combined guarantee around the separate obstacles each ingredient resolves.",
+  "limits": "Figure 3 was text/caption-only; other appendix visuals and proofs unreviewed. Peer validation relaxes symmetry; budget truncation weakens strictness.",
+  "title": "Incentivizing Truthfulness and Collaborative Fairness in Bayesian Learning",
+  "pdf_sha256": "0bed3893143d5000f7214b690cc68f2dcd3e9363b2552001ab149c2a6c5bdc5e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sim26a/sim26a.pdf",
+  "inventory_title": "Incentivizing Truthfulness and Collaborative Fairness in Bayesian Learning",
+  "source_kind": "official proceedings PDF"
+}

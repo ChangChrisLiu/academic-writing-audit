@@ -1,0 +1,56 @@
+{
+  "id": "icml2026-166",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Submission growth establishes a capacity problem. The abstract advocates human-supervised AI assistance, assigns roles across stakeholders, identifies richer process data as the prerequisite, and frames experiments as illustrative support for a research agenda.",
+  "introduction_argument": "Workload and inconsistent outcomes motivate intervention. Existing feedback tools supply an initial precedent. The opening moves from a comprehensive assistance proposal to its distinctive bottleneck: current records capture outcomes more readily than reasons for score changes or objection resolution.",
+  "decisive_connection": "Assistants need links among manuscript claims, objections, rebuttals, and decisions to support auditable deliberation. However, poor rating prediction alone cannot distinguish missing supervision from model limitations; the benefit of richer traces remains a hypothesis requiring direct tests.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How variable are reviewer ratings?",
+      "visual_design": "Annual violin plots show per-submission rating standard deviations and medians.",
+      "text_relationship": "Dispersion motivates concern about consistency.",
+      "scope_or_issue": "Disagreement is not itself error; the plot does not isolate submission pressure as its cause."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How much discussion occurs?",
+      "visual_design": "Bars and four lines use three colored axes for silence, replies, and words.",
+      "text_relationship": "Interaction counts motivate assistance during rebuttal.",
+      "scope_or_issue": "They do not measure rebuttal influence; 2025 silence is below half despite the caption's majority claim."
+    },
+    {
+      "id": "Figure 3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Who receives assistance?",
+      "visual_design": "A central LLM connects role-colored author, reviewer, and chair stages.",
+      "text_relationship": "The cycle summarizes the proposed institution-wide workflow.",
+      "scope_or_issue": "Conceptual ecosystem, not a deployed system."
+    }
+  ],
+  "transferable_lesson": "Make a proposal's missing information explicit, then distinguish it from demonstrated effectiveness.",
+  "limits": "Complete opening/main text read; all main figures viewed. Tables read textually; appendices unverified. Source title differs from inventory; provenance recorded separately.",
+  "title": "Position: The AI Imperative: Scaling High-Quality Peer Review in Machine Learning",
+  "pdf_sha256": "9a1aa5fe0015277242cd341d05feb5f6d8665ff4851431118a98706da700f197",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "inventory_title": "Position: The AI Imperative: Scaling High-Quality Peer Review in Machine Learning",
+    "pdf_title": "Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem",
+    "proceedings_title": "Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem",
+    "proceedings_url": "https://proceedings.mlr.press/v306/wei26ak.html",
+    "retrieved_pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wei26ak/wei26ak.pdf",
+    "provenance": "Local official-proceedings source metadata and successful retrieval log checked; no online recheck."
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wei26ak/wei26ak.pdf",
+  "inventory_title": "Position: The AI Imperative: Scaling High-Quality Peer Review in Machine Learning",
+  "source_kind": "official proceedings PDF"
+}

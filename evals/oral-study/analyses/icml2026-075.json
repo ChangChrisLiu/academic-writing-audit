@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-075",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract challenges linguistic diversity as a sufficient training-data measure, introduces task-relevant feature coverage, and turns missing sparse-autoencoder features into synthesis targets before reporting downstream and cross-model gains.",
+  "introduction_argument": "The introduction moves from expensive long-tail collection to the inadequacy of model-agnostic variation, then contrasts checkpoint-specific gradients with interpretable feature targets. A distribution-gap argument motivates feature matching, while synthesis makes that metric actionable.",
+  "decisive_connection": "An anchor corpus defines relevant activated features absent from seed data. Strong/weak examples guide generation, and activation filtering retains candidates. Coverage counts feature presence rather than matching full feature distributions, so improving FAC is an empirical proxy for the theoretical KL objective, not its direct minimization.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How much post-training data buys comparable instruction-following performance?",
+      "visual_design": "A logarithmic dataset-size frontier pairs win rates with win-rate-per-thousand-sample bars.",
+      "text_relationship": "The highlighted two-thousand-sample point grounds the title's efficiency claim.",
+      "scope_or_issue": "MAGPIE results are imported from prior work; the ratio excludes SAE pretraining and anchor-corpus costs."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does a coverage deficit determine what to synthesize?",
+      "visual_design": "Overlapping distribution regions feed a covered/missing-feature split and a prompted generator.",
+      "text_relationship": "The diagram connects abstract distribution mismatch to operational feature targeting.",
+      "scope_or_issue": "The drawing omits contrastive-pair construction and activation filtering detailed in the method."
+    }
+  ],
+  "transferable_lesson": "Pair a data-efficiency headline with a mechanism that specifies which missing information each new sample should supply.",
+  "limits": "Read pages 1–7 and appendix page 26; other figures text/caption only. SAE training uses roughly 711,000 queries. Cross-model data transfer does not establish identical latent feature coordinates; proofs unverified.",
+  "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders",
+  "pdf_sha256": "3009b85990e897bd2bfb594e2aac59b327e9d6e62c5d8d96aa69e8419f2d1183",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26hl/li26hl.pdf",
+  "inventory_title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders",
+  "source_kind": "official proceedings PDF"
+}

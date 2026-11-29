@@ -1,0 +1,66 @@
+{
+  "id": "icml2026-004",
+  "title": "A Random Matrix Theory Perspective on the Consistency of Diffusion Models",
+  "pdf_sha256": "3cf684d9acd14e9e20ea59326385b9b856f938cb02b8d078ec12fd8eb161c0c7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A cross-split consistency observation leads to a linear explanation, finite-sample theory for bias and fluctuations, trajectory analysis, and bounded deep-network validation.",
+  "introduction_argument": "Diffusion consistency is contrasted with latent rotational freedom elsewhere. Its relevance to generalization motivates a Gaussian baseline. The approach then separates expectations, variability, mathematical extension, and empirical applicability.",
+  "decisive_connection": "Shared Gaussian statistics already reproduce much consistency, making empirical covariance variability a tractable object that predicts where disagreement occurs.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What must a theory explain?",
+      "visual_design": "Aligned same-seed faces and annotated distance-matrix blocks compare splits, architectures, Gaussian predictions, and neighbors.",
+      "text_relationship": "Establishes the phenomenon and baseline.",
+      "scope_or_issue": "Pixel similarity is the operational measure."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does finite data bias denoising?",
+      "visual_design": "Theory roadmap, spectral curves, and geometric face illustration connect equations to overshrinkage.",
+      "text_relationship": "Interprets noise renormalization.",
+      "scope_or_issue": "Asymptotic linear setting."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where do denoisers disagree?",
+      "visual_design": "Residual images and theory/empirical curves separate direction, input, and sample-size dependence.",
+      "text_relationship": "Unpacks variance factors.",
+      "scope_or_issue": "Residuals normalized for visibility."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Do predictions extend through sampling?",
+      "visual_design": "Four coordinated spectral/scaling panels.",
+      "text_relationship": "Tests sampling-map formulas.",
+      "scope_or_issue": "Linear numerical validation."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which predictions survive nonlinear models?",
+      "visual_design": "Sample grids, neighbor distributions, spectral plots, and seed scatter separate regimes.",
+      "text_relationship": "Tests qualitative transfer.",
+      "scope_or_issue": "Magnitude mismatch remains explicit."
+    }
+  ],
+  "transferable_lesson": "Organize each mathematical result around an observable consequence, then preserve that organization in validation figures.",
+  "limits": "Complete Abstract/Introduction and pages 1–8 read; all five main figures viewed. Appendix proofs/controls unreviewed. Fixed mean and high-dimensional approximations underpin theory; deep-net agreement is qualitative outside memorization.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26kf/wang26kf.pdf",
+  "inventory_title": "A Random Matrix Perspective on the Consistency of Diffusion Models",
+  "source_kind": "official proceedings PDF"
+}

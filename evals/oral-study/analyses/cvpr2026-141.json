@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-141",
+  "title": "Z-Order Transformer for Feed-Forward Gaussian Splatting",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "Slow per-scene optimization motivates feed-forward prediction, whose redundancy and quality limitations motivate serialization. Sparse attention and compression share Z-order representations, producing faster synthesis with fewer primitives.",
+  "introduction_argument": "Optimization cost leads to pixel-wise Gaussian proliferation, then voxel aggregation’s detail/resource tradeoff. Z-order grouping supplies a common basis for attention and compression; a related coverage heuristic addresses redundant dense input views.",
+  "decisive_connection": "Reordering unstructured points makes spatial grouping accessible to efficient sequence operations. Group attention supplies coarse context, selected blocks restore finer information, and hierarchical pooling reduces representation size.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What inputs and outputs does the system support?",
+      "visual_design": "Sparse and dense input rows lead to Gaussian scene visualizations and novel RGB/depth views; colored camera frusta link viewpoints to outputs.",
+      "text_relationship": "The showcase grounds the Abstract's reconstruction task and claimed input flexibility.",
+      "scope_or_issue": "It contains no comparator, primitive counts, or timing, so cannot substantiate the caption's comparative efficiency claim."
+    },
+    {
+      "id": "4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does ordering support attention and compression?",
+      "visual_design": "Numbered point/feature/color triples undergo the same permutation; a group-to-top-k weight arrow precedes a shortened pooled sequence.",
+      "text_relationship": "The equations specify block averaging, gated attention fusion, and bit-shift clustering beyond the schematic.",
+      "scope_or_issue": "Final retained-looking indices simplify cluster aggregation; the actual operation averages features and predicts center offsets."
+    }
+  ],
+  "transferable_lesson": "Preserve object correspondence through diagram transformations; support quantitative claims with corresponding measurements.",
+  "limits": "Figures 2–3 and 5–7 were caption-only. Method and ablation text were read. Z-order uses discretized coordinates and hierarchical grouping, so avoiding a dense voxel allocation does not remove quantization. Camera inputs and pretrained depth supervision remain required; greedy view coverage is not a global optimum guarantee.",
+  "pdf_sha256": "cebac08f9f9aab792e554ec3e2019c537c9de49a572fe96a977d69a157f60971",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Z-Order_Transformer_for_Feed-Forward_Gaussian_Splatting_CVPR_2026_paper.pdf",
+  "inventory_title": "Z-Order Transformer for Feed-Forward Gaussian Splatting",
+  "source_kind": "official proceedings PDF"
+}

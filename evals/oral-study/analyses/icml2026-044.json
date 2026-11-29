@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-044",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "ANOVA’s explanatory appeal meets dependent categorical inputs. A generalized Fourier construction yields a decomposition, recovers independence cases, and supports ANOVA-based feature attribution.",
+  "introduction_argument": "The introduction distinguishes attribution from effect decomposition, then identifies why Boolean Fourier shortcuts and tree-specific methods miss dependent categorical supports. It narrows the target to categorical data and links a constructive representation to computational use, while later sections separate exact theory from truncated practical computation.",
+  "decisive_connection": "Represent effects with a distribution-dependent categorical dictionary and solve a Gram system; observed support can reduce effective dimension, but choosing a basis on sparse support also chooses among nonunique explanations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does the decomposition explain locally?",
+      "visual_design": "An input digit is aligned with signed and absolute attribution maps using distinct diverging/sequential color scales and a shape outline.",
+      "text_relationship": "The caption fixes the target as class 3 despite an input 8, making negative evidence interpretable.",
+      "scope_or_issue": "This high-dimensional application uses approximate reconstruction; qualitative plausibility is not exact causal attribution."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do global effects recover meaningful feature structure?",
+      "visual_design": "Ranked paired horizontal bars compare normalized ANOVA main-effect magnitudes with TreeSHAP on identical feature rows.",
+      "text_relationship": "Connects a near-exact low-order reconstruction to an interpretable global ranking.",
+      "scope_or_issue": "Feature names require the text; agreement on familiar predictors is a sanity check, not independent ground-truth explanation."
+    }
+  ],
+  "transferable_lesson": "When theory promises exactness but applications use approximations, carry that distinction into the figure’s interpretation.",
+  "limits": "Full Abstract/Introduction and pages 3–9 read; Figure 3 caption/text only, appendix proofs unreviewed. Dense computation remains combinatorial; sparse-support attribution is nonunique, and practical rank truncation leaves residual prediction unexplained.",
+  "title": "Exact Functional ANOVA Decomposition for Categorical Inputs Models",
+  "pdf_sha256": "468efc7f0cd378129098cf2dfb96ff03865a141666c6fdf14c213bd325320fcf",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ferrere26a/ferrere26a.pdf",
+  "inventory_title": "Exact Functional ANOVA Decomposition for Categorical Inputs Models",
+  "source_kind": "official proceedings PDF"
+}

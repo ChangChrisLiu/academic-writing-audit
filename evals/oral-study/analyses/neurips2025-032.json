@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-032",
+  "title": "ElasticMM: Efficient Multimodal LLMs Serving with Elastic Multimodal Parallelism",
+  "pdf_sha256": "df1ea1a7d74d7a422e80fc0a520de69f6d8fe6d391baa5cc93df5d0f919dd994",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Additional multimodal stages create heterogeneous serving costs. Tight coupling motivates elastic scheduling across modalities and stages, with caching/encoding optimizations, ending in SLO-qualified speed/throughput results. The long three-part implementation sentence could follow a simpler resource-mismatch explanation.",
+  "introduction_argument": "Online service requirements narrow to longer contexts and unequal stage costs. Static separation alone cannot handle bursty requests or different scaling behavior. Two scheduling levels answer these distinct mismatches, followed by supporting optimizations and measured outcomes.",
+  "decisive_connection": "Separating workloads is insufficient unless resources and parallelism can follow both request mix and stage demand.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does the serving overhead originate?",
+      "visual_design": "Latency breakdown and stage/prompt-length CDFs expose different components of heterogeneity.",
+      "text_relationship": "Supplies diagnostic evidence before the scheduling proposal.",
+      "scope_or_issue": "Specified model/workload matters; these distributions do not establish identical bottlenecks for every MLLM."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which decisions happen at each scheduling level?",
+      "visual_design": "Two modality paths sit above stage scheduling and a shared cache, with an explicit scaling-arrow legend.",
+      "text_relationship": "Mirrors the two causal challenges in the introduction.",
+      "scope_or_issue": "Resource migration and computation flow have different arrow meanings."
+    },
+    {
+      "id": "Figures 6–8",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does elasticity improve service under comparable constraints?",
+      "visual_design": "SLO-scaled throughput bars, allocation ablations and latency/load curves separate system and component effects.",
+      "text_relationship": "Returns evaluation to the service criterion that motivated the design.",
+      "scope_or_issue": "Keep SLO definition and load conditions attached to gains; headline maxima should be reconciled with figure annotations such as 4.6x."
+    }
+  ],
+  "transferable_lesson": "Use diagnostic distributions to derive system design, then measure the deployment objective under its constraints. Avoid replacing a causal explanation with a catalogue of optimizations.",
+  "limits": "Complete abstract/introduction pp.1–2, background/motivation and selected results read; Figures 1,2,6–8 viewed. Full implementation and benchmark reproducibility not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/87726969ce38e9a676ca1fd4459ba77d-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "ElasticMM: Efficient Multimodal LLMs Serving with Elastic Multimodal Parallelism",
+  "source_kind": "official proceedings PDF"
+}

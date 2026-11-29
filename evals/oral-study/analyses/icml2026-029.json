@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-029",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "KDE transfers between distributions but degrades with dimension; learned score functions usually require retraining. A sample-conditioned operator bridges these properties, supported by an attention/KDE construction, estimation results, and downstream uses.",
+  "introduction_argument": "The estimator is reframed as a mapping from sample sets to density and score queries. Permutation and coordinate symmetries constrain its design; attention's connection to kernel smoothing motivates flexible multiscale estimation. Training on synthetic distributions amortizes estimation across subsequent tasks.",
+  "decisive_connection": "Conditioning on the entire sample makes the learned object an estimator across distributions rather than one distribution's fixed score function. Cross-attention separates evidence samples from evaluation queries.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does trained attention resemble the proposed kernel interpretation?",
+      "visual_design": "Colored sample clouds, attention/kernel matrices, agreement scatters, and individual-head maps expose complementary spatial behavior.",
+      "text_relationship": "Connects the expressivity construction to observed attention patterns.",
+      "scope_or_issue": "Kernel resemblance is illustrative; caption and plot labels disagree about layer indexing."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where do score errors appear?",
+      "visual_design": "Overlaid truth, Transformer, and KDE vector fields show a Gaussian example with MSE labels.",
+      "text_relationship": "Makes sparse-region errors spatially visible.",
+      "scope_or_issue": "The caption explicitly notes that arrows show negated scores."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does performance transfer beyond the training sample configuration?",
+      "visual_design": "Log-scale error curves vary sample count, dimension, and mixture modes.",
+      "text_relationship": "Supports sample-size and mixture-complexity generalization.",
+      "scope_or_issue": "Controlled GMM families do not establish universal distributional transfer."
+    }
+  ],
+  "transferable_lesson": "State the learned mapping precisely, then connect architectural symmetries, constructive theory, and transfer tests.",
+  "limits": "Full Abstract/Introduction and pages 3–7 read; Figures 2 and 5–11 caption/selected-text only. Affine equivariance is approximate; 100-dimensional experiments train a separate larger model, and optional test-time adaptation adds computation.",
+  "title": "DiScoFormer: Plug-In Density and Score Estimation with Transformers",
+  "pdf_sha256": "6a1801cd9e81d63c93172f4c5d47f27189e0a3343882044c18705bd3506ed928",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ilin26a/ilin26a.pdf",
+  "inventory_title": "DiScoFormer: Plug-In Density and Score Estimation with Transformers",
+  "source_kind": "official proceedings PDF"
+}

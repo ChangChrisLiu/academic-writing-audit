@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-052",
+  "title": "INSID3: Training-Free In-Context Segmentation with DINOv3",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Defines example-conditioned segmentation, contrasts fine-tuning with model composition, asks whether one self-supervised backbone suffices, and reports broad generalization with fewer parameters.",
+  "introduction_argument": "Correspondence already emerges in foundation features, but supervised decoders narrow scope and SAM pipelines impose extra cost and granularity priors. DINOv3 enables clustering, discriminative seed selection and affinity aggregation. A newly diagnosed positional bias motivates a lightweight correction.",
+  "decisive_connection": "Spatial structure helps grouping within an image but can corrupt matching across images. The method therefore retains original features for grouping while debiasing correspondence features.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can one representation cover different segmentation concepts?",
+      "visual_design": "Paired reference/prediction examples surround a central node; a dataset radar and parameter bubbles compare method families.",
+      "text_relationship": "Combines task definition, generalization breadth and model-composition cost in the opening argument.",
+      "scope_or_issue": "Radar axes lack numerical labels; in-domain markers matter. Training-free still requires annotated inference examples."
+    },
+    {
+      "id": "4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What prevents raw correspondence from working reliably?",
+      "visual_design": "Region and keypoint similarity maps compare original/debiased features; low-content inputs share similarly structured PCA maps.",
+      "text_relationship": "Supplies the diagnostic observation behind the positional-subspace projection.",
+      "scope_or_issue": "Selected maps expose a plausible confound, while attributing its origin to Gram anchoring remains a hypothesis."
+    }
+  ],
+  "transferable_lesson": "A strong simplification story can explain why the same representation should be treated differently for two operations, then show the diagnosed failure directly.",
+  "limits": "Figures 2, 3 and 5–7 caption starts only; supplementary comparisons not inspected. Mathematical extraction contains control-character substitutions, checked against the rendered method page.",
+  "pdf_sha256": "c79175d559e97309efff8a7ca4a21ca94b79ce4b3b7c3dc857b8142e23d0c579",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cuttano_INSID3_Training-Free_In-Context_Segmentation_with_DINOv3_CVPR_2026_paper.pdf",
+  "inventory_title": "INSID3: Training-Free In-Context Segmentation with DINOv3",
+  "source_kind": "official proceedings PDF"
+}

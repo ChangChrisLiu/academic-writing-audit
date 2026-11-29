@@ -13,7 +13,7 @@
 英文核心指令便于不同 agent 使用，中文指南解释选择和调用方法。每个 skill 都是独立目录，不依赖某篇论文或特定模型。支持 LaTeX 和 Word；回复信回答审稿问题，正文直接向读者解释研究。
 
 
-[摘要与引言逻辑指南](docs/manuscript-guide.md)结合 18 篇原始论文的逐句、逐段分析，先建立研究问题、科学理由与证据之间的联系，再组织精简正文。
+[摘要与引言逻辑指南](docs/manuscript-guide.md)与[科研图文指南](docs/figure-guide.md)先建立问题、科学理由与证据之间的联系，再组织精简正文。近期 CoRL、RSS、CVPR、ICLR、ICML、NeurIPS 的 [oral 阅读记录](evals/oral-study/README.md)覆盖 851 篇官方条目，完成 835 篇的完整摘要、引言和选定主图阅读，16 篇全文来源仍待解决。学习的是论证关系，也保留不应照搬的反例。
 
 ## 按问题选择 skill
 
@@ -24,6 +24,7 @@
 | 检查概念、用词、逻辑、句式或重复 | [academic-prose-editing](skills/academic-prose-editing/SKILL.md)，或选择[其他专项 skill](docs/README.md#skill-catalog) |
 | 撰写 rebuttal 或逐点 response letter | [reviewer-response-writing](skills/reviewer-response-writing/SKILL.md) |
 | 比较压缩或修订前后的版本 | [revision-integrity-audit](skills/revision-integrity-audit/SKILL.md) |
+| 规划主图，检查图、图注与正文的关系 | [figure-caption-audit](skills/figure-caption-audit/SKILL.md) 与[科研图文指南](docs/figure-guide.md) |
 | 核实文献、BibTeX 或 Word 引用 | [文献核验与引用指南](docs/reference-guide.md) |
 | 提交前检查版本和成品 | [manuscript-release-check](skills/manuscript-release-check/SKILL.md) |
 
@@ -91,6 +92,8 @@ npx skills add ChangChrisLiu/academic-writing-audit --skill '*' -a codex
 ## 验证与维护
 
 [完整验证索引](evals/index.md)汇集场景、语义标准、完整回答、失败、评估与回归记录，也包含实际 LaTeX 和 Word 产物检查。部分无 skill 对照已通过核心检查。这些小规模开发记录只支持已观察到的行为，不代表跨模型、跨学科的普遍有效性认证。
+
+[图文论证测试](evals/figure-argument/README.md)保留五个虚构案例、冻结的旧版与新版 skills、完整生成结果，以及两个评审交换 A/B 标签后的独立判断。文献阅读、行为测试和文件检查分别记录，不能相互替代。
 
 | 目录 | 内容 |
 | --- | --- |

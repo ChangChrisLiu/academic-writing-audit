@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-087",
+  "title": "π*₀.₆: a VLA That Learns From Experience",
+  "pdf_sha256": "e1aa8c1c108e84d60d839fd96943af0c25de5ac465117f09fa9074d97658ffdd",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames practical capability as reliability and throughput, introduces advantage-conditioned learning from heterogeneous experience, and reports sustained real-task deployments.",
+  "introduction_argument": "The Introduction turns practice into a scalable training recipe: estimate progress from mixed experience, condition actions on improvement, then alternate deployment and offline updates. Human corrections and sparse outcome labels remain part of the loop.",
+  "decisive_connection": "Learning from imperfect experience requires distinguishing locally helpful actions from mistakes, including within an ultimately successful episode.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does deployed experience change the policy?",
+      "visual_design": "Diverse data feed policy and value models; a labeled circular loop returns rollouts, interventions, and outcomes from three deployment tasks.",
+      "text_relationship": "The caption and algorithm connect value estimates to the policy’s advantage input rather than simple success-only imitation.",
+      "scope_or_issue": "The downstream task specialists are fine-tuned independently from the shared pretrained model."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does the value signal reflect meaningful within-task progress?",
+      "visual_design": "Episode images sit above value-versus-time curves with red setbacks and green progress intervals for successful laundry and failed fridge manipulation.",
+      "text_relationship": "The value-training section defines the return model; the later body reference presents these as examples of its behavior.",
+      "scope_or_issue": "Illustrative traces are not comprehensive calibration or causal validation of every advantage estimate."
+    }
+  ],
+  "transferable_lesson": "Show a failed segment inside a successful rollout when explaining why episode-level labels alone are insufficient for the learning mechanism.",
+  "limits": "Task improvement is evaluated in the target deployment settings and uses human outcome assessment. Figures 2, 4–6 were caption-only. Rendered title confirms pi-star; extracted mathematical glyphs are corrupted.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p087.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p087.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p087.pdf",
+  "inventory_title": "π*₀.₆: a VLA That Learns From Experience",
+  "source_kind": "official proceedings PDF"
+}

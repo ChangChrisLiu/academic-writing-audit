@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-103",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Scarce useful text motivates selecting better updates, not simply more tokens. The abstract connects optimizer-aware utility, cheap projected estimates, diversity sampling, and performance across pretraining settings.",
+  "introduction_argument": "Static filters ignore changing model needs, while raw-gradient selectors ignore the optimizer's transformation. The Introduction turns these two mismatches into requirements for the objective, proxy distribution, estimator, and selection rule.",
+  "decisive_connection": "A one-step proxy-loss approximation scores preconditioned candidate gradients against an unpreconditioned proxy gradient. Identity-Hessian and optimizer approximations make this operational; the claimed geometry match is not an exact simulation of every optimizer update.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why should optimizer geometry change token selection?",
+      "visual_design": "Contrasting contour trajectories sit above benchmark accuracy curves against training tokens, with vertical gain and horizontal efficiency arrows.",
+      "text_relationship": "The conceptual mismatch leads directly to the headline empirical comparison.",
+      "scope_or_issue": "The eightfold arrow compares matched accuracy at selected token budgets; it is not measured wall-clock acceleration."
+    },
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can this score be computed each iteration?",
+      "visual_design": "Colored stages show proxy retrieval, separate candidate/proxy gradients, sketches, iterative redundancy adjustment, sampling, and training.",
+      "text_relationship": "The asymmetric preconditioning visually explains the central dot product.",
+      "scope_or_issue": "Retrieval is benchmark-guided; broader generalization needs the separate held-out evaluations."
+    }
+  ],
+  "transferable_lesson": "Give each implementation component a specific role in repairing a stated mismatch.",
+  "limits": "Figures 3–5 were read through captions and surrounding text only. Equal update-token budgets exclude selection overhead; the reported overhead and approximation fidelity have narrower measured scope.",
+  "title": "OPUS: Towards Efficient and Principled Data Selection in Large Language Model Pre-training in Every Iteration",
+  "pdf_sha256": "b5f9ae39f07ffa8cf5110b951b5fd6866b4bcad9c0b141169be8877bf10d3d25",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26gc/wang26gc.pdf",
+  "inventory_title": "OPUS: Towards Efficient and Principled Data Selection in Large Language Model Pre-training in Every Iteration",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "iclr2026-166",
+  "title": "Safety-Guided Flow: A Unified Framework for Negative Guidance in Safe Generation",
+  "pdf_sha256": "cd47594a58bb3822cc3ff12965334b06660970170944df8ed23c00686af5dbe7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Geometric safety guidance and data-driven negative guidance are unified through an MMD potential. Barrier analysis motivates strong early intervention followed by decay, tested in image generation.",
+  "introduction_argument": "The introduction identifies a missing timing justification shared by otherwise different methods. Unifying their repulsive fields establishes a common object of analysis; the critical-window argument then explains why continuous intervention can harm fidelity.",
+  "decisive_connection": "The central empirical question is whether timing matters independently of total guidance strength, which motivates equal-budget and shifted-window comparisons.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes when negative guidance stops early?",
+      "visual_design": "Aligned method columns show censored content-suppression examples and generated images beside nearest training matches for memorization.",
+      "text_relationship": "The caption previews both safety and quality; later experiments define detector scores and deliberately memorized models.",
+      "scope_or_issue": "Selected high-similarity examples illustrate memorization behavior without estimating prevalence."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Is early guidance advantageous beyond receiving more intervention?",
+      "visual_design": "Three line plots compare fixed strength, fixed integrated budget, and shifted windows across three attack sets.",
+      "text_relationship": "Section 5.4 defines reverse denoising time and the controls that isolate scheduling.",
+      "scope_or_issue": "Curves are nonmonotonic and dataset-specific; the figure does not establish one universally optimal cutoff."
+    }
+  ],
+  "transferable_lesson": "If the claim concerns when an intervention works, control its total amount and show the competing schedules explicitly.",
+  "limits": "Barrier reasoning assumes guidance alignment, restricted boundary drift, and later unguided invariance. Evidence is text-to-image generation, not physical robot safety; detector-defined harmfulness and chosen negative sets bound scope. Figure 3 was also viewed. The local v1 title omits the inventory’s parenthetical SGF.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=EA80Zib9UI",
+  "source_pdf_url": "https://arxiv.org/pdf/2603.13300v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2603.13300v1",
+  "author_version_updated": "2026-03-02T07:31:29Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      2,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "SAFETY-GUIDED FLOW (SGF): A UNIFIED FRAMEWORK FOR NEGATIVE GUIDANCE IN SAFE GENERATION",
+  "title_discrepancy": "Local author-version PDF title differs from supplied inventory; record preserves both.",
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "source_identity_note": "Same three authors and SGF mechanism; local title lacks parenthetical (SGF) present in inventory. arXiv 2603.13300v1 dated 2026-03-02 carries ICLR 2026 label; accepted-final equivalence unverified.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2603.13300v1",
+  "source_kind": "author version; accepted final text not verified"
+}

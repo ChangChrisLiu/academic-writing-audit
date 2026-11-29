@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-001",
+  "title": "$p\\textrm{-less}$ Sampling: A Robust Hyperparameter-Free Approach for LLM Decoding",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "Sampling quality depends on task-sensitive hyperparameters. A distribution-aware threshold removes truncation tuning; theory, task results, efficiency, and diversity analyses support robustness rather than merely proposing another decoder.",
+  "introduction_argument": "Truncation's benefits establish why sampling remains useful, while temperature-sensitive thresholds define the gap. An illustrative distribution makes that instability concrete. Information-theoretic interpretation then motivates comparisons across tasks, temperatures, human preference, and generation cost.",
+  "decisive_connection": "The sum of squared probabilities supplies a collision-probability threshold from the whole distribution. Its interpretation as correctness depends on substituting model probabilities for an unknown ground-truth distribution; it does not certify factual accuracy.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does temperature alter the admitted candidate set?",
+      "visual_design": "Three matched token histograms show increasingly flattened probabilities, dashed p-less/min-p thresholds, cumulative-probability curves, and top-p cutoff shading.",
+      "text_relationship": "The visual makes the Introduction's long-tail admission argument observable before the formula is derived.",
+      "scope_or_issue": "This is an illustrative distribution, not evidence that every excluded token is undesirable."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does threshold behavior translate into robust task accuracy?",
+      "visual_design": "Three dataset panels align accuracy-temperature trajectories, emphasizing proposed variants with markers and reporting AUC in legends.",
+      "text_relationship": "Flattened accuracy curves support robustness over the tested temperature range.",
+      "scope_or_issue": "Axes differ in vertical range; no confidence bands accompany the curves. AUC summarizes temperature sensitivity, not ROC performance."
+    }
+  ],
+  "transferable_lesson": "Connect a mechanism illustration to a stress-test curve while preserving the assumptions separating them.",
+  "limits": "Figures 3–19 were caption-only. Method and main result text were read. Hyperparameter-free refers to truncation; temperature and variant choice remain. Supplied PDF is conference-marked arXiv v6; accepted-final text was not independently compared.",
+  "pdf_sha256": "35ec1d607cee03eb2112954b4ee8e5b99cca6d4533cb210ced72b359001d00b2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.23234",
+  "inventory_title": "$p\\textrm{-less}$ Sampling: A Robust Hyperparameter-Free Approach for LLM Decoding",
+  "source_kind": "author version; accepted final text not verified"
+}

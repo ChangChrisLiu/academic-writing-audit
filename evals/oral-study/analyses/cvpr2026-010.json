@@ -1,0 +1,63 @@
+{
+  "id": "cvpr2026-010",
+  "title": "AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models",
+  "pdf_sha256": "a1cb449341caab48e7495768ff2a44e536b318556e09d29990b29343f8627a10",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Contact manipulation motivates touch, but adding touch risks pretrained behavior and slow responses. Gating addresses representation interference; dual-rate processing addresses latency; real-world evaluation closes.",
+  "introduction_argument": "Moves from VLA competence to missing interaction feedback, then separates integration damage from response delay. Complementary sensing motivates contact-dependent injection. A fast tactile stream uses slow visual context; prediction adds tactile supervision. Contributions include absent-touch robustness.",
+  "decisive_connection": "Touch is useful at contact and must act quickly, so its timing and processing frequency should follow the manipulation phase.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes in control?",
+      "visual_design": "Baseline failure, gated dual-stream schematic and task scene.",
+      "text_relationship": "Connects two problems to two mechanisms.",
+      "scope_or_issue": "Performance panel is promotional, not measured."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does touch enter?",
+      "visual_design": "Slow/fast rows, contact switch, query/key/value inset and distinct loss arrows.",
+      "text_relationship": "Makes gating and supervision operational.",
+      "scope_or_issue": "Rate difference needs prose."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why can direct fusion hurt?",
+      "visual_design": "Paired attention overlays on two tasks.",
+      "text_relationship": "Motivates perceptual-interference hypothesis.",
+      "scope_or_issue": "No proposed-method overlay; not causal proof."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What counts as task progress?",
+      "visual_design": "Task rows with initial/grasp/contact phase bands.",
+      "text_relationship": "Defines subtask endpoints used in Table 1.",
+      "scope_or_issue": "Successful sequences do not show latency or comparative success."
+    }
+  ],
+  "transferable_lesson": "Use phase-specific task evidence to connect representation preservation, feedback response and the evaluation endpoint.",
+  "limits": "All four figures and Tables 1–3 viewed; supplement unread. Fifteen trials/task. Tactile baselines start from assisted contact states. Tables 1/3 disagree on full-model wipe (0.33/0.67) and unscrew (0.46/0.53) outcomes; broad superiority is not established uniformly.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_AT-VLA_Adaptive_Tactile_Injection_for_Enhanced_Feedback_Reaction_in_Vision-Language-Action_CVPR_2026_paper.pdf",
+  "inventory_title": "AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models",
+  "source_kind": "official proceedings PDF"
+}

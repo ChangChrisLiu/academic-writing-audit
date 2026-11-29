@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-107",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Instruction editors shift decomposition and sequencing onto users. The abstract proposes autonomous aesthetic planning, feedback and memory, then supplies a reward-training dataset and separate end-to-end photo benchmark.",
+  "introduction_argument": "Expertise, tool choice, and repeated interaction explain why a stronger single editor is insufficient for the intended workflow. Tree exploration and observed-result evaluation address different decision errors; photo-specific scoring becomes necessary because it controls the loop.",
+  "decisive_connection": "Low-resolution search ranks candidate actions, but several shortlisted edits are executed and scored before retaining one. This connects prospective planning with feedback on actual outputs rather than trusting simulated reward alone.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which human responsibilities are transferred to the agent?",
+      "visual_design": "Three user burdens face a four-part circular loop above before/after photo pairs.",
+      "text_relationship": "The loop replaces repeated instruction design and evaluation, while examples communicate the aesthetic objective.",
+      "scope_or_issue": "The edited person, lighting, and scene appearance change visibly; content preservation is a tradeoff, not identity."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are imagined edits checked against executed ones?",
+      "visual_design": "A nested lightweight tree-search loop feeds top-three actions into tools and an outer score/rollback loop.",
+      "text_relationship": "The nesting makes search and feedback complementary rather than redundant modules.",
+      "scope_or_issue": "An improving evaluator score does not ensure globally optimal or universally preferred aesthetics."
+    }
+  ],
+  "transferable_lesson": "Show where a planner's predictions are replaced by observations and why a task-specific evaluator is required.",
+  "limits": "Figures 3–6 were caption/body-read only. Optimization and reported metrics overlap; the small forced-choice user study provides separate evidence. Qualitative executor comparisons alone cannot isolate planning causally.",
+  "title": "PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models",
+  "pdf_sha256": "ff165601f8733c75c859059737f1eaf463ababae61eaf3ad3e4a469d231464f2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yao26r/yao26r.pdf",
+  "inventory_title": "PhotoAgent: Exploratory Visual Aesthetic Planning with Large Vision Models",
+  "source_kind": "official proceedings PDF"
+}

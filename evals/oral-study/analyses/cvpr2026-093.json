@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-093",
+  "title": "Proxy-GS: Unified Occlusion Priors for Training and Inference in Structured 3D Gaussian Splatting",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 after contributions, before 2. Related Work."
+  },
+  "abstract_progression": "Structured Gaussian decoding remains redundant despite LOD; cheap proxy depth enables occlusion culling and surface-aware densification; occluded scenes gain both speed and quality.",
+  "introduction_argument": "The introduction distinguishes distance-based redundancy from hidden geometry, then connects that unhandled case to consumer-GPU rasterization. One proxy serves inference efficiency and training structure, explaining why quality need not decline with speed.",
+  "decisive_connection": "Visibility determines which anchors deserve decoding, while the same surface prior determines where new anchors should grow.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is computation wasted, and what changes?",
+      "visual_design": "City anchor clouds and circled dense/sparse regions accompany matched street renders with FPS and PSNR.",
+      "text_relationship": "The figure joins geometric diagnosis with the claimed speed-quality outcome.",
+      "scope_or_issue": "Selected-view numbers are not dataset averages; visible anchor density alone does not quantify cost."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can one proxy guide training and rendering?",
+      "visual_design": "Mesh simplification and hardware depth feed separate densification and culling paths before MLP decoding.",
+      "text_relationship": "Shared arrows make the unified prior concrete.",
+      "scope_or_issue": "Proxy construction requires reconstructed geometry and is distinct from per-frame depth cost."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does obtaining depth consume the saved time?",
+      "visual_design": "Paired stacked millisecond bars decompose five MatrixCity blocks.",
+      "text_relationship": "Small orange depth segments contextualize the acceleration mechanism.",
+      "scope_or_issue": "Despite the caption's proportions wording, the axis shows absolute time; preprocessing is outside this inference breakdown."
+    }
+  ],
+  "transferable_lesson": "Explain complementary gains through a shared intermediate, then expose its overhead in the same units as the claimed savings.",
+  "limits": "Figures 4–6 caption/text only. Core proxy/culling/densification text read; appendices unviewed. Main text contains an unresolved appendix reference. Few-occlusion and proxy-fidelity claims are not universal guarantees.",
+  "pdf_sha256": "9655f355748c1e744e946fe89ec5a3463320a583d9b784a332a48842a31d00af",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_Proxy-GS_Unified_Occlusion_Priors_for_Training_and_Inference_in_Structured_CVPR_2026_paper.pdf",
+  "inventory_title": "Proxy-GS: Unified Occlusion Priors for Training and Inference in Structured 3D Gaussian Splatting",
+  "source_kind": "official proceedings PDF"
+}

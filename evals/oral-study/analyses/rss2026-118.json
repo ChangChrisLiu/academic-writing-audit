@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-118",
+  "title": "Beyond Failure Recovery: An Engagement-Aware Human-in-the-loop Framework for Robotic Systems",
+  "pdf_sha256": "f20ad23ff0179d5d4ca0cd1d1275be7fd3277e117628fff7fd62a3a998699afe",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract reframes human involvement from failure recovery to a balance between desired engagement and workload, introduces predictive interaction planning, and evaluates simulated personas and an assisted-acquisition study.",
+  "introduction_argument": "The introduction argues that successful autonomy can still leave users passive. Because desired involvement varies, engagement becomes a user-selected target rather than something to maximize, with workload and task reliability constraining query decisions.",
+  "decisive_connection": "The opening comparison adds an engagement-triggered query path even when the robot is confident; the study tests whether users value that changed interaction pattern.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "When should a capable robot still ask the user?",
+      "visual_design": "Matched prior-work and proposed-system rows contrast uncertainty-only queries with calibrated engagement dynamics and workload-bounded planning.",
+      "text_relationship": "The caption states the additional reason for interaction, while the introduction motivates agency and individual preference.",
+      "scope_or_issue": "The diagram depicts a proposed engagement model, not directly measured psychological state."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can interaction adapt to changing preferences and improve experience?",
+      "visual_design": "A numbered rollout shows lowered engagement targets and changing query types beside grouped subjective-rating bars.",
+      "text_relationship": "Section VII defines every rating, including task success as satisfaction with completion; the caption identifies significance testing.",
+      "scope_or_issue": "The rollout illustrates adaptation; bars summarize ten participants with emulated mobility limitations."
+    }
+  ],
+  "transferable_lesson": "Keep the optimized internal state, the user’s expressed preference, and the measured subjective outcome visibly distinct when evaluating human-centered control.",
+  "limits": "Agency is self-reported rather than modeled. Over half of issued queries were non-task-assistive, raising a transparency limitation acknowledged by the authors. The target population with actual mobility limitations was not studied.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p118.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p118.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p118.pdf",
+  "inventory_title": "Beyond Failure Recovery: An Engagement-Aware Human-in-the-loop Framework for Robotic Systems",
+  "source_kind": "official proceedings PDF"
+}

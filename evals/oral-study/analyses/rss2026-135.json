@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-135",
+  "title": "Learning Agile Quadrotor Flight in the Real World",
+  "pdf_sha256": "d07f4fd290157702b6db76f1202650b290fe5f48130bc9e37ab50b39e75c7dd7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Fixed policies require conservative margins under changing dynamics. Online residual modeling, anchored policy updates, and adaptive trajectory timing turn real flight experience into increased agility.",
+  "introduction_argument": "The Introduction distinguishes adaptation that rejects disturbances from adaptation that raises achievable performance. Safety and scarce flight data motivate jointly improving the model, limiting model exploitation, and increasing task aggressiveness as competence improves.",
+  "decisive_connection": "Temporal scaling converts better tracking into faster execution; without that link, adaptation could remain accurate but conservative.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does learning change physical capability during deployment?",
+      "visual_design": "A learning loop accompanies before/after flight composites for three tasks, sampled at equal time intervals and labeled with peak speeds.",
+      "text_relationship": "The caption explains why wider image spacing indicates speed; the Introduction supplies the learning-time claim.",
+      "scope_or_issue": "The snapshots show selected policy versions, not variability or a formal safety guarantee."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do real data improve both policy and task difficulty?",
+      "visual_design": "Five linked panels separate model calibration, physical rollout, anchored simulation, policy optimization, and time scaling.",
+      "text_relationship": "The caption traces each dependency; method text specifies nominal-model initialization and short-horizon differentiable updates.",
+      "scope_or_issue": "Online learning still uses simulation and an initially trained base policy."
+    }
+  ],
+  "transferable_lesson": "When adaptation claims improved performance, visualize the mechanism that converts recovered margin into a harder task.",
+  "limits": "The demonstrated ceiling is the CTBR command interface, not the rotor hardware limit. State estimation uses motion capture; learning runs off-board, with roughly nine-second updates separated from the 50 Hz execution loop.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p135.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p135.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p135.pdf",
+  "inventory_title": "Learning Agile Quadrotor Flight in the Real World",
+  "source_kind": "official proceedings PDF"
+}

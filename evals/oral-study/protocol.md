@@ -1,0 +1,17 @@
+# Recent-year oral study protocol
+
+User selected CoRL, RSS, CVPR, ICLR, ICML and NeurIPS, using event dates from 2025-11-28 through 2026-11-28. Study all officially identified main-conference oral papers in that interval. Keep each venue's actual presentation taxonomy. Do not silently substitute awards, spotlights, workshops, all acceptances or representative papers. Establish inventory completeness before claiming exhaustive coverage.
+
+The prior 18-paper analysis is a pilot, not coverage of this new request. Its frozen repository checkpoint is 058b68d. Broaden existing writing and figure skills based on evidence; do not duplicate the rules across new redundant skills.
+
+For each eligible paper, retain primary URL/version, official oral evidence, actual retrieval outcome and reading coverage. Read complete abstract and introduction. Inspect actual manuscript pages for the principal figure and the method/result figures needed to understand the central argument, alongside caption and all relevant text references. Record precisely which figures were visually inspected and which were only read as captions. Reading captions alone does not support visual-design claims. Supplementary material is a targeted extension when needed, not silently assumed complete.
+
+Analyze from the paper's own question and supported answer. For the abstract, identify the actual sequence and why each move matters. For the introduction, identify the opening, what each paragraph lets a reader understand, decisive connection, nested/subordinate questions and evidence chosen to answer the question. Separate scientific reasoning from surface organization.
+
+For figures, identify the reader question the figure addresses, where the text creates that question, what the visual makes observable, and what the text subsequently infers. Distinguish conceptual illustration, operational schematic, actual data, comparison and interpretation. Inspect visual hierarchy, mapping of objects/operations, arrows and axes, grouping, comparison alignment, reference conditions, uncertainty, and the role of the caption. Judge these choices in their task context, not by decoration or a favorite visual style. Note where text and image intentionally repeat a necessary standalone definition versus unnecessarily restate everything.
+
+No requirement that good papers use identical sentence/paragraph counts, a particular Figure 1 type, or a three-panel method diagram. Preserve user's usual six-sentence abstract, connected prose and concise result-centered ending as drafting defaults. Prestigious acceptance is a sampling criterion, not evidence for a claim or a blanket endorsement of presentation choices.
+
+Every online retrieving agent uses and records confirmed nonpersistent Incognito context. Stop at access challenges. Keep unavailability, extraction-only coverage, abstract-only coverage, visual inspection and completed reasoning analysis distinct in the ledger. Do not infer paper availability or content from a title. Keep full copyrighted source papers outside the public repository; publish original analysis, source links, metadata/hashes and derived rules.
+
+Exhaustive inventory and exhaustive completed reading are separate milestones. Reports must give denominators and unresolved entries, not describe a representative sample as all oral papers. This is a purposive program-defined corpus, not evidence that a writing/figure pattern causes acceptance or is required by every venue.

@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-029",
+  "title": "Dynam3D: Dynamic Layered 3D Tokens Empower VLM for Vision-and-Language Navigation",
+  "pdf_sha256": "08296a3d068952f7bd76eb944ae356edef54cae58ac40150fef09304106e0810",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "VLN and video-model progress lead to geometry, memory and change-adaptation limitations. A hierarchy of projected patches, instances and zones supports action prediction, followed by benchmark/deployment claims. Listing three limitations delays their shared representation problem.",
+  "introduction_argument": "Navigation needs semantic instructions tied to spatial state. Historical video representations motivate explicit dynamic scene memory. Patches provide detail, instances identify targets, zones provide layout, and selective updates retain unobserved context while replacing stale visible features.",
+  "decisive_connection": "The representation must preserve useful history while changing the parts contradicted by new observations.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does scene representation change the model input?",
+      "visual_design": "Matched video and hierarchical-3D pathways share an instruction and action endpoint.",
+      "text_relationship": "Introduces representation choice before its construction.",
+      "scope_or_issue": "Navigation is the evaluated endpoint even though example instructions mention retrieving objects."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do geometric detail and broader context reach the policy?",
+      "visual_design": "Color-coded patch, instance and zone routes converge with instruction/action-history tokens.",
+      "text_relationship": "Explains why each hierarchy level exists.",
+      "scope_or_issue": "Posed RGB-D inputs are required; monocular here means a single viewing camera, not RGB-only sensing. Rendered panorama is not directly observed full-surround vision."
+    },
+    {
+      "id": "Figure 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can navigation react to an object relocation?",
+      "visual_design": "Five chronological frames mark the target before and after manual movement.",
+      "text_relationship": "Illustrates dynamic updating in one real environment.",
+      "scope_or_issue": "Example does not show autonomous manipulation or establish a success rate; off-view regions remain stale until observed."
+    }
+  ],
+  "transferable_lesson": "Make representation levels follow reader needs instead of a component list. Keep sensing requirements, history availability and actual task endpoints explicit in figures and claims.",
+  "limits": "Complete abstract/introduction pp.1–2 plus method and dynamic demonstration text; Figures 1,2,4 viewed. Full navigation protocol and remaining figures not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e1a1847e39a7b79b41199176b152f0e6-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Dynam3D: Dynamic Layered 3D Tokens Empower VLM for Vision-and-Language Navigation",
+  "source_kind": "official proceedings PDF"
+}

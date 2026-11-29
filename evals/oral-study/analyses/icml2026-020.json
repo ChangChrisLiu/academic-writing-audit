@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-020",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A geometry–memory trade-off motivates jointly evolving two representations. Predictor–corrector updates provide the mechanism, followed by relationships to familiar updates, complexity, and benchmark evidence.",
+  "introduction_argument": "Quadratic attention motivates latent compression, but resetting latents loses persistent state while isolated latents lose mesh interaction. The authors propose retaining both representations, then use numerical correction as an organizing analogy for their coupled updates. Contributions follow architecture, update interpretation, and scalability.",
+  "decisive_connection": "A persistent latent state can retain accumulated information while repeated mesh interaction supplies geometry; the correction increment becomes information sent back to the mesh representation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What interaction is missing from existing designs?",
+      "visual_design": "Three matched token-stack diagrams use orange/blue transfer arrows and green evolution arrows to contrast reset, isolated, and jointly persistent representations.",
+      "text_relationship": "Encodes the introductory taxonomy before implementation details.",
+      "scope_or_issue": "The taxonomy is an explanatory abstraction, not itself evidence of a universal trade-off."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How are the two representations updated differently?",
+      "visual_design": "A block overview expands into paired prediction/correction paths, with exact-gradient and approximate-update labels and momentum connections.",
+      "text_relationship": "Instantiates the proposed coupling and its computational asymmetry.",
+      "scope_or_issue": "Compact formulas require accompanying equations; evolving mesh features should not be confused with moving physical coordinates."
+    }
+  ],
+  "transferable_lesson": "Make competing designs comparable through the same visual grammar, then explain the specific information exchange added by the method.",
+  "limits": "Full Abstract/Introduction and pages 3–6 read. Figure 3 caption/text only; appendix derivations unreviewed. Linear complexity holds with fixed latent width/count; decreasing error to an ideal physical state is introduced informally, not established by the schematic.",
+  "title": "CoEvol-NO: State and Coordinate Co-Evolution with an Error-Driven Predictor-Corrector Paradigm for Neural Operator Transformer",
+  "pdf_sha256": "aaac104bcd67dca7bc95718dac7a7e3237b0cae32bbe0d123df05ac8611bd9ab",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zeng26r/zeng26r.pdf",
+  "inventory_title": "CoEvol-NO: State and Coordinate Co-Evolution with an Error-Driven Predictor-Corrector Paradigm for Neural Operator Transformer",
+  "source_kind": "official proceedings PDF"
+}

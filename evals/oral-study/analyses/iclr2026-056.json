@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-056",
+  "title": "FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Related Work on page 2."
+  },
+  "abstract_progression": "Resetting creates a retention–adaptation dilemma; two geometric proxies yield a constrained projection, an efficient approximation, and evaluation across vision, language and reinforcement learning.",
+  "introduction_argument": "The introduction explicitly changes the continual-learning regime: past data remain accessible, so stability principally accelerates reuse. It then replaces difficult data-dependent plasticity measures with differentiable isometry deviation and motivates closest orthogonal weights.",
+  "decisive_connection": "Squared weight displacement and isometry deviation make the desired tradeoff optimizable; conditional bounds connect these proxies to feature covariance, curvature, rank and activity rather than defining behavioral retention directly.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What distinguishes this reset from starting over?",
+      "visual_design": "Overlapping tilted regions place a red projection endpoint near their intersection, while a gray full-reset arrow travels elsewhere.",
+      "text_relationship": "The geometry previews minimizing displacement subject to orthogonality before formal equations.",
+      "scope_or_issue": "The manifolds are conceptual; the illustration does not establish simultaneous behavioral optima."
+    },
+    {
+      "id": "5",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does the practical approximation preserve the intended tradeoff?",
+      "visual_design": "Top-row iteration sweeps include warm-start references; bottom-row bars compare curvature, isometry deviation and normalized displacement.",
+      "text_relationship": "Separate measurements expose why the smoothest landscape alone is insufficient: DASH has low curvature but larger displacement.",
+      "scope_or_issue": "FIRE does not reach the no-warm-start reference on every dataset; proxy improvements are not universal forgetting guarantees."
+    }
+  ],
+  "transferable_lesson": "Declare the data-access regime before assigning meaning to a familiar tradeoff, then visually separate the proxies whose combination motivates the method.",
+  "limits": "April 2026 conference revision. Figures 2–4 caption-only; appendix visuals uninspected. Restricted replay and larger language models remain untested; theoretical claims require stated assumptions.",
+  "pdf_sha256": "cc24d070f91fc73d406c08b562b927dfc1f649f275dea1fa6b841f0260d06ec3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2602.08040",
+  "inventory_title": "FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff",
+  "source_kind": "author version; accepted final text not verified"
+}

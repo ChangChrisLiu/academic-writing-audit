@@ -1,0 +1,69 @@
+{
+  "id": "rss2026-036",
+  "title": "A Closed-Loop Multi-Agent Framework for Robust Multi-Robot Manipulation",
+  "pdf_sha256": "4e860b6e95925fbc9b7be3c923567b67d87fb39a2ebaa7c8a54ffb74eb67ec1a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Two existing traditions leave a gap between grounded single-robot action and multi-robot planning; three specialized agents connect planning, action, and outcome verification.",
+  "introduction_argument": "The Introduction makes idealized action success the failure-producing assumption. It then distinguishes local execution errors from capability constraints: the former need retry/correction, the latter reassignment. This hierarchy explains why feedback must reach different decision levels, rather than merely adding a generic verifier.",
+  "decisive_connection": "Error classification determines whether recovery changes physical execution or the team allocation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do several robots share one manipulation objective?",
+      "visual_design": "A real workspace montage aligns three robot timelines, including a dependency-waiting interval, beneath colored agent roles.",
+      "text_relationship": "Caption introduces the roles; the timeline gives coordination concrete temporal meaning.",
+      "scope_or_issue": "The example does not establish success rates or recovery effectiveness."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does each failure send the system?",
+      "visual_design": "Colored planning, tool-grounding, and verification regions use upward recovery arrows with failed-grasp and workspace examples.",
+      "text_relationship": "Method specifies discrete pre/post-image validation and separates local from global correction.",
+      "scope_or_issue": "An unrecoverable-error exit is shown; verification is not continuous low-level control."
+    }
+  ],
+  "transferable_lesson": "Show the destination of feedback, not merely a loop arrow, when different errors require different levels of change.",
+  "limits": "Full abstract/Introduction and selected method context read. Later task and ablation figures unreviewed. Robustness claims remain bounded by the available tools, primitives, and visual outcome judgments.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p036.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p036.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p036.pdf",
+  "inventory_title": "A Closed-Loop Multi-Agent Framework for Robust Multi-Robot Manipulation",
+  "source_kind": "official proceedings PDF"
+}

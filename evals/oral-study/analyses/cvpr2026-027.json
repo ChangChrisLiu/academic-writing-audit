@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-027",
+  "title": "Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related work"
+  },
+  "abstract_progression": "Low-bitrate demand exposes disconnected representation/entropy learning; relaxed codebook distributions and an autoregressive model enable joint optimization and limited rate control, followed by perceptual efficiency results and tokenizer implications.",
+  "introduction_argument": "Compression objectives establish that both rate and distortion must shape the encoder. Scalar/vector quantization contrast isolates the missing rate gradient. Prior bitrate heuristics do not restore it; a soft distribution provides that connection while hard coding remains operationally intact. Efficiency and broader tokenization implications follow.",
+  "decisive_connection": "An entropy model should influence the distribution it compresses, not merely fit a distribution fixed by reconstruction learning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is joint optimization interrupted?",
+      "visual_design": "Aligned scalar/vector pipelines overlay backward rate-gradient arrows, marking stopped paths with crosses.",
+      "text_relationship": "Localizes the introduction's causal bottleneck to discrete indexing.",
+      "scope_or_issue": "Diagram depicts gradient availability rather than measured performance."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How is that path restored without changing coding?",
+      "visual_design": "Overall codec sits beside a VQ detail panel separating soft probabilities, hard indices and embeddings; a gradient inset traces each loss.",
+      "text_relationship": "Caption/body explicitly restrict relaxation to training-time rate estimation while reconstruction and deployment retain hard assignments.",
+      "scope_or_issue": "The soft rate is a surrogate, not the exact discrete code length."
+    }
+  ],
+  "transferable_lesson": "For optimization contributions, draw the missing influence and restored influence explicitly, and separate training surrogates from deployed computation.",
+  "limits": "Complete abstract/Introduction and central method references read. Figures 3–10 caption starts only; supplement uninspected. Test-time rate adjustment is explicitly limited-range; perceptual gains are reported claims, not independently audited here.",
+  "pdf_sha256": "90182226369e2f6be7ca2d6d46124556cb2c5cbbbe282386e46a578eea8b596c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang_Differentiable_Vector_Quantization_for_Rate-Distortion_Optimization_of_Generative_Image_Compression_CVPR_2026_paper.pdf",
+  "inventory_title": "Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression",
+  "source_kind": "official proceedings PDF"
+}

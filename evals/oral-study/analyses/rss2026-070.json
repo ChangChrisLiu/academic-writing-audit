@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-070",
+  "title": "TravSUITE: Traversability via Self-Supervised, Uncertainty-Aware IRL and Terrain Estimation",
+  "pdf_sha256": "675558ec844cb646cf603b915ccb09f39de6b76b6267d3df8676bc1d5ad6a1c0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract combines uncertain local mapping and learned traversal costs, introduces joint self-supervision, and reports the roles of inpainting and risk adaptation.",
+  "introduction_argument": "The Introduction treats perception completion and behavior learning as complementary research strands. Their combination supplies dense supervision and more useful costs under occlusion and sparse sensing, while deployment uses estimated uncertainty to adjust caution.",
+  "decisive_connection": "Completing a map matters only insofar as it changes traversal decisions; risk estimation addresses the separate problem of overconfident costs on unfamiliar objects.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does unlabeled experience support both perception and behavior?",
+      "visual_design": "Red training arrows connect future aggregated maps and trajectories to multitask learning; blue inference arrows carry predictions through risk adjustment and MPPI to driving.",
+      "text_relationship": "The caption names the synthesis of prior tasks, while the Introduction explains why both components are needed.",
+      "scope_or_issue": "The diagram makes supervision provenance visible but does not quantify either component’s benefit."
+    },
+    {
+      "id": "7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How can missing observations cause an avoidable intervention?",
+      "visual_design": "First-person and GPS views locate the situation; paired 3D and bird’s-eye maps contrast underestimated unseen vegetation with a higher-cost inpainted region.",
+      "text_relationship": "The caption and hardware discussion connect those costs to entering a cul-de-sac versus taking the trail.",
+      "scope_or_issue": "A qualitative intervention explains one failure mode. Figure 8 alongside isolates a cone-avoidance example with risk adjustment."
+    }
+  ],
+  "transferable_lesson": "Connect an intermediate prediction to the resulting planner mistake and correction, keeping perception completion and uncertainty handling as separate explanations.",
+  "limits": "Hardware evidence comes from one course and the authors limit cross-platform claims. Figure 8’s caption reverses the left/center method order relative to panel labels; Figures 5 and 6 were caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "8"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "8"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p070.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p070.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p070.pdf",
+  "inventory_title": "TravSUITE: Traversability via Self-Supervised, Uncertainty-Aware IRL and Terrain Estimation",
+  "source_kind": "official proceedings PDF"
+}

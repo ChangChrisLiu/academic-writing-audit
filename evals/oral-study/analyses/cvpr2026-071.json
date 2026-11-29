@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-071",
+  "title": "Monocular Open Vocabulary Occupancy Prediction for Indoor Scenes",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Works."
+  },
+  "abstract_progression": "Indoor geometry and semantic diversity expose weaknesses in transferred outdoor methods. Binary occupancy supervision motivates language-embedded Gaussians, opacity-aware aggregation, and progressive sharpening, followed by occupancy and semantic results.",
+  "introduction_argument": "The authors split occupancy into geometry and semantics, explain why eleven indoor labels are inadequate, then justify removing semantic voxel labels. Two resulting failures—unstable geometric aggregation and mixed rendered features—each receive a targeted mechanism.",
+  "decisive_connection": "The same opacity must support both 2D semantic rendering and 3D occupancy aggregation; representation compatibility links the two contributions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does an open vocabulary add?",
+      "visual_design": "Matched occupancy rows retain standard categories but add shoes/paper query heatmaps where the closed model has crosses.",
+      "text_relationship": "Turns an abstract taxonomy limitation into a concrete query difference.",
+      "scope_or_issue": "Selected heatmaps have no quantitative scale; arbitrary query support does not establish arbitrary-category accuracy."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does geometry and language supervision enter?",
+      "visual_design": "A shared Gaussian representation branches into yellow feature alignment, green binary occupancy learning, and blue text-query inference.",
+      "text_relationship": "Exposes supervision paths and the distinct jobs of temperature decay and Poisson aggregation.",
+      "scope_or_issue": "The simplified diagram omits auxiliary depth supervision described in the losses."
+    }
+  ],
+  "transferable_lesson": "Make the supervision boundary explicit, then derive each mechanism from the incompatibility that boundary creates.",
+  "limits": "Figures 3–5 caption starts only. Geometry-only means no semantic voxel annotations, not no semantic teacher or depth information. Occ-ScanNet quantitative semantics use its closed taxonomy; wider query evidence is qualitative. Mathematical extraction has corrupted symbols; rendered selected pages checked.",
+  "pdf_sha256": "2374c850618d4432ff82e3b3fd29c46b3ed51f47f75d8c06f2ed5465b132ea02",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_Monocular_Open_Vocabulary_Occupancy_Prediction_for_Indoor_Scenes_CVPR_2026_paper.pdf",
+  "inventory_title": "Monocular Open Vocabulary Occupancy Prediction for Indoor Scenes",
+  "source_kind": "official proceedings PDF"
+}

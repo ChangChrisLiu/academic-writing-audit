@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-017",
+  "title": "CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Work"
+  },
+  "abstract_progression": "Expensive real-data pretraining motivates a synthetic alternative. Combining temporal kernels and causal transformations promises classification-relevant diversity; architecture transfer and scaling experiments supply the answer.",
+  "introduction_argument": "The opening moves from foundation-model ambitions to corpus cost, scarcity and leakage. Prior synthetic successes motivate a narrower question: classification needs relationships among sequences as well as structure within each sequence. Three findings organize the subsequent evaluation.",
+  "decisive_connection": "Temporal realism alone need not create discriminative representations. Gaussian-process patterns plus shared graph transformations supply the proposed missing relationship, tested through downstream classification.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do temporal and relational structures enter?",
+      "visual_design": "Kernel matrices become sampled traces, then pass through a directed graph with green transformation arrows into final sequences.",
+      "text_relationship": "The five-step method expands this visual sequence.",
+      "scope_or_issue": "Synthetic causal consistency does not establish real-world causal fidelity."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does additional synthetic data or capacity improve transfer?",
+      "visual_design": "Four line plots compare corpus and model sizes, separating synthetic blue from real-data orange.",
+      "text_relationship": "Supports observed scaling trends, with acknowledged saturation.",
+      "scope_or_issue": "Panel/model ordering conflicts across caption and body; no uncertainty bands or fitted universal law."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Could diversity explain transfer?",
+      "visual_design": "Overlaid PCA clouds show broader synthetic embedding coverage.",
+      "text_relationship": "Provides an explanatory hypothesis after scaling results.",
+      "scope_or_issue": "Two projected coordinates cannot establish full distributional coverage."
+    }
+  ],
+  "transferable_lesson": "Derive generator ingredients from task requirements, then separate transfer evidence from diversity explanations.",
+  "limits": "Figures 2 and 5–13 caption-only. Zero-shot freezes the encoder but trains a labeled downstream classifier. March 2026 arXiv preprint; accepted-final equivalence unverified.",
+  "pdf_sha256": "8f728f8ffce51d2b1931ebef604c3b9626169d9efda27f9b10833a4fc64cba3b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2508.02879",
+  "inventory_title": "CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-046",
+  "title": "Improved Regret Bounds for Gaussian Process Upper Confidence Bound in Bayesian Optimization",
+  "pdf_sha256": "38dc6b98c4f7fadcac58c7f9de7891337e29212cc1fb3bb340220d5b552c790e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Five sentences identify Bayesian GP optimization, improved kernel-specific regret bounds, the prior theoretical gap and the algorithm-dependent information-gain insight. The abstract is compact and substantive; the result is a sharper analysis of an existing algorithm.",
+  "introduction_argument": "A precise setting and widely used algorithm lead immediately to the mismatch between its known bound and a competing method. Contributions state kernel-specific improvements; related work identifies the sample-path and shrinking-region ideas that enable the new proof.",
+  "decisive_connection": "GP-UCB concentrates queries near favorable maxima, so worst-case information gain over arbitrary query sequences can be unnecessarily loose.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Why might the realized information gain be smaller than a worst-case bound?",
+      "visual_design": "A sampled objective, query-location histogram and information-gain trajectories align mechanism and consequence.",
+      "text_relationship": "Makes the proof intuition concrete before the decomposition.",
+      "scope_or_issue": "One-dimensional illustration is not a proof; the plotted Matérn nu=2.5 case does not satisfy the main improved-bound condition 2nu+d<=nu squared when d=1."
+    },
+    {
+      "id": "Equations 7–8 and confidence events",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does the previous analysis lose precision?",
+      "visual_design": "Displayed inequalities separate discretization, posterior uncertainty, realized gain and maximal gain.",
+      "text_relationship": "Pinpoints the bound being refined, complementary to the figure.",
+      "scope_or_issue": "The theorem improves horizon dependence at fixed other parameters; high-probability Bayesian-setting regret is not an expected Bayesian-regret result."
+    }
+  ],
+  "transferable_lesson": "A theory introduction can be concise by naming the precise existing bound and the inequality to improve. Keep setting, smoothness and fixed-parameter qualifications close to the result; these explain scope rather than defend it.",
+  "limits": "Complete abstract/introduction and its related-work subsection pp.1–2, plus selected setup/main-result/intuition pp.3–6 read; sole main Figure 1 and p.4 displays viewed. Full proof and appendix experiments not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/8bc099666677ded6cdd0b8fbcfe0a4eb-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Improved Regret Bounds for Gaussian Process Upper Confidence Bound in Bayesian Optimization",
+  "source_kind": "official proceedings PDF"
+}

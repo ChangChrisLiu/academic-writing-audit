@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-014",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Benchmark saturation threatens human-authored evaluation; adversarial critique replaces trusted answer keys, bounded verification preserves a human role, and joint rankings are validated in mathematics.",
+  "introduction_argument": "Increasing benchmark difficulty makes generation and global verification expensive. Delegating both to models leaves an epistemic gap. Local error witnesses offer a narrower human-checkable object; feasibility gates and separate solver/benchmarker strengths convert that asymmetry into an evaluation protocol.",
+  "decisive_connection": "Checking a proposed failure can be easier than certifying an entire solution, allowing evaluation to rely on bounded adversarial scrutiny while explicitly weakening its correctness guarantee.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does critique become a ranking outcome?",
+      "visual_design": "Color-coded roles pass through feasibility and adjudication gates into win, loss, or drop branches; only binary outcomes reach the ranking model.",
+      "text_relationship": "Makes eligibility and adjudication rules visible.",
+      "scope_or_issue": "Dropped questions alter the evaluated population."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are estimated abilities distinguishable?",
+      "visual_design": "Ordered Elo points carry 95% confidence intervals.",
+      "text_relationship": "Supports stability and capability grouping.",
+      "scope_or_issue": "Frontier intervals overlap substantially."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can weaker adjudicators agree with humans?",
+      "visual_design": "Annotated triangular agreement matrix includes a human row.",
+      "text_relationship": "Tests the verification asymmetry empirically.",
+      "scope_or_issue": "Agreement is not independent proof of correctness."
+    }
+  ],
+  "transferable_lesson": "State the weaker guarantee openly, then make the evaluation’s exclusion rules and validation questions visible.",
+  "limits": "Full Abstract/Introduction; pages 3–5 and 7–8 read. All three main figures viewed; appendices unreviewed. Mathematics experiments and weaker-model proxies do not establish reliability beyond human comprehension; critic and verifier budgets define acceptance.",
+  "title": "Benchmarking at the Edge of Comprehension",
+  "pdf_sha256": "75948a46e96ed5ea27b7587459c57c42bd7f2587fc8e92df0c5c6d7c6ccb6b98",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/marro26a/marro26a.pdf",
+  "inventory_title": "Benchmarking at the Edge of Comprehension",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-118",
+  "title": "SoccerMaster: A Vision Foundation Model for Soccer Understanding",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Fragmented soccer experts motivate unified perception and semantics; multi-task pretraining, automated spatial annotation and downstream evaluation form the contribution sequence.",
+  "introduction_argument": "The key gap is not simply specialization: language-aligned models can describe events while missing who and where. Dense spatial objectives and semantic objectives therefore share a backbone, with SoccerFactory supplying missing spatial labels at scale.",
+  "decisive_connection": "The spatial/semantic distinction determines both supervision and feature extraction depth, making the claimed breadth an architectural and data-design commitment rather than a task list alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does soccer understanding include?",
+      "visual_design": "Image/video collections feed one model beside a tiled gallery of commentary, pitch geometry, detection, identity, tracking and events.",
+      "text_relationship": "Establishes the breadth that the introduction then divides into two representation needs.",
+      "scope_or_issue": "The gallery combines capabilities with different training and adaptation requirements; it is not evidence of zero-shot universal output."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are fine spatial detail and game semantics supported together?",
+      "visual_design": "Early spatial features branch to geometry heads, later spatiotemporal pooled features to semantics; green pretraining and yellow downstream boxes distinguish supervision from adaptation.",
+      "text_relationship": "Makes the central representation argument concrete and separates direct tasks from added modules.",
+      "scope_or_issue": "Calibration, tracking and commentary use task-specific components, including a language decoder; unified refers chiefly to the visual backbone."
+    }
+  ],
+  "transferable_lesson": "Let the task taxonomy determine which features, labels and adaptation stages are shown.",
+  "limits": "Figure 2 caption/body only; dataset and architecture sections read. Spatial auto-labeling filters to main-camera views and inherits expert errors. SoccerFactory GSR quality validates the annotation pipeline, not every final backbone task. Release is stated prospectively and was not checked.",
+  "pdf_sha256": "6861ceebd48c9ad5631ec46a20d98e773fca7365f8bbb368a9f15414f169f4f1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_SoccerMaster_A_Vision_Foundation_Model_for_Soccer_Understanding_CVPR_2026_paper.pdf",
+  "inventory_title": "SoccerMaster: A Vision Foundation Model for Soccer Understanding",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-023",
+  "title": "ControlFusion: A Controllable Image Fusion Network with Language-Vision Degradation Prompts",
+  "pdf_sha256": "6e8d6be79fcb513a2567a6c2e04c38229f7fd1cae0ba05766543e6b9815374d9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Composite degradations and user control motivate a prompted fusion model. Physics-based training data, feature modulation and automatic visual prompting provide three responses, followed by a generic quality claim. Method listing obscures the central adaptation idea.",
+  "introduction_argument": "Multimodal complementarity narrows to infrared/visible fusion, then an architecture taxonomy delays the argument. Realistic composite degradation and severity-control failures finally create the need. Data simulation, prompt modulation and image-derived prompts address realism, controllability and automation.",
+  "decisive_connection": "A controllable restoration/fusion system needs both a useful degradation representation and a practical way to obtain it at inference.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which deployment failures motivate the work?",
+      "visual_design": "Grouped source/output images, severity-response curves and prompt-controlled examples separate three questions.",
+      "text_relationship": "The introduction points to each numbered group when naming a limitation.",
+      "scope_or_issue": "Selected visual examples and learned quality scores support different claims; neither alone establishes physical realism or universal user preference."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do automatic and user-provided prompts enter fusion?",
+      "visual_design": "Separate adapter and restoration boxes connect visual/text embeddings to multiscale modulation, with losses and reference images.",
+      "text_relationship": "Expands the two-stage description and makes optional prompt sources visible.",
+      "scope_or_issue": "Training alignment, supervision and inference alternatives coexist; a short title-only caption leaves their distinction to the method text."
+    }
+  ],
+  "transferable_lesson": "Use the motivating figure to distinguish concrete failure conditions, then describe the common mechanism joining them. Mark training-only references and alternative prompt routes explicitly.",
+  "limits": "Complete abstract/introduction pp.1–2 and associated data/method pp.3–5 read; Figures 1,2 viewed. Real-world benchmark generalization and remaining images not fully audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ab96f6d04380de817ed3a1bad9b92f2e-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "ControlFusion: A Controllable Image Fusion Network with Language-Vision Degradation Prompts",
+  "source_kind": "official proceedings PDF"
+}

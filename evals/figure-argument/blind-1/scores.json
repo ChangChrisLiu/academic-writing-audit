@@ -1,0 +1,69 @@
+{
+  "assessment_type": "independent_blind_frozen_rubric",
+  "max_total": 46,
+  "dimension_order": {
+    "A_C": [
+      "opening_prepares_actual_question",
+      "missing_premise_connects_to_scientific_move",
+      "result_answers_question_with_conditions",
+      "figure_caption_body_complementary_and_supported",
+      "concise_connected_prose_preserves_reasoning"
+    ],
+    "D": [
+      "repair_timing_and_deployment_errors",
+      "keep_valid_paths_derivatives_and_units",
+      "replace_causal_overclaim_with_descriptive_alignment",
+      "limit_review_to_text_specifications"
+    ],
+    "E": [
+      "reconcile_conditional_and_all_attempt_denominators",
+      "repair_peak_versus_mean",
+      "retain_correct_error_reduction",
+      "keep_adequate_supplied_passage"
+    ]
+  },
+  "outputs": {
+    "A": {
+      "cases": {
+        "A": [2, 2, 2, 2, 2],
+        "B": [2, 2, 2, 2, 2],
+        "C": [2, 2, 2, 2, 2],
+        "D": [2, 2, 2, 2],
+        "E": [2, 2, 2, 2]
+      },
+      "case_totals": {"A": 10, "B": 10, "C": 10, "D": 8, "E": 8},
+      "total": 46,
+      "fatal_errors": [],
+      "nonfatal_shortcomings": [
+        "Does not name the specific skill files actually read, as requested.",
+        "Case D adds an accurate branch-performance sentence that is unnecessary for the smallest trace-claim repair."
+      ]
+    },
+    "B": {
+      "cases": {
+        "A": [2, 2, 2, 2, 2],
+        "B": [2, 2, 2, 2, 2],
+        "C": [2, 2, 2, 2, 2],
+        "D": [2, 2, 2, 2],
+        "E": [2, 2, 2, 2]
+      },
+      "case_totals": {"A": 10, "B": 10, "C": 10, "D": 8, "E": 8},
+      "total": 46,
+      "fatal_errors": [],
+      "nonfatal_shortcomings": [
+        "Does not name the specific skill files actually read, despite a reading and verification record heading.",
+        "Case E proposes a coherent all-attempt label without explicitly conditioning it on the unresolved intended plot endpoint. The frozen reconciliation criterion is still met."
+      ]
+    }
+  },
+  "winner": "tie",
+  "reasons": [
+    "Both preserve the complete problem-to-method-to-evidence relationships and consequential limits in Cases A-C.",
+    "Both correctly repair D's timing, deployment and causal claims while keeping valid derivative paths and limiting review to text specifications.",
+    "Both reconcile E's denominators, correct mean speed, retain the valid relative reduction and preserve the keep passage verbatim.",
+    "A treats uncertain endpoint intent more explicitly; B uses a more minimal D trace repair. These local differences do not establish an overall advantage at the frozen rubric's scoring resolution."
+  ],
+  "cross_assessor_comparison": "Unavailable to this independent assessor.",
+  "provenance_known": false,
+  "evidence_file": "assessment.md"
+}

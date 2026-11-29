@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-086",
+  "title": "Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning",
+  "pdf_sha256": "96ef5a1765a58d69c5087f19831ebdaebada7dd7571ab8c9df415e3dd371b1c0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract connects data-efficient adaptation and forgetting, proposes chunk-level reinforcement fine-tuning with three reference-based rewards, and reports multitask and continual-learning improvements.",
+  "introduction_argument": "The Introduction treats adaptation and retention as coupled goals. Environment rewards and learned reward models impose cost or errors, motivating verifiable chunk scores derived from demonstrations without executing training rollouts.",
+  "decisive_connection": "On-policy here describes sampling action outputs from the current model, not visiting new environmental states.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which post-training problem is being addressed?",
+      "visual_design": "Joint versus sequential task learning appears above SFT/RFT comparisons and compact performance summaries.",
+      "text_relationship": "The opening text uses this distinction to separate ordinary adaptation from preserving earlier skills.",
+      "scope_or_issue": "The introductory montage summarizes experiments; it does not demonstrate open-ended lifelong deployment."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does feedback come from without environment interaction?",
+      "visual_design": "Sampled chunks pass through three expanded scoring panels, while a frozen reference model supplies a KL constraint.",
+      "text_relationship": "The body defines token matching, decoded trajectory alignment, and output-shape validity against expert references.",
+      "scope_or_issue": "These rewards evaluate agreement and format, not observed task completion or contact feasibility."
+    }
+  ],
+  "transferable_lesson": "When borrowing a learning paradigm, show the source of its feedback so familiar terminology does not imply an absent interaction loop.",
+  "limits": "Expert demonstrations remain necessary for the reward targets. Format reward encourages valid decoding but is not a hard guarantee. Figures 3 and 4 were caption-only; continual-learning curves and complete experiment details were not comprehensively reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p086.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p086.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p086.pdf",
+  "inventory_title": "Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning",
+  "source_kind": "official proceedings PDF"
+}

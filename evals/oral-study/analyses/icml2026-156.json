@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-156",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract asks how ordinal preferences constrain learning dynamics, gives a necessary stability condition, identifies a subgame equivalence, breaks the converse, and restores sufficiency using payoff magnitudes.",
+  "introduction_argument": "Failures of equilibrium convergence motivate stable regions instead of points. The preference-graph conjecture supplies a precise question. Contributions progress from unavoidable constraints through a positive special case to a counterexample and a stronger cardinal condition.",
+  "decisive_connection": "A product-structured subgame permits a Fenchel-gap argument; arbitrary unions of faces need not. Aggregate payoff flux supplies sufficient stability conditions, with distinct claims for general strategy flows and replicator dynamics. The original mixed-local-source conjecture remains open.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can profitable-deviation reasoning succeed or fail?",
+      "visual_design": "Two pairs align red closed preference subgraphs with trajectory plots inside strategy cubes.",
+      "text_relationship": "The counterexample and six-cycle translate ordinal closure into contrasting dynamical behavior.",
+      "scope_or_issue": "The unstable set spans three faces, not merely the top face; plots illustrate rather than prove the counterexample."
+    },
+    {
+      "id": "Figure 4 and implication diagram",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why distinguish attraction from stability?",
+      "visual_design": "Highlighted faces accompany an orbit departing before returning; arrows summarize condition implications.",
+      "text_relationship": "The example prevents eventual convergence from being mistaken for Lyapunov stability.",
+      "scope_or_issue": "A smaller attracting face need not inherit stability from its containing set."
+    }
+  ],
+  "transferable_lesson": "Organize theoretical reasoning around necessity, a delimited converse, its failure, and a sufficient repair.",
+  "limits": "Complete opening, definitions, theorem statements, and main proof sketches read. Figures 2–3 and 5 caption/body only; appendix proofs unverified. No-tie assumptions and initialization domains matter; resilience is sufficient, not necessary.",
+  "title": "What Preferences Can—and Cannot—Predict in Multi-Agent Online Learning",
+  "pdf_sha256": "5ae9ba0495c85aedef81bfcfad8589c31e8a15fdde994985b74b31c698fadb49",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/abbadi26a/abbadi26a.pdf",
+  "inventory_title": "What Preferences Can—and Cannot—Predict in Multi-Agent Online Learning",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "rss2026-006",
+  "title": "TactAlign: Human-to-Robot Policy Transfer via Tactile Alignment",
+  "pdf_sha256": "d327375ae0b6262f591cff32fe740dc93880b4a691aab5c1b1341b0e786f43b3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Human tactile-data opportunity → heterogeneous-sensor/pairing obstacle → unpaired latent alignment → interaction pseudo-pairs → object/task transfer.",
+  "introduction_argument": "Fast human demonstrations omit useful touch. Existing transfer assumes matched sensors or strict correspondence; static cross-sensor alignment does not establish dynamic utility. Independent encoders plus pseudo-pair-guided rectified flow address those constraints, followed by policy co-training and human-only transfer contributions.",
+  "decisive_connection": "Hand-object motion supplies noisy correspondence sufficient to guide tactile transport without strictly paired sensor recordings.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What transfers and to what?",
+      "visual_design": "Human/robot streams converge through alignment toward labeled generalization cases.",
+      "text_relationship": "Caption distinguishes new objects and tasks.",
+      "scope_or_issue": "Not arbitrary-sensor validation."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is trained at each stage?",
+      "visual_design": "Mirrored modality encoders; colors and frozen/trainable symbols separate alignment.",
+      "text_relationship": "Method defines pooled latent representations.",
+      "scope_or_issue": "Caption repeats its pooling definition."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why use noisy pseudo-pairs?",
+      "visual_design": "Matched random/pseudo/noisy-pair transport diagrams preserve source colors.",
+      "text_relationship": "Text motivates rectified-flow correspondence.",
+      "scope_or_issue": "Conceptual toy transport."
+    },
+    {
+      "id": "4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does alignment enter policy?",
+      "visual_design": "Human latent passes through ODE before shared decoder.",
+      "text_relationship": "Body defines shared actions.",
+      "scope_or_issue": "Color also distinguishes frozen modules."
+    },
+    {
+      "id": "6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What objects are genuinely new?",
+      "visual_design": "Training sources separated above seen/human-only/unseen rollouts; contact onset marked.",
+      "text_relationship": "Evaluation categories match table columns.",
+      "scope_or_issue": "Examples not independent rates."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does insertion transfer?",
+      "visual_design": "Source demonstrations beside aligned rollout rows.",
+      "text_relationship": "Task text explains randomized grasps.",
+      "scope_or_issue": "Same exposure categories."
+    },
+    {
+      "id": "8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does alignment transfer across tasks?",
+      "visual_design": "Demonstration groups and sequential lid-closing cases.",
+      "text_relationship": "Body identifies task absent from alignment training.",
+      "scope_or_issue": "Policy still receives task demonstrations."
+    },
+    {
+      "id": "9",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can human-only policy execute?",
+      "visual_design": "Human demonstration and robot sequence end at illumination.",
+      "text_relationship": "Ten-rollout result in Table III.",
+      "scope_or_issue": "Alignment had prior robot data."
+    },
+    {
+      "id": "10",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Is physical information preserved?",
+      "visual_design": "Per-axis error bars compare unaligned, aligned and robot-reference decoding.",
+      "text_relationship": "Body uses held-out force measurements.",
+      "scope_or_issue": "Five evaluations; force scale compresses aligned differences."
+    }
+  ],
+  "transferable_lesson": "Encode training exposure in figure grouping so each transfer claim has an immediately visible denominator.",
+  "limits": "Full abstract/Introduction and relevant references read. Figure 5 caption/text only; supplement not comprehensive. One glove/robot sensor pairing. Five-minute additions are per new human-only object, not total data cost.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "5"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p006.pdf",
+  "inventory_title": "TactAlign: Human-to-Robot Policy Transfer via Tactile Alignment",
+  "source_kind": "official proceedings PDF"
+}

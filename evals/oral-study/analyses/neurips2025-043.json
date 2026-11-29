@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-043",
+  "title": "HyperET: Efficient Training in Hyperbolic Space for Multi-modal Large Language Models",
+  "pdf_sha256": "6448ce376aa027ae4d658017b72af876826f6f50ca7c639dabbb0f68e50bedc0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Expensive multimodal alignment motivates a proposed granularity mismatch explanation and hyperbolic radius adjustment. Matrix variants and a parameter-count result follow. Generic opening praise and a configuration list consume space without strengthening the central causal claim.",
+  "introduction_argument": "Training resource demands narrow to a hypothesized mismatch in visual-language granularity. Hyperbolic hierarchy motivates radius adjustment; learnable matrix structures trade flexibility against parameter count. Repeated alignment claims need diagnostic evidence before being stated as the cause of large-scale training cost.",
+  "decisive_connection": "The proposed mechanism treats radius as a controllable granularity proxy, so its relevance depends on linking geometric changes to the alignment objective.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is trained and how does parameter count vary?",
+      "visual_design": "Structured scaling matrices sit inside an exponential-map/Möbius/log-map module with a sparsity legend.",
+      "text_relationship": "Makes the efficient parameterization and transformed weight pathway explicit.",
+      "scope_or_issue": "Weight-space operations and visual-feature radius must not be conflated; fewer trainable parameters do not alone establish lower end-to-end compute."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the representation radius change after adaptation?",
+      "visual_design": "Two curves compare normalized radii across five task categories.",
+      "text_relationship": "Offers a diagnostic associated with the proposed granularity mechanism.",
+      "scope_or_issue": "Categorical tasks are not a continuous trajectory; radius shifts alone do not prove granularity mismatch caused the initial inefficiency or that hyperbolic geometry is necessary."
+    }
+  ],
+  "transferable_lesson": "A plausible causal storyline still needs evidence for its central link. Distinguish a design hypothesis, a measured representation proxy, a controlled ablation and a universal necessity claim.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected method/ablation passages pp.3–4,8–9 read; Figures 1–2 viewed. Full geometry proofs, compute measurements and comparison fairness not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0bcd8d153b8c548629eca53f4ebdeb42-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "HyperET: Efficient Training in Hyperbolic Space for Multi-modal Large Language Models",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,90 @@
+{
+  "raw_completeness": {
+    "ICML": {
+      "count": 6797,
+      "results": 6797,
+      "next": null,
+      "poster_records": 6628,
+      "oral_records": 169
+    },
+    "NeurIPS": {
+      "count": 6002,
+      "results": 6002,
+      "next": null,
+      "poster_records": 5858,
+      "oral_records": 144
+    }
+  },
+  "icml": {
+    "list_counts": {
+      "icml-2026-orals.json": 168
+    },
+    "html_list_metadata_id_set_agree": true,
+    "oral_presentation_events": 168,
+    "unique_papers": 168,
+    "unique_stable_ids": 168,
+    "tracks": {
+      "Main Conference Track": 159,
+      "Position Paper Track": 9
+    },
+    "official_pdf_links": 168,
+    "official_proceedings_links": 168
+  },
+  "neurips": {
+    "list_counts": {
+      "neurips-2025-orals-sd.json": 87,
+      "neurips-2025-orals-mx.json": 57
+    },
+    "html_list_metadata_id_set_agree": true,
+    "oral_presentation_events": 144,
+    "unique_papers": 87,
+    "unique_stable_ids": 87,
+    "tracks": {
+      "Datasets and Benchmarks Track": 7,
+      "Main Conference Track": 77,
+      "Position Paper Track": 3
+    },
+    "official_pdf_links": 87,
+    "official_proceedings_links": 87,
+    "mexico_explicitly_linked_same_work_san_diego": 57
+  },
+  "excluded_icml_workshop_event": [
+    {
+      "id": 83917,
+      "uid": "",
+      "name": "Oral Presentations",
+      "authors": [],
+      "topic": null,
+      "keywords": [],
+      "decision": null,
+      "session": "Failure Modes in Agentic AI: Reproducible Triggers, Trace Diagnostics, and Verified Fixes",
+      "eventtype": "Oral",
+      "event_type": "Oral",
+      "room_name": null,
+      "virtualsite_url": "/virtual/2026/workshop/54094",
+      "url": null,
+      "sourceid": null,
+      "sourceurl": null,
+      "starttime": "2026-07-09T17:40:00-07:00",
+      "endtime": "2026-07-09T18:10:00-07:00",
+      "diversity_event": null,
+      "paper_url": "",
+      "paper_pdf_url": null,
+      "children_url": null,
+      "children": [],
+      "children_ids": [],
+      "parent": "http://icml.cc/api/miniconf/events/54094?format=json",
+      "parent_id": 54094,
+      "eventmedia": [],
+      "show_in_schedule_overview": false,
+      "visible": true,
+      "poster_position": null,
+      "related_events": [],
+      "related_events_ids": []
+    }
+  ],
+  "raw_sha256": {
+    "icml-2026-papers-loaded-response-1.json": "b1711de4e583723b579090a6fba17c11fa70792b29c3193779adc1dfb775ebf5",
+    "neurips-2025-raw-metadata.json": "73bbfc7fb9fbf4f52eae00cebe9cbc085f27493ee2294f2e29f326ef403986f8"
+  }
+}

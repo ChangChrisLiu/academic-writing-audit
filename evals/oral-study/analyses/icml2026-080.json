@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-080",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Static circuit interpretation becomes a question about training origins, followed by influence attribution, retraining interventions, repetitive-data insights, and synthetic augmentation.",
+  "introduction_argument": "Knowing what a unit computes does not explain its development. MDA replaces global validation loss with a mechanistic probe and restricts approximate curvature calculations to the unit's parameters, making data selection actionable.",
+  "decisive_connection": "Counterfactual retraining validates rankings independently of influence estimates. Deletion masks selected gradients; augmentation repeats selected samples within emergence windows. Eventual score convergence supports accelerated development rather than uniquely necessary examples.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does interpretation become a training intervention?",
+      "visual_design": "Three stacked stages connect localization, influence ranking, and understanding/intervention branches.",
+      "text_relationship": "The diagram assigns the probe a central role between interpretable units and data.",
+      "scope_or_issue": "Its trajectories are schematic, not measured evidence."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Do selected samples affect head emergence?",
+      "visual_design": "Eight training curves separate head types, model sizes, intervention colors, and random/targeted line styles.",
+      "text_relationship": "Targeted interventions shift development more than random controls.",
+      "scope_or_issue": "Effect size and persistence vary; no uncertainty bands here."
+    },
+    {
+      "id": "Figure 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does broader behavior change concurrently?",
+      "visual_design": "Four ICL trajectories reuse intervention encodings and mark intervention starts.",
+      "text_relationship": "Context-loss improvements co-vary with head development.",
+      "scope_or_issue": "Joint responses do not isolate head-mediated causality; plotted scores are absolute values."
+    }
+  ],
+  "transferable_lesson": "Follow an attribution hypothesis with controlled interventions and distinguish developmental speed from ultimate capability.",
+  "limits": "Abstract/introduction and main pages 1–8 read; remaining figures caption/text only. Causal retraining covers 14M–160M Pythia, while billion-scale evidence is qualitative. Probe choices and approximate influence constrain interpretation.",
+  "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+  "pdf_sha256": "3c60e3f706573e521bf9f269233d43d53a378edf6928efe8123d11cb1d824b52",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26cv/chen26cv.pdf",
+  "inventory_title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+  "source_kind": "official proceedings PDF"
+}

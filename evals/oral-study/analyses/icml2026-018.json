@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-018",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "An analytical benchmark solution reveals simple optimal control and a large learned-policy gap. That diagnosis motivates compact polynomial policies, followed by comparisons across learning algorithms and additional control tasks.",
+  "introduction_argument": "Practical RL difficulties motivate revisiting a tractable canonical system. Without an optimal reference, high reward cannot reveal remaining regret. The analytical solution supplies both that reference and a clue about suitable policy complexity; Chebyshev approximators turn the clue into a broadly trainable policy family.",
+  "decisive_connection": "The reference solution serves two roles: measuring a hidden performance gap and showing that a compact smooth representation might close it.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What physical task and boundary must the analysis respect?",
+      "visual_design": "A minimal landscape marks starting position, valley, target, and inelastic wall.",
+      "text_relationship": "Introduces notation and the oscillatory control problem.",
+      "scope_or_issue": "Task schematic, not an optimal-control argument."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How do learned policies differ from the analytical reference?",
+      "visual_design": "Start-position return curves accompany matched action-field maps, with shared color scale, zero-action contours, and sample trajectories.",
+      "text_relationship": "Links aggregate regret to specific control behavior and starting-state sensitivity.",
+      "scope_or_issue": "Selected policies and one trajectory illustrate behavior; maps are not statistical uncertainty estimates."
+    }
+  ],
+  "transferable_lesson": "Use an analytical reference to explain the proposed inductive bias, then compare behavior in the same state coordinates.",
+  "limits": "Full Abstract/Introduction; pages 3 and 5–8 read. Figures 2–4 caption/selected-text only; appendix proofs unreviewed. Continuous analysis, numerical parameter searches, and discrete validation are distinct; polynomial basis size grows exponentially with state dimension.",
+  "title": "Chebyshev Policies and the Mountain Car Problem: Reinforcement Learning for Low-Dimensional Control Tasks",
+  "pdf_sha256": "5d80d3671ad802a460ab70797821e4484ed692b6c34a40f55dcfe56d509e9736",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huber26a/huber26a.pdf",
+  "inventory_title": "Chebyshev Policies and the Mountain Car Problem: Reinforcement Learning for Low-Dimensional Control Tasks",
+  "source_kind": "official proceedings PDF"
+}

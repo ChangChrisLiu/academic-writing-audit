@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-054",
+  "title": "CoRAL: Contact-Rich Adaptive LLM-based Control for Robotic Manipulation",
+  "pdf_sha256": "838479a734b9a113fa7a9a51ca65efc1e832ff7cdc864d83960870f19d099f64",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract diagnoses missing physical grounding, separates language-based cost design from reactive control, adds physical adaptation and memory, then reports contact-rich evaluation.",
+  "introduction_argument": "The Introduction defines a force-critical subset of manipulation before proposing a human-inspired estimate–act–revise cycle. Semantic guesses about physics become initial beliefs that feedback can correct, while lower-level control executes contact strategies.",
+  "decisive_connection": "Assigning language models to cost and strategy updates makes the latency and grounding argument concrete; the controller remains responsible for fast action selection.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What physical interactions define the intended task scope?",
+      "visual_design": "A six-image hardware gallery shows pushing, picking, clutter, constant-force contact, and box flipping with or without a wall.",
+      "text_relationship": "The Introduction uses wall pivoting to explain why contact regulation exceeds collision avoidance.",
+      "scope_or_issue": "Successful snapshots illustrate the tasks; they do not convey each task’s success rate."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does adaptation enter the control loop?",
+      "visual_design": "Nested colored loops separate reactive retries from high-level refinement, with a memory branch and explicit world-parameter and plan outputs.",
+      "text_relationship": "The caption traces success and failure paths; adjacent text supplies controller timescales and soft contact-cost construction.",
+      "scope_or_issue": "Input object models and perception assumptions matter; semantic physical priors are not direct measurements."
+    }
+  ],
+  "transferable_lesson": "When proposing a hybrid system, make decision ownership, feedback paths, and update timescales visible, then explain each in the surrounding prose.",
+  "limits": "Figure 2 was caption-only. Zero-shot operation does not imply unknown object geometry, and the gallery does not establish uniformly reliable hardware performance.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p054.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p054.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p054.pdf",
+  "inventory_title": "CoRAL: Contact-Rich Adaptive LLM-based Control for Robotic Manipulation",
+  "source_kind": "official proceedings PDF"
+}

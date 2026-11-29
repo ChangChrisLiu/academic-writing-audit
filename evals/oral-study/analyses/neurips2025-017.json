@@ -1,0 +1,42 @@
+{
+  "id": "neurips2025-017",
+  "title": "An Optimized Franz-Parisi Criterion and its Equivalence with SQ Lower Bounds",
+  "pdf_sha256": "d53980f916db4ced923e6a527defbf28643bff565e4d3cbeb109266e63fd4dae",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "abstract_progression": "An existing physics-inspired criterion and its restricted equivalence motivate a refined geometric criterion. A conditional SQ equivalence broadens applicability and yields new lower bounds. The long catalogue of models could be compressed while retaining the condition and concrete consequence.",
+  "introduction_argument": "Computational/statistical separation motivates geometric heuristics and rigorous restricted-algorithm bounds. Their apparent task mismatch leads to the prior detection criterion; counterexamples outside Gaussian models expose its geometric restriction. Optimizing the overlap event yields the new criterion and conditional equivalence, then applications.",
+  "decisive_connection": "Changing the geometry used by the criterion explains why an existing connection can extend beyond the setting where it was established.",
+  "figures": [
+    {
+      "id": "Definition 2 display",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What mathematical object changes?",
+      "visual_design": "A constrained infimum replaces a fixed Euclidean-overlap event.",
+      "text_relationship": "The preceding paragraph motivates the change and the following text interprets runtime and symmetry.",
+      "scope_or_issue": "The group constraint is part of the criterion, not expendable technical decoration."
+    },
+    {
+      "id": "Theorem 1 display",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which two implications establish the connection?",
+      "visual_design": "Separate implication statements preserve different sample/runtime transformations.",
+      "text_relationship": "Turns a qualitative unification claim into a conditional statement before listing applications.",
+      "scope_or_issue": "Restricted-model hardness is evidence for general computational hardness, not an unconditional lower bound for every polynomial algorithm."
+    }
+  ],
+  "transferable_lesson": "Explain the conceptual restriction that a new definition removes. Preserve assumptions and asymmetric parameter transformations instead of summarizing equivalence as unconditional sameness.",
+  "limits": "Complete abstract/introduction pp.1–5 and assumption page read. No numbered figures found in extracted paper; central definition/theorem pages visually inspected instead. Full proofs and appendices not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/9ff46f321fabfe3ce272a198c609f7cf-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "An Optimized Franz-Parisi Criterion and its Equivalence with SQ Lower Bounds",
+  "source_kind": "official proceedings PDF"
+}

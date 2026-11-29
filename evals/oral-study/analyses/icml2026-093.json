@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-093",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Starts from Euclidean edge-of-stability behavior, introduces directional smoothness, extends sharpness to arbitrary norms, and presents experiments as a diagnostic contribution.",
+  "introduction_argument": "Previously studied optimizers do not cover substantially different update geometries. Defining both normalized and unnormalized descent makes the proposed unification precise before listing empirical and quadratic-theory contributions.",
+  "decisive_connection": "An exact loss-change identity links directional curvature to descent; maximizing curvature in the update norm motivates generalized sharpness. Its observed threshold behavior is stronger than the identity alone proves.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does the proposed intermediate quantity relate to familiar sharpness?",
+      "visual_design": "Aligned loss, gradient, directional-smoothness, and Hessian-sharpness panels repeat for two architectures and learning rates.",
+      "text_relationship": "Establishes the Euclidean reference before extending geometry.",
+      "scope_or_issue": "Thresholds concern full-batch trajectories, not a generic training guarantee."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does normalization preserve the diagnostic, and what explains stability?",
+      "visual_design": "Normalized traces precede four real-objective versus local-quadratic continuation plots.",
+      "text_relationship": "Gradient scaling restores comparable thresholds; quadratic divergence motivates higher-order stabilization.",
+      "scope_or_issue": "Spectral traces are noisy; selected continuations support rather than prove a general mechanism."
+    }
+  ],
+  "transferable_lesson": "Introduce an exact intermediate relation, then distinguish its empirical proxy and the remaining mechanistic gap.",
+  "limits": "Read full Introduction and main derivations/discussion on pages 3–5 and 7–9; other figures caption-only, page 7 rendered but not viewed. Frank-Wolfe sharpness estimates can underestimate global maxima. Quadratic divergence is existential, and stochastic or momentum-based practical optimizers remain outside the demonstrated setting.",
+  "title": "Non-Euclidean Gradient Descent Operates at the Edge of Stability",
+  "pdf_sha256": "f5472e257a4a9108b6a1f19424cc36b8a8a870fe51cccc76d9e796b52d34503d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/islamov26a/islamov26a.pdf",
+  "inventory_title": "Non-Euclidean Gradient Descent Operates at the Edge of Stability",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-048",
+  "title": "InfinityStar: Uniﬁed Spacetime AutoRegressive Modeling for Visual Generation",
+  "pdf_sha256": "f7437b747f23adaf9e541660c922eb12b97557a2149ea19f55a1fd5e3faece95",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The framework is introduced before the specific obstacle; unified tasks, quality, speed and novelty claims then follow. Concrete results help, but task and accolade lists compete with the main causal explanation.",
+  "introduction_argument": "Diffusion’s repeated denoising and tokenwise autoregression’s long sequence motivate joint quality, efficiency and temporal extension. Image next-scale modeling provides a route to spacetime pyramids. Tokenizer inheritance, quantizer depth and semantic repetition address distinct bottlenecks, though listing them early interrupts the primary representation argument.",
+  "decisive_connection": "Separating an image pyramid from temporal clip pyramids extends coarse-to-fine generation while retaining a controllable history for continuation.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does one representation support four generation tasks?",
+      "visual_design": "Color-coded image/clip pyramids align with prediction tokens and conditioning examples.",
+      "text_relationship": "Makes the shared structure and differing conditions visible.",
+      "scope_or_issue": "Training target shift and task-conditioning modes require explanation; the short caption does not decode every token row."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which history remains accessible under sparse attention?",
+      "visual_design": "Three matched attention masks expose removed and retained connections.",
+      "text_relationship": "Explains the compute/temporal-consistency design directly.",
+      "scope_or_issue": "A causal-mask illustration is not measured speed or proof that all long-term information is preserved."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why change tokenizer initialization and scale allocation?",
+      "visual_design": "Reconstruction frames and convergence curves accompany progressive-scale reconstructions.",
+      "text_relationship": "Diagnoses early-scale information quality and supports two interventions.",
+      "scope_or_issue": "Reconstruction quality is distinct from unconditional generation; an internal benchmark has narrower scope."
+    },
+    {
+      "id": "Figure 7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What motion behavior differs between pyramid choices?",
+      "visual_design": "Matched prompt-conditioned frame strips show qualitative changes.",
+      "text_relationship": "Connects representation choice to visible temporal behavior.",
+      "scope_or_issue": "Selected frames cannot establish population quality or smooth motion; VBench ranking, prompt rewriting and latency settings remain separate evidence."
+    }
+  ],
+  "transferable_lesson": "Organize a multi-component system around its representation bottleneck, using diagnostics to introduce supporting components. Make training, conditioning, reconstruction and generation visually distinguishable.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected method/results pp.3,5,8–9 read; Figures 1–2,5–7 and associated tables viewed. Full video playback, latency protocol and all benchmarks not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f832f6d70ea73779369142dac61a389f-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "InfinityStar: Uniﬁed Spacetime AutoRegressive Modeling for Visual Generation",
+  "source_kind": "official proceedings PDF"
+}

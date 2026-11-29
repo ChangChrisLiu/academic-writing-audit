@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-102",
+  "title": "cuNRTO: GPU-Accelerated Nonlinear Robust Trajectory Optimization",
+  "pdf_sha256": "e3533eb082b2afb6f4a56d3993cecebf16bf841576752a9b9223f380454eaed0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links robust constraint guarantees to expensive conic subproblems, presents two increasingly restructured splitting solvers, specifies GPU operations, and ends with measured speedups on three robotic models.",
+  "introduction_argument": "The introduction first distinguishes bounded worst-case uncertainty from probabilistic treatment. It then narrows the gap from nonlinear robustness to the interior-point bottleneck in an existing framework. GPU acceleration motivates reformulating the inner solver, yielding a minimal-change variant and a fully device-resident variant.",
+  "decisive_connection": "The central speedup comes from exposing separable cone projections and reusable algebra while removing repeated host-device work.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does accelerated robust planning produce and where does it run?",
+      "visual_design": "A manipulator trajectory and terminal scatter insets are paired with a compact CPU/GPU loop sketch.",
+      "text_relationship": "The introduction uses it as an execution overview; the Franka experiment supplies runtime and satisfaction details.",
+      "scope_or_issue": "Its unqualified 100% satisfaction needs the NRTO-LE distinction reported in Table III."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which operations stay on the GPU during iteration?",
+      "visual_design": "CPU and GPU lanes separate preparation from a highlighted inner cycle of affine, projection, linear, and dual updates.",
+      "text_relationship": "Section IV’s implementation discussion explains precomputation and matrix-free updates behind the arrows.",
+      "scope_or_issue": "This is operational structure, not timing evidence by itself."
+    }
+  ],
+  "transferable_lesson": "For acceleration work, show the boundary crossings and repeated operations whose removal explains the measured runtime advantage.",
+  "limits": "Robust guarantees depend on bounded uncertainty and linearization treatment. Franka table reports 95% for FullADMM NRTO and 100% with NRTO-LE; sampled rollouts are empirical checks, not universal proofs.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p102.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p102.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p102.pdf",
+  "inventory_title": "cuNRTO: GPU-Accelerated Nonlinear Robust Trajectory Optimization",
+  "source_kind": "official proceedings PDF"
+}

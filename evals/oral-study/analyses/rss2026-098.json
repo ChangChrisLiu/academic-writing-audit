@@ -1,0 +1,77 @@
+{
+  "id": "rss2026-098",
+  "title": "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation",
+  "pdf_sha256": "0dc66fb1622235efeb59e90f056bc70fad384f66b4d8004acde647d1805e64b9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract begins with the insufficiency of task completion, identifies missing simulated damage, defines an augmented decision process, and introduces reusable damage models plus tasks before surveying collection, learning, benchmarking, and transfer uses.",
+  "introduction_argument": "The introduction exposes the contradiction in calling simulation safe when successful policies can exploit unmodeled harm. Object-level health unifies mechanical, thermal, and liquid effects; a cross-platform task suite then makes harmless and damaging solutions distinguishable. Applications test whether that signal changes behavior.",
+  "decisive_connection": "Safety evaluation requires an explicit consequence signal independent of goal completion, so the same successful action can be scored as harmful.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What can ordinary success conceal?",
+      "visual_design": "Two household scenes show hazardous liquid handling and contact, making collateral damage visible without a pipeline diagram.",
+      "text_relationship": "The opening paragraph uses these examples to explain why goal-only evaluation is incomplete.",
+      "scope_or_issue": "These are motivating simulations, not measured safety comparisons."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does damage feedback improve safe completion rather than just success?",
+      "visual_design": "Five task panels pair solid completion bars with hatched safe-completion bars, preserving colors across data regimes.",
+      "text_relationship": "Section V-A defines the health threshold, filtering rules, and rollout denominator; the within-regime gap reveals damaging successes.",
+      "scope_or_issue": "Safety here means the modeled objects stay above the specified health threshold; no uncertainty bars are shown."
+    }
+  ],
+  "transferable_lesson": "If the contribution changes what counts as success, put the old and new criteria together so the hidden failure is directly observable.",
+  "limits": "Figure 6 was additionally inspected. Damage models and selected tasks operationalize safety; they are not comprehensive guarantees about physical harm in every environment.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p098.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p098.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p098.pdf",
+  "inventory_title": "OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation",
+  "source_kind": "official proceedings PDF"
+}

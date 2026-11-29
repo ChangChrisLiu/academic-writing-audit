@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-056",
+  "title": "MaxSup: Overcoming Representation Collapse in Label Smoothing",
+  "pdf_sha256": "30c23fe326eb6ebea2fffbc88d794ff0ea8d5f7b428b960716fbad07f6e02628",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Label smoothing helps generalization yet can increase incorrect confidence and compress representations. Loss decomposition motivates changing the penalized logit, followed by feature and task evidence. Nine sentences repeat the mechanism and end with broad robustness rather than a bounded result.",
+  "introduction_argument": "One-hot classification motivates smoothing; known side effects reveal an unresolved mechanism. A logit-level analysis then motivates top-logit suppression. The storyline is coherent, but the same mechanism is repeatedly asserted across introduction, related work and method, diluting progression.",
+  "decisive_connection": "A regularizer’s effect depends on whether the ground-truth logit is currently the maximum; that distinction motivates changing the penalty target.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What representational behavior should change?",
+      "visual_design": "Feature-space clusters and one paired attribution example contrast smoothing and MaxSup.",
+      "text_relationship": "Introduces the intended mechanism and visible outcome.",
+      "scope_or_issue": "Cluster geometry lacks a stated construction here, while an attribution example cannot prove the causal mechanism."
+    },
+    {
+      "id": "Table 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Is within-class variation preserved alongside separation?",
+      "visual_design": "Train/validation metrics compare six regularizers.",
+      "text_relationship": "Quantifies a key introductory representation claim.",
+      "scope_or_issue": "MaxSup improves variation over smoothing but not the baseline; validation variation is higher for Logit Penalty (0.314 versus 0.300), contradicting an unqualified smallest-reduction claim."
+    },
+    {
+      "id": "Figure 2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What differences appear in class-attribution examples?",
+      "visual_design": "Aligned image columns compare original inputs and three model heatmap rows.",
+      "text_relationship": "Illustrates the proposed change in attention to relevant regions.",
+      "scope_or_issue": "Selected Grad-CAM maps neither establish population-level localization nor directly measure feature collapse. Top-1 confidence is explicitly different from calibration in the introduction."
+    }
+  ],
+  "transferable_lesson": "Translate an analytic distinction into a targeted intervention, then test the distinct downstream claims separately. Keep regularization-component effects separate from the full loss dynamics; preserve counterexamples visible in tables.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant loss/feature/attribution passages pp.3–7,10 read; Figures 1–2 and Table 2 viewed. Complete proofs, calibration and all classification results not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ec0707dee9db289906dfc38bd673415f-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "MaxSup: Overcoming Representation Collapse in Label Smoothing",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-120",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from nontransitive preferences to Nash alignment, identifies a single-opponent bottleneck, and proposes population competition with theoretical and empirical support.",
+  "introduction_argument": "The Introduction connects heterogeneous evaluators and historical policies to the need for multiple opponents. It distinguishes homogeneous-oracle equilibrium claims from the heterogeneous extension, whose utility is empirical. Historical mixtures make population competition practical without equating all preference sources.",
+  "decisive_connection": "Pairwise log-ratios remove the partition function from population-based updates. Player-count ablations strengthen the population argument: three players improve over two, with little further gain at four. Reward-model diversity simulates preference heterogeneity; it does not demonstrate representation of actual human populations or resolution of nontransitive disagreements.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes from ordinary preference updating?",
+      "visual_design": "An iterative two-policy loop sits above interacting policy players and shared-versus-distinct reward-model branches.",
+      "text_relationship": "Separates opponent diversity from oracle diversity, matching the Introduction's theory boundary.",
+      "scope_or_issue": "Helpfulness, safety, and truthfulness icons are conceptual; experiments use three pretrained reward models."
+    },
+    {
+      "id": "Tables 2–3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does alignment improve without broad capability loss?",
+      "visual_design": "Grouped model rows compare judged generation and academic tasks.",
+      "text_relationship": "Matched 9B baselines support alignment gains; heterogeneous winners vary by endpoint.",
+      "scope_or_issue": "Larger-model comparisons are contextual; individual capabilities sometimes decline."
+    }
+  ],
+  "transferable_lesson": "Separate the theorem's population assumptions from the practical extension before presenting a shared visual framework.",
+  "limits": "Complete opening, main text through page 10, and appendix pages 17–20 read. No second empirical figure exists; tables serve that role. Page 8 rendered only. Convergence assertions not independently proved. PDF v4 dated August 2026 is a later author revision.",
+  "title": "Multiplayer Nash Preference Optimization",
+  "pdf_sha256": "815e771f72c367be00bd80e352cf6df061cfae21256ef1b5de1684ae4dc07df6",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2509.23102v4",
+    "author_version_url": "https://arxiv.org/abs/2509.23102v4",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2509.23102v4",
+  "inventory_title": "Multiplayer Nash Preference Optimization",
+  "source_kind": "author version; accepted final text not verified"
+}

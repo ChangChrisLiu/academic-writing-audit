@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-021",
+  "title": "Confusion-Aware Spectral Regularizer for Long-Tailed Recognition",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Preliminaries"
+  },
+  "abstract_progression": "Imbalance and weak rare-class gains motivate worst-class generalization; a confusion-based bound leads to spectral regularization, differentiable estimation and benchmark gains with augmentation.",
+  "introduction_argument": "Existing balancing strategies establish context, but two empirical gaps sharpen the problem: worst-class versus overall test accuracy and worst-class training versus test accuracy. A weighted class-error bound connects this diagnosis to a regularizer; smooth estimates and EMA make it trainable.",
+  "decisive_connection": "Class confusion provides a joint object whose spectral norm can enter a worst-class error bound, linking a neglected evaluation target to an optimizable training term.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does aggregate accuracy conceal?",
+      "visual_design": "Each method has three bars for worst-class training, worst-class test and overall test accuracy on a shared percentage axis.",
+      "text_relationship": "Directly displays both gaps named in the introduction.",
+      "scope_or_issue": "No proposed-model bar is needed to establish the motivating diagnosis; uncertainty is absent."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does regularization change inter-class errors?",
+      "visual_design": "Six confusion heatmaps align three methods under scratch and pretrained settings with a common color scale.",
+      "text_relationship": "Body interprets weaker off-diagonal responses as improved discrimination.",
+      "scope_or_issue": "Only ten selected classes are shown; numbered axes omit their identities and frequency groups."
+    }
+  ],
+  "transferable_lesson": "Define the failure at the same granularity as the intended objective, then visualize that granularity rather than relying on an aggregate leaderboard.",
+  "limits": "Complete abstract/Introduction and visualization text read. Figure 3 caption only; supplementary proof and visuals uninspected. Reducing one bound component does not by itself establish all stated generalization claims.",
+  "pdf_sha256": "6049a37166477535594d67a25673a0d81a9a3329209c92282cccf7a15584676e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Confusion-Aware_Spectral_Regularizer_for_Long-Tailed_Recognition_CVPR_2026_paper.pdf",
+  "inventory_title": "Confusion-Aware Spectral Regularizer for Long-Tailed Recognition",
+  "source_kind": "official proceedings PDF"
+}

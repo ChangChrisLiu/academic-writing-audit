@@ -1,0 +1,70 @@
+{
+  "id": "iclr2026-211",
+  "title": "Veritas: Generalizable Deepfake Detection via Pattern-Aware Reasoning",
+  "pdf_sha256": "43edb074dfb8a37063d48c29f8e9fab6c62f0122ae1efc24fb8b232809262bcb",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract first identifies a benchmark-practice mismatch, introduces hierarchical generalization testing, then proposes pattern-aware reasoning and staged training to address the exposed failures.",
+  "introduction_argument": "The Introduction argues that abundant but limited-type training better reflects deployment than narrow-source protocols. HydraFake separates unseen generators, manipulations, and domains. Two explicit questions then organize the method: which reasoning patterns help, and how to teach reasoning rather than memorized explanations.",
+  "decisive_connection": "The benchmark creates distinct failure regimes; the reasoning example makes the desired output behavior tangible, while the dataset overview explains the population on which generalization is claimed.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What should improved detection reasoning look like?",
+      "visual_design": "One labeled synthetic portrait anchors four contrasted responses, with pattern tags and highlighted artifact statements.",
+      "text_relationship": "The Introduction uses this example to motivate MiPO’s preference alignment beyond a correct binary answer.",
+      "scope_or_issue": "A selected explanation cannot establish causal faithfulness; asserted badge/background cues are not independently validated here."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which kinds of novelty does the benchmark test?",
+      "visual_design": "Collection examples, split definitions, a source wheel, and grouped detector bars share one overview.",
+      "text_relationship": "Sections 3.1–3.2 specify identity separation and which models, forgeries, or real-image domains remain unseen.",
+      "scope_or_issue": "Cross-domain changes several factors together; its gap is not a single-factor causal effect."
+    }
+  ],
+  "transferable_lesson": "Connect a benchmark’s split logic to the particular generalization failure that motivates the method, and distinguish illustrative explanations from aggregate evidence.",
+  "limits": "February 2026 author version. Scope is facial-image authenticity. Human-inspired planning/reflection is a training design, not proof of human-like cognition. Selected figures establish the problem and intended behavior; training ablations were not visually audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=5VXJPS1HoM",
+  "source_pdf_url": "https://arxiv.org/pdf/2508.21048v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2508.21048v2",
+  "author_version_updated": "2026-02-27T07:50:11Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      4,
+      5
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2508.21048v2",
+  "inventory_title": "Veritas: Generalizable Deepfake Detection via Pattern-Aware Reasoning",
+  "source_kind": "author version; accepted final text not verified"
+}

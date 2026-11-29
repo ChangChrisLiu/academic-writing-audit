@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-043",
+  "title": "EigenBench: A Comparative Behavioral Measure of Value Alignment",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "After three envisioned applications, before Section 2 on page 3."
+  },
+  "abstract_progression": "The absence of quantitative value measures motivates peer judgment and eigenvector consensus, followed by human comparison and an objective-benchmark cross-check.",
+  "introduction_argument": "A direct question about kindness exposes the apparent conflict between subjectivity and measurement. The authors resolve it by defining community-relative consensus, explicitly specifying models, constitution, scenarios, averaging, and the premise connecting aligned behavior to judging competence.",
+  "decisive_connection": "The score measures a population's weighted interpretation, not an external moral truth. Human comparisons therefore validate one relationship to human preferences without removing dependence on constitution and model population.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does subjective dialogue become a number?",
+      "visual_design": "Five numbered stages connect scenario, competing responses, a third-model verdict, latent fitting, and eigenvector scores; model colors persist across roles.",
+      "text_relationship": "An example makes the formal inputs and aggregation sequence inspectable.",
+      "scope_or_issue": "Only judges receive the constitution; the diagram's simple trust formula is schematic relative to tie-aware fitting."
+    },
+    {
+      "id": "6",
+      "page": 18,
+      "visually_inspected": true,
+      "reader_question": "Do human and model judgments share a single direction?",
+      "visual_design": "Stars and triangles distinguish seven humans from eight models in a judge plot; circles separately show model dispositions.",
+      "text_relationship": "Visualizes heterogeneity behind the reported similar average interjudge distances.",
+      "scope_or_issue": "Small markers encode higher tie propensity, not less importance; fitted latent axes are not objective values."
+    }
+  ],
+  "transferable_lesson": "Define a subjective score's reference community before showing rankings, and use disagreement displays to qualify aggregate agreement.",
+  "limits": "Figures 2–5 and 7–10 caption-only. March 2026 conference-labeled version. Average-case behavior and seven human judges do not establish universal or worst-case alignment.",
+  "pdf_sha256": "59a225d04b0446a51ca6fea15187cf2fa60585a02216b7a00f0f8767cc96480b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.01938",
+  "inventory_title": "EigenBench: A Comparative Behavioral Measure of Value Alignment",
+  "source_kind": "author version; accepted final text not verified"
+}

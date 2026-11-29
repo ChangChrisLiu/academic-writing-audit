@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-011",
+  "title": "A multiscale analysis of mean-field transformers in the moderate interaction regime",
+  "pdf_sha256": "954eec09dcd1f7ad2b569f506f98b55180e4dfcf5aa1e84292140c69a867d882",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Defines the token-dynamics model and joint large-context/temperature regime, identifies three timescales, then states limiting dynamics. Four sentences deliver a theoretical result without forcing an application-performance number.",
+  "introduction_argument": "Practical temperature scaling motivates a parameter regime. Prior particle models explain separate clustering phenomena but lack a coherent dynamical account. The contribution unifies them across timescales, with progressively stronger conditions explicitly attached to later phases; related work remains inside the introduction.",
+  "decisive_connection": "Apparently different clustering descriptions can be compatible when they apply at different timescales of the same idealized model.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the predicted alignment depend on parameter structure?",
+      "visual_design": "Two rows of sphere snapshots display distinct matrix choices and evolution toward different subspaces.",
+      "text_relationship": "Numerical examples illustrate the theorem’s parameter-dependent behavior.",
+      "scope_or_issue": "Matrices are visible but time values are absent; these are low-dimensional simulations, not trained-language-model measurements."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does intermediate clustering agree with the limiting equation?",
+      "visual_design": "Token snapshots are aligned above analytical density shapes at successive stages.",
+      "text_relationship": "Links the observed concentration to the backward-diffusion prediction.",
+      "scope_or_issue": "Illustration supports consistency, not proof; the text states initialization, temperature and parameter assumptions."
+    }
+  ],
+  "transferable_lesson": "Let a theory abstract end in the mathematical characterization. Preserve assumptions that distinguish regimes; visualization should expose what the theorem predicts rather than imply broader empirical coverage.",
+  "limits": "Full Abstract/Introduction pages1–3 including embedded related work read, plus numerical discussion pages8–9. Figures1–2 viewed; proofs and other figures not fully checked. Analysis concerns a shared-weight attention-only idealization.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c13b1fc8720cb1f465cd263914054e19-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "A multiscale analysis of mean-field transformers in the moderate interaction regime",
+  "source_kind": "official proceedings PDF"
+}

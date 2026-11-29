@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-126",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract establishes history dependence, identifies incomparable memory evaluations, introduces a four-part benchmark and controlled policy family, and ends with task-dependent effectiveness rather than one universal winner.",
+  "introduction_argument": "Concrete household examples explain why present observations are insufficient. Existing representations and benchmarks then expose two confounds: differing architectures and narrow task demands. A shared backbone and explicit temporal, spatial, object, and procedural requirements make comparative questions answerable.",
+  "decisive_connection": "The benchmark requires past information to distinguish actions under similar current observations; controlled memory variants connect this task construction to conclusions about representation and integration.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does each task require history?",
+      "visual_design": "Four colored storyboard groups pair instructions, timestamps, and demonstration-versus-execution icons with occurrence, location, identity, and reproduction questions.",
+      "text_relationship": "Sequences operationalize the introduction's cognitive taxonomy instead of merely naming categories.",
+      "scope_or_issue": "Illustrative tasks; categories overlap and do not map one-to-one onto winning representations."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which demands favor which memory, at what compute cost?",
+      "visual_design": "Crossing radar profiles expose complementary strengths; a compute-success plot magnifies the narrow perceptual-memory cost range.",
+      "text_relationship": "The results qualify the aggregate winner using functional task groups and efficiency.",
+      "scope_or_issue": "No plotted uncertainty; TFLOPs are estimated rather than measured deployment latency."
+    }
+  ],
+  "transferable_lesson": "Design the benchmark around information that must persist, then compare mechanisms under shared task and backbone conditions.",
+  "limits": "Complete opening and main text read; Figure 2 caption/body only. Human VideoQA includes oracle control, unlike robot execution. Recurrent models use smaller batches; symbolic methods need extra annotations. Four physical tasks provide limited transfer evidence; appendix unaudited.",
+  "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+  "pdf_sha256": "b187d4e8009f84b381755358ba7af31040e86d446b9a0a250c298045be69c7fc",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dai26c/dai26c.pdf",
+  "inventory_title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+  "source_kind": "official proceedings PDF"
+}

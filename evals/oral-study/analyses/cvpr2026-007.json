@@ -1,0 +1,63 @@
+{
+  "id": "cvpr2026-007",
+  "title": "AnchorFlow: Training-Free 3D Editing via Latent Anchor-Aligned Flows",
+  "pdf_sha256": "8b57d63a1f332d2bcf903481b76e3af1ad8c607010ad5ab0dc6f53a67126fd08",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after final contribution continuation, before 2. Related Work"
+  },
+  "abstract_progression": "Defines training-free editing, diagnoses unstable noise anchors, introduces shared-anchor alignment and update, then connects stability to stronger edits and mask-free preservation before benchmark evidence.",
+  "introduction_argument": "Starts with editing effort and available 3D priors. Inversion-free methods' weak changes are traced to drifting references; fixed references introduce another failure. Relaxed alignment is positioned between these extremes, followed by the continuity rationale and a five-category evaluation benchmark.",
+  "decisive_connection": "The relevant reference should stay coherent across source and target trajectories without rigidly fixing an anchor that destroys source identity.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which edits are possible?",
+      "visual_design": "Styled scene with four instruction-linked detail panels.",
+      "text_relationship": "Establishes task range.",
+      "scope_or_issue": "Crowded montage; not comparison evidence."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why align rather than randomize or fix?",
+      "visual_design": "Source plus three conditions, two viewpoints, marked failure regions.",
+      "text_relationship": "Provides the diagnostic bridge into the method.",
+      "scope_or_issue": "One illustrative case cannot prove the flow explanation."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where is alignment enforced?",
+      "visual_design": "Parallel source/target branches meet in noise space; update loops back.",
+      "text_relationship": "Maps equations onto the latent relationship.",
+      "scope_or_issue": "Conceptual geometry, not measured trajectories."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Are edits strong and geometry preserved?",
+      "visual_design": "Five task rows, aligned method columns and condition pairs.",
+      "text_relationship": "Returns to under-editing and distortion failures.",
+      "scope_or_issue": "Selected cases; aggregate table shows category tradeoffs."
+    }
+  ],
+  "transferable_lesson": "A diagnostic three-way comparison can motivate the precise constraint a method needs, more effectively than a broad prior-work list.",
+  "limits": "Figures 1–4 viewed; 5–8 captions and referenced prose read only. Appendix unread. Extraction corrupts mathematical symbols, so rendered method checked. Relaxed global-consistency reasoning and CLIP-based preservation proxies were not independently validated.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_AnchorFlow_Training-Free_3D_Editing_via_Latent_Anchor-Aligned_Flows_CVPR_2026_paper.pdf",
+  "inventory_title": "AnchorFlow: Training-Free 3D Editing via Latent Anchor-Aligned Flows",
+  "source_kind": "official proceedings PDF"
+}

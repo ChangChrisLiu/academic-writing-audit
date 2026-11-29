@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-063",
+  "title": "Mapping Networks",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Methodology."
+  },
+  "abstract_progression": "Starts from parameter growth and overfitting, hypothesizes low-dimensional weight structure, introduces a latent mapping and theorem-guided loss, then claims large trainable-parameter savings across tasks.",
+  "introduction_argument": "Transfers the data-manifold intuition to parameter space, distinguishes weight generation from pruning and low-rank compression, relates the architecture to hypernetworks, and presents the theorem, mapping and loss as complementary contributions.",
+  "decisive_connection": "Optimization moves to a compact latent vector, while generated weights still instantiate the full target computation. Trainable dimension, stored mapping weights and execution cost therefore require separate accounting.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which efficiency problem is this intended to address?",
+      "visual_design": "Nested regions and colored horizontal bands classify methods by training stage, internal/external reduction and manifold usage.",
+      "text_relationship": "Positions the contribution against compression and hypernetwork families.",
+      "scope_or_issue": "This is an author-defined taxonomy, not a measured advantage; target-not-trained wording obscures indirect task-driven weight changes."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is updated and how does it control the large network?",
+      "visual_design": "A small latent vector feeds a modulated mapping network and target model, with task loss looping back toward the latent.",
+      "text_relationship": "Operationalizes the reparameterization behind the introduction's efficiency argument.",
+      "scope_or_issue": "Few optimized variables do not by themselves remove full-network computation or mapping storage."
+    }
+  ],
+  "transferable_lesson": "A compact-parameter story becomes assessable when the figure distinguishes optimized variables, generated parameters and the computation still executed.",
+  "limits": "Figures 2 and 4–5 caption starts only. Abstract equates 99.5% reduction with about 500×, although that percentage implies 200×. Theorems depend on manifold/regularity assumptions and were not independently validated; large-model generalization remains proposed.",
+  "pdf_sha256": "21fec0d81d19eba58f8360884a0258823744211302607d24ac6cca10343915ba",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sen_Mapping_Networks_CVPR_2026_paper.pdf",
+  "inventory_title": "Mapping Networks",
+  "source_kind": "official proceedings PDF"
+}

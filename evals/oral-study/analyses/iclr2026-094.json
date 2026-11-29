@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-094",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract proposes distinct perceptual and reasoning priors, attributes them to different text sources, and turns the diagnosis into a large-scale pretraining recipe.",
+  "introduction_argument": "Several text-only models' visual capabilities motivate asking what language pretraining contributes. The authors define priors operationally as transferable capabilities, then vary model scale, text composition, encoders, and adaptation data to trace their origins.",
+  "decisive_connection": "Controlled source mixtures connect pretraining decisions to downstream VQA; encoder substitutions and tuning-data removal test competing explanations. However, moderate correlations between benchmark groups do not establish statistically independent internal faculties or a shared world model. The latter remains an interpretive hypothesis.",
+  "figures": [
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which text content continues to help?",
+      "visual_design": "Four matched proportion-response plots contrast reasoning mixtures with visual descriptions, using colored category curves and marked optima.",
+      "text_relationship": "The different response shapes motivate balancing substantial reasoning content with limited descriptive text.",
+      "scope_or_issue": "Shaded ribbons lack an explained uncertainty meaning here; experiments fix one seed. Some curves decline beyond their optimum."
+    },
+    {
+      "id": "Figure 4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Why distinguish two priors?",
+      "visual_design": "A labeled correlation heatmap shows stronger within-pair than cross-pair associations across 105 models.",
+      "text_relationship": "It supplies the empirical bridge from task performance to proposed skill structure.",
+      "scope_or_issue": "The benchmark grouping is a conceptual simplification, not direct measurement of isolated mechanisms."
+    }
+  ],
+  "transferable_lesson": "Separate intervention results, useful operational decompositions, and broader representational hypotheses in the argument.",
+  "limits": "Complete opening; pages 4–13 and 16–18 read. Other encountered figures caption/body only; hypothesis pages 14–15 and appendices uninspected. Adapter-based models, classified data, one seed, and substantial multimodal adaptation constrain universality claims.",
+  "title": "Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training",
+  "pdf_sha256": "41a4844c786b9f1d182a753ad7f6a3f11e21db6e9ada0584d6627f929878af57",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2509.26625v1",
+    "author_version_url": "https://arxiv.org/abs/2509.26625v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2509.26625v1",
+  "inventory_title": "Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training",
+  "source_kind": "author version; accepted final text not verified"
+}

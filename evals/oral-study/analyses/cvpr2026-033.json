@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-033",
+  "title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Method"
+  },
+  "abstract_progression": "Dynamic reconstruction challenge becomes a unified transformer proposal; independent point queries replace expensive dense/task-specific decoding, leading to efficiency and broad reconstruction claims.",
+  "introduction_argument": "The opening questions exhaustive reconstruction, then identifies fragmented estimators, missing dynamic correspondence, and iterative refinement as related obstacles. A reusable scene representation with on-demand queries is proposed as their shared remedy, followed by outputs, performance, and dense-tracking contributions.",
+  "decisive_connection": "Separating source identity, target time, and camera reference makes apparently different outputs instances of one geometric question. Independent decoding then makes training sparsity and inference flexibility compatible.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does a single interface actually return?",
+      "visual_design": "Video-to-encoder/decoder sketch feeds a reconstructed scene, with colored dart queries linked to points, tracks, and camera frusta.",
+      "text_relationship": "It makes the introduction's unification claim concrete before formal variables appear.",
+      "scope_or_issue": "Illustrative outputs establish task breadth, not speed or comparative accuracy."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How are motion time and camera viewpoint disentangled?",
+      "visual_design": "A butterfly example color-matches source, target, and camera indices across a timeline, verbal query, embeddings, and 3D output.",
+      "text_relationship": "The caption and method give exact semantics to the diagram's independent coordinates.",
+      "scope_or_issue": "Camera parameters require downstream geometric recovery, explained in body text rather than separate learned heads."
+    }
+  ],
+  "transferable_lesson": "Explain unification through one explicit query whose parameters generate the claimed tasks.",
+  "limits": "Complete abstract/Introduction and query/camera-recovery body read. Figures 3–6 caption starts only; animations and supplementary material uninspected. Mathematical extraction has symbol substitutions, so rendered query labels were checked.",
+  "pdf_sha256": "b88222682a2007f797d83bd891165a9dbb997cc5a7d3ab5a0d426e767861c5be",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Efficiently_Reconstructing_Dynamic_Scenes_One_D4RT_at_a_Time_CVPR_2026_paper.pdf",
+  "inventory_title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time",
+  "source_kind": "official proceedings PDF"
+}

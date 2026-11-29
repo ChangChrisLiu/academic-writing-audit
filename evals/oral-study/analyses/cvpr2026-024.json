@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-024",
+  "title": "Customized Fusion: A Closed-Loop Dynamic Network for Adaptive Multi-Task-Aware Infrared-Visible Image Fusion",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Single-task specialization motivates adaptive fusion; downstream semantic feedback, a basis bank and dynamic injection explain customization; performance-dependent penalties and multi-dataset tests close the argument.",
+  "introduction_argument": "Complementary infrared/visible information establishes task utility. Existing loss-driven and feature-guided approaches motivate a limitation across task networks. Feedback-based compensation then supplies the solution, with shared parameters and a fixed task set qualifying adaptation without retraining.",
+  "decisive_connection": "Downstream features can express what each task needs from fusion, allowing one learned compensation module to alter frozen fusion features conditionally.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes from task-specific fusion?",
+      "visual_design": "Stacked paradigms contrast one-way task guidance with pre/post-compensation streams and a feedback loop.",
+      "text_relationship": "Summarizes the introduction's specialization problem and proposed semantic transmission.",
+      "scope_or_issue": "Good/poor faces are conceptual outcome labels, not data."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does feedback enter and what is optimized?",
+      "visual_design": "Purple/teal streams separate original and compensated features; orange basis inputs and freeze/train symbols identify modules and stages.",
+      "text_relationship": "Body defines the two-stage procedure and penalty from increased downstream loss.",
+      "scope_or_issue": "Dense arrows need the legend; inference performs feature feedback without gradient updates."
+    }
+  ],
+  "transferable_lesson": "A feedback diagram should distinguish information flow, parameter updates and evaluation comparisons, since identical arrows otherwise imply different operations.",
+  "limits": "Complete abstract/Introduction and central method text read. Figures 3–8 caption starts only; supplement uninspected. Adaptation is trained over a fixed task set; the diagrams do not establish unrestricted unseen-task generalization.",
+  "pdf_sha256": "f4acc66a7f8c1bc4273441bf2527b12965e6db2cae161d1592cd192b4a5ee267",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Customized_Fusion_A_Closed-Loop_Dynamic_Network_for_Adaptive_Multi-Task-Aware_Infrared-Visible_CVPR_2026_paper.pdf",
+  "inventory_title": "Customized Fusion: A Closed-Loop Dynamic Network for Adaptive Multi-Task-Aware Infrared-Visible Image Fusion",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "rss2026-009",
+  "title": "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation",
+  "pdf_sha256": "50f49b7263f3ab10e97138fd82272b438446cb7588b59d3270689a07ce93934b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Underwater perception/data costs → autonomous collection plus land-trained affordance → geometric transfer → pool generalization results.",
+  "introduction_argument": "Underwater appearance and dynamics raise both policy fragility and collection costs. Autonomous interaction and portable human interfaces offer complementary relief. The paper joins them through depth-based affordance: land data teaches grasp localization, while successful underwater trajectories teach control. Object and background evaluations test separate promises.",
+  "decisive_connection": "Separate transferable grasp localization from underwater control dynamics, so inexpensive land demonstrations need not reproduce underwater actions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do the two data sources cooperate?",
+      "visual_design": "Land and water panels share depth/goal/affordance insets, with distinct collection roles.",
+      "text_relationship": "Introduction frames complementary burden reductions.",
+      "scope_or_issue": "Not direct land-policy deployment."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What support infrastructure is assumed?",
+      "visual_design": "Labeled pool cameras, tether and robot.",
+      "text_relationship": "Setup restricts external localization to safety/reset.",
+      "scope_or_issue": "Controlled pool."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are labels collected autonomously?",
+      "visual_design": "Staged vehicle path, image setpoints and success/retry loop.",
+      "text_relationship": "Body explains drag verification.",
+      "scope_or_issue": "Heuristic procedure, not learned autonomy."
+    },
+    {
+      "id": "6",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where do affordance targets come from?",
+      "visual_design": "Closure event aligned with contact-keypoint backtracking.",
+      "text_relationship": "Body defines automatic supervision.",
+      "scope_or_issue": "Contact time anchors earlier-frame labels."
+    },
+    {
+      "id": "7",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does affordance guide control?",
+      "visual_design": "Depth conversion, affordance and policy groups have explicit input arrows.",
+      "text_relationship": "Caption distinguishes training-time underwater predictor from land-trained deployment predictor.",
+      "scope_or_issue": "Long caption carries an essential model-source distinction."
+    }
+  ],
+  "transferable_lesson": "Assign each data source a specific learned responsibility and show the representation that connects them.",
+  "limits": "Full abstract/Introduction and relevant body references read. Figures 4–5 captions only. Results are Tables I–III, with II–III visually checked. Goal-agnostic baselines differ in goal access; controlled pool pick-and-drag does not establish open-water generality.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      1,
+      3,
+      5,
+      6,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p009.pdf",
+  "inventory_title": "UMI-Underwater: Learning Underwater Manipulation without Underwater Teleoperation",
+  "source_kind": "official proceedings PDF"
+}

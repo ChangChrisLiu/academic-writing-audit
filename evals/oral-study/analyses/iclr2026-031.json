@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-031",
+  "title": "DepthLM: Metric Depth from Vision Language Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "A semantic-versus-geometric capability gap prompts an architecture-preserving question; diagnostic bottlenecks motivate sparse text supervision, followed by depth accuracy, boundary behavior, and task extensions.",
+  "introduction_argument": "The opening contrasts specialist accuracy with language-interface flexibility. Metric depth supplies a concrete test. Pixel marking, camera normalization, and sparse SFT answer distinct obstacles before the introduction returns to benchmark performance and broader tasks.",
+  "decisive_connection": "Changing how pixels and camera scale are presented tests whether poor outputs reflect interface ambiguity rather than a fundamental need for dense prediction heads.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What would expert-like metric output look like?",
+      "visual_design": "A marked-pixel question aligns numeric predictions with ground truth; a measured room reconstruction accompanies a zero-based bar comparison grouped into vision models and VLMs.",
+      "text_relationship": "The introduction references panels separately for failure, geometric output, and benchmark accuracy.",
+      "scope_or_issue": "UniDepthV2 remains above DepthLM; comparable accuracy does not imply universal superiority, and independently querying pixels is not dense inference efficiency."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which training-data choices resolve camera ambiguity?",
+      "visual_design": "Strategy bars lead to focal-length and sample-count curves; a dashed boundary identifies when training exceeds one labeled pixel per image.",
+      "text_relationship": "Each panel answers a separately stated question and supports a numbered finding.",
+      "scope_or_issue": "Truncated axes amplify differences; absent uncertainty and changing sample counts limit causal claims that image diversity is universally more important than label density."
+    }
+  ],
+  "transferable_lesson": "A diagnostic paper becomes coherent when every design choice answers an experimentally distinguishable bottleneck.",
+  "limits": "Full abstract/introduction and core analysis read. Figures 2,3,5–9 caption-only. Known intrinsics support normalization; 2025 arXiv v2 accepted-final equivalence unverified.",
+  "pdf_sha256": "42bf93ea43488dc104d21be7a43aa0f609ea1e269328f0ac675bf00b0bbbebb8",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.25413",
+  "inventory_title": "DepthLM: Metric Depth from Vision Language Models",
+  "source_kind": "author version; accepted final text not verified"
+}

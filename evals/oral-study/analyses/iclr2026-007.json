@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-007",
+  "title": "Addressing divergent representations from causal interventions on neural networks",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p3 begins Section 2 Background and Related Work"
+  },
+  "abstract_progression": "Questions whether interpretability interventions leave natural representation distributions, distinguishes harmless from pernicious divergence, and proposes a partial mitigation preserving intervention accuracy.",
+  "introduction_argument": "Causal intervention's central evidential role makes its realism assumption consequential. Three explicit questions ask whether divergence matters, when it is acceptable, and how to prevent harmful cases. Contributions retain this diagnostic sequence rather than treating every divergence as failure.",
+  "decisive_connection": "A hypothesis-confirming output need not imply the natural mechanism was recruited. The relevant harm depends on the mechanistic claim and tested contexts; distributional closeness is a safeguard, not a sufficient certificate.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can correct intervention behavior mislead?",
+      "visual_design": "Dashed native and solid patched paths reach confirming or untested outputs; paired class clouds overlay hidden-circuit and dormant-behavior regions.",
+      "text_relationship": "Separates output agreement from pathway faithfulness and previews the claim-dependent taxonomy.",
+      "scope_or_issue": "Hypothetical functional landscapes illustrate possibility, not prevalence in deployed LLMs."
+    },
+    {
+      "id": "3",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Can divergence decrease without losing intervention utility?",
+      "visual_design": "PCA clouds, a dual-axis loss-weight sweep, a counterfactual-target diagram, synthetic class clouds and transfer bars combine mechanism with outcomes.",
+      "text_relationship": "Shows why latent supervision can preserve accuracy while tightening representations, then tests synthetic transfer.",
+      "scope_or_issue": "PCA is partial; transfer bars use a truncated axis. Reduced divergence does not guarantee hidden-pathway elimination."
+    }
+  ],
+  "transferable_lesson": "Define the inference failure before the remedy, and give each visual panel a separate role in distinguishing mechanism, measurement and utility.",
+  "limits": "Figures 2 and 4–9 caption-only; appendix uninspected. Modified loss tested in synthetic settings. April 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "ef4979c9ae6cef6fd97f2d76bee6d9d9069543f454c6804d5a1a039f45c66421",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2511.04638",
+  "inventory_title": "Addressing divergent representations from causal interventions on neural networks",
+  "source_kind": "author version; accepted final text not verified"
+}

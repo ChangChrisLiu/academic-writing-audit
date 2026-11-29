@@ -1,0 +1,80 @@
+{
+  "id": "iclr2026-196",
+  "title": "Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs",
+  "pdf_sha256": "71e9952ff4d48200ebd4857e20879edf5021d66d0a39d762915b5836965ca304",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Identifies uncorrected visual hallucinations as a barrier to self-improvement, introduces contrastive VQA pairs, builds refined rationales and VisCoR-55K, then evaluates supervised adaptation.",
+  "introduction_argument": "The introduction separates fluent textual reasoning from verified visual evidence. A paired-image observation motivates a think–contrast–rethink procedure, while similarity-based curation makes the observation usable across datasets. Training transfers comparison-assisted rationales into ordinary single-image inference.",
+  "decisive_connection": "The principal example and failure-case accounting motivate comparison; the rationale pipeline shows how two-image evidence becomes one-image training supervision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does comparison correct errors beyond simply revealing the answer?",
+      "visual_design": "A skateboard example contrasts responses; aligned success blocks and change-count bars compare hints, contrast, and both.",
+      "text_relationship": "The caption identifies the tested model and ground-truth hints; the opening draws the rationale-refinement motivation.",
+      "scope_or_issue": "This selected failure group does not establish universal hallucination correction."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How is comparative evidence converted into a standalone rationale?",
+      "visual_design": "Two bench images feed separate thinking and contrast branches that merge into a rewritten explanation.",
+      "text_relationship": "Methods specify ground-truth hints and a separate rethinking LLM, then train on the resulting rationales.",
+      "scope_or_issue": "The displayed conversation is a data-generation example, not the deployed inference procedure."
+    }
+  ],
+  "transferable_lesson": "When a richer training interaction improves a simpler deployed task, show the transfer step explicitly and identify every supervision source.",
+  "limits": "The pipeline uses existing answers, filters for medium-difficulty cases, and employs Qwen2.5-72B for rewriting; self-improvement is not label-free. Figure 3 was also viewed, Figure 2 caption only. Matching author-version identity does not verify accepted-final text.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=ZymCPON45y",
+  "source_pdf_url": "https://arxiv.org/pdf/2603.02556v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2603.02556v1",
+  "author_version_updated": "2026-03-03T03:18:31Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      2,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2603.02556v1",
+  "inventory_title": "Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs",
+  "source_kind": "author version; accepted final text not verified"
+}

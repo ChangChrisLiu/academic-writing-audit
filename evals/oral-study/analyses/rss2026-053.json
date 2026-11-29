@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-053",
+  "title": "Provably Guaranteed Polytopic Uncertainty Quantification for SLAM",
+  "pdf_sha256": "b7adb164739a10b4c219758d052a583b2d154a2396cf1c05fb6e40fe46de4d96",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract contrasts uncertainty estimates with containment guarantees, introduces three composable modules, and distinguishes deterministic bounds from data-calibrated probabilistic inputs.",
+  "introduction_argument": "Safety motivates uncertainty over both poses and landmarks. Gaussian approximations lack the desired guarantee, while exact bounded-set reasoning is difficult; polytopes and modular propagation address tractability without erasing input assumptions.",
+  "decisive_connection": "The guarantee belongs to the relationship between input bounds and output sets, not merely to drawing conservative shapes around a trajectory.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can local guarantees cover a full SLAM pipeline?",
+      "visual_design": "Colored dashed routes distinguish relative tracking plus pose composition from direct global tracking; mapping and smoothing complete the diagram.",
+      "text_relationship": "The caption names both localization alternatives, while the Introduction assigns forward, backward, and compound uncertainty operations their roles.",
+      "scope_or_issue": "A dependency diagram explains coverage but does not prove containment."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why do alternative propagation routes produce different uncertainty?",
+      "visual_design": "Four aligned 3D plots compare relative tracking, global tracking, loop closure, and a global-map ablation.",
+      "text_relationship": "The body explains accumulated uncertainty, reuse of previously certain landmarks, and degradation when all visible landmarks are re-registered.",
+      "scope_or_issue": "Synthetic bounded-noise results illustrate the reasoning; Figure 8 on the same page also compares compound-set tightness."
+    }
+  ],
+  "transferable_lesson": "State the assumptions that carry a guarantee, then use controlled visual contrasts to explain what changes set size and why.",
+  "limits": "The MATLAB prototype is explicitly intended for offline use. Proof details and all other experimental figures were not comprehensively reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "8"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "8"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p053.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p053.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p053.pdf",
+  "inventory_title": "Provably Guaranteed Polytopic Uncertainty Quantification for SLAM",
+  "source_kind": "official proceedings PDF"
+}

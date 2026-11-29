@@ -1,0 +1,75 @@
+{
+  "id": "iclr2026-187",
+  "title": "Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability",
+  "pdf_sha256": "942e9de9cc6364e583f65bf854592f1e3c41ec13f10bb5b917ff24e1a046f72f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Starts with SAEs recovering local noisy features, attributes this to ignored sequence structure, introduces temporal contrastive learning, and reports coherent semantic features with retained reconstruction quality.",
+  "introduction_argument": "The introduction distinguishes inadequate concept extraction from absent semantics in the language model. Its positive hypothesis is that contextual meaning persists while token-level syntax changes. A high/low feature partition and temporal objective operationalize that hypothesis without semantic training labels.",
+  "decisive_connection": "The spliced-text example makes the proposed distinction recognizable; independent probing checks that smoother activations also retain information about the intended categories.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How would semantic persistence look across a changing passage?",
+      "visual_design": "Concept cartoons lead to aligned activation traces over Latin, genetics, and religious text, with matching feature-name legends.",
+      "text_relationship": "The caption interprets passage transitions; the opening uses the example to motivate temporal consistency.",
+      "scope_or_issue": "Selected feature traces illustrate coherence, not exhaustive concept recovery."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does temporal structure improve accessible semantic information?",
+      "visual_design": "Three bar panels compare semantic, contextual, and syntactic probe accuracy across sparsities.",
+      "text_relationship": "The body defines category, question-identity, and part-of-speech proxies and distinguishes sparse from dense probes.",
+      "scope_or_issue": "The caption incorrectly calls semantics right and the baseline orange; rendered labels place semantics left and baseline blue."
+    }
+  ],
+  "transferable_lesson": "Pair an interpretable example with a measurement using explicitly defined proxies, so visual smoothness alone does not carry the semantic claim.",
+  "limits": "Probe dimensionalities differ for dense model and SAE representations. Tests concern two specified models/layers; semantics is operationalized by labels. Figure 2 was caption/text only. Author-name expansions differ from inventory abbreviations; accepted-final equivalence remains unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=bojVI4l9Kn",
+  "source_pdf_url": "https://arxiv.org/pdf/2511.05541v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2511.05541v2",
+  "author_version_updated": "2026-02-25T19:30:37Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      2,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2511.05541v2",
+  "inventory_title": "Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability",
+  "source_kind": "author version; accepted final text not verified"
+}

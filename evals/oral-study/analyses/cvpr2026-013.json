@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-013",
+  "title": "BoostSLT: Boosting Sign Language Translation via a Plug-and-Play Diffusion-Based Semantic Enhancer",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after all three contribution items, before 2. Related Work"
+  },
+  "abstract_progression": "Long-sequence degradation and costly gloss boundaries motivate a model-agnostic enhancer; segmentation and diffusion reconstruction divide the response into local translation and global coherence, followed by cross-dataset gains.",
+  "introduction_argument": "The opening distinguishes gloss-based and gloss-free translation. Annotation cost narrows the usable supervision, then autoregressive error accumulation supplies a separate long-form failure mechanism. Segmenting first and jointly refining text connects the two problems; contribution items identify breadth of evaluation.",
+  "decisive_connection": "Local translation can supply semantic anchors while later simultaneous refinement reconnects them, avoiding a requirement for manually annotated gloss boundaries.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where does translation quality deteriorate?",
+      "visual_design": "Four matched metric panels group outputs by length, contrasting baseline and enhanced model with boxes and connecting lines.",
+      "text_relationship": "Grounds the long-input motivation and previews improvement in the same view.",
+      "scope_or_issue": "Caption does not define box summaries or identify dataset; plotted gains alone do not diagnose error propagation."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are local fragments reassembled?",
+      "visual_design": "An overall loop retains segment colors; lower panels unpack energy cuts and remasking across translated fragments.",
+      "text_relationship": "Body defines motion energy, adaptive cuts and reconstruction beyond the terse caption.",
+      "scope_or_issue": "Motion minima are a proposed proxy for semantic boundaries, not direct linguistic annotations."
+    }
+  ],
+  "transferable_lesson": "A result-led opening figure can identify the precise operating regime that the method diagram subsequently explains.",
+  "limits": "Complete abstract/Introduction, including numbered contributions, read. Figures 3–4 captions only; supplement uninspected. The schematic does not establish semantic faithfulness or eliminate every translation error.",
+  "pdf_sha256": "de295ef9906cabd73ff4006f7085ead904541dfc8afcadde6cbb81ebf496dffd",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_BoostSLT_Boosting_Sign_Language_Translation_via_a_Plug-and-Play_Diffusion-Based_Semantic_CVPR_2026_paper.pdf",
+  "inventory_title": "BoostSLT: Boosting Sign Language Translation via a Plug-and-Play Diffusion-Based Semantic Enhancer",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-121",
+  "title": "R2RGen: Real-to-Real 3D Data Generation for Spatially Generalized Manipulation",
+  "pdf_sha256": "81b2f1cf30093e0f5e581dedd81cd924a3bb3785284e0975dd85f3832534a624",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies spatial variation as a demonstration bottleneck, proposes direct observation–action augmentation, and organizes the solution into parsing, grouped transformation, and camera-aware processing.",
+  "introduction_argument": "The introduction distinguishes informative contact skills from repeatedly demonstrated free-space motion. It then identifies fixed viewpoints, single-object assumptions, and incomplete geometry as barriers to extending real-to-real generation to mobile and coupled tasks.",
+  "decisive_connection": "A shared coordinate system permits consistent action and observation editing, but causal object relationships and camera visibility must also survive augmentation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What additional variation should generated demonstrations cover?",
+      "visual_design": "A source-to-generated-data pipeline is surrounded by coupled-task, viewpoint, and camera-platform examples.",
+      "text_relationship": "The caption states direct point-cloud/action editing; the introduction explains why each surrounding category challenges prior generation.",
+      "scope_or_issue": "Generated real-world demonstrations here means edited real-derived data, not newly recorded physical executions."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are coupled objects and observations kept consistent?",
+      "visual_design": "Backward skill traversal carries a fixed-object set, followed by arm reconstruction and crop/depth-buffer/fill processing.",
+      "text_relationship": "The caption distinguishes processing arrows from set updates; Section III.C uses bridge assembly to explain why independent object movement fails.",
+      "scope_or_issue": "Manual skill/object annotations and an environment scan remain required preprocessing."
+    }
+  ],
+  "transferable_lesson": "Make each pipeline stage answer a specific failure of naive augmentation: broken task relations, inconsistent robot geometry, or impossible visibility.",
+  "limits": "The local PDF title differs from the inventory. Transformations preserve demonstrated skill structure rather than create arbitrary new interactions. Rendering-free generation still uses projection and depth-buffer processing; it does not imply geometry-free synthesis.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "R2RGen: Real-to-Real 3D Data Generation for Spatially-generalized Robotic Manipulation",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p121.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p121.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p121.pdf",
+  "source_kind": "official proceedings PDF"
+}

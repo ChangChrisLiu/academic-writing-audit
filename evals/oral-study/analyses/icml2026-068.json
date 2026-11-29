@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-068",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from slow manual attack integration to a shared library, agentic paper translation, and standardized evaluation. Reproduction fidelity, implementation effort, and cross-model vulnerability are separate promised outcomes.",
+  "introduction_argument": "Rapidly changing attacks make static benchmarks stale. The introduction locates the bottleneck in translating heterogeneous papers into maintainable implementations, motivating common contracts plus planning, coding, and auditing agents rather than another attack mechanism.",
+  "decisive_connection": "Runnable modules enable the same attack collection to expose model-specific weaknesses. Reproduction agreement is less uniform than the headline signed mean gap of +0.26 percentage points suggests: mean absolute deviation is 5.7 points. Increasing reproduced attack success does not invariably improve fidelity to the original result.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does a paper become a comparable benchmark entry?",
+      "visual_design": "Three linked containers separate translation, reusable runtime, and evaluation; feedback arrows lead to versioned artifacts.",
+      "text_relationship": "The diagram makes interface standardization the connection between automation and comparability.",
+      "scope_or_issue": "Continuous library evolution remains future work."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does average robustness conceal specific vulnerabilities?",
+      "visual_design": "A numerical heatmap crosses thirty attacks with ten models and adds marginal averages.",
+      "text_relationship": "Isolated hot cells in otherwise cool rows substantiate the argument for diverse attacks.",
+      "scope_or_issue": "A unified judge does not establish identical attack budgets or causal carrier effects."
+    }
+  ],
+  "transferable_lesson": "Separate implementation fidelity from downstream benchmark utility, and report absolute reproduction errors alongside signed averages.",
+  "limits": "Read main pages 1–9; Figures 2–3 caption/text only. Appendices uninspected. Text-only supported contracts, selected attacks, model versions, and judge decisions bound generalization.",
+  "title": "Jailbreak Foundry: From Papers to Runnable Attacks for Reproducible Benchmarking",
+  "pdf_sha256": "aa2aa1c754405b554eb04cde771465bca675628395d911865976713d09922aa7",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/fang26y/fang26y.pdf",
+  "inventory_title": "Jailbreak Foundry: From Papers to Runnable Attacks for Reproducible Benchmarking",
+  "source_kind": "official proceedings PDF"
+}

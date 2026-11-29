@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-081",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Widespread but poorly understood midtraining motivates a bridging hypothesis, domain-dependent gains, reduced forgetting, and a timing–mixture interaction.",
+  "introduction_argument": "The authors distinguish simply learning target content from improving posttraining initialization. Controlled pretraining, matched and mismatched domains, continued-pretraining comparisons, and timing sweeps turn that distinction into testable questions.",
+  "decisive_connection": "Matched mixtures lower target loss before SFT and reduce subsequent C4 loss increases. The smoothness argument identifies gradient alignment and remaining optimization effort, while empirical unigram proximity is only a distributional proxy for these quantities.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does bridging mean geometrically?",
+      "visual_design": "Two paths cross a colored contour field, with a midtraining waypoint avoiding the central conflict region.",
+      "text_relationship": "It illustrates the proposed initialization mechanism.",
+      "scope_or_issue": "Explicitly schematic; the gradient landscape is not measured."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does distributional proximity predict benefits?",
+      "visual_design": "Four model-size scatterplots encode source by shape and target by color, with correlations and fitted lines.",
+      "text_relationship": "Positive associations support domain matching.",
+      "scope_or_issue": "Correlations do not establish reduced gradient conflict."
+    },
+    {
+      "id": "Figure 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Can stronger late mixing replace early introduction?",
+      "visual_design": "Loss curves by mixture weight cross as start time increases.",
+      "text_relationship": "The crossover supports a timing-dependent mixture choice.",
+      "scope_or_issue": "Only 70M/160M code sweeps; timing also changes exposure."
+    }
+  ],
+  "transferable_lesson": "Separate a mechanism illustration, measurable proxy, and intervention comparison rather than treating them as interchangeable evidence.",
+  "limits": "Full abstract/introduction and pages 1–7 read; other figures caption/text only. Plasticity remains a hypothesis. Continued-pretraining comparisons change timing and mixture together; C4 retention is a specific forgetting endpoint.",
+  "title": "Midtraining Bridges Pretraining and Posttraining Distributions",
+  "pdf_sha256": "6f227102bd71ae44281058c854e0bf525a58ff7d69d26dcb4ce364ade7697d8a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26cz/liu26cz.pdf",
+  "inventory_title": "Midtraining Bridges Pretraining and Posttraining Distributions",
+  "source_kind": "official proceedings PDF"
+}

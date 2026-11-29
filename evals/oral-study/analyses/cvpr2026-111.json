@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-111",
+  "title": "SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Transparent surfaces invalidate one-depth-per-pixel output; recurrent decomposition and intensity-based multi-layer prediction improve relative-depth ordering.",
+  "introduction_argument": "Applications require both container and contents. Simply predicting ordered depth maps can split one coherent surface across outputs; scene-dependent grouping motivates a permutation-invariant intensity loss and recurrent extraction of components.",
+  "decisive_connection": "Depth order is necessary for interpreting the final result but need not constrain the internal grouping used to learn it.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What counts as a layer and depth?",
+      "visual_design": "Bottle cross-sections mark medium transitions, followed by optical-axis depth arrows.",
+      "text_relationship": "Defines the task before arguing about grouping.",
+      "scope_or_issue": "Explicitly reproduced from prior work; straight-ray schematic is not a new refraction model."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can ordering harm coherence?",
+      "visual_design": "Overlapping transparent planes yield fragmented depth-ordered maps versus whole object-centric maps.",
+      "text_relationship": "Provides the minimal counterexample motivating self-determined grouping.",
+      "scope_or_issue": "Object-centric grouping is an example, not the imposed solution."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does grouping improve real layered predictions?",
+      "visual_design": "Paired baseline/ours rows align RGB with layers 1, 3 and 5, adding boundary crops.",
+      "text_relationship": "Shows sharper boundaries and separated backgrounds; body text also identifies overprediction and an out-of-distribution insect failure.",
+      "scope_or_issue": "No dense real ground-truth maps appear; visual smoothness does not certify correct layer count."
+    }
+  ],
+  "transferable_lesson": "A small counterexample can justify removing an internal constraint while retaining the required output convention.",
+  "limits": "Figures 3 and 5 caption/text only; representation and evaluation passages read. Real benchmark measures relative tuple ordering, not absolute metric depth. Synthetic metrics do not uniformly improve; layer overprediction remains.",
+  "pdf_sha256": "fe32b6ba6487626868601d6daa0577321532581ad7f0a91d682c55112934c153",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wen_SeeGroup_Multi-Layer_Depth_Estimation_of_Transparent_Surfaces_via_Self-Determined_Grouping_CVPR_2026_paper.pdf",
+  "inventory_title": "SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping",
+  "source_kind": "official proceedings PDF"
+}

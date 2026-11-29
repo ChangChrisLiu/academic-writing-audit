@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-066",
+  "title": "Generative Universal Verifier as Multimodal Meta-Reasoner",
+  "pdf_sha256": "b35341b6136980598bcf141d925109a02d54fbb428d0a6a23f1d74d47540b6f3",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract starts with a broad universal-verifier claim and organizes the work into benchmark, training and application contributions. Concrete gains appear, but repeated universal/next-generation language and an enumerated contribution catalogue obscure the dependence between the three steps.",
+  "introduction_argument": "The useful argument narrows interleaved reasoning to the need to check intermediate visual outputs. Three questions then connect measurement, verifier training and iterative generation. The final contribution list repeats those questions and answers instead of moving the argument forward.",
+  "decisive_connection": "A verifier’s usefulness depends on three linked demonstrations: identify a measurable verification deficit, improve it, and show that its feedback changes a downstream outcome.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What qualifies as a visual verification error?",
+      "visual_design": "A task gallery combines image, prompt, false answer and localized explanation across six category boxes.",
+      "text_relationship": "Operationalizes the otherwise broad visual-outcome construct.",
+      "scope_or_issue": "Only false cases are shown by design; the gallery is not the true/false distribution or a performance result."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Where do paired verification labels come from?",
+      "visual_design": "Two branches alter either prompt or image while preserving the other, with explicit true/false output pairings.",
+      "text_relationship": "Explains the training signal used to build the verifier.",
+      "scope_or_issue": "Automated generation and filtering establish provenance, not perfect label validity."
+    },
+    {
+      "id": "Figure 5 and Table 3",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "How does a verifier turn an error into an edit?",
+      "visual_design": "A generation-edit sequence carries images, judgments and edit prompts; the adjacent table compares base, generic-verifier and trained-verifier systems.",
+      "text_relationship": "Shows the feedback operation and its downstream test separately.",
+      "scope_or_issue": "The loop can stop on a verifier true judgment or a step cap; neither is a guarantee of real correctness. The reported transfer does not cover every visual task."
+    }
+  ],
+  "transferable_lesson": "Connect benchmark, training and application as dependent questions rather than repeating three contribution lists. A universal label must not erase the explicitly observed domain limits.",
+  "limits": "Complete Abstract/Introduction pp1–3, relevant construction/evaluation pp4–5,8–12, and Figures1,2,5/Table3 inspected. The body reports limited cross-task transfer for integrative reasoning despite broad headline language. No exhaustive benchmark or appendix audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.13804",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Generative Universal Verifier as Multimodal Meta-Reasoner",
+  "source_kind": "author version; accepted final text not verified"
+}

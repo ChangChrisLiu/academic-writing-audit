@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-106",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract argues that phenotype should alter connectome representation, then introduces subject-conditioned multi-hop routing and attention modulation before two constructed multimodal evaluations.",
+  "introduction_argument": "The Introduction distinguishes contextual phenotypes from additional imaging modalities. It combines a fusion-placement problem with insufficient long-range aggregation, making personalized communication the proposed response to both.",
+  "decisive_connection": "Phenotype embeddings modify routing weights and attention before classification, while prompt tokens query ROI features. This implements contextual evidence selection; learned routing and attention remain model quantities rather than direct measurements of neural signaling.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where should individual context enter brain-network analysis?",
+      "visual_design": "Illustrated network differences and a subject card lead into side-by-side late-fusion and conditioned-encoder diagrams.",
+      "text_relationship": "The changed arrow destinations express the central architectural argument.",
+      "scope_or_issue": "Diagnosis and ADOS labels appear in this illustration; the method text says diagnostic keywords and total scores are removed from input narratives."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does phenotype alter the actual computation?",
+      "visual_design": "Three input branches feed routing, prompt generation, affine attention modulation, and a final fusion head.",
+      "text_relationship": "It shows both early conditioning and retained late fusion.",
+      "scope_or_issue": "Its small example narrative still includes diagnosis, inconsistent with the stated preprocessing illustration."
+    }
+  ],
+  "transferable_lesson": "A fusion claim becomes concrete when the diagram identifies which intermediate operation context changes.",
+  "limits": "Figures 3–8 were caption/body-read only. PIXAR classifies children versus adults, not disease. Listed age inputs warrant shortcut clarification. Two extraction warnings did not obscure the inspected diagrams.",
+  "title": "PhenoBrain: Phenotype-Conditioned Long-Range Communication for Multi-Modal Brain Network Analysis",
+  "pdf_sha256": "eca2ecb3d980a47be52d42ccd70ce73c22ad18561a37cf98998e4a644680c9a3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/meng26f/meng26f.pdf",
+  "inventory_title": "PhenoBrain: Phenotype-Conditioned Long-Range Communication for Multi-Modal Brain Network Analysis",
+  "source_kind": "official proceedings PDF"
+}

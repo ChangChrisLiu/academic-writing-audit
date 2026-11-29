@@ -1,0 +1,58 @@
+{
+  "id": "neurips2025-078",
+  "title": "Superposition Yields Robust Neural Scaling",
+  "pdf_sha256": "96722800d31917705ca6ba1fc35b9695fa980c71ab32b551a181289971aec951",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "An unexplained scaling law motivates superposition as a candidate mechanism. Controlled toy-model regimes yield different scaling predictions, followed by LLM consistency checks. Eight sentences give a clear hypothesis-to-test progression, but the ending elevates consistency to a central-driver claim more strongly than the observational evidence alone warrants.",
+  "introduction_argument": "Empirical scaling leads to dependence of existing explanations on data frequencies. Representation capacity motivates superposition and a precise width-scaling question. Weak and strong regimes then make contrasting predictions before the LLM comparison. This is a coherent explanatory story despite repeated boxed takeaways.",
+  "decisive_connection": "Representing only frequent features and representing many overlapping features produce different error sources, so changing the representation regime changes the expected scaling law.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes between weak and strong superposition?",
+      "visual_design": "Matched vector cartoons sit above loss-versus-width curves for multiple frequency distributions.",
+      "text_relationship": "Introduces both the mechanism and its distinguishing prediction.",
+      "scope_or_issue": "Toy reconstruction losses and fitted LLM model-dependent losses are not the same raw measurement."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does the controlled model actually compute?",
+      "visual_design": "A compact autoencoder diagram connects weight rows, vector geometry and frequency-ranked features.",
+      "text_relationship": "Defines the abstraction underlying the argument.",
+      "scope_or_issue": "Token-as-feature mapping to LLMs remains an explicit simplification."
+    },
+    {
+      "id": "Figure 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does representation geometry explain the observed exponent?",
+      "visual_design": "Norm/frequency plots, overlap diagnostics and exponent curves separate intermediate predictions.",
+      "text_relationship": "Tests the proposed mechanism within the toy setting.",
+      "scope_or_issue": "Strong superposition does not always yield exponent one; skewed feature frequencies produce departures."
+    },
+    {
+      "id": "Figure 6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are real model heads consistent with the toy prediction?",
+      "visual_design": "Overlap and fitted loss trends distinguish model families and evaluation corpora.",
+      "text_relationship": "Provides an external consistency check.",
+      "scope_or_issue": "Width differs from parameter count; fitted offsets are removed. Cross-model agreement is not a causal intervention on superposition."
+    }
+  ],
+  "transferable_lesson": "Build explanatory writing around competing mechanisms and discriminating predictions. Keep toy evidence, mathematical arguments and real-model consistency checks visibly separate, including failure regimes.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant method/results/discussion pp.4–5,7–9 read; Figures 1,2,5,6 viewed. Full derivations, fit sensitivity and checkpoint evaluation not replicated.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e97ac22927560eb2de6b658498cbc575-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Superposition Yields Robust Neural Scaling",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "icml2026-005",
+  "title": "A Recursive Decomposition Framework for Causal Structure Learning in the Presence of Latent Variables",
+  "pdf_sha256": "5d0ebd3f4d0b0a64535d65d9cf9264bc4ca792aa3eacb976f23fd8712d21c1fc",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "CI-testing cost motivates decomposition; causal sufficiency limits existing frameworks; latent-variable extension introduces recursive learning/reconstruction, guarantees, and efficiency evidence.",
+  "introduction_argument": "Application relevance leads to latent confounding, then existing algorithmic speedups and their residual cost. Divide-and-conquer offers a complementary remedy, but its assumption creates the central question. Contributions answer with separation theory, an implementation, and wrapper-versus-base comparisons.",
+  "decisive_connection": "Preserving m-separation within valid subproblems permits global skeleton recovery; Markov blankets provide a practical graph for finding those subproblems.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does divide-and-conquer change?",
+      "visual_design": "A compact two-route diagram contrasts global learning with decomposition, local learning, and merge.",
+      "text_relationship": "Introduces the strategy before its limitation.",
+      "scope_or_issue": "Generic paradigm, not the new correctness argument."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can local solutions reconstruct a latent-confounded graph?",
+      "visual_design": "Matched DAG/MAG/PAG examples accompany downward decomposition and upward merge trees; separators are red.",
+      "text_relationship": "Makes Theorems 1–3 and the worked example traceable.",
+      "scope_or_issue": "Illustrative instance under stated assumptions."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does acceleration preserve accuracy?",
+      "visual_design": "Method columns repeat CI-count, log-runtime, and F1 rows across graph settings.",
+      "text_relationship": "Tests the wrapper on five base learners.",
+      "scope_or_issue": "Independent y-scales; timeout omissions and no plotted uncertainty."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Is the recovered biological structure plausible?",
+      "visual_design": "Gene-ordered edge-mark matrix groups pathways.",
+      "text_relationship": "Supports qualitative modular interpretation.",
+      "scope_or_issue": "Unknown ground truth prevents accuracy validation."
+    }
+  ],
+  "transferable_lesson": "State the invariant that makes decomposition valid, then make the visual walkthrough preserve object identities through every transformation.",
+  "limits": "Complete Abstract/Introduction and main pages 1–9 read; all main figures viewed. Appendix proofs unreviewed. Soundness/completeness require oracle CI and a sound/complete base learner; speedups depend on decomposability.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26hu/li26hu.pdf",
+  "inventory_title": "A Recursive Decomposition Framework for Causal Structure Learning in the Presence of Latent Variables",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cvpr2026-138",
+  "title": "VS-Bench: Evaluating VLMs for Strategic Abilities in Multi-Agent Environments",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3, before Section 2 VS-BENCH environments; automatic section detection overran this boundary."
+  },
+  "abstract_progression": "Single-agent/text-only limitations motivate a visual multi-agent benchmark. Ten environments and three operational metrics define coverage before fifteen-model results expose perception-to-action gaps; analyses and human studies promise explanation beyond ranking.",
+  "introduction_argument": "Interdependent outcomes, changing partners, and social dilemmas establish why strategy adds difficulty. Visual information supplies a separate motivation for multimodality. The benchmark combines interaction types with perception, next-action prediction, and episode-return evaluation, then presents capability gaps and analytical contributions.",
+  "decisive_connection": "The three evaluations distinguish recognizing a state, predicting another agent, and earning return through action. Their separation supports diagnosis, although prediction accuracy alone cannot establish a theory-of-mind mechanism.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How large is the remaining capability gap?",
+      "visual_design": "Two horizontal-bar panels group model families with background bands, label individual values, and mark random/oracle references and family means.",
+      "text_relationship": "The Abstract's headline prediction and return numbers become visible relative to appropriate baselines.",
+      "scope_or_issue": "Normalized return zero means random-agent performance, not zero reward; negative values remain visible. No uncertainty is shown."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is actually being tested?",
+      "visual_design": "Three columns align model families, game screenshots grouped by interaction type, and concrete perception/prediction/action tasks.",
+      "text_relationship": "The overview operationalizes the Introduction's taxonomy and evaluation dimensions.",
+      "scope_or_issue": "Illustrative game panels establish scope, not equivalent task difficulty or real-world coverage."
+    }
+  ],
+  "transferable_lesson": "Benchmark figures should show the measurement operation and reference condition before inviting a capability-level interpretation.",
+  "limits": "Figures 3–6 were caption-only. Main-text evaluation setup was read; referenced dataset-construction and oracle-policy appendices are absent from this main PDF. Four hundred selected prediction examples per environment bound inference. Mathematical extraction contains symbol substitutions; selected visual labels were checked directly.",
+  "pdf_sha256": "19b6bab840fc70d2e945a05a6f94356aa4918ba53ff51d352431e1b72ea2ccf3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_VS-Bench_Evaluating_VLMs_for_Strategic_Abilities_in_Multi-Agent_Environments_CVPR_2026_paper.pdf",
+  "inventory_title": "VS-Bench: Evaluating VLMs for Strategic Abilities in Multi-Agent Environments",
+  "source_kind": "official proceedings PDF"
+}

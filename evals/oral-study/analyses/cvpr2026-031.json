@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-031",
+  "title": "Dual-level Adapter Boosting Prompt-free Curvilinear Structure Segmentation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Domain-specific training limits transfer; a SAM-based dual-level adaptation scheme addresses local structure and cross-domain context, followed by feature fusion, decoder refinement and few-shot evidence.",
+  "introduction_argument": "Applications establish annotation difficulty. Thin local details and long-range connectivity create competing demands; domain dependence compounds them. Generic SAM prompting and internal-only adaptation are then identified as mismatches, motivating external adapters, multi-layer fusion and direct mask prediction.",
+  "decisive_connection": "Curvilinear networks require both sensitive local discrimination and coherent extended structure, so adaptation must connect information across layers as well as refine individual blocks.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What structural commonality spans the claimed domains?",
+      "visual_design": "Four paired input/mask examples show wires, tyre tread, roads and retinal vessels in a compact grid.",
+      "text_relationship": "Makes the shared segmentation target concrete before the local/global argument.",
+      "scope_or_issue": "No baseline or ground-truth masks appear, so the gallery illustrates scope rather than superiority."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What adaptation path is added?",
+      "visual_design": "Aligned block diagrams contrast frozen SAM, an internal adapter and internal-plus-external adapters with trainable/frozen markers.",
+      "text_relationship": "Directly maps the limitation paragraph to the proposed architectural change.",
+      "scope_or_issue": "Block placement alone does not prove global topology recovery; later evaluation carries that claim."
+    }
+  ],
+  "transferable_lesson": "Use a minimal architectural comparison when the contribution is a changed adaptation path, while keeping capability galleries distinct from comparative evidence.",
+  "limits": "Complete abstract/Introduction and selected method/evaluation text read. Figures 3–10 caption starts only; supplementary visuals uninspected. Eighteen images mean three from each of six training datasets, with a pretrained backbone; universality is bounded by tested domains.",
+  "pdf_sha256": "260b98d1a0f596dfe2fff24ad64b1a8f8671aa4860b9967c3f2160833d11d7c6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Dual-level_Adapter_Boosting_Prompt-free_Curvilinear_Structure_Segmentation_CVPR_2026_paper.pdf",
+  "inventory_title": "Dual-level Adapter Boosting Prompt-free Curvilinear Structure Segmentation",
+  "source_kind": "official proceedings PDF"
+}

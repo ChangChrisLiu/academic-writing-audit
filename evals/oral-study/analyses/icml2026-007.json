@@ -1,0 +1,75 @@
+{
+  "id": "icml2026-007",
+  "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+  "pdf_sha256": "e6dcdc5f6262e6fdd25261108148d83a10de9b86f4448e00b256ed2a5dab72b4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Specialized interpretability motivates activation QA; narrow prior evaluation motivates generalist training and distant transfer tests, followed by comparative performance and diversity gains.",
+  "introduction_argument": "The opening moves from unreadable activations to a promising interface, then identifies narrow training and evaluation. Diverse supervision and flexible activation inputs answer the design question; information absent from ordinary prompt text makes downstream tests substantive.",
+  "decisive_connection": "A general interface earns its claim through qualitatively different auditing tasks, not just held-out examples of its training tasks.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does activation QA enable?",
+      "visual_design": "Numbered extraction/injection example with branching questions.",
+      "text_relationship": "Concretizes hidden-information recovery.",
+      "scope_or_issue": "Illustrative success."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What makes evaluation out-of-distribution?",
+      "visual_design": "Parallel training/evaluation examples share context, activation, query, and response encoding.",
+      "text_relationship": "Exposes the generalization demand.",
+      "scope_or_issue": "Examples do not measure breadth."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How strong is secret recovery?",
+      "visual_design": "Aligned task bars with uncertainty and example prompts.",
+      "text_relationship": "Compares white/black-box methods.",
+      "scope_or_issue": "Black-box baseline wins SSC."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Can activation differences identify fine-tuning?",
+      "visual_design": "Bars and individual evaluation points.",
+      "text_relationship": "Caption explains score semantics.",
+      "scope_or_issue": "Mostly narrow-domain rather than broad misalignment."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does transfer extend across models?",
+      "visual_design": "Grouped model bars for two tasks.",
+      "text_relationship": "Broadens comparative evidence.",
+      "scope_or_issue": "Not every comparison improves."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does richer training help?",
+      "visual_design": "Connected task/model performance across nested mixtures.",
+      "text_relationship": "Motivates diversity scaling.",
+      "scope_or_issue": "Quantity changes too; fixed-count appendix control unreviewed."
+    }
+  ],
+  "transferable_lesson": "Show the exact generalization boundary before reporting success across it.",
+  "limits": "Complete Abstract/Introduction and main pages 1–9 read; Figures 1–6 viewed. Appendices unreviewed. Auditing fine-tunes are narrow; verbalization does not establish mechanisms or reliable uncertainty.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/karvonen26a/karvonen26a.pdf",
+  "inventory_title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+  "source_kind": "official proceedings PDF"
+}

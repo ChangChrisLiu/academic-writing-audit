@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-003",
+  "title": "A Causal Decomposition Approach for Fair Contextual Multi-Armed Bandits",
+  "pdf_sha256": "6032f86d34196b7f981567df534d3b965208931149d88504b176d0d3bca18c65",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Counterfactual cognition introduces mechanism-specific fairness; three effects become online constraints; two bandit settings yield sublinear guarantees without strict feasibility, ending with a logistic regret comparison.",
+  "introduction_argument": "A hiring counterfactual grounds the abstraction. Existing sequential fairness measures can cancel opposing pathways or omit confounding. The proposed decomposition motivates multiple constraints; contributions and related work identify estimation across unobserved contexts, optimistic feasibility, and feature diversity as the technical obstacles.",
+  "decisive_connection": "Fairness of an action in one context depends on its rewards elsewhere, requiring exploration beyond reward-maximizing contexts. Optimistic constraint estimates and explicit exploration address this dependency.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which causal pathways define the constraints?",
+      "visual_design": "Five-node causal graph distinguishes directed paths and a dashed bidirected association.",
+      "text_relationship": "Anchors nested counterfactual definitions and identifiability formulas.",
+      "scope_or_issue": "Assumed causal structure, not a learned empirical graph."
+    },
+    {
+      "id": "2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What reward and computational costs accompany fairness?",
+      "visual_design": "Aligned regret/reward curves, oracle references, inset, and logarithmic runtime bars.",
+      "text_relationship": "Illustrates the theory in a synthetic logistic setting.",
+      "scope_or_issue": "Penalized regret zeroes unfair rewards; baseline objectives differ; no uncertainty displayed."
+    }
+  ],
+  "transferable_lesson": "For theory papers, make the new dependency and the assumption it demands explicit; a graph and theorem-comparison table can be more appropriate than a method cartoon.",
+  "limits": "Complete Abstract/Introduction including related work/preliminaries; main text pages 1–9 read. Table 1 and Theorem 2 visually checked for extracted symbols. Appendix proofs unreviewed. Guarantees require feasibility, coverage/diversity, known context statistics; constant runtime is with respect to time, not dimension.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26ef/chen26ef.pdf",
+  "inventory_title": "A Causal Decomposition Approach for Fair Contextual Multi-Armed Bandits",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-059",
+  "title": "DexEvolve: Evolutionary Optimization for Robust and Diverse Dexterous Grasp Synthesis",
+  "pdf_sha256": "e7205a96e6edd4b1b331da0b56f3ffeca32047b988acfff37d3124e0a63c8a4d",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies losses from analytical generation followed by simulation filtering, replaces rejection with evolutionary repair, and extends the resulting data to guided synthesis and learned deployment.",
+  "introduction_argument": "The Introduction’s central reversal is to treat high-fidelity simulation as an optimization objective. Computational cost and missing derivatives motivate asynchronous evolutionary search, while density-aware selection addresses the separate danger of losing grasp modes.",
+  "decisive_connection": "Success alone cannot validate the proposal: repaired grasps must also retain useful distributional coverage.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What grasps does refinement produce?",
+      "visual_design": "Three rendered hand–object configurations show two handle assets and a free object with distinct contact arrangements.",
+      "text_relationship": "The caption supplies the synthesis provenance; the Introduction points to these examples when describing recovered stable grasps.",
+      "scope_or_issue": "Three examples illustrate scope but cannot establish distributional diversity or physical robustness."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does stability improve without collapsing diversity?",
+      "visual_design": "Hatched refinement bars contrast with seed baselines; paired object/handle radar plots combine success, distinct stable grasps, and marginal spread.",
+      "text_relationship": "The body explains why distinct counts and entropy are complementary and why random seeds can recover stability yet lose orientation diversity.",
+      "scope_or_issue": "The plotted middle resolution is 5 cm, while the caption and metric paragraph say 2 cm; exact counts need this inconsistency resolved."
+    }
+  ],
+  "transferable_lesson": "Match a multi-part contribution with complementary measurements, and explain when an apparently strong result on one metric still misses the scientific goal.",
+  "limits": "Stability depends on the stated simulated disturbance tests. Hardware deployment and preference-alignment figures were not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p059.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p059.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p059.pdf",
+  "inventory_title": "DexEvolve: Evolutionary Optimization for Robust and Diverse Dexterous Grasp Synthesis",
+  "source_kind": "official proceedings PDF"
+}

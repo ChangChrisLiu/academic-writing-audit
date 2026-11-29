@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-055",
+  "title": "Fast training of accurate physics-informed neural networks without gradient descent",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Before Section 2 on page 3, after the four contributions."
+  },
+  "abstract_progression": "Two PINN bottlenecks motivate frozen random features and causal time evolution; nine PDE benchmarks support speed and accuracy claims, followed by an expansive paradigm-shift conclusion.",
+  "introduction_argument": "The authors trace optimization difficulties to jointly fitting competing residuals and treating time as space. Each diagnosis receives a corresponding design choice: fixed spatial bases, separate condition handling, and adaptive ODE evolution of output coefficients.",
+  "decisive_connection": "Space–time separation changes which quantities require optimization; it does not assume the PDE solution itself is separable. Classical numerical solvers become the mechanism that supplies temporal causality.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does freezing parameters still represent dynamics?",
+      "visual_design": "Blue frozen spatial bases and orange evolving coefficients share a network; matched curves connect basis–coefficient pairs. Three loss branches map to distinct numerical operations.",
+      "text_relationship": "The diagram turns two stated obstacles into an explicit computational decomposition.",
+      "scope_or_issue": "Hard boundary constraints depict one strategy; the augmented-ODE alternative only partially decouples losses."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed separation address the named difficulties?",
+      "visual_design": "Three aligned plots vary advection speed, basis count, and simulation time, with logarithmic error axes.",
+      "text_relationship": "Each panel answers a separate paragraph rather than repeating one aggregate score.",
+      "scope_or_issue": "Width convergence is not training-time convergence; the long-horizon panel compares only Frozen-PINN variants."
+    }
+  ],
+  "transferable_lesson": "Connect diagnosed obstacles to specific operations, then organize evidence by the same obstacles. Define efficiency at matched accuracy and distinguish solver time from simulated time.",
+  "limits": "April 2026 conference-formatted revision. Figures 2–3 and 5–7 caption-only; other visuals uninspected. Spatial complexity and approximation guarantees remain qualified in the paper.",
+  "pdf_sha256": "2eb31a41bdc6ed84d5476c79d4cd2d32852040047954ffc3fa7393c516d1235b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2405.20836",
+  "inventory_title": "Fast training of accurate physics-informed neural networks without gradient descent",
+  "source_kind": "author version; accepted final text not verified"
+}

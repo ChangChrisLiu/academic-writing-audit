@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-060",
+  "title": "TACTIC: Tactile and Vision Conditioned Contact-Centric Control for Whole-Arm Manipulation",
+  "pdf_sha256": "143b4ffa09751054629cd6c3dae2497237c9675929260d5ab1aac7785f9e15c7",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract starts from the distinctive difficulty of changing multi-link contacts, introduces multimodal hybrid prediction and contact-aware sampling, then outlines simulation and manikin demonstrations.",
+  "introduction_argument": "The Introduction argues that sensing alone is insufficient: the controller must represent, predict, and act on contact. Sparse whole-arm data and coupled motion–force effects motivate three explicit design principles rather than a generic fusion architecture.",
+  "decisive_connection": "Distributed contact changes both the state representation and the useful action directions; the learned and analytical components receive different responsibilities.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why is whole-arm control necessary?",
+      "visual_design": "An end-effector failure and human-caregiving examples flank a central robot interaction, multimodal inputs, and two manikin motion sequences.",
+      "text_relationship": "The caption and Introduction connect distributed support to load handling and force regulation.",
+      "scope_or_issue": "The force inset is illustrative without numerical axes; manikin scenes do not establish human comfort or clinical safety."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do the three principles become computation?",
+      "visual_design": "Three labeled columns show contact representation, Jacobian-shaped sampling, and parallel latent/kinematic rollouts converging on scoring.",
+      "text_relationship": "Caption labels map directly to method subsections; adjacent text explains anticipatory proximity and why contact information must enter sampling before scalar scoring.",
+      "scope_or_issue": "The architecture conveys dependencies, not a general safety guarantee under arbitrary contact changes."
+    }
+  ],
+  "transferable_lesson": "Let a task-specific failure motivate design principles, then preserve their names and order across the overview, caption, and detailed method.",
+  "limits": "The Introduction continues onto page 3. Contact persistence and sensing assumptions bound the controller; result figures and supplementary material were not comprehensively reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p060.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p060.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p060.pdf",
+  "inventory_title": "TACTIC: Tactile and Vision Conditioned Contact-Centric Control for Whole-Arm Manipulation",
+  "source_kind": "official proceedings PDF"
+}

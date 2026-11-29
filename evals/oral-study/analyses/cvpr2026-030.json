@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-030",
+  "title": "Dual Band Thermal Videography: Separating Time-Varying Reflection and Emission Near Ambient Conditions",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Thermal mixtures and near-ambient ambiguity motivate complementary spectral/temporal assumptions; an image-formation model and joint estimation yield calibrated/uncalibrated separation demonstrations.",
+  "introduction_argument": "The opening distinguishes light transport from heat transport. Prior assumptions fail when comparable components vary together. Spectral emissivity differences and smoother object heating provide complementary information; calibrated and unknown-emissivity cases define separate solution demands before simulations and physical demonstrations.",
+  "decisive_connection": "Two spectral measurements alone remain ambiguous, but stable material properties and different temporal behavior add constraints on the same mixed signal.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What actually contributes to a thermal pixel?",
+      "visual_design": "Colored rays trace object emission, reflected background, transmission path and camera contributions into the detector.",
+      "text_relationship": "The body turns these paths into equations, then states approximations permitting the simpler mixture model.",
+      "scope_or_issue": "Physical schematic defines nuisance terms; it does not show identifiability by itself."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can heat traces be separated from reflected people or text?",
+      "visual_design": "Object groups align visible context, dual-band inputs and four methods, with paired emission/reflection rows.",
+      "text_relationship": "Scene descriptions explain the intended physical components; caption supplies sparse thermocouple comparisons.",
+      "scope_or_issue": "No dense temperature ground truth or color scale is provided; frames cannot establish full video dynamics."
+    }
+  ],
+  "transferable_lesson": "For inverse problems, introduce the physical mixture and assumptions before claiming separation, then choose examples where the recovered components have distinguishable causes.",
+  "limits": "Complete abstract/Introduction and selected model/results/limitations text read. Figures 2–5 captions/prose only; supplementary video unviewed. Correlated warming and low-emissivity noise limit the temporal separation assumption.",
+  "pdf_sha256": "14f5e500998ecfa63ed9f694e1f609eba1c02ac1cd064c7a755632ed448f4855",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Narayanan_Dual_Band_Thermal_Videography_Separating_Time-Varying_Reflection_and_Emission_Near_CVPR_2026_paper.pdf",
+  "inventory_title": "Dual Band Thermal Videography: Separating Time-Varying Reflection and Emission Near Ambient Conditions",
+  "source_kind": "official proceedings PDF"
+}

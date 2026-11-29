@@ -1,0 +1,81 @@
+{
+  "id": "rss2026-141",
+  "title": "Contact-Anchored Policies: Contact Conditioning Creates Strong Robot Utility Models",
+  "pdf_sha256": "3a0e06a35a23598c3ea43275621f50c95e35fcfe0db224085dd4f97bbce356d6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Language abstraction motivates contact-point conditioning and modular utility policies; simulation-guided iteration follows, ending with limited-data generalization across three skills.",
+  "introduction_argument": "The introduction questions resource-heavy language-centric generality, identifying spatial imprecision and inference cost. Physical contacts supply a concrete alternative; handheld demonstrations support embodiment transfer. Factored skills then make fast, diverse simulation evaluation practical for model and data refinement.",
+  "decisive_connection": "Contact anchors separate identifying an intended interaction from executing it, while scene diversity and aligned handheld observations support generalization within a selected skill.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What generality does contact conditioning deliver?",
+      "visual_design": "A rejected sentence and accepted coordinate precede skill-specific scene mosaics and grouped success bars with uncertainty marks.",
+      "text_relationship": "The caption claims efficient zero-shot skill generalization; bars distinguish first attempts from retries.",
+      "scope_or_issue": "Opening comparisons differ from picking, and closing has no baseline bar. The overview does not establish universal language inferiority."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How is the same contact representation available in training and deployment?",
+      "visual_design": "Backward arrows propagate a detected future contact; a separate click/VLM–depth branch tracks runtime coordinates before token concatenation.",
+      "text_relationship": "Methods specify camera-frame transforms and freezing the anchor after grasp, grounding the schematic.",
+      "scope_or_issue": "Language may still select anchors upstream; it is removed from the low-level policy interface."
+    }
+  ],
+  "transferable_lesson": "Show how a proposed conditioning signal is obtained on both sides of the training/deployment boundary, rather than treating it as an oracle input.",
+  "limits": "Main isolated evaluations use oracle contacts; separate VLM prompting and up-to-ten retries change the system tested. Three trained atomic skills and gripper/IK alignment delimit generality.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p141.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p141.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p141.pdf",
+  "inventory_title": "Contact-Anchored Policies: Contact Conditioning Creates Strong Robot Utility Models",
+  "source_kind": "official proceedings PDF"
+}

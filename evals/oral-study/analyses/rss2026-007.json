@@ -1,0 +1,147 @@
+{
+  "id": "rss2026-007",
+  "title": "A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation",
+  "pdf_sha256": "bbf7960643472fc1d067426c28dc6f99ce7db0fb82729ca6f639f4af9331f137",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Robot coverage gap → co-training uncertainty → controlled modality/strategy study → scale → positive and null findings → combination/adaptation payoff.",
+  "introduction_argument": "A data-scale disparity motivates co-training, but inconsistent prior setups leave comparative effects unknown. The introduction fixes a common architecture, enumerates five data families, adds training phase and combination questions, defines evaluation scope, and ends with findings rather than a new-module claim.",
+  "decisive_connection": "A common experimental frame turns heterogeneous co-training proposals into answerable comparisons across specific generalization dimensions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is held common and varied?",
+      "visual_design": "Data families surround one backbone/action head and distinct evaluation settings.",
+      "text_relationship": "Introduction previews the experiment map.",
+      "scope_or_issue": "Study design, not method superiority."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What supervision does each source supply?",
+      "visual_design": "Concrete samples, annotations and tokenization routes grouped by modality.",
+      "text_relationship": "Data curation defines these categories.",
+      "scope_or_issue": "Necessary detail beyond overview."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What does generalization mean?",
+      "visual_design": "Seen/unseen crossed with nominal/shift; separate language and adaptation examples.",
+      "text_relationship": "Evaluation defines each shift.",
+      "scope_or_issue": "Avoids one undifferentiated OOD claim."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which modality and training phase help?",
+      "visual_design": "Common axes and strategy colors across eight small multiples, with posterior violins and comparison letters.",
+      "text_relationship": "Results compare each modality.",
+      "scope_or_issue": "Statistical key resides on page 5."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Do effects reach real language following?",
+      "visual_design": "Same strategies across three language tests.",
+      "text_relationship": "Results separate instruction/object transfer.",
+      "scope_or_issue": "Completion differs from simulation success."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do token gains survive richer baselines?",
+      "visual_design": "Matched baseline/token bars and uncertainty.",
+      "text_relationship": "Controlled extension tests null benefit.",
+      "scope_or_issue": "Scope is tested data/compute regime."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does broad FAST co-training help?",
+      "visual_design": "Matched data-mixture comparison.",
+      "text_relationship": "Body tests a competing explanation.",
+      "scope_or_issue": "No universal token claim."
+    },
+    {
+      "id": "8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does benefit depend on data scale?",
+      "visual_design": "Ordered task-scale panels.",
+      "text_relationship": "Body qualifies latent-action finding.",
+      "scope_or_issue": "Task count and data scale change together."
+    },
+    {
+      "id": "9",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which useful modality is strongest?",
+      "visual_design": "Matched simulation/real summaries.",
+      "text_relationship": "Best strategy selected per modality.",
+      "scope_or_issue": "Selection matters."
+    },
+    {
+      "id": "10",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do sources combine?",
+      "visual_design": "Cumulative additions use shared conditions.",
+      "text_relationship": "Body tests incremental gains.",
+      "scope_or_issue": "Not every pairwise gain significant."
+    },
+    {
+      "id": "11",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do priors aid adaptation?",
+      "visual_design": "Fine-tuned and scratch policies compared per task with uncertainty.",
+      "text_relationship": "Body links task precision to representation quality.",
+      "scope_or_issue": "Adaptation, not zero-shot execution."
+    }
+  ],
+  "transferable_lesson": "For empirical papers, organize introduction and figures around experimental factors and dependent questions; preserve null results and conditional gains.",
+  "limits": "Full abstract/Introduction and all eleven main figures/references read and visually inspected. Statistical semantics checked in body; supplementary protocols not comprehensively audited. Dense plots enlarged to 2000 pixels.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p007.pdf",
+  "inventory_title": "A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation",
+  "source_kind": "official proceedings PDF"
+}

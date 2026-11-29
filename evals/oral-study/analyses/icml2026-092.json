@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-092",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Moves from equilibrium existence under shared constraints to independently implementable learning in potential games, ending with an approximation-dependent iteration bound.",
+  "introduction_argument": "Coupling destroys separable feasible responses. Earlier existence results require joint convexity or universally nonempty responses; computation additionally needs structure and an already feasible start. These are distinct questions.",
+  "decisive_connection": "Playerwise convex slices plus boundary regularity enable componentwise contraction and sequential best responses. Potential structure separately turns simultaneous barrier updates into ascent on a common objective.",
+  "figures": [
+    {
+      "id": "Figures 1–2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can disconnected, nonconvex feasibility support a fixed-point argument?",
+      "visual_design": "Shaded feasible examples precede green slice contractions and a red path toward a point.",
+      "text_relationship": "Explains why contractibility applies to each connected component, rather than the entire feasible set.",
+      "scope_or_issue": "Illustrates proof geometry; does not replace boundary-regularity assumptions."
+    },
+    {
+      "id": "Figures 3–6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can independent updates improve equilibrium error while remaining feasible?",
+      "visual_design": "A trajectory surface and routing graph accompany dual-axis Nash-gap and constraint traces.",
+      "text_relationship": "Concrete examples connect convergence with continuous constraint satisfaction.",
+      "scope_or_issue": "Figure 4 caption says below threshold; its green curve correctly stays above the lower bound. Routing constraints instead use upper bounds."
+    }
+  ],
+  "transferable_lesson": "Separate existence, computability, and feasible learning trajectories; use geometry to explain which assumption makes each step possible.",
+  "limits": "Read main proof overviews and algorithm through page 8, not appendix proofs. Existence requires constraint qualification; convergence requires exact feedback, smoothness, potential structure, and strict feasibility. The theorem guarantees a good iterate within O(epsilon^-3), not last-iterate convergence or a feasibility-finding algorithm.",
+  "title": "Nash Equilibria in Games with Playerwise Concave Coupling Constraints: Existence and Computation",
+  "pdf_sha256": "897de88bf18bbc1c77dfe6d80ed20c811e9ba6014a9d1ffe3b6a20c0eafa80b0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jordan26a/jordan26a.pdf",
+  "inventory_title": "Nash Equilibria in Games with Playerwise Concave Coupling Constraints: Existence and Computation",
+  "source_kind": "official proceedings PDF"
+}

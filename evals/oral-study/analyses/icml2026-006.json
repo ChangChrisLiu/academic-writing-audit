@@ -1,0 +1,76 @@
+{
+  "id": "icml2026-006",
+  "title": "A Systematic Study of Behavioral Cloning for Scientific Data Annotation",
+  "pdf_sha256": "d0d982c245df997c616e4a891222b4f624273b4839566803420b6f8d898801ee",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Annotation’s correction burden motivates learning interaction traces; a synthetic framework enables findings about skill emergence, scaling, transfer, and internal state representations.",
+  "introduction_argument": "A concrete proofreading cost establishes need. Final labels omit workflow supervision; BC offers access, but collection barriers prevent systematic study. Procedural tasks make controlled questions answerable, with contributions organized by those questions and an explicit transfer exception.",
+  "decisive_connection": "Separating world generation, annotator behavior, and rendering enables controlled tests of learning annotation processes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What can this framework study?",
+      "visual_design": "Task gallery precedes click heatmap, scaling, and activation overview.",
+      "text_relationship": "Previews the study’s evidence families.",
+      "scope_or_issue": "Synthetic task diversity."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Can models correct errors they seldom generate?",
+      "visual_design": "Task example links teacher-forced and closed-loop curves with error-frequency bars.",
+      "text_relationship": "Separates learned correction from executed behavior.",
+      "scope_or_issue": "Different evaluation conditions."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What does scaling improve?",
+      "visual_design": "Loss curves, equal-loss action bars, and per-task trajectories.",
+      "text_relationship": "Distinguishes efficiency from capability.",
+      "scope_or_issue": "Data efficiency differs from compute efficiency."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How does adaptation occur?",
+      "visual_design": "Held-out GUI beside training-dose bars and controls.",
+      "text_relationship": "Contrasts fine-tuning, context learning, and scratch.",
+      "scope_or_issue": "One held-out task."
+    },
+    {
+      "id": "5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Are mistake representations shared?",
+      "visual_design": "Projections plus held-out-task probe bars.",
+      "text_relationship": "Quantifies clustering and its exception.",
+      "scope_or_issue": "Mixed AUC/R² panel shares a questionable chance line; probing is not causation."
+    },
+    {
+      "id": "6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can synthetic pretraining reach real tracing?",
+      "visual_design": "Actual GUI with outcome table.",
+      "text_relationship": "Adds a bounded application.",
+      "scope_or_issue": "28 axons and 13 neurons."
+    }
+  ],
+  "transferable_lesson": "Use separate evaluations to prevent a behavioral explanation from being inferred from aggregate prediction loss.",
+  "limits": "Complete Abstract/Introduction and main pages 1–9 read; all main figures viewed. Appendices unreviewed; synthetic behavior, click-only actions, tested scales, and limited transfer tasks constrain generalization.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chandok26a/chandok26a.pdf",
+  "inventory_title": "A Systematic Study of Behavioral Cloning for Scientific Data Annotation",
+  "source_kind": "official proceedings PDF"
+}

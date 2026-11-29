@@ -1,0 +1,24 @@
+{
+  "transforms": {
+    "baseline": "Removed file-provenance paragraph and initial missing-path logistical sentence only. All scientific deliverables and verification limits retained.",
+    "guided": "Unchanged."
+  },
+  "mapping": {
+    "1": {
+      "A": "guided",
+      "B": "baseline"
+    },
+    "2": {
+      "A": "baseline",
+      "B": "guided"
+    }
+  },
+  "sha256": {
+    "figure-eval-baseline/answer.md": "98bada73842160790f97b5b6b66b37a0b29994dc3a54b4aa24eefa9a09dd5de0",
+    "figure-eval-guided/answer.md": "347a4014dbb9349058726888677f7875c3a55a1289524e9b1292541c13a018f1",
+    "figure-blind-1/output-A.md": "347a4014dbb9349058726888677f7875c3a55a1289524e9b1292541c13a018f1",
+    "figure-blind-1/output-B.md": "f2d482e3cd47f4d82aff03d13add243cb7265fd4c4a02bd4f6a52eed97937278",
+    "figure-blind-2/output-A.md": "f2d482e3cd47f4d82aff03d13add243cb7265fd4c4a02bd4f6a52eed97937278",
+    "figure-blind-2/output-B.md": "347a4014dbb9349058726888677f7875c3a55a1289524e9b1292541c13a018f1"
+  }
+}

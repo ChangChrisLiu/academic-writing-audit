@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-047",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract distinguishes dense-memory and generic-online bottlenecks, identifies an attention-form identity, introduces fused transport operations, and reports hardware speedups plus downstream scalability.",
+  "introduction_argument": "Repeated optimal-transport evaluation is costly even when dense matrices are avoided. Squared Euclidean costs admit biased dot-product normalization, so the missing opportunity is specialized data movement and fusion rather than a new transport objective.",
+  "decisive_connection": "Shifting dual potentials absorbs squared norms and exposes streaming LogSumExp. The same transport application supports gradients and matrix-free Hessian products, extending the mechanism beyond a faster forward solve.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which movement does fusion eliminate?",
+      "visual_design": "A memory pyramid accompanies two symmetric update diagrams; hatching separates SRAM tiles from HBM tensors, with distinct transfer and computation arrows.",
+      "text_relationship": "The layout visualizes the algebra and nested streaming loops.",
+      "scope_or_issue": "Applicable cost structure is restricted; general learned costs remain outside scope."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does the coupling act without storage?",
+      "visual_design": "A value stream joins query/key tiles and a single output accumulation.",
+      "text_relationship": "This supplies the reusable differentiation operator.",
+      "scope_or_issue": "Optimal-coupling notation presumes converged potentials; text handles early stopping separately."
+    },
+    {
+      "id": "Figure 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where do time and memory improve?",
+      "visual_design": "Eight log-scale panels separate size, dimension, forward, backward, memory, and Hessian products.",
+      "text_relationship": "Scaling and profiling support the streaming explanation.",
+      "scope_or_issue": "Missing curve tails reflect resource limits, not measured infinite runtimes."
+    }
+  ],
+  "transferable_lesson": "Connect algebraic reformulation to data movement, then measure both memory and useful end-to-end operators.",
+  "limits": "Figures 4–5 were caption-only; appendix proofs unreviewed. Practical Hessian products use damped, tolerance-limited CG; small cases can favor dense baselines.",
+  "title": "FlashSinkhorn: IO-Aware Entropic Optimal Transport on GPU",
+  "pdf_sha256": "6aa320d7288a56ef76731d09fa1e01c728b0d4fc9a651ec9d6ca1274a10f2933",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ye26l/ye26l.pdf",
+  "inventory_title": "FlashSinkhorn: IO-Aware Entropic Optimal Transport on GPU",
+  "source_kind": "official proceedings PDF"
+}

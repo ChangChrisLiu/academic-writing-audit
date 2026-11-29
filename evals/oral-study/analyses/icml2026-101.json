@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-101",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Recasts anonymous MAPF as structured transport, derives an integral LP, then uses entropic fractional transport to prune a second LP for scalability.",
+  "introduction_argument": "Assignment, routing, and timing are coupled, but interchangeable robot goals allow a tractable flow structure. The paper separates exact optimality from an approximate computational shortcut rather than promising both unconditionally.",
+  "decisive_connection": "Consecutive-time flows replace the path tensor; total unimodularity supplies integral extreme points. The fractional shadow identifies promising edges, and the reduced LP restores executable paths.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What does an integral space-time transport execute?",
+      "visual_design": "Two grid sequences show robots, targets, obstacles, and moves at four consecutive times.",
+      "text_relationship": "Instantiates the collision-free endpoint constraints with and without obstacles.",
+      "scope_or_issue": "Selected short-horizon examples, not a general collision-proof substitute."
+    },
+    {
+      "id": "Figures 2–4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How does a fractional shadow buy practical speed?",
+      "visual_design": "Optimal/shadow/projected path triptychs precede cost-versus-retained-edge curves and runtime scaling plots.",
+      "text_relationship": "Connects the intermediate representation to pruning, final cost degradation, and measured solve-time savings.",
+      "scope_or_issue": "Overlaid paths suppress timing; runtime fits hold at fixed horizon and robot density."
+    }
+  ],
+  "transferable_lesson": "Show the intermediate relaxation alongside the recovered valid solution, then measure both computational savings and the quality paid for them.",
+  "limits": "Read main formulation, assumptions, derivations, and experiments through page 8 plus page 9 captions. Appendix proofs were not audited. Anonymous goals, collision-faithful graph abstraction, and cost conditions matter. P2 is only a relaxation of the full bridge when marginal KL terms vary; pruning may destroy feasibility and near-optimality is empirical.",
+  "title": "Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges",
+  "pdf_sha256": "a64f514551d2cada466e42486350393a1080eed19482a8f1a02269ad99682c63",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/khan26a/khan26a.pdf",
+  "inventory_title": "Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-078",
+  "title": "TouchGuide: Inference-Time Steering of Visuomotor Policies via Touch Guidance",
+  "pdf_sha256": "fdb5dd988c16e34077b327f2da1e3b8fdd199b77b8a25b2b8cd8467bcce2f0eb",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract proposes late sampling guidance from a learned contact score, then introduces a tactile collection device and contact-rich task evidence.",
+  "introduction_argument": "The Introduction frames the problem as where visual and tactile information should meet. Visual context provides coarse plans, tactile observations refine contact, and direct-feedback demonstrations support the task-specific guidance model.",
+  "decisive_connection": "The proposed fusion happens by changing candidate actions during inference rather than retraining the base visuomotor policy.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What intervention changes a contact failure?",
+      "visual_design": "A handheld device and sampled trajectories lead into branching denoising paths ending in contrasting shoelace outcomes.",
+      "text_relationship": "The caption links the two contributions: collection hardware supplies data for contact-guided action refinement.",
+      "scope_or_issue": "The illustrated success/failure is explanatory, not the complete task evaluation."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does tactile evidence affect action generation?",
+      "visual_design": "Three panels connect contrastive observation-action scoring, a gradient inserted into sampling, and a spatial contact example.",
+      "text_relationship": "The method specifies matched and mismatched training pairs and the score gradient used by diffusion or flow policies.",
+      "scope_or_issue": "The landscape represents the intended distribution shift; it is not a measured physical feasibility map."
+    }
+  ],
+  "transferable_lesson": "Connect the sensing contribution to the exact decision variable it changes, then show how that intervention enters the policy.",
+  "limits": "The learned contact score is task-specific and does not enforce hard physical constraints. The advertised base device cost excludes tactile sensors. Figure 4 was also inspected as a conceptual distribution sketch; Figure 2 was caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p078.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p078.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p078.pdf",
+  "inventory_title": "TouchGuide: Inference-Time Steering of Visuomotor Policies via Touch Guidance",
+  "source_kind": "official proceedings PDF"
+}

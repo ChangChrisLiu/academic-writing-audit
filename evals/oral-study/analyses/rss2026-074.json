@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-074",
+  "title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
+  "pdf_sha256": "94785b57daba48d72920b20d617f6d83574ff9f9f1c5c12dec60120ad786429c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract locates a bottleneck between high-level reasoning and low-level execution, proposes richer steering commands, and evaluates learned and prompted hierarchical controllers.",
+  "introduction_argument": "The Introduction argues that capable reasoning is wasted when policies cannot express its decisions. Synthetic labels expose behaviors already in demonstrations; pixel points and traces handle references that ordinary task language cannot reliably ground.",
+  "decisive_connection": "Before evaluating autonomous reasoners, the paper asks whether the command interface can express successful behavior at all.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does richer steering let a reasoner communicate?",
+      "visual_design": "A tabletop example links successive commands to robot motion; a taxonomy contrasts task labels with subtasks, atomic motions, points, and traces.",
+      "text_relationship": "The concrete banana-versus-duck ambiguity instantiates the introductory interface bottleneck.",
+      "scope_or_issue": "The illustrated reasoning sequence is an explanatory example."
+    },
+    {
+      "id": "6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Are different command abstractions complementary?",
+      "visual_design": "Grouped bars compare allowed styles across familiar tasks and motion, spatial, and semantic generalization.",
+      "text_relationship": "The body describes human-oracle steering and interprets category-specific strengths; unrestricted styles approach saturation.",
+      "scope_or_issue": "These bars measure oracle-controlled expressivity, not autonomous VLM success."
+    }
+  ],
+  "transferable_lesson": "Separate an interface capability test from the later test of an autonomous system that uses that interface.",
+  "limits": "The oracle may intervene with at least two seconds between commands. Figure 5 was also viewed and explains the click-filled coordinate interface. Autonomous hierarchical results are distinct from the selected oracle plot.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p074.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p074.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p074.pdf",
+  "inventory_title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-084",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Noisy preferences and shortcuts motivate a Bayesian reward representation with local and global sparse factors, scalable inference, and robustness claims.",
+  "introduction_argument": "Ensembles incur cost, bottlenecks need not disentangle nuisances, and targeted debiasing is narrow. BNRM proposes positive local activations and global weights with Gamma priors; Weibull variational posteriors make their dot-product reward trainable through the LLM backbone.",
+  "decisive_connection": "Local sparsity is assigned disentanglement, global sparsity bias suppression, and stochasticity uncertainty. Preference accuracy, length correlations, factor examples, and best-of-N selection test different consequences; none alone establishes that sparse factors uniquely recover semantic causes.",
+  "figures": [
+    {
+      "id": "Figures 1 and 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How should the representation resist shortcuts?",
+      "visual_design": "Dense versus sparse feature/weight cartoons sit beside standard and Bayesian graphical models.",
+      "text_relationship": "The cartoons assign quality, length, and style to factors; the graphical model introduces local and shared stochastic variables.",
+      "scope_or_issue": "Clean semantic separation is an intended inductive bias, not a demonstrated identity."
+    },
+    {
+      "id": "Figure 10",
+      "page": 21,
+      "visually_inspected": true,
+      "reader_question": "Does stronger selection improve an external evaluator's score?",
+      "visual_design": "Paired proxy/gold curves across KL budgets appear for two Gemma backbones.",
+      "text_relationship": "BNRM attains higher gold-model scores despite the Gemma2 BT proxy increasing faster.",
+      "scope_or_issue": "BT gold scores also generally rise; this is poorer selection, not demonstrated gold-score collapse. Gold axes do not start at zero despite the caption."
+    }
+  ],
+  "transferable_lesson": "Evaluate a learned objective with an independent outcome, while retaining the evaluator's status as a proxy.",
+  "limits": "Full abstract/introduction, main pages 1–9, and BoN discussion read. Other figures caption/text only. Human comparison uses 50 pairs; broad adaptive reward-hacking prevention remains unestablished.",
+  "title": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
+  "pdf_sha256": "05c0bd77932df84dc939d98598b7fde708e56324d18f8166681cd26042c799a3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/duan26c/duan26c.pdf",
+  "inventory_title": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
+  "source_kind": "official proceedings PDF"
+}

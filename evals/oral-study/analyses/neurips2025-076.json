@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-076",
+  "title": "Spectral Perturbation Bounds for Low-Rank Approximation with Applications to Privacy",
+  "pdf_sha256": "6aa991b4fa30f76580defaec48efe46e3f35c5a7255c7af08e8fee392dcc0d02",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Noise sensitivity motivates a spectral error metric, new structural bounds, a privacy application and empirical checks. Nine sentences explain the metric distinction but could be compressed around the exact error object and conditional improvement. The theorem, rather than a benchmark score, is the central result.",
+  "introduction_argument": "Low-rank approximation is defined before introducing perturbations. Privacy makes the problem concrete, then inadequacies of common utility metrics motivate an explicit open question. Bound type, assumptions and scope explain what resolves it, although several qualifications are repeated.",
+  "decisive_connection": "A guarantee is useful only if its norm controls the deviation relevant to downstream use; changing the error metric changes what the comparison establishes.",
+  "figures": [
+    {
+      "id": "Table 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which assumptions and error quantities differ across bounds?",
+      "visual_design": "Columns separate probability mode, norm, noise family, conditions and extra factors.",
+      "text_relationship": "Makes theoretical comparisons inspectable without burying conditions in prose.",
+      "scope_or_issue": "Expected Frobenius and high-probability spectral bounds are different statements; deterministic perturbation bounds become probabilistic through noise assumptions."
+    },
+    {
+      "id": "Unnumbered contour schematic",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How does the proof isolate the leading eigenspace?",
+      "visual_design": "A rectangular contour encloses selected eigenvalues and labels four integration segments.",
+      "text_relationship": "Explains the geometric construction used immediately in the proof.",
+      "scope_or_issue": "The diagram illustrates a conditional proof setup, not empirical evidence."
+    },
+    {
+      "id": "Figures 1–2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "How conservative are bounds under two tested noise families?",
+      "visual_design": "Repeated dataset panels compare actual error and two bounds on logarithmic axes with stated trial variability.",
+      "text_relationship": "Shows empirical scale of conservatism within tested regimes.",
+      "scope_or_issue": "Upper-bound curves remain visibly separated from actual error; this is not measured privacy protection or universal tightness. Spectral error is not identical to projector/subspace-angle error."
+    }
+  ],
+  "transferable_lesson": "For theory papers, retain the quantity, quantifiers, assumptions and comparison regime. Use a proof-object visual to explain the mechanism and empirical curves to illustrate conservatism, without treating one as the other.",
+  "limits": "Complete abstract/introduction pp.1–3 and selected bound comparison/proof outline/evaluation pp.5–10 read; Table 1, contour and Figures 1–2 inspected. Full proofs, privacy calibration and appendix examples not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0e2cf47a9f948f8e8f283d06c118e3ae-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Spectral Perturbation Bounds for Low-Rank Approximation with Applications to Privacy",
+  "source_kind": "official proceedings PDF"
+}

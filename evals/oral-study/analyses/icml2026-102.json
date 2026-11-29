@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-102",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Coverage is insufficient for decisions with asymmetric consequences. The abstract develops a robust action rule, designs prediction sets around decision loss, and calibrates the resulting procedure before medical and driving examples.",
+  "introduction_argument": "The Introduction moves from Bayes decisions with known probabilities to uncertain predictions, then identifies the omitted cost of outcomes outside conformal sets. This motivates joint set and action design rather than minimizing set size alone.",
+  "decisive_connection": "The outside-set loss penalty connects the minimax decision theorem to loss-level prediction sets. Oracle conditional coverage and practical marginal calibration have different guarantees; finite-sample coverage does not establish finite-sample risk optimality.",
+  "figures": [
+    {
+      "id": "Figure 3",
+      "page": 13,
+      "visually_inspected": true,
+      "reader_question": "How do prediction sets and actions inform one another?",
+      "visual_design": "Two orange boxes connect through curved theorem-labelled arrows; a pretrained predictor enters from the left.",
+      "text_relationship": "The diagram expresses mutual mathematical design, not an iterative optimization algorithm.",
+      "scope_or_issue": "Its optimality labels require the assumptions and distinctions supplied in the text."
+    },
+    {
+      "id": "Figure 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does accounting for rare costly mistakes change decisions?",
+      "visual_design": "Baseline and amplified-loss blocks compare certificates, realized loss, miscoverage, and critical-action bars.",
+      "text_relationship": "The severe-loss block supports the proposed tail penalty; baseline average-loss differences are less decisive.",
+      "scope_or_issue": "Clinical image classification with specified losses is not clinical deployment evidence."
+    }
+  ],
+  "transferable_lesson": "Design uncertainty outputs backward from the decisions they support, while separating coverage guarantees from risk claims.",
+  "limits": "Figure 2 was read through caption and body only. Driving is a static hazard example. Appendix proofs and broader convergence claims were not audited.",
+  "title": "Optimal Decision-Making Based on Prediction Sets",
+  "pdf_sha256": "388b9a9de8c125ba5c59445ca784775b4e439b681046a4fa95083dc7a9542b50",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ar/wang26ar.pdf",
+  "inventory_title": "Optimal Decision-Making Based on Prediction Sets",
+  "source_kind": "official proceedings PDF"
+}

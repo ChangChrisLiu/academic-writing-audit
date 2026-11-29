@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-033",
+  "title": "Adapting Execution-Time Objectives for Multi-Robot Policies via Collaborative Flow Policy Guidance",
+  "pdf_sha256": "a343b8a5bf173de75f6cb48bf121c500c3d3d9ad39ebf668047795a7ef322d1c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Three collaboration limitations motivate three linked contributions: multimodal on-policy learning, runtime objective guidance, and conflict projection; theory and experiments close the abstract.",
+  "introduction_argument": "The Introduction separates representational failure from deployment rigidity and competing objectives. It explains why a learned distribution is useful beyond richer actions: its inference process offers a place to introduce new costs without retraining. Projection then answers the conflict created by this intervention.",
+  "decisive_connection": "The generative policy is both a behavior representation and an execution-time optimization interface.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why must a trained team change its priorities?",
+      "visual_design": "Three columns contrast favorable training conditions, changed weather/reception, and adapted formation and speed.",
+      "text_relationship": "The prose uses the scenario to concretize execution-time requirements.",
+      "scope_or_issue": "Weather and radio imagery motivate the task; they are not displayed experimental evidence."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does adaptation enter the learned policy?",
+      "visual_design": "A training panel feeds guided flow inference; a separate projection panel shows two conflict-resolution levels.",
+      "text_relationship": "Caption orders execution-objective reconciliation before preservation of the nominal objective.",
+      "scope_or_issue": "Dense arrows need the prose distinction between nominal reward, differentiable execution costs, and guidance."
+    }
+  ],
+  "transferable_lesson": "When adaptation is the contribution, expose the boundary between what is learned beforehand and what is specified during execution.",
+  "limits": "Complete abstract/Introduction and architecture passages read. Later performance and physical demonstrations not visually reviewed; training-free refers to adaptation, not obtaining the underlying policy.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p033.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p033.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p033.pdf",
+  "inventory_title": "Adapting Execution-Time Objectives for Multi-Robot Policies via Collaborative Flow Policy Guidance",
+  "source_kind": "official proceedings PDF"
+}

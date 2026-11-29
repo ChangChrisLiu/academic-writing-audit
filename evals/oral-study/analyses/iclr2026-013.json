@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-013",
+  "title": "Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Background and Related Work"
+  },
+  "abstract_progression": "DP adaptation guarantees leave practical leakage questions. Distribution relationships, adaptation methods and privacy regimes define a benchmark, followed by empirical findings and a broader audit proposal.",
+  "introduction_argument": "Sensitive deployment motivates protection, while undisclosed pretraining makes overlap and dependence difficult to assess. The introduction replaces isolated privacy tests with a controlled distribution spectrum, explicit attacks and a central research question, then extends scope to the whole pipeline.",
+  "decisive_connection": "The same formal adaptation guarantee need not produce identical measured attack outcomes. Pretraining exposure, adaptation leakage and attack knowledge must remain separate when interpreting empirical vulnerability.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which data relationship and attack are varied?",
+      "visual_design": "Pretraining and adaptation dataset cylinders feed a two-stage LLM; overlap, IID, OOD and canary cases sit below a query-answer auditor.",
+      "text_relationship": "Turns the benchmark dimensions into a concrete experimental setup.",
+      "scope_or_issue": "Canaries serve extraction/exposure analysis too, although the drawn output emphasizes membership inference."
+    },
+    {
+      "id": "2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does reference-model choice affect measured leakage?",
+      "visual_design": "Three aligned epoch plots compare colored reference-model curves; the matched pretrained reference separates on Bookcorpus validation data.",
+      "text_relationship": "Supports the attacker-knowledge qualification behind the distribution argument.",
+      "scope_or_issue": "The AUC axis spans roughly 49–54 percent: visible separation remains near chance and should not be confused with stronger shadow-model results."
+    }
+  ],
+  "transferable_lesson": "Introduce threat-model assumptions before the result and display the actual effect scale, not merely curve separation.",
+  "limits": "Figures 3–14 caption-only. Extraction claims for Prefix Tuning conflict between Sections 4.3 and 5. DP accounting not independently audited. June 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "69e7c212febe8c7d668ccd973b90a42fcd3d2da922fb83f765ba8b9ee0531456",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2606.09401v1",
+  "inventory_title": "Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models",
+  "source_kind": "author version; accepted final text not verified"
+}

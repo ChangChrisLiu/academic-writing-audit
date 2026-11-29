@@ -1,0 +1,67 @@
+{
+  "id": "rss2026-032",
+  "title": "Distributed Pose Graph Optimization via Continuous Riemannian Dynamics",
+  "pdf_sha256": "645cecd43a5e930af344772a62e20ad9f0906bfb58746a5a9919c9dd55826387",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract begins with a dynamical formulation, derives an implementable distributed solver, then connects velocity prediction to delayed communication and states theory and benchmark results.",
+  "introduction_argument": "The Introduction moves from collaborative mapping to its optimization backend. Existing methods either converge slowly or require tightly specialized algebra. Geometric mechanics supplies an organizing perspective whose inertia and prediction directly address stale information, while discretization becomes essential to the claimed energy behavior.",
+  "decisive_connection": "Treating optimizer state as position plus velocity makes neighbor prediction a consequence of the formulation, not an unrelated communication patch.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does a dynamical trajectory differ from ordinary iteration?",
+      "visual_design": "Smooth black and oscillating gray paths on a schematic manifold connect colored pose-graph snapshots.",
+      "text_relationship": "Caption explains each point represents an entire graph estimate, preventing a robot-path reading.",
+      "scope_or_issue": "This is an explanatory analogy, not a measured convergence plot."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the oscillation argument survive delayed messages?",
+      "visual_design": "Log-gap curves compare three delays, with means and uncertainty bands.",
+      "text_relationship": "Body explains conservative steps, manually tuned Jacobi, and twenty Monte Carlo runs.",
+      "scope_or_issue": "Different step choices and initial behavior matter; iteration plots do not alone establish wall-clock superiority."
+    }
+  ],
+  "transferable_lesson": "Carry one mechanistic prediction from the conceptual figure into a measured diagnostic with matching observable behavior.",
+  "limits": "Full abstract/Introduction and selected experiment context read; proofs and other benchmark figures not comprehensively reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p032.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p032.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p032.pdf",
+  "inventory_title": "Distributed Pose Graph Optimization via Continuous Riemannian Dynamics",
+  "source_kind": "official proceedings PDF"
+}

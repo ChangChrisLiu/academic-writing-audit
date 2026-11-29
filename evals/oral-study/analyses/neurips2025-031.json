@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-031",
+  "title": "Dynamical Low-Rank Compression of Neural Networks with Robustness under Adversarial Attacks",
+  "pdf_sha256": "9d29deca9f37df7fc22f6517e50c13d1d7b56fe776243dde028a019127f9ba23",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Constrained deployment requires compact robust models; compression can worsen sensitivity. A spectral regularizer in adaptive low-rank training addresses that conflict, ending with compression and adversarial-accuracy outcomes. Six sentences have a clear problem/mechanism/result sequence.",
+  "introduction_argument": "Deployment constraints motivate memory, accuracy and robustness jointly. Existing approaches trade these objectives or add compute. The contribution proposes conditioning control in a small low-rank core, with guarantees and experiments; the technical section supplies the mechanism missing from the contribution list.",
+  "decisive_connection": "Orthogonal factors let a small core carry the singular spectrum, making robustness-related conditioning practical to regularize during compression.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What spectral effect does compression introduce and regularization change?",
+      "visual_design": "Three singular-value curves share rank-index axes.",
+      "text_relationship": "Connects conditioning to the proposed controllable quantity.",
+      "scope_or_issue": "One layer is illustrative; a spectrum alone is not a certified network-level adversarial guarantee."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does regularization strength change conditioning and optimization?",
+      "visual_design": "Matched step axes show condition number, regularizer and total-loss trajectories, using identical beta colors.",
+      "text_relationship": "Checks the proposed dynamical mechanism.",
+      "scope_or_issue": "Median of five runs is not an uncertainty interval; regularized objective values across different beta are not direct clean-accuracy comparisons."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does the low-rank update stay geometrically constrained?",
+      "visual_design": "Curved manifold, tangent plane and projected/retracted arrows illustrate the update.",
+      "text_relationship": "Provides intuition for basis augmentation and latent training.",
+      "scope_or_issue": "Footnote says the actual latent space includes extra elements beyond the tangent space; the drawing is schematic."
+    }
+  ],
+  "transferable_lesson": "A compact abstract can preserve a joint constraint and a concrete mechanism. Keep geometric illustration, spectral proxy, analytical stability and measured accuracy as distinct evidence levels.",
+  "limits": "Complete abstract/introduction pp.1–2 and related technical passages pp.3,5–6 read; Figures 1–3 viewed. Full robustness tables, attacks and theoretical proofs not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/cd5c450b7b3a004380cba0ff704a0cc9-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Dynamical Low-Rank Compression of Neural Networks with Robustness under Adversarial Attacks",
+  "source_kind": "official proceedings PDF"
+}

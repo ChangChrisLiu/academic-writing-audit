@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-011",
+  "title": "AToken: A Unified Tokenizer for Vision",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Background"
+  },
+  "abstract_progression": "Joint reconstruction/understanding and modality fragmentation motivate a shared representation; architecture, stable objective and curriculum explain feasibility; modality-specific metrics and downstream uses establish breadth.",
+  "introduction_argument": "The opening borrows language tokenization's unification ambition. Subsequent paragraphs separate incompatible task objectives, architectural scaling/stability and modality restrictions. The proposal answers these obstacles with sparse coordinates, complementary projections and progressive training, then identifies evaluation across tasks.",
+  "decisive_connection": "A feature-coordinate representation can preserve local information while supporting pooled semantics, with each modality activating different dimensions of the same space.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does unification actually support?",
+      "visual_design": "Three modality rows align coordinate sketches, reconstruction views and retrieval bars.",
+      "text_relationship": "Turns the abstract's two tasks across three modalities into directly matched examples.",
+      "scope_or_issue": "Examples illustrate coverage; tiny retrieval bars are not comparative benchmark evidence."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How can one encoding serve both tasks?",
+      "visual_design": "Colored modality tokens converge through the encoder, then branch to reconstruction and text alignment; optional quantization and frozen components are marked.",
+      "text_relationship": "The body supplies coordinate definitions and the distinction between per-token reconstruction and pooled semantics.",
+      "scope_or_issue": "Operational schematic explains sharing, rather than proving optimization compatibility."
+    }
+  ],
+  "transferable_lesson": "When claiming unification, align the promised cases visually and then show precisely which representation is shared and where objectives branch.",
+  "limits": "Complete abstract/Introduction and selected figure references read. Figures 3–7 caption starts only; supplementary visuals uninspected. Reported performance and training stability were not independently audited.",
+  "pdf_sha256": "6e9194d650296d18abef9864748c74a3ca52bc126965da63ba3e9877bad17426",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_AToken_A_Unified_Tokenizer_for_Vision_CVPR_2026_paper.pdf",
+  "inventory_title": "AToken: A Unified Tokenizer for Vision",
+  "source_kind": "official proceedings PDF"
+}

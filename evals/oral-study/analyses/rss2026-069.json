@@ -1,0 +1,67 @@
+{
+  "id": "rss2026-069",
+  "title": "SanD-Planner: Sample-Efficient Diffusion Planner in B-Spline Space for Robust Local Navigation",
+  "pdf_sha256": "333baa3f121c41a48c34602dde9e40ec36faed3e6f4525d71c1da6363d9a8a77",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links limited demonstrations to compact B-spline prediction, separates geometric safety checking from learning, and reports simulation and hardware performance.",
+  "introduction_argument": "The Introduction asks whether representation can reduce the data burden. Fixed-size control points provide longer lookahead, built-in smoothness, and local influence; an explicit critic handles feasibility instead of learning another value function.",
+  "decisive_connection": "The proposed representation is useful because errors in distant predictions need not destabilize the immediately executed path segment.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where has the local planner been deployed?",
+      "visual_design": "Composite quadruped trajectories and separate indoor/outdoor views show narrow passages, obstacle avoidance, and stairs.",
+      "text_relationship": "The caption and Introduction use these scenes to establish deployment breadth without real-world fine-tuning.",
+      "scope_or_issue": "The montage does not expose the sample-efficiency mechanism or hardware failure frequency."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why should control-point representation help under noisy distant predictions?",
+      "visual_design": "Four panels compare an eight-waypoint horizon, deviation along arc length, and equally budgeted interpolating versus B-spline paths under distal perturbations.",
+      "text_relationship": "The caption specifies the perturbation setup; the body relates local support and convex-hull bounds to receding-horizon execution.",
+      "scope_or_issue": "This toy comparison establishes a representation property, not collision avoidance or the complete learned planner’s performance."
+    }
+  ],
+  "transferable_lesson": "For an inductive-bias contribution, show a small controlled example where the mathematical property produces a practically relevant difference before presenting large task results.",
+  "limits": "Compact smooth paths sacrifice some expressivity, and bounded deviation is not a safety guarantee. The geometric checker remains essential; later benchmark and ablation figures were not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p069.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p069.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p069.pdf",
+  "inventory_title": "SanD-Planner: Sample-Efficient Diffusion Planner in B-Spline Space for Robust Local Navigation",
+  "source_kind": "official proceedings PDF"
+}

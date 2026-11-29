@@ -1,0 +1,77 @@
+{
+  "id": "iclr2026-183",
+  "title": "TabStruct: Measuring Structural Fidelity of Tabular Data",
+  "pdf_sha256": "5ca5dcfda534bb1c419d6b562bb8dcfe4c069655a2a0eeb620c57b5a78a36c84",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Begins with heterogeneous tabular structure, argues that common quality scores miss causal relationships, proposes global utility without known causal graphs, then reports a broad generator benchmark.",
+  "introduction_argument": "The introduction distinguishes three deficiencies: omitted structural fidelity, dependence on a single prediction target, and narrow benchmark scope. A physical example explains why familiar density and task scores can succeed while other relationships fail; expert SCM datasets anchor the proposed real-data proxy.",
+  "decisive_connection": "The worked counterexample creates a need for structural assessment, while the later correlation experiment tests whether the practical substitute follows the unavailable quantity.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does a good conventional score conceal?",
+      "visual_design": "Five numbered stages connect interacting balls, a causal graph, independence statements, conventional bars, and violated-law checks.",
+      "text_relationship": "The caption translates local versus global structure; the opening cites specific panels when identifying evaluation bias.",
+      "scope_or_issue": "This illustrative system clarifies the failure, not its prevalence across applications."
+    },
+    {
+      "id": "3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does global utility track structure and change rankings?",
+      "visual_design": "A correlation heatmap is paired with a local-versus-global utility scatterplot.",
+      "text_relationship": "Methods define per-variable prediction; the caption and results connect SCM validation with real-data comparisons.",
+      "scope_or_issue": "The two panels concern six SCM and 23 real-world datasets respectively."
+    }
+  ],
+  "transferable_lesson": "Use one understandable counterexample to motivate a new quantity, then show separate evidence that its usable proxy measures the intended distinction.",
+  "limits": "Global utility is an empirical proxy, not identification of a unique causal DAG. Evaluation assumes structural conditions and targets Markov equivalence. Figure 2 was caption only; extraction duplicates chart labels. Local author-version equivalence remains unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=XOPH34Extq",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.11950v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.11950v2",
+  "author_version_updated": "2026-03-04T19:26:19Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      2,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.11950v2",
+  "inventory_title": "TabStruct: Measuring Structural Fidelity of Tabular Data",
+  "source_kind": "author version; accepted final text not verified"
+}

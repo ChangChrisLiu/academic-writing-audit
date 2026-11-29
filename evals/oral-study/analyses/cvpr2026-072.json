@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-072",
+  "title": "Native and Compact Structured Latents for 3D Generation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Representation limitations motivate native geometry/material voxels, a compact VAE, and large flow generators; the ending claims efficient, higher-quality assets.",
+  "introduction_argument": "The authors locate the bottleneck before generation: isosurfaces restrict topology and image-derived latents miss hidden structure/materials. O-Voxel preserves native attributes, rapid conversion makes it usable, and compression makes high-resolution generative scaling feasible.",
+  "decisive_connection": "Native fidelity and compactness are complementary prerequisites: a small latent is insufficient if the source representation already discards essential geometry.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can compact latents retain meaningful asset detail?",
+      "visual_design": "Cutaway turbine reconstruction, generated robot/material channels, resolution/timing icons, and quality-versus-token plots share one panel.",
+      "text_relationship": "Combines visible enclosed structures with measured reconstruction tradeoffs.",
+      "scope_or_issue": "Reconstruction curves do not directly establish generation quality; inverse mesh-distance has a logarithmic axis."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does the representation sit?",
+      "visual_design": "Asset-to-voxel-to-latent-to-generator chain separates conversion, compression, and generation.",
+      "text_relationship": "Provides the dependency order of the contribution.",
+      "scope_or_issue": "Schematic, not runtime evidence."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are geometry and material preserved?",
+      "visual_design": "Forward/reverse grid diagrams show intersection flags, dual vertices, quad splitting, and sampled/interpolated material channels.",
+      "text_relationship": "Explains why direct mesh intersections avoid reliance on scalar-field signs.",
+      "scope_or_issue": "Finite voxel resolution still limits recoverable detail; arbitrary topology is representational support, not exact universal reconstruction."
+    }
+  ],
+  "transferable_lesson": "Use distinct visual evidence for representation fidelity, compression efficiency, and generative output instead of merging their claims.",
+  "limits": "Figures 4–8 caption starts only; supplementary assets uninspected. Renderer emitted PDF syntax warnings, but selected pages were legible. Timings are reported for H100; no independent execution.",
+  "pdf_sha256": "de9996f3e05b3621c4617786011495e1e600d0ef7058adb06329b537c39e59d8",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xiang_Native_and_Compact_Structured_Latents_for_3D_Generation_CVPR_2026_paper.pdf",
+  "inventory_title": "Native and Compact Structured Latents for 3D Generation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-064",
+  "title": "Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning",
+  "pdf_sha256": "102152f823539a07539fc21eaa7d37e03cf64b834faf5f0af5b640c1fb25dadf",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies rigid reasoning templates as possible distractions, treats useful reasoning as latent, and proposes self-supervised selection before reporting gains across embodiments.",
+  "introduction_argument": "The Introduction builds a circular-dependency problem: good policies need useful reasoning, while reasoning quality lacks a direct verifier. Expert-action likelihood and importance weighting supply a training signal for selecting among synthetic primitive combinations.",
+  "decisive_connection": "Reasoning is judged by its contribution to action prediction, making embodiment-dependent selection the central claim rather than verbosity reduction alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is being refined, and for whom?",
+      "visual_design": "Colored primitive cards enter an information-benefit funnel, split into embodiment-specific mixtures, and feed policy training and task examples.",
+      "text_relationship": "The caption explains the refine-and-bootstrap sequence; the Introduction supplies why indiscriminate reasoning can interfere with control.",
+      "scope_or_issue": "Headline improvements concern different metrics and baselines, so the three numbers are not directly comparable."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does the selected reasoning mixture depend on embodiment?",
+      "visual_design": "Three grouped bar charts report primitive inclusion frequencies, with paired manipulation datasets and four navigation embodiments.",
+      "text_relationship": "The caption identifies contrasts; body references connect concise action descriptions, affordances, and driving constraints to the learned distributions.",
+      "scope_or_issue": "Selection frequency is not a causal importance score, and the primitive vocabulary is still supplied by the researchers."
+    }
+  ],
+  "transferable_lesson": "Expose the intermediate outcome predicted by the hypothesis, then connect it to task results without treating an interpretable distribution as proof of reasoning faithfulness.",
+  "limits": "Graph labels failed text extraction and were read from rendered pages. Expert demonstrations remain required; Figures 2 and 10 were caption-only, and supplementary proofs were not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "10"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p064.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p064.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p064.pdf",
+  "inventory_title": "Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning",
+  "source_kind": "official proceedings PDF"
+}

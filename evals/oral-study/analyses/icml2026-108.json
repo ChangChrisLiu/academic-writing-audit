@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-108",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "POET offers stable spectrum-constrained training but expensive implementation. The abstract presents POET-X as a systems reformulation that retains useful behavior while reducing memory and computation enough to fit larger models.",
+  "introduction_argument": "The Introduction centers the gap between parameter efficiency and actual memory efficiency. Input-centric evaluation, blockwise operations, compact skew parameters, and fused kernels each remove an identified source of overhead.",
+  "decisive_connection": "Avoiding transformed-weight intermediates and recomputing selected activations converts sparse parameterization into memory savings. Spectrum preservation is exact for orthogonal transformations; the implemented truncated Cayley approximation allows small deviations.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why choose block-stochastic updates?",
+      "visual_design": "Two weight-coverage heatmaps contrast uneven updates with uniform coverage.",
+      "text_relationship": "This motivates the sparse structure used by the implementation.",
+      "scope_or_issue": "Different color-scale ranges encode counts; this toy coverage experiment is not a convergence result."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which costs actually disappear?",
+      "visual_design": "Stacked latency and memory bars separate operations, parameters, optimizer state, and activations.",
+      "text_relationship": "Reduced intermediates and kernels explain the practical gain.",
+      "scope_or_issue": "Original POET memory is extrapolated after OOM; layer timing is distinct from end-to-end training."
+    },
+    {
+      "id": "Figure 5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does lower overhead improve time to useful loss?",
+      "visual_design": "Two perplexity-versus-GPU-hour plots compare block sizes and AdamW.",
+      "text_relationship": "Later curve crossings connect efficiency to optimization progress.",
+      "scope_or_issue": "POET-X uses DDP while AdamW uses FSDP under these memory constraints."
+    }
+  ],
+  "transferable_lesson": "Support efficiency claims with resource decomposition and useful-work trajectories.",
+  "limits": "Figures 2 and 6 were caption/body-read only. Memory feasibility is configuration-dependent, and smaller-block perplexity does not always beat AdamW.",
+  "title": "POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation",
+  "pdf_sha256": "5adc8214f83c611180dd8582011a075dbda22f9c605dcc4bc80f430f1396c0e3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiu26o/qiu26o.pdf",
+  "inventory_title": "POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-158",
+  "title": "Reasoning with Sampling: Your Base Model is Smarter Than You Think",
+  "pdf_sha256": "8f029968f20292b320dda95d253911a187e34a18d33aa6cdc65883b9cc1a47d4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract reframes a debate about novel RL capabilities as a constructive question about inference-time sampling from the base model. Likelihood-based MCMC yields task performance and sample-diversity findings, followed by a verifier-free applicability claim. Seven sentences preserve the central question, though unsupported grandeur and repeated exclusions could be tightened.",
+  "introduction_argument": "The introduction narrows RL success to distribution sharpening, distinguishes multi-sample diversity from single-answer performance, then asks whether explicit sampling can realize the latter. A sharpened target and approximate sampler supply the answer. The contribution list repeats the same progression, and the practical compute exchange must remain visible when claiming training-free benefits.",
+  "decisive_connection": "Rather than infer from high pass-at-k that a useful single response is accessible, explicitly change the sampling distribution and evaluate the resulting final response.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does one final response compare with base and RL models across tasks?",
+      "visual_design": "Grouped bars separate reasoning accuracy from a judge-based general-task score.",
+      "text_relationship": "Introduces the constructive answer and in-/out-of-training-domain distinction.",
+      "scope_or_issue": "Single-shot means one final response, not one generation pass or matched inference compute; some tasks remain below GRPO."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How is a candidate sequence revised and accepted?",
+      "visual_design": "A branching token-sequence diagram shows suffix resampling, likelihood-based accept/reject and repetition.",
+      "text_relationship": "Makes the source of additional inference work explicit.",
+      "scope_or_issue": "Asymptotic MCMC convergence is not a mixing guarantee for the finite implementation."
+    },
+    {
+      "id": "Figure 5",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does multi-sample coverage survive the single-response improvement?",
+      "visual_design": "Pass-at-k curves compare sampler, base and GRPO over k=1–16.",
+      "text_relationship": "Tests the diversity consequence distinct from the headline single response.",
+      "scope_or_issue": "The caption says strictly better than both curves, but GRPO is higher at k=1. Pass-at-k does not identify the correct answer without a verifier, and sample counts do not match token cost."
+    }
+  ],
+  "transferable_lesson": "Convert a conceptual debate into an operational test and keep final-output count distinct from internal search work. Check universal caption wording against every plotted regime.",
+  "limits": "Complete Abstract/Introduction pp1–2 and method/evaluation/cost text pp6,8,10–11 read; Figures1,3,5 inspected. The paper estimates8.84times token generation for its stated example, not equal-cost inference. Author preprint arXiv2510.14901v1; accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.14901v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Reasoning with Sampling: Your Base Model is Smarter Than You Think",
+  "source_kind": "author version; accepted final text not verified"
+}

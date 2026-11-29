@@ -1,0 +1,40 @@
+{
+  "id": "iclr2026-150",
+  "title": "Probabilistic Kernel Function for Fast Angle Testing",
+  "pdf_sha256": "47a0cb3ff5105a1e2610a48ed36e3dede238f5413927b3b1bbbc5d872640dd39",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract defines angle testing, replaces Gaussian projection assumptions with structured reference-angle kernels, then reports search throughput. It presents the mathematical change and application result compactly, although the final code sentence displaces the empirical ending and the throughput ratio needs its recall regime.",
+  "introduction_argument": "The introduction narrows similarity search to angular decisions rather than exact distance estimates. Formal comparison and threshold tasks expose the required guarantee. A prior asymptotic lemma identifies the limitation, and two observations about reference angles and rotation motivate the new construction. The resulting search applications follow the same object, though the long contribution inventory repeats details.",
+  "decisive_connection": "If the task only needs a comparison or threshold decision, a finite probabilistic test can be designed for that decision instead of approximating every angle accurately.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What query throughput is available at a given retrieval recall?",
+      "visual_design": "Six dataset panels plot QPS against recall@10 with stable method colors.",
+      "text_relationship": "Tests the practical search consequence of the probabilistic routing operation.",
+      "scope_or_issue": "Recall must be matched when quoting speedup; the Word high-recall region favors another method, and query throughput excludes index construction."
+    },
+    {
+      "id": "Figure 2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What is the storage–search trade-off of the structural parameter?",
+      "visual_design": "Upper panels plot added index cost versus L; lower panels compare recall/QPS curves at several L values.",
+      "text_relationship": "Makes the cost of improving reference angles visible alongside the benefit.",
+      "scope_or_issue": "The caption names PEOs alone when both PEOs and KS2 are plotted; larger L increases storage and testing cost, so smaller reference angle is not automatically faster."
+    }
+  ],
+  "transferable_lesson": "Choose the mathematical target from the actual decision, then use matched operating curves to show the benefit and cost of its approximation.",
+  "limits": "Complete Abstract/Introduction pp1–3 and relevant evaluation text pp9–10 read; Figures1–2 inspected. No full probability proof, indexing implementation or accepted-final equivalence verified. Structured projection retains randomized rotation and probabilistic errors; deterministic layout does not mean deterministic success.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2505.20274v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Probabilistic Kernel Function for Fast Angle Testing",
+  "source_kind": "author version; accepted final text not verified"
+}

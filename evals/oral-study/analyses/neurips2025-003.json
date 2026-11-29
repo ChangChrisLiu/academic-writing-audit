@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-003",
+  "title": "CoralVQA: A Large-Scale Visual Question Answering Dataset for Coral Reef Image Understanding",
+  "pdf_sha256": "3079f731babc499447afd45c4fb6620d87fd088306170528892c7709e876dc60",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Monitoring depends on expert image interpretation. Accessible question answering requires domain-specific annotations and ecological questions, motivating the dataset and expert-assisted construction. The closing benchmark claim remains generic despite concrete limitations described later.",
+  "introduction_argument": "Conservation need narrows to interpretation access, then VQA, then the two dataset requirements. Taxonomic standardization and ecological attributes directly answer those requirements. Contributions repeat parts of the preceding description.",
+  "decisive_connection": "An interface for non-specialists still requires expert-grounded labels and questions; language accessibility cannot substitute for ecological validity.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does ecological question answering mean?",
+      "visual_design": "A consistent image/question/answer grid distinguishes basic attributes from ecological judgments using two background colors.",
+      "text_relationship": "Makes the two task groups concrete before construction details.",
+      "scope_or_issue": "The introduction points to row3/column4 for susceptibility, but that example is row4/column3."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does expertise enter scalable construction?",
+      "visual_design": "Six left-to-right stages identify cleaning, attributes, generation and human checks.",
+      "text_relationship": "Explains how the two requirements become annotation operations.",
+      "scope_or_issue": "A workflow establishes provenance, not measured accuracy. Body verification describes checks and corrections."
+    }
+  ],
+  "transferable_lesson": "Move from the user’s decision to required data semantics, then show those semantics and their construction. End an abstract with the observed failure pattern rather than generic opportunity.",
+  "limits": "Full Abstract/Introduction pages1–3 and pipeline/verification passages read; Figures1–2 visually checked. Remaining figures and appendix unreviewed. Intro contribution calls its list six steps but omits prompt engineering, which Figure2 includes.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5089f437efe0333903559a1010904579-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "CoralVQA: A Large-Scale Visual Question Answering Dataset for Coral Reef Image Understanding",
+  "source_kind": "official proceedings PDF"
+}

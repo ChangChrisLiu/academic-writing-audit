@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-157",
+  "title": "Guided Streaming Stochastic Interpolant Policy",
+  "pdf_sha256": "6c950b3a9cf3c09613e21191d112e5c1aa798a79aef71581cb5f124308f1d230",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames guidance as deployment-time adaptation constrained by chunk latency. A general stochastic-interpolant derivation leads to streaming execution and two gradient estimators, followed by reactive-control evaluations.",
+  "introduction_argument": "The Introduction starts from changing obstacles and preferences, isolates commitment to an action chunk, then makes stochastic dynamics the mathematical route to guidance. Learned critics trade preparation for latency; sampled rollouts trade computation for adaptability.",
+  "decisive_connection": "Execution timing, rather than generative expressiveness alone, determines whether guidance can respond before collision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What failure does streaming remove?",
+      "visual_design": "Parallel obstacle cartoons contrast a locked collision path with a revised path; rollout and critic icons introduce the two implementations.",
+      "text_relationship": "The opening explains mid-execution objectives; Sections III–IV derive the correction and practical estimators.",
+      "scope_or_issue": "The cartoon illustrates a timing mechanism, not universal inferiority of all chunking schemes."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How much task reward is sacrificed for avoidance?",
+      "visual_design": "Colored marker curves show safety against reward across guidance scales; neither axis is collapsed into one score.",
+      "text_relationship": "The evaluation protocol defines the sweep, and the body explains why the collision-proxy critic performs well.",
+      "scope_or_issue": "CCG-D falls below baselines at the high-reward end, qualifying the caption’s blanket superiority. No uncertainty is displayed."
+    }
+  ],
+  "transferable_lesson": "Use trade-off curves to expose competing objectives, and identify which practical variant actually carries the empirical advantage.",
+  "limits": "CCG-P relaxes the additive-cost assumption of the exact guidance derivation. Static Push-T cases are filtered separately per base policy. Limited rollout support and guidance-task conflict remain failure modes.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p157.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p157.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p157.pdf",
+  "inventory_title": "Guided Streaming Stochastic Interpolant Policy",
+  "source_kind": "official proceedings PDF"
+}

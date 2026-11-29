@@ -1,0 +1,53 @@
+{
+  "id": "cvpr2026-103",
+  "title": "RobotSeg: A Model and Dataset for Segmenting Robots in Image and Video",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Before 2. Related Works on page 2."
+  },
+  "abstract_progression": "Applications establish stakes; four robot-specific difficulties motivate three SAM 2 adaptations and a new video dataset, followed by segmentation performance claims.",
+  "introduction_argument": "The introduction connects embodiment diversity, ambiguous appearance, articulation and shape change to structural memory, automatic prompting and economical supervision. Dataset construction supplies both adaptation material and evaluation coverage.",
+  "decisive_connection": "The argument becomes concrete when missed grippers and broken structures are connected to temporal memory and edge-guided feature modulation rather than merely larger segmentation models.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What fails on robots?",
+      "visual_design": "Aligned image, truth and three prediction rows group four challenges; red circles identify omissions, while a separate one-click column shows refinement.",
+      "text_relationship": "Operationalizes the introductory difficulty taxonomy.",
+      "scope_or_issue": "Selected masks demonstrate failure types, not prevalence or downstream safety."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where do the adaptations enter?",
+      "visual_design": "An encoder-memory-decoder flow separates generated and optional manual prompts from first-frame training supervision.",
+      "text_relationship": "Maps three claimed remedies to computation.",
+      "scope_or_issue": "Label-efficient still requires first-frame masks and domain adaptation."
+    },
+    {
+      "id": "5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does structure affect memory?",
+      "visual_design": "Parallel temporal and Canny-edge branches converge through multiplicative feature modulation.",
+      "text_relationship": "Expands the otherwise opaque memory block.",
+      "scope_or_issue": "Mechanism schematic does not establish each component's marginal gain."
+    }
+  ],
+  "transferable_lesson": "Make the opening failure taxonomy recur as identifiable method interventions.",
+  "limits": "Figures 2, 3 and 6–9 received caption/body reading only. Training and evaluation text inspected; fine-tuning accounts for a major ablation gain. Interactive clicks use ground-truth-assisted simulation. VLA, transfer and safety applications are motivations, not demonstrated outcomes.",
+  "pdf_sha256": "3a1d98ee3b90c3ce499c5b2e23d143ca9e521febf3e92b0a8b0691c47d29976b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Mei_RobotSeg_A_Model_and_Dataset_for_Segmenting_Robots_in_Image_CVPR_2026_paper.pdf",
+  "inventory_title": "RobotSeg: A Model and Dataset for Segmenting Robots in Image and Video",
+  "source_kind": "official proceedings PDF"
+}

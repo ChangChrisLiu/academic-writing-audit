@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-064",
+  "title": "MARCO: Navigating the Unseen Space of Semantic Correspondence",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Introduction ends page 2; Section 2, Related Work, begins page 3."
+  },
+  "abstract_progression": "Contrasts strong annotated-keypoint scores with poor unseen-point transfer, introduces precise localization plus dense self-distillation, and reports separate accuracy, generalization and efficiency outcomes.",
+  "introduction_argument": "Dual encoders are expensive, but sparse supervision is the deeper generalization problem. Coarse-to-fine targets sharpen localization yet retain landmark bias. Reliable mutual matches, interpolation and annotation anchors expand supervision across surfaces without category-specific 3D templates.",
+  "decisive_connection": "Improving supervised precision can worsen the surrounding correspondence field. The second objective addresses a failure introduced or retained by the first, rather than merely adding another accuracy term.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What kinds of generalization are tested?",
+      "visual_design": "Three correspondence-example rows separate seen keypoints, unseen keypoints and unseen categories; aligned score bars accompany speed and parameter panels.",
+      "text_relationship": "Makes distinct evaluation populations central to the headline result.",
+      "scope_or_issue": "Examples illustrate matches; aggregate bars carry comparison. Hardware and localization threshold qualify efficiency and accuracy."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why is sparse fine-tuning insufficient?",
+      "visual_design": "One dog-pair example progresses from frozen features to sparse refinement to dense self-distillation using HSV flow maps.",
+      "text_relationship": "Visually diagnoses contracted landmark-focused correspondence and motivates the second objective.",
+      "scope_or_issue": "Smooth flow supports coherence, but does not alone prove semantically correct matches."
+    }
+  ],
+  "transferable_lesson": "Separate precision from coverage of the supervised domain, and show the failure that makes the second mechanism necessary.",
+  "limits": "Figures 3–5 caption starts only. MP-100 gain differs across abstract (+4.7), introduction (+5.6), and Figure 1's displayed 51.8 versus 46.6 (+5.2); not reconciled. Supplementary material uninspected.",
+  "pdf_sha256": "822b41901b0441909476aef9f30dc2aedf14005c053e141eca3138852e81c898",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cuttano_MARCO_Navigating_the_Unseen_Space_of_Semantic_Correspondence_CVPR_2026_paper.pdf",
+  "inventory_title": "MARCO: Navigating the Unseen Space of Semantic Correspondence",
+  "source_kind": "official proceedings PDF"
+}

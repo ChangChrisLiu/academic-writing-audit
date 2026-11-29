@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-097",
+  "title": "LIBERO-X: Robustness Litmus for Vision-Language-Action Models",
+  "pdf_sha256": "6832bdcf1266335e338bb8dc96b19b00b1e8b35605e516aa0cc4b8d360032cb5",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract argues that misleading capability estimates arise from evaluation and data design, then pairs progressive tests with diverse teleoperated training and closes on degradation under compounded shifts.",
+  "introduction_argument": "The introduction separates independent, ungraded test perturbations from narrow scene-task-trajectory distributions. It answers the first with cumulative spatial, topology, object, and language changes, and the second with several tasks per scene. Fine-grained labels add a diagnostic view across the hierarchy.",
+  "decisive_connection": "Testing compound shifts is interpretable only when the benchmark also specifies what variation the policy could learn during training.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why change both training data and evaluation?",
+      "visual_design": "Three columns contrast scene/trajectory coupling, isolated perturbations, and a richer training set plus five-level staircase.",
+      "text_relationship": "The first two critique paragraphs explicitly point to these comparisons; the miniature decline chart previews the experimental consequence.",
+      "scope_or_issue": "This is an argument diagram, not a controlled isolation of every predecessor’s weakness."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do training variation and evaluation difficulty relate?",
+      "visual_design": "Training examples occupy the left; repeated scene columns rise through five levels on the right, with diagnostic labels along the bottom.",
+      "text_relationship": "Section III-A defines cumulative additions vertically and overlapping task attributes horizontally.",
+      "scope_or_issue": "The axes encode two organizational roles, not two numerical measurements."
+    }
+  ],
+  "transferable_lesson": "When proposing a benchmark hierarchy, visually distinguish cumulative difficulty from diagnostic categories and show the corresponding training opportunities.",
+  "limits": "Introduction continues onto page 3. The selected figures establish protocol logic; they do not prove each harder level isolates one capability, because later shifts accumulate earlier ones.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p097.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p097.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p097.pdf",
+  "inventory_title": "LIBERO-X: Robustness Litmus for Vision-Language-Action Models",
+  "source_kind": "official proceedings PDF"
+}

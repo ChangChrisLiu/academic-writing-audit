@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figure and Caption Audit"
+  short_description: "Plan and audit figures as part of the scientific argument"
+  default_prompt: "Use $figure-caption-audit to plan or check the requested figure, caption and textual inference against the supplied study, preserving sound elements and reporting the representation inspected."

@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-107",
+  "title": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+  "pdf_sha256": "4cbba0f46cf841c7e7c6f96425a87e14d8f051043eb58f6eab2f59c16ef50aaf",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from occluded surgical targets and three practical obstacles to boundary-based adaptive control, a simulation-trained deformation prior, and zero-shot material transfer.",
+  "introduction_argument": "The introduction motivates auxiliary surgical autonomy, locates limitations in physics planning and learned policies, then builds on adaptive deformation Jacobians. Its question is how to expose an initially uncertain target under irregular tissue geometry and changing deformation.",
+  "decisive_connection": "A learned prior supplies grasp selection, Jacobian initialization, and estimated force constraints; observed boundary motion then updates the controller online.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does successful exposure enable?",
+      "visual_design": "A tissue-retraction photograph is paired with two sequential schematics and a green target.",
+      "text_relationship": "The caption assigns retraction to the robot and subsequent intervention to the surgeon, grounding the auxiliary-task motivation.",
+      "scope_or_issue": "An illustrative setup, not clinical outcome evidence."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does learning enter the feedback controller?",
+      "visual_design": "Colored modules separate simulated data, model training, grasp search, and a dashed camera-to-controller loop.",
+      "text_relationship": "The caption enumerates three model roles; Sections III.B–C explain boundary coefficients and Jacobian adaptation behind the arrows.",
+      "scope_or_issue": "The force arrow represents model estimates rather than measured tissue force."
+    }
+  ],
+  "transferable_lesson": "Assign distinct visual paths to offline initialization, action selection, and online feedback so that a hybrid method’s actual learned contribution remains legible.",
+  "limits": "Zero-shot transfer still includes online Jacobian adaptation. Ex vivo and sponge demonstrations do not establish clinical safety; model-based force limits are proxies. Other figures were caption-read only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p107.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p107.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p107.pdf",
+  "inventory_title": "Learning-Based Adaptive Control for Surgical Robotic Exposure Task on Deformable Tissues",
+  "source_kind": "official proceedings PDF"
+}

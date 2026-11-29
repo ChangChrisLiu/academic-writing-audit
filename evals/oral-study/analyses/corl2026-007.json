@@ -1,0 +1,48 @@
+{
+  "id": "corl2026-007",
+  "title": "Diversity You Can Actually Measure: A Fast, Model-Free Diversity Metric for Robotics Datasets",
+  "pdf_sha256": "e1e392a86f1ccb733432689412c65a4d0eb06d1cf1a7b19233227d9c628f6f1e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Nine sentences including a repository sentence move from variable-length multimodal demonstrations to signature entropy, curation, evaluation and practical interpretation. The trajectory-aware similarity problem is precise; repeated method/efficiency descriptions and the generic final announcement could be compressed without losing the mechanism.",
+  "introduction_argument": "Introduction pp.1–2 moves from dataset diversity to the missing trajectory-respecting similarity, supplies a signature-kernel solution, then explains how diversity, density and quality jointly affect learning. Quality-based curation cost motivates a cheap complementary signal. These conditions advance the argument rather than merely defend the method.",
+  "decisive_connection": "Diversity needs a trajectory-level geometry before it can guide selection, but downstream gains also depend on local coverage and demonstration quality; the mixed results test that conditional argument.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does a demonstration become a selection score?",
+      "visual_design": "Paths flow through modality representations and a signature transform to subset selection.",
+      "text_relationship": "Makes the otherwise abstract kernel operation legible.",
+      "scope_or_issue": "Model-free curation can still use pretrained ViT features; it means no learned policy/auxiliary scorer is required."
+    },
+    {
+      "id": "3–4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "When does diversity relate to success?",
+      "visual_design": "Budget curves and entropy-success scatterplots share task panels; color encodes demonstration count.",
+      "text_relationship": "Connects subset selection to downstream performance and a proposed explanatory signal.",
+      "scope_or_issue": "Best of20 checkpoints, three-seed mean and min/max bands are explicit. Sample count varies with entropy, so correlation is not an isolated causal effect."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How does the cheap signal compare with stronger informed selectors?",
+      "visual_design": "Filtering and selection occupy distinct panels with full-data references.",
+      "text_relationship": "Supports a practical trade-off, while showing stronger quality/rollout-informed methods can win.",
+      "scope_or_issue": "Low-dimensional baseline setting differs from earlier image experiments; not uniform state-of-the-art dominance."
+    }
+  ],
+  "transferable_lesson": "Preserve a necessary scope condition when it explains heterogeneous results. Match visual questions to measurement, intervention and practical trade-off rather than repeating a single performance claim.",
+  "limits": "October2026 v2 with CoRL2026 footer. Complete abstract/Introduction pp.1–2 and relevant definitions/results pp.3–8 read. Figures1,3,4,7 viewed. No proof audit or independently timed efficiency validation; missing global illumination in the representation limits what diversity measures.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2603.11634",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Diversity You Can Actually Measure: A Fast, Model-Free Diversity Metric for Robotics Datasets",
+  "source_kind": "author version; accepted final text not verified"
+}

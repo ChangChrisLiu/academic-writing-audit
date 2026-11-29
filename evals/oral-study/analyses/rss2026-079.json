@@ -1,0 +1,69 @@
+{
+  "id": "rss2026-079",
+  "title": "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement",
+  "pdf_sha256": "9fba921be2b37113ed61118ecfa1627bffd4a644273df950c1db582c1b667170",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links inference-time candidate verification to immediate gains and subsequent learning from successful autonomous rollouts.",
+  "introduction_argument": "The Introduction starts from expensive human data, borrows best-of-many verification from reasoning models, and asks whether successful robot experience can replace additional expert collection. The second improvement stage amortizes the recurring verification cost.",
+  "decisive_connection": "Selection must improve executed behavior before those trajectories can become useful training supervision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How are runtime gains converted into policy gains?",
+      "visual_design": "A generator, scored candidates, and execution occupy one enclosure; a second shows saved rollouts feeding fine-tuning.",
+      "text_relationship": "The caption separates unchanged-policy steering from parameter updates, matching the Introduction’s two claims.",
+      "scope_or_issue": "The data arrow does not itself establish an indefinitely improving deployment loop."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What does visual verification actually inspect?",
+      "visual_design": "A carrot-placement example proceeds through object localization and pixel waypoints, then compares proposed gripper paths with that trace.",
+      "text_relationship": "The implementation text specifies a static VLM-generated trace and fast geometric distance scoring during execution.",
+      "scope_or_issue": "The verifier scores projected motion consistency, not a simulated future or certified physical safety."
+    }
+  ],
+  "transferable_lesson": "Give a named abstract module a concrete operational example, especially when its name could imply stronger capabilities than its implementation.",
+  "limits": "Best-of-many selection depends on useful diversity in the base policy. Successful rollouts are filtered before training; no independent audit of success labeling or sustained continual improvement was performed. Selected views cover the framework and its concrete verifier.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p079.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p079.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p079.pdf",
+  "inventory_title": "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement",
+  "source_kind": "official proceedings PDF"
+}

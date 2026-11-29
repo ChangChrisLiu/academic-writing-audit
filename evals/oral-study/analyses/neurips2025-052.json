@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-052",
+  "title": "Learning (Approximately) Equivariant Networks via Constrained Optimization",
+  "pdf_sha256": "2230d18c48debda00f924db2f9bcdc68ddbc06647bb6847793cdb39e1727605e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Exact equivariance can impede optimization and imperfect symmetry can impede prediction. Adaptive constraints permit initial flexibility and later appropriate equivariance; theoretical bounds and four-domain results follow. Seven sentences retain the rationale, although the final performance summary is broad.",
+  "introduction_argument": "Useful inductive bias narrows to the difficulty of optimizing a rigid model, then homotopy methods and their manual schedules. Constrained optimization provides adaptive relaxation. A second branch handles broken data symmetry; the two regimes need separate interpretation even though they share machinery.",
+  "decisive_connection": "Flexibility during learning and flexibility in the final predictor solve different problems and require different constraints.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does initial flexibility change the optimization route?",
+      "visual_design": "Branch diagrams and schematic landscapes show changing coefficients and alternative trajectories.",
+      "text_relationship": "Explains homotopy intuition before formal constraints.",
+      "scope_or_issue": "Schematic trajectories do not prove convergence or measured landscape geometry."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does a projected equivariant model improve learning and sample efficiency?",
+      "visual_design": "Validation-error trajectories and test-error-versus-samples panels include mean and standard-deviation bands.",
+      "text_relationship": "Tests the exact-symmetry regime quantitatively.",
+      "scope_or_issue": "The roughly 44% sample reduction compares 5,000 with 9,000 samples at similar error in this setting, not a universal reduction."
+    },
+    {
+      "id": "Figures 3–5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Where is partial equivariance helpful and how is slack allocated?",
+      "visual_design": "Pose comparisons, equivariance-error trajectory and layer-wise constraint traces complement a results table.",
+      "text_relationship": "Connects broken symmetry to adaptive capacity.",
+      "scope_or_issue": "Finite training approaches near-zero error; the theory allows oscillation and projection error. Automatic penalty adaptation does not mean no optimizer hyperparameters."
+    }
+  ],
+  "transferable_lesson": "When one method addresses two related problems, keep their hypotheses and end states distinct. Connect intuitive diagrams to measured consequences without promoting intuition into a guarantee.",
+  "limits": "Complete abstract/introduction pp.1–2 and related constrained-method/results pp.4–5,7–8 read; Figures 1–5 viewed. Full theorem proofs and every domain not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d4ee9e805cc90f636c66778225181036-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Learning (Approximately) Equivariant Networks via Constrained Optimization",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "neurips2025-002",
+  "title": "BEDLAM2.0: Synthetic humans and cameras in motion",
+  "pdf_sha256": "9e3701d2475a997c9642d03a15ed43ee9f705a39f390a4bc7d68a51816d22859",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "World-coordinate motion estimation becomes difficult when both person and camera move. Missing paired ground truth motivates richer synthetic cameras and people; training comparisons support usefulness. The long attribute inventory and release details dilute this otherwise clear chain.",
+  "introduction_argument": "Starts from the predecessor dataset’s established role, identifies camera coverage as the limiting condition for a newer task, then explains realistic camera motion acquisition. Secondary appearance improvements are listed before evaluation and release. The core bridge is stronger than this inventory.",
+  "decisive_connection": "Recovering human motion in world coordinates requires training supervision for simultaneous human and camera movement, so dataset expansion is justified by a specific estimation problem.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does camera coverage actually expand?",
+      "visual_design": "Overlaid focal-length histograms retain the old/new comparison; a separate field-of-view histogram describes the new distribution.",
+      "text_relationship": "Methods translates broader support into camera settings needed by the task.",
+      "scope_or_issue": "Coverage alone does not prove downstream accuracy."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What motion distribution was generated?",
+      "visual_design": "Marginal histograms plus category proportions.",
+      "text_relationship": "Supports the camera-diversity description.",
+      "scope_or_issue": "Marginals do not establish joint realism."
+    },
+    {
+      "id": "Figure 3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do generated and captured paths differ?",
+      "visual_design": "Adjacent 3D trajectories separate synthetic categories from device-captured paths.",
+      "text_relationship": "Explains complementary acquisition mechanisms.",
+      "scope_or_issue": "Example paths are not an accuracy experiment."
+    }
+  ],
+  "transferable_lesson": "Tie resource coverage to the target inference, then evaluate utility separately. Preserve that spine when compressing asset lists.",
+  "limits": "Read full Abstract/Introduction, camera discussion and experiments. Only Figures1–3 visually inspected. Performance tables read as text; appendix not reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "rendered_pages": [
+    "visual-03.png",
+    "visual-04.png"
+  ],
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/459284de95cf45c8070aa9ef72d0085c-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "BEDLAM2.0: Synthetic humans and cameras in motion",
+  "source_kind": "official proceedings PDF"
+}

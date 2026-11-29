@@ -1,0 +1,77 @@
+{
+  "id": "iclr2026-184",
+  "title": "Taming Momentum: Rethinking Optimizer States Through Low-Rank Approximation",
+  "pdf_sha256": "d72fd7912558d56b880a5c8f7e3afd9f4f7dd6c188b5b28f702cb7d53aa81d02",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Moves from optimizer-state memory costs to an EMA/regression equivalence, derives low-rank momentum updates, then claims rank-efficient pretraining and mathematical fine-tuning gains.",
+  "introduction_argument": "The introduction identifies stale projection subspaces as a specific weakness of existing compression. Recasting momentum as an online learner permits continuously updated factors, so compression follows from a mathematical reinterpretation rather than an unrelated architectural addition.",
+  "decisive_connection": "The conceptual figure makes the equivalence legible; the rank sweep tests the promised consequence that useful optimizer behavior survives a smaller representation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why can momentum itself be compressed as a learner?",
+      "visual_design": "An equivalence arrow links EMA and regression, then a large compression arrow replaces one matrix with two factors.",
+      "text_relationship": "The caption points to closed-form updates; adjacent equations derive the unfactorized equivalence and subsequent factor rules.",
+      "scope_or_issue": "The factorized approximation is not an exact preservation of full optimizer dynamics."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How much rank is needed for comparable perplexity?",
+      "visual_design": "Matched panels plot perplexity against rank for two model sizes, with full Adam as a dashed reference.",
+      "text_relationship": "The next-page discussion translates curve crossings into rank reductions and attributes them to continual adaptation.",
+      "scope_or_issue": "Rank is the horizontal resource proxy; the chart does not directly measure wall-clock savings."
+    }
+  ],
+  "transferable_lesson": "Connect a mathematical reformulation to one practical prediction, then choose the experimental axis that tests that prediction directly.",
+  "limits": "Full Muon remains stronger than compressed variants in the read pretraining table. Broad superiority wording exceeds some individual fine-tuning cells. Figure 3 was caption/text only. The local author-version title and authors match; accepted-final equivalence is unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=9Q0dNBYeEY",
+  "source_pdf_url": "https://arxiv.org/pdf/2602.24283v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2602.24283v1",
+  "author_version_updated": "2026-02-27T18:57:06Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      4,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2602.24283v1",
+  "inventory_title": "Taming Momentum: Rethinking Optimizer States Through Low-Rank Approximation",
+  "source_kind": "author version; accepted final text not verified"
+}

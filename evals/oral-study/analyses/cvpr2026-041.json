@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-041",
+  "title": "FINER: MLLMs Hallucinate under Fine-grained Negative Queries",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. FINER Benchmarks"
+  },
+  "abstract_progression": "Coarse hallucination benchmarks miss subtle false premises. Two FINER benchmarks expose failures across four settings; preference tuning on analogous data improves targeted and broader evaluations.",
+  "introduction_argument": "A concrete question about rejecting detailed false claims leads to a seven-level motivation study. Declining accuracy establishes the problem, but mixed objects/attributes/relations prevent isolation; this limitation directly motivates separate benchmark settings.",
+  "decisive_connection": "A mostly correct query can hide one contradiction. Evaluation must distinguish precise correction from indiscriminate rejection, so the benchmark pairs positive and negative multiple-choice questions and requires both answers correct.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does adding true detail make a single false premise harder to reject?",
+      "visual_design": "A cat image anchors seven progressively detailed queries with red incorrect spans; two before/after tuning curves show accuracy by granularity.",
+      "text_relationship": "The introduction explains query construction, all-negative answers, sample counts, and the study's mixed-factor limitation.",
+      "scope_or_issue": "Motivation study uses one model and binary responses; plotted fractions are labeled percent."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which semantic counts drive failures and tuning gains?",
+      "visual_design": "A two-dataset by three-category grid uses grouped baseline bars and dashed upward gain arrows for four models.",
+      "text_relationship": "Results separate object, attribute, and relation trends using paired accuracy.",
+      "scope_or_issue": "Arrows encode changes, not uncertainty; gains are not universal in every cell."
+    }
+  ],
+  "transferable_lesson": "Let an initial experiment reveal both the phenomenon and the confound that the final benchmark must resolve.",
+  "limits": "Complete abstract/Introduction, benchmark metric, tuning, and selected results body read. Figures 2–3 captions/body only, Figure 5 caption start only; neither visually inspected. Automatically generated annotations have sampled human verification, not exhaustive human labeling.",
+  "pdf_sha256": "43e158c67e3e980d4d2389af8d64cb164ff93f2fe6c9323aaffbeee63c801ac6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xiao_FINER_MLLMs_Hallucinate_under_Fine-grained_Negative_Queries_CVPR_2026_paper.pdf",
+  "inventory_title": "FINER: MLLMs Hallucinate under Fine-grained Negative Queries",
+  "source_kind": "official proceedings PDF"
+}

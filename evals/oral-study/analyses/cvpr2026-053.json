@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-053",
+  "title": "LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Frames reliability as coverage plus efficient, balanced sets; identifies calibration-label reuse as a validity hazard; proposes shared graph refinement and failure-aware scoring, then summarizes cross-task evaluation.",
+  "introduction_argument": "Introduces exchangeability before proposing adaptation. Fine-tuning on the calibration split undermines the desired guarantee, whereas full conformal refitting is expensive. A joint unlabeled transform and frozen uncertainty signals motivate a cheaper alternative.",
+  "decisive_connection": "Shrinking sets is beneficial only while coverage remains adequate. The shared calibration/test path is therefore part of the scientific claim, not an implementation detail.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How are adaptation and calibration combined without hidden label reuse?",
+      "visual_design": "A joint-pool flowchart distinguishes graph refinement, uncertainty scoring and an optional prior; a coverage-versus-size plot annotates class coverage gaps.",
+      "text_relationship": "Makes data dependencies and the multi-objective result visible together.",
+      "scope_or_issue": "The label-informed prior is a distinct variant; narrow coverage axes magnify small differences."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are gains compatible with coverage, beyond accuracy?",
+      "visual_design": "Dataset-level accuracy/set-size changes accompany a nominal-coverage line and two error-barred bars comparing double-dipping with label-free refinement.",
+      "text_relationship": "Returns to the introduction's specific failure mode.",
+      "scope_or_issue": "A sanity check is not a proof; weak cross-dataset correlation does not establish causal independence from accuracy."
+    }
+  ],
+  "transferable_lesson": "State the constraint that makes an improvement meaningful, then expose both the data path and a diagnostic violation of that constraint.",
+  "limits": "Figures 2–3 caption starts only. ViLU was source-label pretrained; calibration labels remain necessary. Exchangeability is assumed; optional label-informed validity was not independently established. Supplementary proofs and deployment robustness unverified.",
+  "pdf_sha256": "f1bcde0668b197427225eea243d038ad181fcdbebb2f2af62766c6e10f98c3ed",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Bozorgtabar_LATA_Laplacian-Assisted_Transductive_Adaptation_for_Conformal_Uncertainty_in_Medical_VLMs_CVPR_2026_paper.pdf",
+  "inventory_title": "LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs",
+  "source_kind": "official proceedings PDF"
+}

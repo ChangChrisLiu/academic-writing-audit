@@ -1,0 +1,77 @@
+{
+  "id": "rss2026-080",
+  "title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+  "pdf_sha256": "88801a726bcd64579d2d52d849811c1f7e3562d4943b239f206a9d5cd7bdfb67",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies discarded negative actions in corrective teaching, proposes set-valued targets for diffusion policies, and reports robustness and data-aggregation benefits.",
+  "introduction_argument": "The Introduction connects imperfect corrections to overfitting under pointwise imitation. Existing set supervision uses a policy likelihood unavailable to diffusion models, motivating constrained target sampling followed by ordinary denoising training.",
+  "decisive_connection": "The intervention pair specifies a region of acceptable alternatives rather than requiring exact reproduction of the teacher.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the same correction data change training?",
+      "visual_design": "Positive and negative trajectories flow from offline augmentation or online intervention into either point imitation or a desired-action region.",
+      "text_relationship": "The caption and Introduction distinguish data acquisition from the new supervisory target.",
+      "scope_or_issue": "Offline negatives are generated; they are not all observed robot failures."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is a set-valued target made usable by diffusion?",
+      "visual_design": "A Push-T sequence expands correction pairs into per-step regions, constrained denoising, and samples used for training.",
+      "text_relationship": "Equations define chunk membership and the target distribution; the body explains how sampled labels retain the diffusion objective.",
+      "scope_or_issue": "The figure calls the boundary operation reflection, while the implemented rule resets out-of-set actions to the positive action."
+    }
+  ],
+  "transferable_lesson": "When changing supervision, visualize the target and the training operation separately so the conceptual proposal and its practical approximation remain clear.",
+  "limits": "Set membership does not guarantee optimal behavior; the method assumes per-step preferences can be conditioned on the initial observation. Figure 3 was also viewed; Figures 4 and 5 were caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p080.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p080.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p080.pdf",
+  "inventory_title": "Set-Supervised Diffusion Policy: Learning Action-Chunking Diffusion through Corrections",
+  "source_kind": "official proceedings PDF"
+}

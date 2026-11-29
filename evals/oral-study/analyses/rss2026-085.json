@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-085",
+  "title": "AR-VLA: Autoregressive Action Expert for Vision–Language–Action Models",
+  "pdf_sha256": "f272815979be081628ef0ca2f7fa8b70dfc76e8c7b7678ac18e51e3020297fe4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract presents streaming autoregressive control with persistent history, refreshable visual context, temporal re-anchoring, and smoother, history-aware behavior.",
+  "introduction_argument": "The Introduction distinguishes autoregression within one predicted chunk from autoregression across actual control time. Semantic updates and motor continuity operate at different frequencies, motivating an independent action expert with explicit handling of stale perception.",
+  "decisive_connection": "The claimed advantage comes from maintaining an evolving action context while permitting asynchronous visual refresh.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What information survives between action updates?",
+      "visual_design": "Two timelines contrast discarded chunk context with a continuous orange action stream receiving intermittent green visual updates.",
+      "text_relationship": "The caption and opening argument identify the temporal dependency missing from the compared reactive formulation.",
+      "scope_or_issue": "The contrast describes the selected baseline class, not every existing policy with memory."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are asynchronous streams aligned?",
+      "visual_design": "Green visual keys and orange trajectory keys share a cache, with clock symbols and a re-anchoring operation feeding future action queries.",
+      "text_relationship": "The body assigns image capture indices and explains relative-time invariance through positional encoding.",
+      "scope_or_issue": "A rolling cache preserves finite history; the diagram does not imply unlimited memory."
+    }
+  ],
+  "transferable_lesson": "Draw the timeline before the architecture when the contribution changes what persists and when information is refreshed.",
+  "limits": "Action vectors are continuous regression tokens despite the autoregressive terminology. Relative-time encoding represents staleness but does not guarantee arbitrary-delay robustness or physically safe dynamics. Figures 2, 4, and 5 were caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p085.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p085.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p085.pdf",
+  "inventory_title": "AR-VLA: Autoregressive Action Expert for Vision–Language–Action Models",
+  "source_kind": "official proceedings PDF"
+}

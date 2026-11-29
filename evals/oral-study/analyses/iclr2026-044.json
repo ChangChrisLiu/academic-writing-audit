@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-044",
+  "title": "EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Related Work on page 2."
+  },
+  "abstract_progression": "Emotion classification's limited interpretability motivates reasoning supervision, a prosody-enhanced base, and progressively weighted reasoning rewards, ending with accuracy and explanation-quality claims.",
+  "introduction_argument": "The question asks why a speech model makes an emotional judgment. Three obstacles—missing acoustic explanations, weak prosody perception, and outcome-only rewards—map directly onto dataset construction, supervised preparation, and GRPO-PTR.",
+  "decisive_connection": "A correct label need not accompany a grounded explanation. The method therefore combines outcome checks with a learned explanation reward, while component ablations and a small human assessment separately test performance and evaluation agreement.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What additional behavior is requested beyond classification?",
+      "visual_design": "The same angry label appears in two branches, but the second adds color-matched speaker, prosody, semantic, and reasoning spans.",
+      "text_relationship": "Makes the proposed output distinction concrete before introducing its three prerequisites.",
+      "scope_or_issue": "An illustrative explanation does not demonstrate faithful causal reasoning or acoustic accuracy."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does training reward that behavior?",
+      "visual_design": "A policy-only update loop expands into format, outcome, and learned reasoning rewards; a horizontal arrow introduces reasoning after stabilization.",
+      "text_relationship": "Connects the reward problem to scheduling and trust weighting.",
+      "scope_or_issue": "The trust weight attenuates rather than eliminates misaligned rewards; the equation is more precise than the prose's gate language."
+    }
+  ],
+  "transferable_lesson": "A motivating example can hold the final answer constant to isolate the new capability, then assign its components distinct training and evaluation evidence.",
+  "limits": "Figures 2 and 4–9 caption-only. March 2026 preprint; no audio playback. GPT-derived supervision/evaluation and limited human sampling constrain interpretation.",
+  "pdf_sha256": "1afac4ea92dcaffdf3b9acec979de1403a27bc213853fd3049910501139a0b37",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2601.15668",
+  "inventory_title": "EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning",
+  "source_kind": "author version; accepted final text not verified"
+}

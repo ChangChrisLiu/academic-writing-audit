@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-117",
+  "title": "SmokeSVD: Smoke Reconstruction from A Single View via Progressive Novel View Synthesis and Refinement with Diffusion Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Single-view ambiguity and expensive optimization motivate physics-guided side-view synthesis, progressive refinement and final density/velocity reconstruction for re-simulation.",
+  "introduction_argument": "Multi-camera capture is impractical, but independently generated views lack volumetric and temporal agreement. The remedy cycles between 2D synthesis and coarse 3D reconstruction before finer physical estimation, rather than treating generated views as a finished input set.",
+  "decisive_connection": "The provisional 3D field constrains subsequent 2D views, and those refined views improve the field; this reciprocal role explains the progressive design.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does reconstruction enable beyond another image?",
+      "visual_design": "Input frames and generated camera views lead to a volumetric plume and re-simulation/control examples.",
+      "text_relationship": "Establishes density and motion as the intended output.",
+      "scope_or_issue": "Static plumes cannot establish temporal dynamics or unique physical recovery."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does physical guidance constrain generation?",
+      "visual_design": "Side-view synthesis loops through density/velocity estimates, followed by coarse density, refinement and source-estimation stages.",
+      "text_relationship": "Makes the proposed 2D–3D cycle explicit.",
+      "scope_or_issue": "Generated side views are inferred constraints, not additional measurements."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is accumulated prediction error addressed?",
+      "visual_design": "A three-frame unrolling distinguishes true, predicted and rendered images with colored nodes and update arrows.",
+      "text_relationship": "Explains training on generated history rather than only ground-truth preceding frames.",
+      "scope_or_issue": "Training-time physical guidance is disabled above a noise threshold."
+    }
+  ],
+  "transferable_lesson": "Show both directions of information exchange when iterative consistency is the central contribution.",
+  "limits": "Figures 4–16 caption/text only; core method and evaluation setup read. ScalarFlow evaluation uses image metrics rather than direct physical-field truth; reconstructed reference fields support training. Novel views lie on a horizontal sweep. Physics priors reduce ambiguity without identifying a unique smoke state.",
+  "pdf_sha256": "a3abff8aea430dd85bbb81e5411de232bd8ae912706186084fdb12008e36f02a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_SmokeSVD_Smoke_Reconstruction_from_A_Single_View_via_Progressive_Novel_CVPR_2026_paper.pdf",
+  "inventory_title": "SmokeSVD: Smoke Reconstruction from A Single View via Progressive Novel View Synthesis and Refinement with Diffusion Models",
+  "source_kind": "official proceedings PDF"
+}

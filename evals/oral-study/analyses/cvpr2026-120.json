@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-120",
+  "title": "SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Laborious articulated asset creation motivates single-image reconstruction; VLM structural proposals, guided geometry generation, and joint refinement lead to simulation applications.",
+  "introduction_argument": "Fused shapes cannot articulate, and appearance-based parts need not match moving links. Existing articulation methods need templates, multiple states, or specified parameters. SPARK proposes inferring structure and geometry together, then refining motion using synthesized open-state supervision.",
+  "decisive_connection": "The crucial bridge is generated intermediate supervision: part images condition geometry, a parent–child graph conditions attention, and an imagined open state constrains kinematics. These are priors inferred from one observation, not additional measurements.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What asset capabilities become available?",
+      "visual_design": "A domestic scene juxtaposes untextured shapes and textured furniture, open drawers/doors, and a robot arm.",
+      "text_relationship": "Turns simulation readiness into an application-oriented visual promise before the methodological explanation.",
+      "scope_or_issue": "A staged rendering does not quantify interaction reliability or physical parameter accuracy."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does one image yield both parts and motion?",
+      "visual_design": "A cabinet example branches into part references, URDF graph, and predicted open state; arrows separate transformer synthesis from lower kinematic refinement.",
+      "text_relationship": "Spatially assigns each VLM output to its distinct downstream constraint; exploded parts and successive openings reconnect modules to outputs.",
+      "scope_or_issue": "Discrete re-prediction and continuous refinement have different roles, clarified in the body."
+    }
+  ],
+  "transferable_lesson": "When using foundation-model knowledge, draw each inferred intermediate and its exact supervision destination.",
+  "limits": "Figures 3–7 caption/text only. Method and evaluation read. Single-image hidden geometry remains inferred; axes use canonical choices. Silhouette agreement does not establish physical dynamics. Robot use is demonstrated in simulation; complex multi-DOF/closed-chain mechanisms remain future work.",
+  "pdf_sha256": "8692803d790a4907f905170a2e7231b7722390db67e23299d0f52e7fe6c43eb5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/He_SPARK_Sim-ready_Part-level_Articulated_Reconstruction_with_VLM_Knowledge_CVPR_2026_paper.pdf",
+  "inventory_title": "SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge",
+  "source_kind": "official proceedings PDF"
+}

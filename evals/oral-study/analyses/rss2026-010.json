@@ -1,0 +1,83 @@
+{
+  "id": "rss2026-010",
+  "title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
+  "pdf_sha256": "e323a8e92ae1caf34349865c3b143b414743867cb58bc61723a8920ae6e8bfe3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Partial observability → diverse memory needs → learned retrieval → spurious correlation and drift obstacles → VQA guidance and sparse attention → long-history control.",
+  "introduction_argument": "Concrete household recall needs motivate memory. Diversity rules out one fixed retrieval prior; attention supplies generality but offline imitation introduces two failures. VLM-derived VQA guides relevance while action learning preserves control detail; top-k retrieval limits noisy history. Evaluation closes the argument through memory types and component comparisons.",
+  "decisive_connection": "Learning what matters in history and grounding it in actions are complementary; retaining history differs from attending to all of it.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can current vision be insufficient?",
+      "visual_design": "A task sequence pauses at a close-drawer versus return decision with memory thumbnails.",
+      "text_relationship": "Opening examples make missing information concrete.",
+      "scope_or_issue": "Task illustration, not retrieval measurement."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are the two failure modes addressed?",
+      "visual_design": "VQA generation beside shared retrieval/action heads and a sparse-attention inset.",
+      "text_relationship": "Method maps each mechanism to a stated failure.",
+      "scope_or_issue": "No direct causal proof in schematic."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How is auxiliary supervision obtained?",
+      "visual_design": "Perception/activity branches feed QA generation and verification; accepted/rejected examples include scores.",
+      "text_relationship": "Body explains temporal sampling and filtering.",
+      "scope_or_issue": "Verifier scores do not guarantee truth."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which memories are tested?",
+      "visual_design": "Task rows align temporal phases including occlusion and human contributions.",
+      "text_relationship": "Evaluation maps tasks to information types.",
+      "scope_or_issue": "Caption says four tasks but shows five rows; 90-second panel differs from stated 4/6/8-minute protocol."
+    }
+  ],
+  "transferable_lesson": "Create the reader’s information deficit with a concrete decision, then align each proposed mechanism with a distinct reason retrieval fails.",
+  "limits": "Full abstract/Introduction read; Figure 2 caption/text only. Relevant figure references and results read; Tables I–II visually checked. Introduction and results report inconsistent component gains, so avoid recycling headline numbers. Appendix analyses not inspected.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_pages": [
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p010.pdf",
+  "inventory_title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
+  "source_kind": "official proceedings PDF"
+}

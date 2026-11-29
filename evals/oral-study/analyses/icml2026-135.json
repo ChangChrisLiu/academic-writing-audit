@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-135",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from weak physical reasoning to a spatial module, supervision and benchmark gains. Its RGB-only promise concerns inference; training uses external geometry teachers and pseudo-labels.",
+  "introduction_argument": "The opening separates spatial perception from spatial understanding, then questions pipelines requiring external encoders or 3D inputs. Frozen base weights and detachable spatial blocks motivate a unified route to geometry, reasoning and manipulation. Examples establish breadth before architecture and evaluations specify what is actually learned.",
+  "decisive_connection": "Teacher-supervised spatial tokens are injected into frozen language layers: preserving parameters does not itself preserve behavior or demonstrate that spatial knowledge was already latent.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which capabilities should the module connect?",
+      "visual_design": "Model/data sources lead to geometry examples, benchmark radars and paired manipulation bars.",
+      "text_relationship": "It turns the opening's three capability families into concrete outputs and comparisons.",
+      "scope_or_issue": "Radars use different competitors; the displayed speed calculation is arithmetically inconsistent."
+    },
+    {
+      "id": "Figure 3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does spatial learning enter a frozen VLM?",
+      "visual_design": "Snowflake/flame symbols distinguish frozen and trained blocks; colored tokens and zero-initialized projections trace injection.",
+      "text_relationship": "Attention masks explain frame/global processing, while method text supplies teacher losses omitted from this diagram.",
+      "scope_or_issue": "The training depth/ray heads disappear at inference; prefill still incurs module computation."
+    }
+  ],
+  "transferable_lesson": "Separate inference inputs, training supervision and preserved parameters when making an efficiency or compatibility claim.",
+  "limits": "Full opening and main text read; other main figures caption/body-only. General-task behavior sometimes declines despite frozen weights. Manipulation gains are simulation results; appendix not fully read.",
+  "title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+  "pdf_sha256": "a7cfcf81023c4377c79ba130111bef6f6e9c7187d5f8d6ce37b3da620502bc48",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+  "inventory_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+  "source_kind": "official proceedings PDF"
+}

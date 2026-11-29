@@ -1,0 +1,44 @@
+{
+  "id": "cvpr2026-061",
+  "title": "MAGICIAN: Efficient Long-Term Planning with Imagined Gaussians for Active Mapping",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before Section 2, Related work."
+  },
+  "abstract_progression": "Frames inefficient greedy exploration, proposes long-horizon accumulated coverage, introduces a renderable imagined representation, explains closed-loop search, and reports indoor/outdoor results.",
+  "introduction_argument": "Long-term planning needs an unknown future map and many cheap viewpoint evaluations. Occupancy priors address missing geometry; Gaussian rendering addresses evaluation cost; beam search addresses combinatorial expansion. These dependencies explain why a representation change enables a planning change.",
+  "decisive_connection": "Rendering becomes a coverage computation: opacity encodes occupancy, transmittance handles occlusion and color encodes novelty. Per-branch novelty updates prevent counting the same imagined surface repeatedly.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What exploration behavior and output are being targeted?",
+      "visual_design": "Six reconstructed indoor/outdoor scenes carry colored trajectory curves with camera markers.",
+      "text_relationship": "Establishes spatial extent and the mapping endpoint before the technical question.",
+      "scope_or_issue": "A trajectory gallery does not establish efficiency or optimality without comparative coverage and time measurements."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can a rendered view score an unexplored action?",
+      "visual_design": "A scene and Gaussian proxy lead to paired imagined-depth and imagined-novelty maps.",
+      "text_relationship": "Makes the equation's correspondence between rendering quantities and coverage factors concrete.",
+      "scope_or_issue": "These are predicted planning signals, not measured future observations or photorealistic reconstructions."
+    }
+  ],
+  "transferable_lesson": "Explain an efficiency contribution through the downstream reasoning it unlocks, and give each reused representation channel a clear task meaning.",
+  "limits": "Figures 2 and 4–8 caption starts only. Known poses and a learned occupancy prior are assumed; beam search is approximate and finite-horizon. Static figure inspection does not verify execution safety, trajectories in video, or global optimality.",
+  "pdf_sha256": "056a32db2eef16f1232ca6f4a43a738a88b1f68e9678a4c0535e8ab35419ff7b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_MAGICIAN_Efficient_Long-Term_Planning_with_Imagined_Gaussians_for_Active_Mapping_CVPR_2026_paper.pdf",
+  "inventory_title": "MAGICIAN: Efficient Long-Term Planning with Imagined Gaussians for Active Mapping",
+  "source_kind": "official proceedings PDF"
+}

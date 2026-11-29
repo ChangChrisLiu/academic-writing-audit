@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-016",
+  "title": "Agnostic Active Learning Is Always Better Than Passive Learning",
+  "pdf_sha256": "2f3bd23303cddfb3efd2820839fd7c15c4f9fdf51f1572a83b2bc698943861b6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A longstanding agnostic-learning gap leads directly to a sharp first-order complexity characterization. The absence of an extra complexity factor establishes a qualitative benefit. The closing repeats historical importance rather than adding evidence.",
+  "introduction_argument": "Define active querying through its label-cost objective, place prior theoretical work, then expose the mismatch between universally smaller lower bounds and conditionally improved upper bounds. One explicit question yields a new variance-isolation algorithm. Section 2 clarifies the quantitative regimes.",
+  "decisive_connection": "A bound gap matters because it leaves unresolved whether every concept class can benefit, not merely because two formulas differ.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which querying procedure achieves the result?",
+      "visual_design": "A bordered, numbered algorithm specifies input, output, loops, pruning and adaptive disagreement regions.",
+      "text_relationship": "Surrounding equations define symbols and prose explains why regions require different sample allocations.",
+      "scope_or_issue": "This is an executable mathematical specification, not a decorative overview; full understanding depends on adjacent definitions."
+    },
+    {
+      "id": "Theorem 1 display",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What exactly is guaranteed?",
+      "visual_design": "Upper and lower bounds are juxtaposed, with quantified parameters and a separate lower-order term.",
+      "text_relationship": "Provides the formal answer to the introduction question; subsequent text explains the innovation.",
+      "scope_or_issue": "The theorem concerns label efficiency, not computational efficiency. Benefits can diminish in nearly realizable or very high-noise regimes."
+    }
+  ],
+  "transferable_lesson": "For theory, show why the unresolved bound changes an answer readers care about. Preserve regimes and lower-order terms when shortening headline claims.",
+  "limits": "Complete abstract/introduction plus background summary pp.2–3, theorem page and principal algorithm inspected. Appendix algorithm and 79-page proof development not reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e58dfd0157cb9de91e7a513d3148aad5-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Agnostic Active Learning Is Always Better Than Passive Learning",
+  "source_kind": "official proceedings PDF"
+}

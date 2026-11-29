@@ -1,0 +1,67 @@
+{
+  "id": "corl2026-014",
+  "title": "OPENDEXGRASP: Open-vocabulary Task-Oriented Dexterous Grasping",
+  "pdf_sha256": "7dc0822363b95b2b85e6f9a30f003b69bfd681a5891cb87c3469bcc764f0b014",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Eight sentences including a website ending move from stable holding to preserving intended function, introduce dual-source data and shared representation, then assert broad experimental gains. The task distinction is concrete, but multiple names and generic result dimensions consume the abstract’s progression.",
+  "introduction_argument": "Introduction pp.2–3 uses kettle, knife and spray examples to distinguish holding from usable grasping, identifies semantic/contact/pose separation, and motivates shared supervision. This determines both data sources and architecture, giving them a common reason. Cognitive analogy is motivation, not empirical proof; final contribution bullets repeat the established chain.",
+  "decisive_connection": "Functional contact and pose can supervise one representation, so affordance need not become a hard runtime bottleneck. The evaluation must still distinguish suitable-looking grasps from completing the intended function.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do coverage and alignment support grasping?",
+      "visual_design": "Two data sources feed a multimodal model with affordance/grasp outputs and real examples.",
+      "text_relationship": "Connects data roles to the intended functional task.",
+      "scope_or_issue": "Teleoperation-expanded data is not the same as27K independently collected demonstrations; showcase captions do not establish downstream use."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Is affordance a runtime prerequisite?",
+      "visual_design": "Vision/language and geometry feed the action expert with a separate affordance decoder.",
+      "text_relationship": "Explains auxiliary shared supervision versus serial optimization.",
+      "scope_or_issue": "Training supervision and direct pose inference must remain distinct."
+    },
+    {
+      "id": "5/Table2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are generated grasps physically and semantically appropriate?",
+      "visual_design": "Object/instruction columns align baseline and method poses beside split-specific metrics.",
+      "text_relationship": "Selected contact differences explain what scalar metrics alone omit.",
+      "scope_or_issue": "Perceptual ratings are not measured functional execution; style distance combines different physical quantities despite being called unitless."
+    },
+    {
+      "id": "Tables3–4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do components and real deployment support the claim?",
+      "visual_design": "Ablations and per-object outcomes preserve seen/unseen and rating sources.",
+      "text_relationship": "Tests data/grounding contributions and transfer.",
+      "scope_or_issue": "Some real cells tie or regress; w/o pretrained VLM actually substitutes pretrained CLIP. Full uniform superiority is unsupported."
+    },
+    {
+      "id": "8",
+      "page": 23,
+      "visually_inspected": true,
+      "reader_question": "What is real-world success?",
+      "visual_design": "Labeled hardware and objects adjacent to execution protocol.",
+      "text_relationship": "Locates the experiment behind the result table.",
+      "scope_or_issue": "Success is grasp-and-lift after manual collision/occlusion filtering and a fixed closing refinement, not completed pouring/cleaning/hammering."
+    }
+  ],
+  "transferable_lesson": "Let the task distinction organize data, model and evaluation, then verify the measured endpoint closes that same problem rather than a weaker proxy.",
+  "limits": "November10 v4 with CoRL footer. Complete abstract p.1/Introduction pp.2–3, relevant methods/results pp.6–9 and execution/rating protocol pp.22–23 read; Figures1,4,5,8/Tables2–4 viewed. No full appendix/code audit or independent functional-task validation.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2609.18117",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "OPENDEXGRASP: Open-vocabulary Task-Oriented Dexterous Grasping",
+  "source_kind": "author version; accepted final text not verified"
+}

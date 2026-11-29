@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-044",
+  "title": "Identifiability of Deep Polynomial Neural Networks",
+  "pdf_sha256": "387de1956e8936d2f38dac3bd849a119e67b32f2b94b06d2a5edc94267526c20",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Poorly understood identifiability motivates a deep-PNN analysis, with degree-width conditions, important architecture cases and a constructive tensor connection. The abstract ends in resolved dimension/degree questions, preserving a theoretical outcome rather than requiring empirical performance.",
+  "introduction_argument": "Applications and algebraic structure establish the setting, then tensor uniqueness motivates parameter identifiability. Prior restricted-width/high-degree results leave a precise generalization question. The shallow-to-deep localization result supplies the key bridge; architecture corollaries and biases follow. Related work remains inside Section 1 through p.3.",
+  "decisive_connection": "Identifiability of suitable consecutive two-layer blocks can imply finite identifiability of the deep network, enabling tensor uniqueness results to transfer.",
+  "figures": [
+    {
+      "id": "Definitions 6 and 8",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What ambiguities are allowed and what kind of identifiability is claimed?",
+      "visual_design": "Displayed definitions distinguish uniqueness modulo equivalences, finite alternatives and generic parameters.",
+      "text_relationship": "Prevents the everyday meaning of unique from replacing the formal property.",
+      "scope_or_issue": "Generic finite identifiability is not unique recovery for every parameter realization."
+    },
+    {
+      "id": "Corollaries 16–19",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which degree-width conditions apply to familiar architectures?",
+      "visual_design": "Separate formal statements distinguish pyramidal, threshold and bottleneck settings.",
+      "text_relationship": "Turns the general localization argument into inspectable consequences.",
+      "scope_or_issue": "The single-output case needs a stronger final-degree condition; a linear upper bound on a sufficient threshold is not an exact minimal degree."
+    }
+  ],
+  "transferable_lesson": "Preserve qualifiers that define the theorem, especially finite versus global, generic versus universal and sufficient versus necessary. Theory-only work need not acquire an ornamental figure or benchmark.",
+  "limits": "Complete abstract and Section 1 pp.1–3, definitions and main-result passages pp.4–6 read; rendered definition/corollary pages inspected. No numbered main figures found; displays are recorded as displays, not plots. Full proofs and bias reduction not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/7575b05ab751712f950029fb96f2f999-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Identifiability of Deep Polynomial Neural Networks",
+  "source_kind": "official proceedings PDF"
+}

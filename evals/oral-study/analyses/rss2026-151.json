@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-151",
+  "title": "SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation",
+  "pdf_sha256": "0728ef52a93ac985697540edb1127506f309acd7f5cb77042719ec43002d6ba3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Tool-use dexterity and difficult demonstrations motivate sim-to-real RL; per-task engineering becomes the bottleneck, answered by primitive-object goal reaching and tested on unseen tool trajectories.",
+  "introduction_argument": "The opening decomposes tool use into grasping, reorientation and contact stability, motivating multifinger control. Teleoperation limitations favor RL, but task-specific simulation limits breadth. An object-centric pose objective unifies training; perception makes its inputs available at deployment, and DexToolBench tests transfer.",
+  "decisive_connection": "Random pose reaching on varied tool primitives is proposed as reusable competence for following human-demonstrated tool trajectories without updating policy weights.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What coordinated abilities does general tool manipulation require?",
+      "visual_design": "A tool-diversity photo strip precedes a brush sequence spanning pickup, in-hand rotation and sweeping.",
+      "text_relationship": "The introduction develops the same phases through a hammer example; the visual demonstrates their physical scope.",
+      "scope_or_issue": "Photographs show tool-like behavior but do not establish measured functional task completion."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What remains shared when training and test objects/tasks differ?",
+      "visual_design": "Aligned simulation and hardware rows replace procedural objects/random goals with real tools/video-derived poses while retaining the same policy block.",
+      "text_relationship": "The caption and methods explain the common goal-conditioned interface and sequential goal advancement.",
+      "scope_or_issue": "Zero-shot concerns policy training; new tasks still require demonstrated trajectories and perception preprocessing."
+    }
+  ],
+  "transferable_lesson": "Use matched training/deployment diagrams to show exactly what transfers, then define the measured endpoint before interpreting apparent task success.",
+  "limits": "Task Progress counts tracked demonstration poses within a keypoint-distance tolerance, explicitly not functional completion. Grasp-region extraction uses sparse human prompts; live pose tracking is a major failure source. Specialist comparisons are simulated, whereas 120 rollouts evaluate hardware generalization.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p151.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p151.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p151.pdf",
+  "inventory_title": "SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation",
+  "source_kind": "official proceedings PDF"
+}

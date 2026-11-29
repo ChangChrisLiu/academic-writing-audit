@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-111",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies nonunique LoRA factors as a source of representation-dependent privacy perturbations, replaces factor noising with tangent-space noising, and adds noise-aware adaptive updates.",
+  "introduction_argument": "Private adaptation motivates DP, but two factorizations can implement the same model update while receiving different clipping and noise. The Introduction derives three design requirements from this mismatch: intrinsic invariance, additive noise, and stable preconditioning.",
+  "decisive_connection": "Projecting, globally clipping, and noising intrinsic tangent directions makes the mechanism depend on the represented update. Low-dimensional sampling retains LoRA-scale storage, and rank retraction is post-processing. The closed-form noise energy concerns the tangent perturbation before nonlinear retraction.",
+  "figures": [
+    {
+      "id": "Figures 1–2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does factor parameterization change the perturbation actually applied to the model?",
+      "visual_design": "A raw-and-smoothed amplification trace precedes log-scale ranges across rescaled initializations.",
+      "text_relationship": "These diagnostics operationalize the two claimed representation-dependent failure modes.",
+      "scope_or_issue": "PRISM's measured range decreases but remains nonzero; finite-run norm ranges are not a proof of distributional invariance."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How do factor scale and adaptive normalization affect noise?",
+      "visual_design": "Noise-energy scatter against factor norms accompanies a multiplier sweep with seed dispersion.",
+      "text_relationship": "The plots connect the analytical noise formula and preconditioner floor to observed perturbations.",
+      "scope_or_issue": "Both multiplier curves are nearly flat; PRISM is lower rather than visibly proportional to the multiplier."
+    }
+  ],
+  "transferable_lesson": "Measure the perturbation in the quantity that determines model behavior, not only its auxiliary coordinates.",
+  "limits": "Full-rank fixed-rank geometry and standard DP accounting assumptions matter. Appendix proofs were not audited. Measured step time roughly doubles while memory stays similar.",
+  "title": "PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA",
+  "pdf_sha256": "9c5100cca7a3ed58526cfce9da5c6073586bde76b843fc3eeb33ff1ad07b6b50",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26kp/wang26kp.pdf",
+  "inventory_title": "PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA",
+  "source_kind": "official proceedings PDF"
+}

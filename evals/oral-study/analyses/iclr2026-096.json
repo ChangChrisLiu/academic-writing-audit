@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-096",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract identifies two locations of correspondence noise, proposes reliability-guided fusion and alignment, then adds inference-time reasoning and benchmark validation.",
+  "introduction_argument": "Entity alignment depends on both correct attributes within entities and correct pairings across graphs. Concrete mistaken associations show why clean-correspondence assumptions fail. A separate example argues that superficial similarity can also obscure a valid semantic connection at inference.",
+  "decisive_connection": "Uncertainty alone cannot establish agreement with an annotated counterpart, motivating a consensus term. Estimated reliability controls fusion and splits training pairs into trusted, relabeled, and excluded groups. Test-time consensus requires an estimated correspondence, resting on an explicit assumption about informative attributes increasing marginal matching value.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does a wrong match enter?",
+      "visual_design": "Graph examples distinguish internal and cross-graph links, paired bars show noise effects, and a ranked retrieval example separates appearance from semantic association.",
+      "text_relationship": "The three panels motivate training robustness and a distinct inference module.",
+      "scope_or_issue": "The caption swaps inter/intra labels when describing the two observation plots; the plot legends and method text clarify their roles."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does reliability change learning and retrieval?",
+      "visual_design": "Encoder outputs feed uncertainty/consensus estimation and a partition diagram, then three separate fusion, alignment, and reasoning panels.",
+      "text_relationship": "The shared reliability signal connects the two noise levels.",
+      "scope_or_issue": "The displayed weight formula is simplified relative to the weighted equation."
+    }
+  ],
+  "transferable_lesson": "Locate distinct failure sources before assigning modules, and expose assumptions needed when training labels disappear.",
+  "limits": "Complete opening and main body read; Figures 3–5 caption/body only. Appendices unverified. Synthetic corruptions and extra Qwen2.5-VL-72B inference constrain fairness/generalization; improved retrieval is not guaranteed correctness.",
+  "title": "Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment",
+  "pdf_sha256": "dccf6a0e57637cb3e0e0288adac839bcb9048bd2f69c1da28bb56d8adec69556",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.18240v1",
+    "author_version_url": "https://arxiv.org/abs/2510.18240v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.18240v1",
+  "inventory_title": "Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment",
+  "source_kind": "author version; accepted final text not verified"
+}

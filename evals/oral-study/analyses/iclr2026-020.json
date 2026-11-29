@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-020",
+  "title": "Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "p3 before Section 2 About Common Corpus"
+  },
+  "abstract_progression": "Training-data scale creates licensing concerns. A large openly licensed multilingual corpus answers the supply problem; provenance, curation and small-model evaluation establish usability and research value.",
+  "introduction_argument": "Growth in token demand first establishes the stakes. Restrictions, takedowns and access costs connect licensing uncertainty to reproducibility. Existing open collections then reveal a multilingual gap. The open-data paradox reframes scarcity as difficult discovery and aggregation, motivating tools as well as data release.",
+  "decisive_connection": "Open access alone does not make a dataset reproducibly reusable. Documented provenance and permissions become infrastructure requirements, while model training separately tests utility.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is the corpus made of?",
+      "visual_design": "Nested rectangles encode six collections and their language shares, with consistent collection colors.",
+      "text_relationship": "Makes the later collection-by-collection description navigable and shows concentration alongside diversity.",
+      "scope_or_issue": "The short caption omits the area denominator and exact quantities; composition cannot verify licensing or representativeness."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What textual properties differ across collections?",
+      "visual_design": "Six stacked density distributions reuse collection colors for repetition, lexical and character-composition metrics.",
+      "text_relationship": "Evaluation interprets deviations through domain conventions rather than treating every deviation as corruption.",
+      "scope_or_issue": "Stacking obscures direct distribution comparison; these proxies do not certify quality, privacy removal or ethical status."
+    }
+  ],
+  "transferable_lesson": "Separate provenance, composition, curation diagnostics and downstream utility; each answers a different dataset-adoption question.",
+  "limits": "Figures 2–3 and 5 caption-only; Appendix G metric definitions read. Small-model benchmarks do not isolate corpus effects. Legal claims remain authors' claims, unaudited here. October 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "2841933fec84662d52c47c1b66c269598a49f5b6eee21856ee17e0642337412d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2506.01732",
+  "inventory_title": "Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training",
+  "source_kind": "author version; accepted final text not verified"
+}

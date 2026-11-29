@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-019",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Mask dependence motivates an inference interface change. Two-stage prior learning and adaptation support that change, followed by efficiency, reconstruction, and cross-language claims.",
+  "introduction_argument": "Subtitle appearance and motion complicate removal. Three numbered limitations—training cost, inference fragility, and static guidance—become three required capabilities, then corresponding innovations. The argument culminates in paired-data prior learning, adaptive diffusion training, and input-only deployment rather than another external detector.",
+  "decisive_connection": "A noisy prior can supervise adaptive weighting during training without remaining a required external input at deployment.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed interface work across unseen subtitle languages?",
+      "visual_design": "Six language groups align multiple input/output frames, preserving scene identity for direct before/after comparison.",
+      "text_relationship": "Previews the cross-language outcome before the abstract.",
+      "scope_or_issue": "Selected still frames cannot establish full temporal coherence or broad robustness."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which guidance exists in training versus inference?",
+      "visual_design": "Three bounded columns separate prior extraction, adaptive LoRA training, and inference, with a distinct feedback arrow and training-only connection.",
+      "text_relationship": "Expands the limitation-to-capability mapping into dataflow.",
+      "scope_or_issue": "Dense labels required enlargement; displayed rank-8/14B details conflict with rank-64/1.3B implementation text."
+    }
+  ],
+  "transferable_lesson": "Separate training requirements from deployment inputs visually, but keep figure specifications synchronized with the implementation description.",
+  "limits": "Full Abstract/Introduction and pages 3–7 read; Figures 2 and 4–6 caption/selected-text only. Appendix unreviewed. Mask-free inference does not mean unpaired training; paired clean/subtitled videos remain required. Static examples do not verify video-level metrics.",
+  "title": "CLEAR: Context-Aware Learning with End-to-End Mask-Free Inference for Adaptive Video Subtitle Removal",
+  "pdf_sha256": "f48af7d353076ba341337793c251bb2d2de286dc6d34bceec31cc513d2d32f26",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26al/he26al.pdf",
+  "inventory_title": "CLEAR: Context-Aware Learning with End-to-End Mask-Free Inference for Adaptive Video Subtitle Removal",
+  "source_kind": "official proceedings PDF"
+}

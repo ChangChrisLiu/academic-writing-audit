@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-067",
+  "title": "Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Works."
+  },
+  "abstract_progression": "Defines aerial goal navigation, identifies short-history limitations, introduces scalable spatial memory and instruction-guided extraction, and reports benchmark success improvement.",
+  "introduction_argument": "Outdoor scale and altitude variation make both local history and fixed indoor representations inadequate. Distance-adaptive voxelization preserves nearby detail while compressing distance; separate scene/exploration queries retrieve information for localization and frontier search.",
+  "decisive_connection": "Storing history is insufficient unless task-relevant evidence can be retrieved compactly. The argument links a scalable memory structure to two complementary navigation decisions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does object-goal navigation require the agent to remember?",
+      "visual_design": "A descriptive target and aerial path sit beside RGB-D observations feeding octree memory, extraction and language-model actions.",
+      "text_relationship": "Connects the unfamiliar aerial setting to the proposed memory interface.",
+      "scope_or_issue": "The task illustration is not a measured trajectory comparison; visual observation includes depth."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What failure behavior could persistent memory reduce?",
+      "visual_design": "Three twelve-frame sequences share a target description and initial setting; target boxes and terminal outcome icons contrast rotation/loss with approach.",
+      "text_relationship": "Makes myopic exploration concrete rather than relying solely on success-rate gains.",
+      "scope_or_issue": "One selected sequence does not isolate memory causally; sparse frames cannot establish continuous tracking throughout."
+    }
+  ],
+  "transferable_lesson": "Pair a memory architecture with an observable behavioral failure, and explain the retrieval decision rather than treating stored context as automatically useful.",
+  "limits": "Figure 2 caption start only. Benchmark gains coexist with 17.57% unseen-environment success; comparative improvement is not dependable autonomous deployment. Real-flight validation, videos and supplementary material were not inspected.",
+  "pdf_sha256": "30feed0d3819b09cb61cc46e85c7a2b0fdf5cb28bdf44dba33780bf4e7694dac",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_Memory-Augmented_Scene_Understanding_and_Exploration_for_Open-World_Aerial_Object-Goal_Navigation_CVPR_2026_paper.pdf",
+  "inventory_title": "Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation",
+  "source_kind": "official proceedings PDF"
+}

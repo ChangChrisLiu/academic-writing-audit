@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-122",
+  "title": "DexGrasp-Zero: A Morphology-Aligned Policy for Zero-Shot Cross-Embodiment Dexterous Grasping",
+  "pdf_sha256": "c9fd340325482d607f3ed98476b4ba28523c19a71567fafdb3006a8ed91047a4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames hand diversity as a state/action alignment problem, proposes anatomical graphs and motion primitives, adds physical-property conditioning, and separates simulated transfer from hardware evidence.",
+  "introduction_argument": "The introduction argues that intermediate targets followed by learned retargeting can lose morphology and violate constraints. Shared anatomical semantics and explicit kinematic structure motivate one policy whose commands are mapped consistently onto different hands.",
+  "decisive_connection": "Zero-shot transfer relies on shared learned semantics plus a fixed embodiment-specific interface, not the absence of all hand-specific information.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes in the cross-hand control interface?",
+      "visual_design": "Matched paradigm diagrams contrast retargeting with graph/primitive control, alongside unseen-hand grasp photographs and training-hand identities.",
+      "text_relationship": "The caption explicitly retains a fixed hand-specific mapping, qualifying the introduction’s direct-action wording.",
+      "scope_or_issue": "The universal policy still outputs an intermediate motion-primitive representation."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do physical differences enter the shared policy?",
+      "visual_design": "A URDF branch supplies physical embeddings to graph layers and an activation mask to decoding; a final mapping precedes execution.",
+      "text_relationship": "Sections III.B–C define semantic node axes, sign/index mappings from joint excitations, and inactive-axis penalties.",
+      "scope_or_issue": "Conditioning and penalties should not be read as a standalone formal feasibility certificate."
+    }
+  ],
+  "transferable_lesson": "Expose the fixed interface after a shared model so that claims of universal control remain precise about embodiment-specific assumptions.",
+  "limits": "Real deployment uses teacher–student distillation for unavailable contact signals. Extracted figure labels contain surrogate corruption and were checked visually. The headline improvement does not match the cited 26.5-to-85 success-rate subtraction.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "extraction_limit": "Text extraction reports 121 surrogate characters; selected rendered pages checked directly.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p122.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p122.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p122.pdf",
+  "inventory_title": "DexGrasp-Zero: A Morphology-Aligned Policy for Zero-Shot Cross-Embodiment Dexterous Grasping",
+  "source_kind": "official proceedings PDF"
+}

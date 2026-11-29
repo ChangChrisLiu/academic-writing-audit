@@ -1,0 +1,80 @@
+{
+  "id": "rss2026-091",
+  "title": "MolmoSpaces: Large-Scale Open Ecosystem for Robot Manipulation and Navigation",
+  "pdf_sha256": "c637d7191a6fd9564cb81d2d3c66d980406989bc62c596e4dc776dee4bfc56d0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from long-tail robustness and inadequate physical evaluation to ecosystem scale, simulator compatibility, benchmark tasks, predictive validity, and diagnostic uses. Counts establish infrastructure capacity; correlation supplies the consequential validation.",
+  "introduction_argument": "The introduction starts with benchmark saturation, expands the target to combinatorial everyday variation, and derives requirements for useful simulation. It then assigns scenes, objects, grasps, interfaces, and zero-shot tests distinct roles before separating model ranking from sensitivity diagnosis.",
+  "decisive_connection": "A large simulated test distribution matters only if its scores retain information about physical performance.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What makes this an evaluation ecosystem?",
+      "visual_design": "Assets and embodiments feed a scene montage, three simulator renderings, and a benchmark/real-world column.",
+      "text_relationship": "The caption integrates components that the introduction subsequently motivates separately.",
+      "scope_or_issue": "The preview scatter is a promise; Figure 6 provides task-specific evidence."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do simulation scores predict physical policy performance?",
+      "visual_design": "Three matched scatterplots preserve model colors, show uncertainty, and separate Pick, Open, and Close.",
+      "text_relationship": "Section V-B identifies external physical evaluations and partial-success scoring behind the plotted relationship.",
+      "scope_or_issue": "Open has weaker rank association; the caption misnames Pearson R as coefficient of determination, and Pick rho differs between plot and prose."
+    }
+  ],
+  "transferable_lesson": "Use an overview to expose the dependency between resource construction and external validity, then validate that dependency at the correct task granularity.",
+  "limits": "Correlation concerns evaluated policies and tasks, not every supported environment or long-horizon capability. Figures 5 and 7 were also viewed; no exhaustive appendix claim.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "5",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5",
+    "7"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p091.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p091.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p091.pdf",
+  "inventory_title": "MolmoSpaces: Large-Scale Open Ecosystem for Robot Manipulation and Navigation",
+  "source_kind": "official proceedings PDF"
+}

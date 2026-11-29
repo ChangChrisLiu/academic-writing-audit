@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-027",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The paper asks how continual pretraining changes models, reports nearly unchanged singular values but changing vectors, turns head heterogeneity into selective rewinding, then extends the analysis to interpolation and a reusable toolkit.",
+  "introduction_argument": "CPT is practically important but less characterized than supervised fine-tuning. Controlled adaptation across domains and pretraining budgets opens an empirical investigation into weight changes, redundancy, and checkpoint connectivity. Spectral measurements provide a lens; intervention tests whether observed differences have predictive utility.",
+  "decisive_connection": "Generic head-change scores are weak predictors, so the useful criterion compares target-domain change against a reference text-domain change. Rewinding then tests whether this contrast identifies updates that can be removed.",
+  "figures": [
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Do heads change uniformly, or does specialization depend on domain and prior training?",
+      "visual_design": "Aligned layer-by-head heatmaps compare three domains at two pretraining budgets, alongside target-minus-reference difference maps.",
+      "text_relationship": "The principal heterogeneity visual motivates a comparative importance score.",
+      "scope_or_issue": "Vector agreement is a descriptive change measure; causal importance requires intervention."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does the derived ranking preserve useful adaptation?",
+      "visual_design": "Accuracy-versus-rewound-fraction curves compare ranking schemes at two scales, with full-CPT reference lines and random-order uncertainty.",
+      "text_relationship": "Tests practical consequences of the heterogeneity claim.",
+      "scope_or_issue": "The horizontal axis decreases left-to-right; rewinding updates preserves heads rather than pruning architecture."
+    }
+  ],
+  "transferable_lesson": "Connect descriptive analysis to a consequential intervention, and report when the initially obvious diagnostic fails.",
+  "limits": "Full Abstract/Introduction and pages 2–7 read. Figures 1–2 and 5 caption/text only; Figure 6 discussed in text, appendices unreviewed. Spectral complexity as a prerequisite remains a hypothesis; interpolation still underperforms direct mixture training.",
+  "title": "Diffract: Spectral View of LLM Domain Adaptation",
+  "pdf_sha256": "1d94f4063baa197eff7f1fa73be811f6f8769ec801a678324d767ea65debb8db",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/borodin26a/borodin26a.pdf",
+  "inventory_title": "Diffract: Spectral View of LLM Domain Adaptation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "iclr2026-221",
+  "title": "Why DPO is a Misspecified Estimator and How to Fix It",
+  "pdf_sha256": "2019995765a48bf82deedcfab14becea047fdb6977bd5baa18196eecc8a2b1ab",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract recasts DPO as restricted reward estimation, links misspecification to alignment failures, and derives auxiliary variables from local RLHF geometry before reporting empirical gains.",
+  "introduction_argument": "The Introduction begins with RLHF’s operational expense, explains DPO’s appeal, then questions whether its equivalence survives parametric policy restrictions. Contributions distinguish population-loss failure from sampling or optimizer failures; the related-work paragraph completes this argument on page three.",
+  "decisive_connection": "The repair follows the diagnosis: enlarging reward representation along policy-equivalent directions addresses the restriction without merely changing an optimization step.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can fitting preferences yield different policies from ideal RLHF?",
+      "visual_design": "A curved reward manifold and orange projections expand into a local inset with an ideal solution and auxiliary directions.",
+      "text_relationship": "The opening ties data-dependent projection to misspecification; Section 3 formalizes weighted KL fitting.",
+      "scope_or_issue": "This is explanatory geometry, not a measured loss surface or evidence that every DPO run fails."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How do extra reward variables preserve the desired policy solution?",
+      "visual_design": "Colored intersecting lines distinguish the policy-induced subspace, null-space directions, and optimal reward-equivalence class.",
+      "text_relationship": "Section 4.2 uses this geometry to justify constrained auxiliary optimization and its empirical penalty.",
+      "scope_or_issue": "The guarantee requires sufficiently local approximations; finite-data penalization is an implementation approximation."
+    }
+  ],
+  "transferable_lesson": "Carry the same geometric objects from the opening problem into the proposed repair so the modification answers the identified failure.",
+  "limits": "October 2025 preprint. Ideal RLHF comparison assumes accurate reward learning; large regularization controls approximation. Table 1 reports relative accuracy changes, while Table 2 evaluates generated answers. Neither proves unrestricted equivalence for real LLM training.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=btEiAfnLsX",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.20413v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.20413v1",
+  "author_version_updated": "2025-10-23T10:30:29Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      2,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.20413v1",
+  "inventory_title": "Why DPO is a Misspecified Estimator and How to Fix It",
+  "source_kind": "author version; accepted final text not verified"
+}

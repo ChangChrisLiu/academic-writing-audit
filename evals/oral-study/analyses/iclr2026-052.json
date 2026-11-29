@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-052",
+  "title": "Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "After contributions, before Section 2 on page 3."
+  },
+  "abstract_progression": "A negative length-scaling observation redirects attention to proximal epigenomic signals, whose asymmetric contributions motivate background-state adjustment and short-sequence prediction gains.",
+  "introduction_argument": "Distal regulation makes long contexts biologically plausible, yet tested architectures benefit little from them. Proximal signals may encode distal activity. Signal inclusion and removal expose dependence on background patterns, motivating learned combinations and an assumed causal adjustment framework.",
+  "decisive_connection": "The empirical mismatch between incremental signal benefit and removal sensitivity motivates robustness-oriented modeling. It does not by itself identify biological confounding, since ablation also changes the input distribution.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why change the research emphasis from length to signal integration?",
+      "visual_design": "Three biological/model schematics align above length curves and separate training-consistent versus test-removal bars.",
+      "text_relationship": "Builds the introduction's entire diagnostic chain from plausible biology to counterevidence and a new modeling question.",
+      "scope_or_issue": "Bar panels use different truncated scales, no uncertainty is shown, and tested models do not represent all long-sequence approaches."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are background states operationalized?",
+      "visual_design": "Shared signals branch into feature and weight encoders; multiple weighted feature stacks merge with DNA for prediction.",
+      "text_relationship": "Explains the computational realization of learned contexts, with averaging specified in subsequent equations.",
+      "scope_or_issue": "Learned weights and uniform state averaging instantiate assumptions rather than directly observed confounders."
+    }
+  ],
+  "transferable_lesson": "A strong introduction can redirect a field's default design choice through controlled diagnostics, while keeping the resulting mechanism hypothesis distinct from what those diagnostics establish.",
+  "limits": "Figures 2,3,5 caption-only. March 2026 conference-labeled version. Two cell-line CAGE prediction setting; causal identification not independently verified.",
+  "pdf_sha256": "120030e4bc781ada4ab568d13479de29a719bd38f9b2f6ece3f154a9a0af3969",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2602.21550",
+  "inventory_title": "Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-070",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract challenges removing only pre-existing stereotypes, demonstrates new allocation biases in sequential decisions, links them to insufficient exploration, and proposes explicit diversity incentives as the strongest tested mitigation.",
+  "introduction_argument": "An adapted human hiring game gives unfamiliar groups identical success probabilities while letting noisy feedback influence subsequent choices. This separates fixed group stereotypes from run-specific stratification and motivates evaluating persistent decisions rather than isolated answers.",
+  "decisive_connection": "Across-run variability and controlled outcomes support emergent group–job associations. A declining bonus for repeatedly hiring the same group within a sector changes the objective directly; its success supports incentive sensitivity without proving that all stronger models necessarily cause greater real-world discrimination.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How could unequal treatment arise without underlying group differences?",
+      "visual_design": "Three illustrated hiring rounds connect candidate choices, random feedback, and increasingly confident group generalizations.",
+      "text_relationship": "The sequence explains the proposed feedback mechanism before introducing allocation metrics.",
+      "scope_or_issue": "Speech bubbles are an illustration, not independently measured internal beliefs."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which intervention changes allocation behavior?",
+      "visual_design": "Colored point estimates with intervals compare four steers against default behavior and human/random reference lines.",
+      "text_relationship": "The diversity-reward condition usually approaches or beats reference stratification levels; Gemini visibly remains an exception.",
+      "scope_or_issue": "Caption wording is stronger than these exceptions warrant."
+    }
+  ],
+  "transferable_lesson": "A sequential controlled environment can expose failures that static benchmarks miss, while a matched intervention tests a proposed behavioral cause.",
+  "limits": "Read main pages 1–9 and incentive prompts on 18–19; Figures 2–5 text/caption only. Other appendices uninspected. Equal-probability tasks do not resolve fairness–performance tradeoffs with unequal rates.",
+  "title": "Large Language Models Develop Novel Social Biases Through Adaptive Exploration",
+  "pdf_sha256": "793007872e7039e3b89e6931f38c27b83849c930c56d6e032eab3c4488b841ce",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26ah/wu26ah.pdf",
+  "inventory_title": "Large Language Models Develop Novel Social Biases Through Adaptive Exploration",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-020",
+  "title": "ComPose: A Unified Completion-Pose Framework for Robust Category-Level Object Pose Estimation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Introduction ends page 2; 2. Related Works starts page 3"
+  },
+  "abstract_progression": "Partial geometry limits pose inference; naive completion adds error and cost; integrated completion, relation encoding and consistency provide the response, ending with prior-free benchmark gains.",
+  "introduction_argument": "Task utility leads to incomplete depth observations. Shape priors help features without completing observed geometry. An oracle establishes the potential of full shapes; a cascade exposes why the obvious implementation falls short. This creates the question of efficient integration before introducing keypoints and relational constraints.",
+  "decisive_connection": "An input-information upper bound and a failed straightforward implementation jointly justify changing the architecture, rather than merely adding completion.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What representation remains incomplete?",
+      "visual_design": "Three aligned pipelines retain the same partial object while contrasting prior-enhanced features and explicitly completed geometry/NOCS.",
+      "text_relationship": "Makes the distinction between feature-level shape hints and observation-space completion visible.",
+      "scope_or_issue": "Conceptual completeness is not guaranteed reconstruction accuracy."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why does completion need integration?",
+      "visual_design": "Accuracy/FPS scatter separates partial baseline, ground-truth oracle, cascade and proposed method, with direct coordinate labels.",
+      "text_relationship": "Carries the introduction's potential-versus-realization argument and is revisited by the ablation section.",
+      "scope_or_issue": "Oracle is marked; speed gains also involve fewer keypoints and changed fitting operations."
+    }
+  ],
+  "transferable_lesson": "Use an oracle to establish opportunity and a simple attempted solution to identify the actual research question.",
+  "limits": "Complete abstract/Introduction and relevant framework ablation read. Figures 3–5 captions only; supplement uninspected. The oracle is an experimental reference, not a universal theoretical bound.",
+  "pdf_sha256": "d4d4098476f95d6bbfedadc09e2b33266bc16673979863132ea66fd4332c79ba",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ren_ComPose_A_Unified_Completion-Pose_Framework_for_Robust_Category-Level_Object_Pose_CVPR_2026_paper.pdf",
+  "inventory_title": "ComPose: A Unified Completion-Pose Framework for Robust Category-Level Object Pose Estimation",
+  "source_kind": "official proceedings PDF"
+}

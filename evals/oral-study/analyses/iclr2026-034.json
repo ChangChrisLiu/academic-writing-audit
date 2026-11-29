@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-034",
+  "title": "Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Mixing Image Experiment."
+  },
+  "abstract_progression": "Contrastive learning's success contrasts with supervised intuitions about difficult samples; removal gains motivate a similarity model, error-bound analysis, mitigation strategies, and empirical selection.",
+  "introduction_argument": "A prior underemphasized observation becomes a cross-benchmark puzzle. The explicit mechanism question organizes the graph formalization, removal/margin/temperature interventions, and validation rather than simply introducing another loss.",
+  "decisive_connection": "High cross-class similarity is operationalized as a distinct graph weight, letting the authors connect an intuitive boundary ambiguity to spectral contrastive-learning bounds.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why question the value of keeping every sample?",
+      "visual_design": "Two colored bars per dataset show positive linear-probe gains over full-data training, with numerical labels and a zero baseline.",
+      "text_relationship": "The opening uses the compact chart as the observation that demands explanation.",
+      "scope_or_issue": "Gains are small and uncertainty is absent; tuned subset sizes and four datasets do not establish universality."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does difficult-example intuition become a mathematical object?",
+      "visual_design": "Shapes and class boundaries distinguish three pair types; matching arrow colors carry their weights into a four-sample adjacency matrix.",
+      "text_relationship": "The surrounding paragraph defines the ordering of similarities and names easy versus boundary samples.",
+      "scope_or_issue": "This is an assumed model, not measured geometry. Worse upper bounds alone do not prove larger actual errors; spectral-loss and realizability assumptions matter."
+    }
+  ],
+  "transferable_lesson": "Use an empirical puzzle to motivate formalization, while keeping observation, modeling assumption, bound comparison, and practical heuristic distinct.",
+  "limits": "Complete abstract/introduction; model assumptions and selection text read. Figures 2,4–6 caption-only. Proofs unaudited; arXiv v2 conference-labeled source, accepted-final equivalence unverified.",
+  "pdf_sha256": "477f289031100b24bfee55426bbcb3acc09b1579a44ce370aa6d2f88568419d7",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2501.01317",
+  "inventory_title": "Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective",
+  "source_kind": "author version; accepted final text not verified"
+}

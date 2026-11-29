@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-034",
+  "title": "Exploring Diffusion Transformer Designs via Grafting",
+  "pdf_sha256": "ac847e80a26cd2e793ba4bafc5697e4ac1d6dae9a0c037ff1f79166b90483053",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Architecture exploration costs motivate editing pretrained models; activation distillation and finetuning are followed by several architecture/quality/efficiency outcomes. The extended result catalogue weakens prioritization despite an intelligible central question.",
+  "introduction_argument": "Expensive training narrows to reuse of an existing computational graph. Operator initialization and accumulated error each motivate one stage. Self-grafting first tests feasibility, then locality and operator choices guide harder replacements, high-resolution generation and depth-to-width conversion.",
+  "decisive_connection": "Reusing a trained graph is useful only if new operators can be initialized compatibly and their accumulated error recovered cheaply.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does grafting reuse, change and produce?",
+      "visual_design": "Cost comparison, two-stage procedure and generated examples share operator symbols.",
+      "text_relationship": "Connects the economic motivation to the mechanism and demonstrations.",
+      "scope_or_issue": "Samples illustrate capability, not comparative quality; inherited pretraining cost is distinct from incremental grafting cost."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which attention layers can plausibly use local replacements?",
+      "visual_design": "Layer-wise band-mass curves compare five neighborhood widths.",
+      "text_relationship": "Makes a measured property motivate an architectural decision.",
+      "scope_or_issue": "Averaged locality is a diagnostic, not proof that replacing every layer preserves quality; the text reports that naive replacement fails."
+    },
+    {
+      "id": "Figure 5 and Table 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How can sequential depth become parallel width, and what is the quality/latency tradeoff?",
+      "visual_design": "Sequential and parallel computational graphs sit beside an earlier numeric quality/latency table.",
+      "text_relationship": "Explains the structural intervention; the table grounds the separate PixArt outcome.",
+      "scope_or_issue": "GenEval 49.75 to 47.78 is 1.97 percentage points, not a relative drop below 2%; single-forward-pass latency is not automatically end-to-end generation time."
+    }
+  ],
+  "transferable_lesson": "Derive design choices from diagnosed behavior and include a feasibility control before broad applications. Audit units and denominators when compressing results into an abstract.",
+  "limits": "Complete abstract/introduction pp.1–3 and selected method/results pp.5,9 read; Figures 1,2,5 and Table 5 viewed. Table 2 and prose also differ on full-MHA FID (2.49 versus 2.53); no full benchmark audit performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/19f7f755908372efb25826d61959cdf9-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Exploring Diffusion Transformer Designs via Grafting",
+  "source_kind": "official proceedings PDF"
+}

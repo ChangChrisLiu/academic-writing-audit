@@ -1,0 +1,68 @@
+{
+  "id": "rss2026-023",
+  "title": "Learning to Evolve: Multi-modal Interactive Fields for Robust Humanoid Navigation in Dynamic Environments",
+  "pdf_sha256": "c150066fb495e69ca0ca304c38a57ecc3ca3da1ff0b7adcb41ee2ddd13d7ba14",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Manipulation-ready navigation requires reliable memory despite gait distortion and scene changes; coupled appearance, spatial, and geometry fields support selective correction and terminal-pose checking.",
+  "introduction_argument": "The Introduction changes the endpoint from approximate arrival to an interaction-ready stance. Two named failure modes organize the argument: corrupted observations and stale memory. Reliability gating addresses false evidence, local discrepancy-triggered revision addresses persistent change, and object geometry supports the stricter endpoint.",
+  "decisive_connection": "A map update is useful only when it distinguishes changed reality from unreliable observation and supports the intended interaction.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why are three representations needed?",
+      "visual_design": "Scene reconstruction anchors numbered semantic, graph, and mesh insets; old/new paths show a relocated target.",
+      "text_relationship": "Introduction assigns each field a specific responsibility.",
+      "scope_or_issue": "Conceptual composite does not itself establish safe manipulation."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What changes after discrepancy detection?",
+      "visual_design": "Matched before/after maps, graph nodes, snapshots, and score traces show detection followed by local revision.",
+      "text_relationship": "Results define post-update success under a no-separate-global-rescan protocol.",
+      "scope_or_issue": "Score traces lack calibrated time ticks; interpret as illustrative progression, not detection accuracy."
+    }
+  ],
+  "transferable_lesson": "Define task completion before motivating representations, then show how changed evidence alters the decision.",
+  "limits": "Full abstract/Introduction read; selected adaptation text and Tables VI–VII inspected on page 9. Other figures and geometry validation not visually reviewed; office-scale evidence does not establish universal safety.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p023.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p023.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p023.pdf",
+  "inventory_title": "Learning to Evolve: Multi-modal Interactive Fields for Robust Humanoid Navigation in Dynamic Environments",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-066",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "RAG failures motivate measuring contextual grounding rather than output confidence alone. Layerwise flow yields token importance; alignment with relevance and concentration become confidence features, followed by discrimination results.",
+  "introduction_argument": "Single-layer snapshots and pooled attention lose information-propagation order. The introduction proposes tracing contributions through successive layers, separating early entry into a principal flow from accumulated influence across all admissible paths.",
+  "decisive_connection": "Normalized attribution matrices are multiplied across layers, while backward strongest-edge expansion ranks token emergence. Context-only summaries across generated tokens are compared with Shapley attributions from an external relevance ranker; these comparisons, concentration, and context relevance feed a supervised XGBoost calibrator. Relevance is estimated, not gold truth, and the flow is an attribution construction rather than an exact causal decomposition.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does tracing add to token importance?",
+      "visual_design": "A QA example sits beside a backward layer trace and colored alternative paths accumulating into a token bar.",
+      "text_relationship": "The mechanisms make emergence order and total contribution distinguishable.",
+      "scope_or_issue": "The diagram omits tokenwise MLP and normalization effects and uses separate illustrative examples."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do highly ranked tokens matter to answers?",
+      "visual_design": "Paired hatched and solid bars compare removing top versus bottom five tokens across models and datasets.",
+      "text_relationship": "Large top-token accuracy losses support functional relevance of the rankings.",
+      "scope_or_issue": "Input deletion changes evidence and syntax; it does not validate each internal path as causal."
+    }
+  ],
+  "transferable_lesson": "Pair an interpretable confidence feature with interventions that test its intended meaning.",
+  "limits": "Figures 2–5 were text/caption-only; appendices unreviewed. Evaluation uses short-form QA and a model-based correctness judge; AUROC gains do not alone establish calibrated probabilities.",
+  "title": "Information Flow Reveals When to Trust Language Models",
+  "pdf_sha256": "1f59ac9ff2ecaebec01324e2ca23f713374be94d98d9e08930c5a319e0281913",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26c/xu26c.pdf",
+  "inventory_title": "Information Flow Reveals When to Trust Language Models",
+  "source_kind": "official proceedings PDF"
+}

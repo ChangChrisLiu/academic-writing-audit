@@ -1,0 +1,74 @@
+{
+  "id": "iclr2026-192",
+  "title": "The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm",
+  "pdf_sha256": "9e7badb9f4fd51cb87ba1fe1e49e6b8c3278f55496d014d5969743351e82eb3e",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Recasts classical polar decomposition around GPU throughput and low precision, proposes adaptive minimax polynomial updates, proves restricted worst-case optimality, and reports better Muon language-model training.",
+  "introduction_argument": "The full introduction first establishes why deep-learning requirements differ from numerical-analysis conventions, then defines Muon and surveys its polar-factor approximations. Slow initial convergence and nonconvergent heuristics motivate a method that adapts polynomial shape while retaining matrix-product implementation.",
+  "decisive_connection": "The training figure establishes why the numerical subroutine matters; the polynomial sequence explains how the proposed update closes the stated early-versus-late convergence gap.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does changing only the polar approximation improve training?",
+      "visual_design": "Learning-rate sweeps sit beside epoch-wise validation curves for Muon implementations.",
+      "text_relationship": "The introduction identifies the swapped subroutine; the caption specifies model, token count, and each best learning rate.",
+      "scope_or_issue": "Lower validation loss in this experiment is distinct from a universal optimizer guarantee."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does a greedy polynomial choice tighten the approximation?",
+      "visual_design": "Three plots show successively narrower input/output intervals around the target value one.",
+      "text_relationship": "The caption defines bounds and degree; the adjacent theorem connects greedy steps to optimal composed approximation.",
+      "scope_or_issue": "Optimality is within fixed-degree odd polynomial compositions and prescribed spectral bounds."
+    }
+  ],
+  "transferable_lesson": "Link a numerical improvement to its downstream consequence, then visualize the constrained mechanism that the theorem actually covers.",
+  "limits": "The Muon update itself is taken as given. The plotted application concerns GPT-2 training, and finite precision requires additional stabilization beyond the ideal theorem. This May 2026 author version postdates the conference; matching identity is not accepted-final text verification.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=yRtgZ1K8hO",
+  "source_pdf_url": "https://arxiv.org/pdf/2505.16932v5",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2505.16932v5",
+  "author_version_updated": "2026-05-04T23:23:45Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2505.16932v5",
+  "inventory_title": "The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm",
+  "source_kind": "author version; accepted final text not verified"
+}

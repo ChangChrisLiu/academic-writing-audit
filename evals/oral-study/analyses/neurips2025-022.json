@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-022",
+  "title": "Class-wise Balancing Data Replay for Federated Class-Incremental Learning",
+  "pdf_sha256": "524226a1d603a1659961d66b48e6416566a443eb317ef404db24b70821efeffa",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Federated incremental learning motivates replay, then identifies imbalance within memory and between old/new tasks. Global selection and temperature adjustment answer these two levels, ending in accuracy gains. Component sentences are excessively long and enumerated.",
+  "introduction_argument": "Distributed learning narrows to evolving class streams and forgetting. Replay alternatives lead to the local-information constraint; globally informed sampling addresses memory composition, while calibration addresses historical/current task imbalance. Experiments return to class balance and accuracy.",
+  "decisive_connection": "A locally representative memory need not be globally balanced, and balanced stored samples do not alone resolve the new-versus-old training imbalance.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why change the information available for selecting replay examples?",
+      "visual_design": "Matched local/global branches preserve client colors and contrast illustrative class-count bars.",
+      "text_relationship": "Makes the missing global perspective visible before the modules.",
+      "scope_or_issue": "Schematic balanced bars are a proposed outcome, not measured evidence or a privacy guarantee."
+    },
+    {
+      "id": "Figures 4 and 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do actual stored counts improve and how sensitive is calibration?",
+      "visual_design": "Per-task paired count bars share an average line; separate boxplots vary calibration parameters.",
+      "text_relationship": "Directly checks the motivating memory imbalance and exposes tuning dependence.",
+      "scope_or_issue": "Counts alone do not establish accuracy causality. Boxplot interval definitions need explicit reporting; parameter interpretation should remain consistent with displayed values."
+    }
+  ],
+  "transferable_lesson": "Match each problem level to its observable and intervention. Preserve the standard replay-buffer term for a bounded retained memory rather than replacing it with dataset.",
+  "limits": "Complete abstract/introduction pp.1–2 plus setup/method and selected results; Figures 1,4,5 viewed. Privacy/security guarantees and complete experimental validity not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/d611d06e3207330555fbc10810e70163-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Class-wise Balancing Data Replay for Federated Class-Incremental Learning",
+  "source_kind": "official proceedings PDF"
+}

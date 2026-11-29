@@ -1,0 +1,44 @@
+{
+  "id": "iclr2026-081",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Static deployment motivates adaptive weights; three adoption barriers lead to existing MLP projections, prediction-aligned targets, and chunked updates. Pretrained enhancement, training from scratch, and ablations then support distinct parts of that proposal.",
+  "introduction_argument": "The introduction distinguishes context storage from weight adaptation, then matches architectural compatibility, accelerator utilization, and objective relevance to separate design decisions. Attention remains available for local mixing, permitting larger adaptation chunks. Language modeling is explicitly presented as a proxy for evolving tasks rather than direct evidence of lifelong learning.",
+  "decisive_connection": "Keeping attention changes what the adaptive component must accomplish. Updating the MLP after applying each chunk preserves causal prediction, while the induction-head analysis motivates targets containing subsequent information within the completed chunk.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does adaptation coexist with the original block?",
+      "visual_design": "Nested dotted regions separate attention, application, and update; vertical weight states contrast with horizontal activation flow.",
+      "text_relationship": "The caption specifies apply-before-update; boundary handling in prose supplies causality details omitted visually.",
+      "scope_or_issue": "Operational schematic, not evidence that adaptation works."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does additional context improve prediction?",
+      "visual_design": "Matched model-size panels plot perplexity against context length with shared method encodings.",
+      "text_relationship": "Declining curves support context utilization; Table 3 alongside adds downstream comparisons.",
+      "scope_or_issue": "No uncertainty bands; model scales have different vertical ranges."
+    }
+  ],
+  "transferable_lesson": "Map each practical barrier to a design decision and a corresponding evaluation question.",
+  "limits": "Complete opening and main method/results through page 10 read. Figures 3–4 caption/body only; page 8 rendered but not viewed. Appendices unverified. Enhancement requires continued training; weights reset between documents, so broad continual-learning claims exceed the demonstrated setting.",
+  "title": "In-Place Test-Time Training",
+  "pdf_sha256": "de425cc8f80f25d1e0d428fc99c0b9117dbae4233545de96c6354a590f59fbe3",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2604.06169v1",
+    "author_version_date": "2026-04-07",
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2604.06169v1",
+  "inventory_title": "In-Place Test-Time Training",
+  "source_kind": "author version; accepted final text not verified"
+}

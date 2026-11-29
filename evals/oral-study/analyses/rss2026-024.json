@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-024",
+  "title": "MOBIUS: A Multi-Modal Bipedal Robot that can Walk, Crawl, Climb, and Roll",
+  "pdf_sha256": "14184fd5a012415e66b92a1465aeec7180785b67c16ecf9645f600dca1f6ce3b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The platform and its modes lead the abstract; morphology, hybrid control, and mode planning explain the capability set before hardware evidence establishes integration.",
+  "introduction_argument": "The Introduction surveys specialized mobility and climbing platforms to isolate a missing combination: ground mobility and load-bearing grasped climbing without hardware reconfiguration. Contributions separate morphology, demonstrated behaviors, and software. A long roadmap then directs readers to hardware, control, and supplementary details.",
+  "decisive_connection": "The same limbs and grippers must serve both manipulation and body support; capability depends on morphology as well as control.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What can one unchanged robot do?",
+      "visual_design": "Six labeled hardware photographs show modes, pull-up, and visual handle tracking.",
+      "text_relationship": "Later results explain mode-specific execution and failures.",
+      "scope_or_issue": "The short caption only expands the acronym; panel labels carry the demonstration meaning."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which physical features enable those modes?",
+      "visual_design": "Annotated rendering locates unequal arm/leg mechanisms, grippers, force sensors, and curved back rails.",
+      "text_relationship": "Hardware text connects rails to passive rolling and grippers to load support.",
+      "scope_or_issue": "A component map is not a quantitative force or workspace validation."
+    }
+  ],
+  "transferable_lesson": "For integrated hardware, pair a capability gallery with the physical features responsible for it, then explain operational qualifications in results.",
+  "limits": "Full abstract/Introduction, including page-2 roadmap, read. Figure 4 caption only. Relevant body references disclose partially passive rolling and open-loop climbing; later graphs and appendix not inspected.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p024.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p024.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p024.pdf",
+  "inventory_title": "MOBIUS: A Multi-Modal Bipedal Robot that can Walk, Crawl, Climb, and Roll",
+  "source_kind": "official proceedings PDF"
+}

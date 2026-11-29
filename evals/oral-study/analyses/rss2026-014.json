@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-014",
+  "title": "ViPSim: Collaborating Visual and Parameter Spaces for Consistent Long-Horizon Embodied World Models",
+  "pdf_sha256": "1cc35a52a4c6250587d8d690d766adb174bb668319befe8d0f030fd59a5550ee",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Evaluation needs motivate world models; numerical-to-visual mismatch causes drift; complementary spatial and numerical conditioning is proposed, ending with consistency/generalization claims.",
+  "introduction_argument": "The opening establishes evaluation cost and simulator appearance limitations. Generative alternatives inherit a specific correspondence problem. The solution assigns spatial boundaries to visual cues and quantitative motion to parameters, keeping implementation subordinate to that explanatory split.",
+  "decisive_connection": "The same commanded motion needs both pixel-level localization and numerical precision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does long-horizon inconsistency look like?",
+      "visual_design": "Baseline and proposed rows align selected chunks for cloth manipulation and cross-embodiment action.",
+      "text_relationship": "Introduction points to sequences as examples of reduced drift.",
+      "scope_or_issue": "Sparse snapshots illustrate consistency; they cannot establish universal drift-free operation."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do the two representations collaborate?",
+      "visual_design": "Blue/green regions separate maps from parameter tokens; common action/camera inputs fork before merging at the world model.",
+      "text_relationship": "Caption defines each domain while body explains projection and encoding.",
+      "scope_or_issue": "Schematic establishes information pathways, not physical guarantees."
+    }
+  ],
+  "transferable_lesson": "When proposing complementary representations, show their shared source and distinct responsibilities before showing fusion.",
+  "limits": "Full abstract/Introduction and relevant method passages read. Figure 2 caption only; later quantitative evidence and appendix generalization claims not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Collaborating Visual and Parameter Spaces for Consistent Long-Horizon Embodied World Model",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p014.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p014.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p014.pdf",
+  "source_kind": "official proceedings PDF"
+}

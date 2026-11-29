@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-203",
+  "title": "LAP: Language-Action Pre-training Enables Zero-Shot Cross-Embodiment Transfer",
+  "pdf_sha256": "86eef55c94a7cd1aae744eec93b2f76f4dbb2237d851d26607687440af672b0f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames unseen-robot deployment as the goal, introduces language-form action supervision, then reports transfer, efficient adaptation, and co-training benefits.",
+  "introduction_argument": "The Introduction links sparse embodiment coverage to preserving pretrained semantic representations during motor learning. Natural-language motion summaries address supervision mismatch, while a separate action expert preserves execution speed.",
+  "decisive_connection": "Language is the training representation; continuous action generation is the deployment mechanism.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does language connect action learning and transfer?",
+      "visual_design": "Examples of motion descriptions and VQA surround a language-supervised backbone/action expert, with deployment and scaling summaries.",
+      "text_relationship": "The opening explains representation preservation; the method specifies deterministic templates and chunk summaries.",
+      "scope_or_issue": "The prominent zero-success comparison concerns released checkpoints, not every controlled baseline."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does transfer persist across particular unseen robots and tasks?",
+      "visual_design": "Robot/task photographs align with grouped success bars, a seen/unseen divider, confidence intervals, and an average panel.",
+      "text_relationship": "The body specifies two tasks per embodiment and twenty trials per task, separating released from replicated baselines.",
+      "scope_or_issue": "Six unseen robot-task settings are not six distinct task types."
+    }
+  ],
+  "transferable_lesson": "Make the tested generalization axis explicit in the result layout and preserve the distinction between training supervision and inference.",
+  "limits": "The demonstrated zero-shot scope is single-arm manipulation. Harder tasks still require adaptation. The claimed representation mechanism is supported by controlled comparisons but remains an interpretation; arbitrary robot morphology, extreme precision, and fast reactive control are untested.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p203.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p203.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p203.pdf",
+  "inventory_title": "LAP: Language-Action Pre-training Enables Zero-Shot Cross-Embodiment Transfer",
+  "source_kind": "official proceedings PDF"
+}

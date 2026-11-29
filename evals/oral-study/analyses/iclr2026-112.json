@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-112",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "MoE advantages may depend on unequal resources. The paper asks whether gains survive matched parameters, compute, and data, then combines architecture tuning, activation-rate searches, and data reuse to produce a conditional affirmative result.",
+  "introduction_argument": "Data-matched and compute-matched comparisons each leave another resource unconstrained. The introduction turns this ambiguity into a staged experimental design: optimize model shape, search sparsity under fixed parameter/compute budgets, then address extra token demand through repeated data.",
+  "decisive_connection": "Equal unique-data budgets need not mean equal token exposures. Sparse models process more repeated tokens within a compute budget; strict reuse tests whether this removes their dependence on extra unique material. That distinction is essential to interpreting the title's parity claim.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where does sparsity help under a fixed budget?",
+      "visual_design": "Compute-versus-BPC trajectories become a fixed-compute activation-rate curve; marker size encodes consumed tokens and horizontal lines show dense references.",
+      "text_relationship": "Reveals a roughly 20% optimum rather than monotonically favoring sparsity.",
+      "scope_or_issue": "This stage still varies data exposure and does not alone establish three-resource parity."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the optimum survive scale and data reuse?",
+      "visual_design": "The 7B curves distinguish unique data, strict reuse, and relaxed reuse against a dense reference.",
+      "text_relationship": "Completes the resource argument and tests consistency across sizes.",
+      "scope_or_issue": "The plotted dense reference has about twice the FLOPs; strict reuse loses some performance."
+    }
+  ],
+  "transferable_lesson": "Define each resource operationally and close comparison loopholes in successive controlled experiments.",
+  "limits": "Complete opening and main body read; Figure 3 caption/body-only, appendices uninspected. Compute uses approximate FLOPs, not matched wall time. Results stop at 7B; downstream wins are not uniform, and expert specialization remains conjectural.",
+  "title": "Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource",
+  "pdf_sha256": "fbf41f84b0d05c3f4e6aa0c707f1bbaac8977dc2666209a86f2aef66c4474c93",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2506.12119v2",
+    "author_version_url": "https://arxiv.org/abs/2506.12119v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2506.12119v2",
+  "inventory_title": "Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource",
+  "source_kind": "author version; accepted final text not verified"
+}

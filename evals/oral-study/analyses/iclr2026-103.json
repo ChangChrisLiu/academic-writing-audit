@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-103",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long-context reasoning needs harder verifiable training examples without full-length rollout costs. KeyChain hides a genuine question behind linked identifiers, combines reinforcement learning with mixed training data, and reports gains transferring beyond training length.",
+  "introduction_argument": "The introduction separates retrieval from reasoning, then identifies scarce reliable supervision, expensive long rollouts, and forgetting as linked obstacles. Increasing difficulty through dependencies rather than padding motivates the construction and the approximately 16K-to-128K transfer experiment.",
+  "decisive_connection": "The equal-data ablation improves long QA from 66.2 without chains to 72.4 with chains; ordinary RL already contributes substantially above 48.9. This isolates an incremental benefit more convincingly than selected trace narratives.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What behavior is supposedly induced?",
+      "visual_design": "Contrasting answer traces color reasoning blue and retrieval orange, with a correct versus incorrect endpoint.",
+      "text_relationship": "Makes planning, retrieval, and rechecking concrete before the construction.",
+      "scope_or_issue": "Selected traces illustrate behavior; they do not establish faithful internal reasoning or its prevalence."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does difficulty increase while answers remain verifiable?",
+      "visual_design": "Filtering and document padding feed real and distractor key-value chains distributed across documents.",
+      "text_relationship": "Explains recovering the original question before answering it; the answer itself remains unchanged.",
+      "scope_or_issue": "Construction diagram, not empirical evidence of transfer."
+    }
+  ],
+  "transferable_lesson": "Introduce a controlled dependency that demands the missing capability, then compare against equally sized ordinary training data.",
+  "limits": "Complete opening and body through page 9 read. Other figures received caption/body reading only; appendices uninspected. Base models already support 128K contexts. Substring rewards and selected benchmarks do not establish general correctness or universal capability preservation.",
+  "title": "LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts",
+  "pdf_sha256": "1c026fd28fae9879e1453983a11887401260a352141abfac2007654f9a323c1e",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.19363v2",
+    "author_version_url": "https://arxiv.org/abs/2510.19363v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.19363v2",
+  "inventory_title": "LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-077",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract unifies algorithms that avoid costly target evaluation, extends auxiliary randomness into proposals as well as acceptance, and motivates new gradient-informed minibatch samplers with theory and experiments.",
+  "introduction_argument": "Doubly intractable likelihoods and tall datasets create different computational obstacles but share an auxiliary-variable solution. The remaining weakness is random-walk exploration, motivating cheap gradient estimates with an exact acceptance correction rather than uncorrected stochastic-gradient sampling.",
+  "decisive_connection": "The acceptance ratio accounts for the forward and reverse laws of both auxiliary variables, preserving detailed balance when costly target factors cancel. Reusing a Poisson minibatch yields informed Poisson proposals; independent proposal and correction minibatches yield Tuna–SGLD. Arbitrary unbiased estimates alone would not establish this validity.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do better proposals repay their additional gradient cost?",
+      "visual_design": "Three acceptance-rate panels plot regression-parameter MSE against elapsed time, with magnified early-time insets.",
+      "text_relationship": "Poisson–MALA and Poisson–Barker improve on random-walk minibatching under measured runtime.",
+      "scope_or_issue": "Inspected an enlarged crop for labels. This is a tempered, constrained synthetic posterior."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the corrected stochastic-gradient proposal help on real classification data?",
+      "visual_design": "Four step-size panels compare test accuracy versus seconds for MNIST binary classification.",
+      "text_relationship": "Tuna–SGLD generally reaches predictive performance sooner than TunaMH.",
+      "scope_or_issue": "Predictive accuracy is not distributional correctness; the theorem and separate KS check address that question."
+    }
+  ],
+  "transferable_lesson": "Separate stationary-distribution validity from computational utility, and measure efficiency in elapsed time as well as iterations.",
+  "limits": "Read main pages 1–9 and both main figures; appendix proofs/figures uninspected. Computable bounds, independent-data likelihoods, minibatch variance, and tuning constrain applicability; exact stationarity does not mean finite-time exact samples.",
+  "title": "Markov Chain Monte Carlo without Evaluating the Target: an Auxiliary Variable Approach",
+  "pdf_sha256": "bf92b4e650f9038183e97a3830eee20a718e651d057adef2bc50f4c7bb69dbbd",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yuan26j/yuan26j.pdf",
+  "inventory_title": "Markov Chain Monte Carlo without Evaluating the Target: an Auxiliary Variable Approach",
+  "source_kind": "official proceedings PDF"
+}

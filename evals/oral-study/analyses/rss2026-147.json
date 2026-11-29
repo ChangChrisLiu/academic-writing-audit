@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-147",
+  "title": "DISC: Decoupling Instruction from State-Conditioned Control via Policy Generation",
+  "pdf_sha256": "5ca55b015cc03c2065447c609b87e3592a0626a8bba915ca885aa3f6b4e97f5a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Task/state entanglement motivates language-generated policy weights, a refinement mechanism for coherent generation, benchmark and shared-scene evidence, then adaptation and paraphrase claims.",
+  "introduction_argument": "The introduction distinguishes a fixed task from evolving state, diagnosing optimization competition and visual shortcuts. Complete policy generation operationalizes the proposed separation. The weight-generation difficulty motivates learned optimization-like refinement; controlled shared-scene evaluation targets the original language-grounding question.",
+  "decisive_connection": "Instruction information enters through generated weights, while observations enter the resulting controller. A shared initial scene makes task-dependent behavior empirically testable.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does incomplete language grounding look like in execution?",
+      "visual_design": "Two paired baseline/DISC filmstrips preserve task instructions and scenes; the stove case exposes a missing intermediate subgoal.",
+      "text_relationship": "The caption interprets these failures as observation leakage and motivates architectural separation.",
+      "scope_or_issue": "Observed task errors are consistent with the diagnosis but do not uniquely establish an internal causal mechanism."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are task identity and state processing separated?",
+      "visual_design": "A language encoder feeds initialization and a repeated forward/backward/meta-update block; a separate observation branch enters the generated controller.",
+      "text_relationship": "The caption clarifies that optimization-named blocks are learned feed-forward transformations, not runtime differentiation.",
+      "scope_or_issue": "Full weight generation defines the information path; it does not itself prove weights must vary meaningfully with every instruction."
+    }
+  ],
+  "transferable_lesson": "Align a controlled behavioral test with the proposed information-path intervention, and distinguish architecture from a universal behavioral guarantee.",
+  "limits": "Evaluations cover trained tasks with new configurations and optional demonstration-based adaptation. Comparisons standardize scratch-policy capacity while separately identifying pretrained references. Frozen language encoding remains part of the method; broad no-pretraining language needs that context.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p147.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p147.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p147.pdf",
+  "inventory_title": "DISC: Decoupling Instruction from State-Conditioned Control via Policy Generation",
+  "source_kind": "official proceedings PDF"
+}

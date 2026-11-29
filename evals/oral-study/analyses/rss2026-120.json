@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-120",
+  "title": "A Minimal, Deterministic Approach to Shared Control for Safe Powered Wheelchair Driving",
+  "pdf_sha256": "dd5a1683319d88f75aecb118e15cafce86d9674e77132a92f34858dede610616",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces minimal deterministic wheelchair assistance alongside a longitudinal evaluation protocol, then emphasizes heterogeneous user, interface, task, and session effects rather than a uniform benefit.",
+  "introduction_argument": "The introduction connects mobility access to safe driving, then identifies two gaps: shared control that assumes little about intent and evaluation that captures how assistance reshapes user behavior over time. The method and protocol answer these complementary questions.",
+  "decisive_connection": "A simple instantaneous control representation supports diverse interfaces, but the resulting assistance must still be assessed at the individual and session level.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What environmental information does the reactive controller need?",
+      "visual_design": "Matching eight-sector diagrams map command directions to obstacle-related safety scaling around the wheelchair.",
+      "text_relationship": "Section III.A explains the LUCI thresholds that REACT consumes; the caption credits the underlying SDK illustration.",
+      "scope_or_issue": "This depicts inherited safety preprocessing, not a new perception module."
+    },
+    {
+      "id": "6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Would one visit give the same conclusion about driving behavior?",
+      "visual_design": "Participant columns and metric rows show grouped assistance conditions across three sessions.",
+      "text_relationship": "Section IV defines input bouts; the discussion uses changing counts and durations to motivate repeated evaluation.",
+      "scope_or_issue": "Only three participants have longitudinal panels; bout changes are behavioral proxies rather than direct measures of independence."
+    }
+  ],
+  "transferable_lesson": "When the contribution includes an evaluation protocol, let individual and temporal variability serve as positive evidence for why that protocol is needed.",
+  "limits": "Four end-user case studies support feasibility, not population-level efficacy. One participant could not complete later visits because of seating needs; some interface-incompatible tasks were skipped. Safety also depends on the commercial LUCI layer.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      6,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p120.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p120.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p120.pdf",
+  "inventory_title": "A Minimal, Deterministic Approach to Shared Control for Safe Powered Wheelchair Driving",
+  "source_kind": "official proceedings PDF"
+}

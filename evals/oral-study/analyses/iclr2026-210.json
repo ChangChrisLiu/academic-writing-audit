@@ -1,0 +1,80 @@
+{
+  "id": "iclr2026-210",
+  "title": "Verifying Chain-of-Thought Reasoning via Its Computational Graph",
+  "pdf_sha256": "2e4e7ca19fe644b45cf7b742fd5964aa3f3d111c18b6cddf3f467b33d9aa71c7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract proposes attribution-graph error fingerprints, establishes predictive usefulness and domain specificity, then connects diagnosis to targeted feature interventions.",
+  "introduction_argument": "The Introduction distinguishes detecting errors from explaining failed computation. An execution-trace analogy motivates sparse transcoders and graph features. It explicitly selects ordinary autoregressive CoT as a controlled setting and positions CRV as a scientific instrument rather than an efficient deployed verifier.",
+  "decisive_connection": "The graph converts internal computation into measurable features; intervention is a separate test of whether selected components matter causally.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does a reasoning step become a verifiable object?",
+      "visual_design": "Four stages connect MLP replacement, sparse attribution paths, three feature families, and a correctness classifier.",
+      "text_relationship": "Section 3.2 specifies surrogate replacement, pruning, and feature extraction.",
+      "scope_or_issue": "These are attribution graphs of a modified model, not direct observation of intact latent algorithms."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What observable differences support the fingerprint hypothesis?",
+      "visual_design": "Overlaid correct/incorrect histograms show five features, with significance and effect-size annotations.",
+      "text_relationship": "Section 4.3 interprets distribution differences; adjacent Figure 3 shows substantial projected overlap.",
+      "scope_or_issue": "Statistical differences do not imply perfectly separable steps or causal explanations."
+    }
+  ],
+  "transferable_lesson": "Organize evidence as detection, interpretation, then intervention; each step answers a stronger question and needs its own support.",
+  "limits": "February 2026 author version. One modified Llama model and three tasks delimit evidence; cross-domain transfer is weak. Graph features also include output uncertainty and activation statistics. Intervention evidence is exploratory, not general repair. No full proof, transcoder-fidelity, or appendix audit was performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=CxiNICq0Rr",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.09312v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.09312v2",
+  "author_version_updated": "2026-02-22T05:57:02Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      3,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.09312v2",
+  "inventory_title": "Verifying Chain-of-Thought Reasoning via Its Computational Graph",
+  "source_kind": "author version; accepted final text not verified"
+}

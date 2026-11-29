@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-050",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Distribution shift limits engineering utility; gaps in the original benchmark motivate seven additional landscapes and practical splits. Baseline results then challenge automatic preference for fine-tuned protein language models, followed by a reusable-data commitment.",
+  "introduction_argument": "Benchmark breadth must include both biological functions and the transitions engineers actually face. Moving between starting proteins or mutation positions demands different generalization from predicting additional mutations around one scaffold.",
+  "decisive_connection": "Seven datasets are organized into sixteen splits across five shift types, with training-size-matched random comparisons. Ranking metrics reflect candidate prioritization. Simple supervised models can combine one-hot sequences with pretrained likelihoods, so their success does not imply evolutionary pretraining is useless.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What new engineering situations are represented?",
+      "visual_design": "Three horizontal bands map protein structures, schematic train-to-test transformations, and prediction baselines; solid versus dashed boxes distinguish categories and instances.",
+      "text_relationship": "The overview links biological breadth to split design and evaluation choices.",
+      "scope_or_issue": "These are curated retrospective scenarios, not prospective engineering campaigns."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "When do pretraining and fine-tuning help?",
+      "visual_design": "Three paired-performance scatters use diagonal equality lines, split-type colors, and architecture markers.",
+      "text_relationship": "Separating pretraining, supervision, and ridge comparison exposes different effects hidden by an aggregate ranking.",
+      "scope_or_issue": "Panel C chooses the best fine-tuned model per task; no uncertainty is plotted. Position splits fall below equality after CARP fine-tuning."
+    }
+  ],
+  "transferable_lesson": "Make benchmark splits represent deployment transitions, and retain task-level comparisons when rankings reverse.",
+  "limits": "Figures 2–3 were text/caption-only; appendix visuals unreviewed. PDZ3 tests selected non-additive interactions, and NucB labels are binned. Findings concern evaluated transfer methods, not an established limit of protein language modeling.",
+  "title": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
+  "pdf_sha256": "8a32ea5ce795c0790be7927a5c7698543c53dbf59fbd3be60c9b0bfabff707fb",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/didi26a/didi26a.pdf",
+  "inventory_title": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
+  "source_kind": "official proceedings PDF"
+}

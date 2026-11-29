@@ -1,0 +1,56 @@
+{
+  "id": "iclr2026-054",
+  "title": "Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "end": "Before Section 2 Problem Setup on page 4; includes contributions, related work and notation."
+  },
+  "abstract_progression": "Nonlinear scaling lacks first-principles explanations; anisotropic phase retrieval exposes three phases, with faster initial escape but slower parameter recovery as spectra steepen.",
+  "introduction_argument": "The isotropic two-statistic account fails under power-law spectra. Contrasting learning curves motivates an infinite hierarchy, Duhamel reduction, and separate escape, macroscopic convergence, and spectral-tail analyses.",
+  "decisive_connection": "Low population loss or converged weighted statistics need not imply small parameter MSE: dominant directions can be learned while small-eigenvalue directions remain unresolved.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes with spectral decay?",
+      "visual_design": "Shared log-log MSE curves hold initialization, noise and optimization fixed while colors vary the exponent.",
+      "text_relationship": "The opening observation motivates explaining delayed recovery rather than merely fitting a scaling law.",
+      "scope_or_issue": "Online SGD illustrations differ from the population-gradient theoretical setting."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What happens during an apparent plateau?",
+      "visual_design": "Overlaid correlation, weighted norm and MSE share time; purple vertical markers locate phase boundaries.",
+      "text_relationship": "Internal statistics improve long before parameter error falls, making the three-phase argument visible.",
+      "scope_or_issue": "Separate vertical axes require care; one specified exponent and dimension illustrate the theory."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can greater anisotropy help initially?",
+      "visual_design": "Correlation curves reverse the apparent ordering suggested by MSE convergence.",
+      "text_relationship": "Together with Figure 1, this supplies the title's escape–convergence distinction.",
+      "scope_or_issue": "Illustrative finite-dimensional trajectories do not establish theorem assumptions."
+    }
+  ],
+  "transferable_lesson": "Plot distinct observables when progress at one stage can conceal failure at another; align phase names with measurable transitions.",
+  "limits": "November 2025 preprint; accepted-final identity unverified. All three main figures viewed; appendix visuals and full proofs not audited.",
+  "pdf_sha256": "5d8d12aaa9f0dd091e39c7c281a57847992b53cbb1e610d25512cea2ddc8c54c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2511.18661",
+  "inventory_title": "Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-022",
+  "title": "CoSMo3D: Open-World Promptable 3D Semantic Segmentation through LLM-Guided Canonical Spatial Modeling",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Pose-space brittleness is contrasted with functional canonical roles; aligned data and latent canonical regularization offer external/internal solutions, followed by segmentation claims.",
+  "introduction_argument": "Human spatial interpretation introduces the idea. Prior geometry-language matching establishes promptability but fails when similar shapes have different roles or different shapes share roles. A shared canonical reference resolves that ambiguity; dataset alignment and dual-branch supervision operationalize it before evaluation.",
+  "decisive_connection": "A part's relative functional location can disambiguate semantics that local geometry alone cannot reliably identify.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What information does canonical reasoning add?",
+      "visual_design": "Task examples and performance preview sit above paired lens-localization diagrams contrasting geometry alone with canonical-space context.",
+      "text_relationship": "Makes the introduction's geometry/role distinction concrete.",
+      "scope_or_issue": "Performance preview lacks numerical y-axis labels; human mental rotation remains motivation, not demonstrated model equivalence."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which ambiguities does the method resolve?",
+      "visual_design": "Aligned baseline rows group examples by semantic ambiguity, noise, cross-category synonyms and pose variation.",
+      "text_relationship": "The body interprets each group using the same failure categories raised earlier.",
+      "scope_or_issue": "Red/green boxes emphasize selected errors/successes; no separate ground-truth row is displayed."
+    }
+  ],
+  "transferable_lesson": "Organize qualitative evidence around the specific ambiguities that created the research question, with shared examples and explicit comparison conditions.",
+  "limits": "Complete abstract/Introduction and qualitative-result references read. Figures 2–4,6 caption starts only; supplement uninspected. Arbitrary-pose and open-world language is broader than selected examples and benchmark coverage.",
+  "pdf_sha256": "a9a51230835f61c7eb342f95627e71f3cb3a1eb87bf928af5bdacbeb50e187a1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jin_CoSMo3D_Open-World_Promptable_3D_Semantic_Segmentation_through_LLM-Guided_Canonical_Spatial_CVPR_2026_paper.pdf",
+  "inventory_title": "CoSMo3D: Open-World Promptable 3D Semantic Segmentation through LLM-Guided Canonical Spatial Modeling",
+  "source_kind": "official proceedings PDF"
+}

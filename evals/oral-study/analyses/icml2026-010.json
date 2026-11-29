@@ -1,0 +1,66 @@
+{
+  "id": "icml2026-010",
+  "title": "Any-Order GPT as Masked Diffusion Model: Decoupling Formulation and Architecture",
+  "pdf_sha256": "d047b815722ce5ce7af6e1f978cfd47b9b47d1847ee6dbb93d635ade74d52d35",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "An architectural confound motivates two controlled comparisons, leading to an efficiency result qualified by sampling-dependent perplexity.",
+  "introduction_argument": "Diffusion promises an alternative to autoregression, but causal/full attention changes the comparison. Decoder-only diffusion separates order effects from architecture effects; successive questions address convergence, likelihood, and generation cost.",
+  "decisive_connection": "Any-order autoregression provides the bridge needed to vary formulation while holding architecture fixed, then reverse the control.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What confounds the comparison?",
+      "visual_design": "Three nodes replace a crossed direct comparison with two labeled edges.",
+      "text_relationship": "Establishes experimental logic.",
+      "scope_or_issue": "Conceptual, not evidence."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does order affect convergence?",
+      "visual_design": "Paired validation-loss panels share model colors and training steps.",
+      "text_relationship": "Shows the initial deficit.",
+      "scope_or_issue": "Identical decoder architecture; no uncertainty."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which order properties matter?",
+      "visual_design": "Fixed-order curves precede mixed-training comparisons.",
+      "text_relationship": "Narrows possible explanations.",
+      "scope_or_issue": "Optimization evidence does not establish intrinsic language difficulty."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can context-order ensembles improve likelihood?",
+      "visual_design": "Five dataset panels compare ensemble curves against horizontal SEDD references.",
+      "text_relationship": "Tests order-dependent conditionals.",
+      "scope_or_issue": "Extra evaluations; different vertical scales."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does caching yield practical speed?",
+      "visual_design": "Log-scaled runtime curves align generation steps; neighboring table varies sampling.",
+      "text_relationship": "Connects complexity to measurement.",
+      "scope_or_issue": "Fixed generation order, length, and batch."
+    }
+  ],
+  "transferable_lesson": "Make a confound the organizing question, then attach each conclusion to the factor actually controlled.",
+  "limits": "Full Abstract/Introduction and main pages 1–9 read; all main figures viewed. Appendix architecture/proofs unreviewed. Tests reach 350M parameters. Quality matching requires annealing; generation perplexity is not downstream utility.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xue26k/xue26k.pdf",
+  "inventory_title": "Any-Order GPT as Masked Diffusion Model: Decoupling Formulation and Architecture",
+  "source_kind": "official proceedings PDF"
+}

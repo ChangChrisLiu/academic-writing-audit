@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-052",
+  "title": "SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation",
+  "pdf_sha256": "d5377e0b7d3ff995d3faab94d9859ffcc09893420e64a9bc01b011362cea2699",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from navigation requirements to intermittent semantic predictions, then proposes object association, existence updates, and a queryable spatiotemporal graph.",
+  "introduction_argument": "Concrete instructions involving relative position and previous object locations establish why a current semantic map is insufficient. The gap is consistent online memory across observations, motion, disappearance, and reappearance, rather than another detector.",
+  "decisive_connection": "Object identity and historical state connect perception outputs to the queries a navigation system actually needs.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which kinds of change must memory preserve?",
+      "visual_design": "Orange before and cyan after reconstructions share a central scene and lettered callouts; paired insets show people moving and objects appearing or disappearing.",
+      "text_relationship": "The caption distinguishes short-lived motion from longer environmental changes, matching the Introduction’s memory argument.",
+      "scope_or_issue": "Illustrative cases do not measure temporal association reliability."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does an updated map distinguish persistence from change?",
+      "visual_design": "Six cases align RGB detections, reconstructed geometry, and object graphs before and after changes; IDs and removed-object annotations expose state updates.",
+      "text_relationship": "The experiment discussion links these examples to a controlled sequence of three additions and three removals.",
+      "scope_or_issue": "The body initially reverses the top-row description before describing appearances correctly; the caption and panels are clearer."
+    }
+  ],
+  "transferable_lesson": "Choose examples that expose the representation’s promised invariants: stable identities and explicit changes are more informative here than visually attractive reconstruction alone.",
+  "limits": "Architecture Figure 2 was read through its caption only. Navigation examples and later figures were not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p052.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p052.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p052.pdf",
+  "inventory_title": "SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation",
+  "source_kind": "official proceedings PDF"
+}

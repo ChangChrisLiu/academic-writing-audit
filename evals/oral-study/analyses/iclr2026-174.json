@@ -1,0 +1,81 @@
+{
+  "id": "iclr2026-174",
+  "title": "Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People",
+  "pdf_sha256": "f89e14b0f5a325da995b660208eff0a46d9a84bcc8bf15052d85d593f829b66d",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A controlled question-and-action game reveals information-seeking weaknesses; Bayesian-inspired inference improves answering, question utility, and targeting, with a second-game replication.",
+  "introduction_argument": "The opening distinguishes answering existing questions from choosing useful questions under resource limits. Collaborative Battleship makes answering, exploration, action selection, and their timing separately measurable against human behavior and explicit belief-based strategies.",
+  "decisive_connection": "The result panels show why better questions alone are insufficient: information must affect move selection and be acquired at useful moments.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does each agent know and decide?",
+      "visual_design": "Captain and Spotter flank a partially revealed board, with separate belief/action and code-answer reasoning insets.",
+      "text_relationship": "The caption and task definition specify asymmetric information and yes/no communication, making the subsequent Bayesian model interpretable.",
+      "scope_or_issue": "The pictured board is conceptual; model evaluation uses serialized arrays rather than visual perception."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which part of rational information seeking improves gameplay?",
+      "visual_design": "Strategy-wise F1 distributions, question-sampling EIG curves, and temporal question densities share agent colors.",
+      "text_relationship": "The body explicitly separates improved question quality from targeting gains and improved question timing.",
+      "scope_or_issue": "Question counts remain different; QMD is not evaluated for GPT-5. Figure 5 additionally shows Guess Who performance."
+    }
+  ],
+  "transferable_lesson": "Organize evidence around distinct decisions within an agent loop so a component-level gain is not mistaken for an end-to-end gain.",
+  "limits": "March 2026 PDF matches inventory author order despite candidate-metadata ordering difference. Win rates are post-hoc board-matched comparisons; Captains share a GPT-5 Spotter. The resource-rational policies are myopic and rely on a tractable simulator, not general optimality.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=EQhUvWH78U",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.20886v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.20886v2",
+  "author_version_updated": "2026-03-06T18:00:11Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "5"
+    ],
+    "visually_inspected_pages": [
+      2,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5"
+  ],
+  "source_identity_note": "PDF author order matches official inventory; arXiv candidate metadata reverses final two authors. Abstract targeting-gain range differs from Introduction/Section 4.3 values; analysis relies on section-specific interpretation.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.20886v2",
+  "inventory_title": "Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People",
+  "source_kind": "author version; accepted final text not verified"
+}

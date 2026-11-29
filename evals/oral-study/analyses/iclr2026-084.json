@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-084",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Finite Koopman approximation becomes a representation problem. The abstract links compactness and predictive diversity to information bottlenecks, identifies collapse under excessive simplification, and introduces entropy regularization before empirical validation.",
+  "introduction_argument": "The opening explains nonlinear dynamics through linear evolution of observables. Finite representations then create three linked demands: temporal coherence, predictive sufficiency, and linear structural consistency. A comparison with ordinary latent models establishes why reconstruction alone is inadequate. The contributions promise an information-based account and a practical loss implementing those demands.",
+  "decisive_connection": "Retaining predictable modes can concentrate variance in too few directions. Covariance entropy supplies a complementary pressure to preserve effective dimension; the pendulum ablation makes this proposed tension inspectable.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do the information terms shape the latent dynamics?",
+      "visual_design": "Architecture, spectral decomposition, and schematic water-filled bars connect three levels of explanation.",
+      "text_relationship": "The neighboring proposition gives meanings to the colored information components.",
+      "scope_or_issue": "Allocated bars illustrate a mechanism, not measured spectral quantities."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Do the principles improve prediction and preserve latent structure?",
+      "visual_design": "Four matched rollout-error panels precede six coefficient-labeled, angle-colored manifolds.",
+      "text_relationship": "Prediction curves support utility; ablations connect individual penalties to geometric failure modes.",
+      "scope_or_issue": "Manifold appearance alone does not establish topology; shaded uncertainty is not defined in Figure 5's caption."
+    }
+  ],
+  "transferable_lesson": "Use a concrete failure mode to connect an abstract regularizer to an observable change.",
+  "limits": "Complete opening and main text through page 10 read. Figures 2–4 caption/body only; appendix proofs and controls unverified. Quantitative prediction improvements are consistent with, but do not independently validate, the stated information bounds.",
+  "title": "Information Shapes Koopman Representation",
+  "pdf_sha256": "a39d888897adc06f6dd13c920bac8e575d32295012409266a65b736728348e4b",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.13025v2",
+    "author_version_url": "https://arxiv.org/abs/2510.13025v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.13025v2",
+  "inventory_title": "Information Shapes Koopman Representation",
+  "source_kind": "author version; accepted final text not verified"
+}

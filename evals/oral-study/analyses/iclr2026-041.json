@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-041",
+  "title": "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning",
+  "abstract_intro_pages": {
+    "abstract": [
+      2
+    ],
+    "introduction": [
+      2,
+      3
+    ],
+    "end": "Before Section 2 Related Work on page 3."
+  },
+  "abstract_progression": "Fragmented video editing motivates unified tokens and attention, diverse mixed training data, a new benchmark, and claimed transfer across editing tasks.",
+  "introduction_argument": "Two obstacles organize the proposal: specialized architectures restrict conditioning, while scarce video edits restrict learning. Interleaved inputs and four-dimensional positions address representation; generated video edits and image data address supervision.",
+  "decisive_connection": "Ablations link data mixtures to instruction scores, although the full mixture does not maximize every temporal metric. This evidence carries the emergence claim more directly than the teaser.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which editing behaviors coexist?",
+      "visual_design": "Orange video strips pair originals with labeled modifications; a blue image row extends the same vocabulary.",
+      "text_relationship": "Concrete outputs establish the breadth promised before the abstract.",
+      "scope_or_issue": "Selected stills cannot establish motion consistency or frequency of success."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What makes inputs share one model?",
+      "visual_design": "Colored clean/noisy tokens converge into full attention; an inset separates sequence, time, and spatial positions.",
+      "text_relationship": "Exposes the representation mechanism described in the method.",
+      "scope_or_issue": "The schematic alone cannot demonstrate effective transfer."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are heterogeneous requests serialized?",
+      "visual_design": "A dialogue aligns utterances and images with token segments; smaller examples vary conditioning.",
+      "text_relationship": "Makes interleaving operational rather than merely named.",
+      "scope_or_issue": "Arbitrary duration remains limited by resource scaling."
+    }
+  ],
+  "transferable_lesson": "Connect each claimed unification benefit to its distinct architectural or data intervention, then separate examples from supporting comparisons.",
+  "limits": "Figures 4–10 caption-only. April 2026 author version; accepted-final equivalence unverified. Static PDF inspection excludes video playback.",
+  "pdf_sha256": "e12cfba99096eaae458e8f0e3c585ecce71bc2a8bd4e4bba01ed8797732b338b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.20360v3",
+  "inventory_title": "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

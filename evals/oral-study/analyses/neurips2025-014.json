@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-014",
+  "title": "Adjoint Schrödinger Bridge Sampler",
+  "pdf_sha256": "3e89fb33bf9a55e633d2a163ac264edc1e8f166e77d09aacb8b8a343f382ce88",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Energy-only targets make scalable matching difficult. Existing efficient samplers restrict source distributions; ASBS combines matching with flexible priors through a bridge formulation, convergence result and sampling experiments.",
+  "introduction_argument": "The target definition explains why ordinary generative objectives are unavailable. Adjoint sampling removes target-sample estimation but imposes a restrictive condition. The remaining obstacle is therefore source flexibility without losing scalable matching, motivating alternating drift and corrector objectives.",
+  "decisive_connection": "Relaxing a useful assumption introduces a specific bias; the corrector addresses that bias while retaining the computational advantage.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What happens when the old restriction is relaxed naively?",
+      "visual_design": "Three matched trajectory/density columns contrast noisy memoryless transport, biased unrestricted transport and corrected transport.",
+      "text_relationship": "Makes the restriction’s computational price and the new bias visible.",
+      "scope_or_issue": "A toy comparison does not itself establish the caption’s universal claim."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does correction change successive sampling stages?",
+      "visual_design": "Samples above vector fields are connected by alternating update arrows across stages.",
+      "text_relationship": "Links each optimization block to its effect on the next distribution.",
+      "scope_or_issue": "Illustrative convergence is distinct from the theorem, which assumes matching stages reach critical points."
+    }
+  ],
+  "transferable_lesson": "Identify what an existing simplifying assumption buys and what breaks when removing it; design the figure around that tradeoff before introducing update details.",
+  "limits": "Full Abstract/Introduction pages1–3 and algorithm/theorem statements read; Figures1–2 viewed. Proofs and molecular-result figures not fully checked. Reported convergence is conditional, not a finite-training guarantee.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/174692c52dc84fad2b2e99dd8637ce6a-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Adjoint Schrödinger Bridge Sampler",
+  "source_kind": "official proceedings PDF"
+}

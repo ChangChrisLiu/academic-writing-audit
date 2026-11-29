@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-085",
+  "title": "More effort is needed to protect pedestrian privacy in the era of AI",
+  "pdf_sha256": "9e803028f38a1dc2c0d4eeba970b44cc7d76815c4d95c5a9c21ccf5def81cd26",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Public-space data collection motivates privacy risk, a privacy/utility tension and a community call to action. Eight sentences repeat broad concern and urgency; a sharper ending could state the specific research commitment rather than another warning. As a position paper it needs no fabricated experimental-result sentence.",
+  "introduction_argument": "Sensor collection narrows to visible identity in existing datasets, non-facial identifying cues and task-dependent utility. The boxed position is clear but generic, and repeated calls for more effort obscure the strongest problem: protecting identity while preserving precisely defined task information.",
+  "decisive_connection": "Hiding a face does not remove every identifying signal, while removing all personal variation can damage a downstream task; the threat model and utility target must therefore be specified together.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does the motivating exposure occur?",
+      "visual_design": "Six labeled dataset examples span vision applications.",
+      "text_relationship": "Makes the public-data concern concrete.",
+      "scope_or_issue": "Visible appearance alone does not establish consent status, legal violation, population prevalence or successful identity recovery."
+    },
+    {
+      "id": "Table 1 and Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which anonymization settings differ?",
+      "visual_design": "Method-attribute table accompanies blurred scenes and high-resolution face swaps.",
+      "text_relationship": "Links available techniques to input-quality and task constraints.",
+      "scope_or_issue": "NA is unavailable information, not failure; examples are not a controlled low-resolution comparison."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What does temporal inconsistency look like?",
+      "visual_design": "A consecutive-frame strip exposes changing generated appearance.",
+      "text_relationship": "Illustrates the video-specific limitation.",
+      "scope_or_issue": "The strip does not quantify downstream task degradation or establish attack success."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What research direction is advocated?",
+      "visual_design": "Face, body and gait protection form an arrow-linked cartoon.",
+      "text_relationship": "Summarizes an agenda rather than an implemented pipeline.",
+      "scope_or_issue": "Skeleton overlay does not itself anonymize gait; the caption should identify this as a proposed direction, not an inevitable measured progression."
+    }
+  ],
+  "transferable_lesson": "For position papers, connect a concrete failure mode to a specific actor/action and an explicit tradeoff. Distinguish agenda diagrams from working methods and illustrative privacy concerns from demonstrated reidentification or legal findings.",
+  "limits": "Complete abstract/introduction pp.1–2, technical/alternative-view discussion pp.3–8 and benchmark-direction passage p.9 read; Figures 1–4 and Table 1 viewed. Original dataset consent, privacy attacks, legal statements and cited method performance not independently verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1bd54ea731f963008675ba5daed25ca4-Paper-Position_Paper_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "More effort is needed to protect pedestrian privacy in the era of AI",
+  "source_kind": "official proceedings PDF"
+}

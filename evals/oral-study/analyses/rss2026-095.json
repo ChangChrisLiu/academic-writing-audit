@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-095",
+  "title": "RoboVista: Evaluating Vision Language Models for Diverse Robot Applications",
+  "pdf_sha256": "fb1cc48032c2587af2712d6f00a88864e61c755565fa05bc38588af98c9001c4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links diverse applications to spatially grounded modular decisions, argues that trajectory-derived benchmarks miss that structure, introduces a construction framework and expert dataset, then reports model gaps and complementary physical validation.",
+  "introduction_argument": "The introduction makes the need concrete with a gasket-seating decision. It explains why modular robot systems supply evaluation opportunities beyond end-to-end demonstrations, then distinguishes the RQA interface, curated RoboVista instances, and experiments testing their relevance to execution.",
+  "decisive_connection": "A robot module’s constrained decision can become a visually answerable question while retaining embodiment and task meaning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which challenges does application diversity introduce?",
+      "visual_design": "Three grouped galleries organize embodiments, deformable/cluttered scenes, and extended context.",
+      "text_relationship": "The opening example and caption explain why these images are reasoning demands rather than a list of domains.",
+      "scope_or_issue": "Representative coverage does not quantify competence."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are unlike robot pipelines converted into comparable questions?",
+      "visual_design": "Two domain rows share four module columns; each cell aligns an observation with question, choices, and rationale.",
+      "text_relationship": "Sections III-C/D explain the state/output/constraint mapping and expert checks that make these examples legitimate.",
+      "scope_or_issue": "The examples illustrate construction, including binary choices; the released benchmark is described as five-option multiple choice."
+    }
+  ],
+  "transferable_lesson": "For a benchmark built through abstraction, show two concrete instantiations with aligned components so readers can inspect what is preserved during conversion.",
+  "limits": "Selected visual review covers construction, not all result figures. Physical validation addresses specific alignment and knot-tying tasks; broad deployment competence does not follow from VQA accuracy alone.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p095.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p095.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p095.pdf",
+  "inventory_title": "RoboVista: Evaluating Vision Language Models for Diverse Robot Applications",
+  "source_kind": "official proceedings PDF"
+}

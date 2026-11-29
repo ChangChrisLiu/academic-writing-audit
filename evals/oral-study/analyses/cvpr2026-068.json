@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-068",
+  "title": "MeshSplatting: Differentiable Rendering with Opaque Meshes",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related work."
+  },
+  "abstract_progression": "Frames Gaussian/graphics incompatibility, proposes joint mesh geometry/appearance optimization, identifies connectivity and surface refinement, and reports visual quality plus training-resource improvements.",
+  "introduction_argument": "Engine modification and post-hoc conversion both impose costs. Direct opaque-mesh optimization is difficult; transparent triangle soups remain incompatible. Connectivity-aware optimization and an opacity schedule target the representation required by downstream graphics.",
+  "decisive_connection": "Optimizing for the final renderer's opaque, connected representation avoids the quality gap created by training one representation and deploying another. Geometry quality must still be checked separately from rendered appearance.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does native mesh compatibility enable?",
+      "visual_design": "One garden scene appears as a game-engine rendering, interaction, walkthrough, ray-tracing example and extracted mesh.",
+      "text_relationship": "Turns compatibility into concrete downstream uses rather than another image-quality score.",
+      "scope_or_issue": "Static screenshots illustrate support; they do not validate dynamics, collision fidelity or reported frame rate."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can good-looking renders hide poor geometry?",
+      "visual_design": "Matched gray table-and-pot meshes compare absent, partial, baseline and stronger regularization.",
+      "text_relationship": "Reveals geometric roughness and smoothness trade-offs obscured by photometric metrics.",
+      "scope_or_issue": "The caption discusses appearance loss, but this panel primarily exposes geometry; the accompanying ablation table supports the metric trade-off."
+    }
+  ],
+  "transferable_lesson": "Match evidence to the promised downstream representation, and show geometry independently when appearance can conceal failure.",
+  "limits": "Figures 2–6 caption starts only; Figure 3 caption/body read more fully. Training begins semi-transparent and disconnected before triangulation/refinement. Connected does not mean universally manifold or one component; isolated triangles remain. PDF syntax warnings did not prevent legible renders. Videos/supplement unviewed.",
+  "pdf_sha256": "e57d456edd534eeee5e2c45540039df304bffda9fa29384e9b8221c996385d87",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Held_MeshSplatting_Differentiable_Rendering_with_Opaque_Meshes_CVPR_2026_paper.pdf",
+  "inventory_title": "MeshSplatting: Differentiable Rendering with Opaque Meshes",
+  "source_kind": "official proceedings PDF"
+}

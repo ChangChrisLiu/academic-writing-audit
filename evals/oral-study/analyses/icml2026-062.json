@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-062",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Scarce manually labeled scenes constrain spatial supervision. An automated video-to-geometry-and-semantics pipeline produces a multimodal dataset, with annotation-quality and downstream fine-tuning evaluations supporting its utility.",
+  "introduction_argument": "Generating more questions from existing scans does not expand scene coverage. The introduction instead composes reconstruction, segmentation, and language tools into an annotation engine, then separates evaluating that engine from testing whether its outputs improve VLMs.",
+  "decisive_connection": "Multi-view geometry supports reliable lifting of image masks; shared category memory and scene-level merging preserve object identity. Confidence filtering and agent verification trade precision against recall before captions and templated spatial questions are generated. Evaluation uses newly human-annotated objects in ten scenes per source, distinct from automated dataset production.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does holistic supervision contain?",
+      "visual_design": "A central pyramid connects six output types, example questions, dataset composition, and performance bars.",
+      "text_relationship": "It links annotation breadth to downstream learning.",
+      "scope_or_issue": "Dense examples and headline gains require checking metric and benchmark identities."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do component predictions become scene annotations?",
+      "visual_design": "Three stages show geometry, per-frame label memory, merging, threshold decisions, and agent tools before fine-tuning.",
+      "text_relationship": "The diagram exposes where consistency and verification enter.",
+      "scope_or_issue": "Automatic does not imply inexpensive per-scene optimization."
+    },
+    {
+      "id": "Figure 4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why can lifting fail?",
+      "visual_design": "Mask erosion and mesh-guided depth filtering precede box extraction.",
+      "text_relationship": "It assigns separate operations to boundary errors and floaters.",
+      "scope_or_issue": "Selected clean geometry does not certify every annotation."
+    }
+  ],
+  "transferable_lesson": "Evaluate annotation production separately from the usefulness of resulting supervision.",
+  "limits": "Other figures were text/caption-only; appendices unreviewed. Caption claims a 7.9-point MMSI gain, whereas Table 3 reports 31.1 to 32.6; counts also vary across sections.",
+  "title": "Holi-Spatial: Evolving Video Streams into Holistic 3D Spatial Intelligence",
+  "pdf_sha256": "38fe63d1f6d209f523e19388d20b539a25ac028b002889fd757e2e1478161d17",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26o/gao26o.pdf",
+  "inventory_title": "Holi-Spatial: Evolving Video Streams into Holistic 3D Spatial Intelligence",
+  "source_kind": "official proceedings PDF"
+}

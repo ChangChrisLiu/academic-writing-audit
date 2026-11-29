@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-177",
+  "title": "Relaxation-Aware Multimodal Sensing of Soft Gripper Driven by Structure-Perception-Learning",
+  "pdf_sha256": "fd690ed64e10f8dfeb2853f25c959274e81e2d8ccec1a01d63c79b03ea55cd50",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract makes sustained force, rather than initial grasp acquisition, the problem. It integrates thermally tunable structure, visual/thermal sensing and relaxation-aware force estimation, ending with a controlled holding result.",
+  "introduction_argument": "The Introduction explains why compliance helps contact but weakens holding, why stiffness switching alone cannot remove viscoelastic decay, and why instantaneous deformation-to-force inference drifts. This chain motivates temporal compensation alongside the hardware.",
+  "decisive_connection": "A reduced Maxwell-style model separates instantaneous force from temperature-dependent relaxation; learned magnitude/time parameters turn sensed geometry and temperature into holding-phase feedback.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do structure, sensing and regulation contribute?",
+      "visual_design": "Octopus inspiration, a control/perception loop and gripper hardware form three columns around stable holding.",
+      "text_relationship": "The caption assigns bending/adhesion to mechanics and force regulation to the integrated system.",
+      "scope_or_issue": "Biological analogies organize the design; the figure does not quantify human-like performance."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does force remain correct when geometry alone is misleading?",
+      "visual_design": "A force-sensing sphere is paired with three estimated/true force traces, estimation error and target-error distributions.",
+      "text_relationship": "Sections IV-C and the caption separate fixed aperture, instantaneous-only feedback and relaxation compensation.",
+      "scope_or_issue": "The quantitative interval is 100–280 seconds; target-force MAE differs from estimation error, and panel f labels medians rather than means."
+    }
+  ],
+  "transferable_lesson": "Build the comparison around the failure that persists after the obvious solution: regulating an inaccurate instantaneous force estimate can still let true holding force decay.",
+  "limits": "The 0.066 N target error is a holding-task endpoint, not the general force estimator’s 0.651 N test MAE. Timing is processing latency; RGB and thermal measurements update at approximately 30 and 1 Hz. Relaxation training uses fixed-contact sequences and a reduced dominant-mode model.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p177.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p177.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p177.pdf",
+  "inventory_title": "Relaxation-Aware Multimodal Sensing of Soft Gripper Driven by Structure-Perception-Learning",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-021",
+  "title": "Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Methodology"
+  },
+  "abstract_progression": "Graph clustering needs useful representations, but local propagation misses global relations and noisy features impair compactness. Dual-view filtering, low-rank reconstruction and consistency learning address these two limitations before benchmark results close the argument.",
+  "introduction_argument": "Applications establish the task, traditional methods motivate learned representations, and recent GNN approaches set up two explicit deficiencies. The proposed components follow those deficiencies in order, making global context and redundancy reduction separate requirements rather than an undifferentiated performance claim.",
+  "decisive_connection": "A common low-rank reconstruction brings local and diffusion-derived views into a shared representation; matching node-to-anchor similarity distributions then transfers relational information between them.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do compactness and consistency interact?",
+      "visual_design": "Parallel green/yellow view branches enter an EM/reconstruction block, then corresponding anchor neighborhoods produce distributions feeding one loss.",
+      "text_relationship": "The method expands the three diagram stages and defines the residual route needed for gradients.",
+      "scope_or_issue": "The schematic does not show the residual addition clearly. Low rank and retained raw features do not guarantee complete noise removal."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which components contribute to clustering performance?",
+      "visual_design": "Four dataset panels group six variants by four metrics using repeated colors and legends.",
+      "text_relationship": "Explicit variant definitions enable paired compactness comparisons; the adjacent loss table examines consistency separately.",
+      "scope_or_issue": "Truncated vertical baselines amplify differences; no uncertainty appears in bars. Combined-view comparisons change more than a single operation."
+    }
+  ],
+  "transferable_lesson": "Map each diagnosed limitation to an operation and an identifiable comparison, keeping mechanism claims narrower than aggregate gains.",
+  "limits": "Figures 3–7 caption-only; Table 2 visually inspected. Appendix proofs unaudited. October 2026 conference-marked preprint; accepted-final equivalence unverified.",
+  "pdf_sha256": "58a459196f4b5b00fc531380fa2c67de3b44763b31e9ce7d590a2b3b6f3b5263",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2610.11506",
+  "inventory_title": "Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering",
+  "source_kind": "author version; accepted final text not verified"
+}

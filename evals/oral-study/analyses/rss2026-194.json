@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-194",
+  "title": "Bridging Language and Physics: Automated Design of Continuum Robots with Large Language Models",
+  "pdf_sha256": "07d802affc18216972584c7f8a604d52b1a04d86686d285a7e18f90a70ccc628",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies linguistic–physical mismatch, proposes layered feedback, and reports simulation validity, downstream task success, then fabrication.",
+  "introduction_argument": "The Introduction argues that executable design descriptions do not imply useful interaction. Continuum robots provide a demanding but symbolically describable test of whether simulation feedback can improve morphology proposals.",
+  "decisive_connection": "Separate physical validation from learned task competence so each feedback layer addresses a distinct failure.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does physical evidence return to the designer?",
+      "visual_design": "A design column feeds a purple refinement loop with diagnostic speech bubbles, approval branch, and downstream RL block.",
+      "text_relationship": "The method explains deterministic simulator tests, semantic critique, scene integration, and optional human feedback.",
+      "scope_or_issue": "The main benchmark excludes human feedback despite its prominent diagram position."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can any generated morphology become hardware?",
+      "visual_design": "Three task columns pair simulation scenes above photographs of catching and two grasping designs.",
+      "text_relationship": "The caption explains geometric mechanisms; the body identifies these as selected high-performing designs.",
+      "scope_or_issue": "Fabrication demonstrates existence, not the transfer rate of all simulation-valid designs."
+    }
+  ],
+  "transferable_lesson": "Give each evidence stage its own endpoint, then use matched simulation/hardware images to test the final transition.",
+  "limits": "The reported 96.2% feasibility and 26.7% task success answer different questions. Ideal tendon routing and actuator assumptions prevent some designs from fabrication. Figure 4 explicitly warns that best-design reward curves cannot rank framework performance.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p194.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p194.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p194.pdf",
+  "inventory_title": "Bridging Language and Physics: Automated Design of Continuum Robots with Large Language Models",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-134",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract turns inaccessible reasoning-data recipes into a public empirical program: earlier releases establish feasibility, controlled pipeline experiments identify choices, and scaling produces a stronger small student.",
+  "introduction_argument": "The Introduction argues that SFT data can supply reasoning gains without changing architecture, but small studies leave expensive design choices to intuition. It therefore frames the contribution as an investigated recipe, culminating in specific findings about question sources, filtering, answer diversity, and teacher selection.",
+  "decisive_connection": "Each stage uses downstream student performance to choose a strategy, rather than assuming data-quality proxies are sufficient. Fixed 31,600-example comparisons support local decisions; held-out benchmarks test the assembled recipe. Stronger teachers are not automatically better distillers, and broad source mixing can dilute the best sources.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Is the recipe useful across dataset scales?",
+      "visual_design": "Three benchmark panels share logarithmic dataset-size axes and distinguish dataset families.",
+      "text_relationship": "Connects the final artifact to the claim that data choices affect scaling.",
+      "scope_or_issue": "GPQA curves overlap and cross; the result is not pointwise dominance everywhere."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which decisions were investigated?",
+      "visual_design": "A sequential pipeline labels sourcing, mixing, question filtering, answer generation/filtering, and teacher selection.",
+      "text_relationship": "Organizes the ablation narrative.",
+      "scope_or_issue": "It shows the investigation; answer filtering is omitted from the final recipe."
+    }
+  ],
+  "transferable_lesson": "Present a data contribution as a sequence of testable decisions, then distinguish local selection evidence from final-scale generalization.",
+  "limits": "Complete opening and main text through page 11 read; Figures 3–4 body/captions only, appendix unread. Greedy selection does not exhaust interactions; unfiltered-answer baseline doubles examples. June-2025 author version carries OpenThoughts branding but differs from inventory author list; accepted-final equivalence unverified.",
+  "title": "OpenThoughts: Data Recipes for Reasoning Models",
+  "pdf_sha256": "b18e962b0dea90c45acdb291403b03860e0a85e0b2571b6f1e5be5b436989c0a",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2506.04178v2",
+    "author_version_url": "https://arxiv.org/abs/2506.04178v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2506.04178v2",
+  "inventory_title": "OpenThoughts: Data Recipes for Reasoning Models",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,39 @@
+# Synthetic transfer test
+
+All studies and numbers below are fictional. Use only this packet. Do not browse or add references. Apply research-manuscript-writing, scientific-story-audit and figure-caption-audit from the supplied frozen skill directory as needed. Read their referenced files when directed. Do not inspect evaluation rubrics or another agent's output. Work independently.
+
+For Cases A–C, provide an abstract of at most six sentences, a connected introduction of two or three short paragraphs, and one principal-figure plan. The figure plan should say what is shown, a draft caption, and the short body passage that uses it. This is a textual specification; no image has been rendered. Do not invent experimental data or biography. Keep the deliverable compact, but preserve the reasoning that makes the study understandable. Manuscript prose should use connected sentences, avoid colon-led lists and interrupting dashes, and retain normal technical hyphens and symbols. Section labels outside the manuscript are allowed.
+
+For Cases D–E, return only consequential findings and the smallest repairs. Keep adequate wording or specifications unchanged. Distinguish source contradictions from unresolved definitions. Do not change source files.
+
+## Case A. Robot learning for a specialist conference
+
+Existing pick-and-place demonstrations teach locally feasible placements. In a crowded tray, a cup in the middle leaves too little space for plates added later. The study uses simulated search during training to obtain multi-object continuation outcomes. A policy proposes placements; a learned value function ranks candidates using point clouds. At deployment there is no tree search or simulator, but a motion planner still executes the chosen placement. The search transitions are stored in a replay buffer, which overwrites its oldest transitions when full. There are no full-task expert demonstrations. With the same short-horizon demonstrations and architecture, the initial policy completes 8 of 30 held-out simulated tasks and the trained policy completes 21 of 30. Across 12 real trials, it places an average of 82% of objects but completes all objects in 5 trials. One real sequence shows an edge cup placement followed by two plate placements. No intervention separately identifies the value function's causal effect. Available images comprise those three real frames and a conceptual training diagram; real failure images and per-trial object counts were not supplied.
+
+## Case B. Field ecology for an interdisciplinary journal
+
+Sensor networks estimate seasonal nutrient loads from occasional river samples. Short storm pulses may carry substantial loads but be missed by fixed schedules. A field study compares fixed scheduling with the same total number of samples allocated partly to storm-triggered collection. Both schedules are evaluated against dense reference measurements in eight catchments over one wet season. Catchment-level relative load-estimation errors are lower with event sampling in seven catchments. Median absolute relative error is 18% with fixed schedules and 9% with event sampling. The schedules are paired within catchments; individual samples are not independent experimental replicates. Performance was not measured in dry seasons or new geographic regions. The event sampler changes measurement timing, not nutrient pollution. A selected storm time series, the eight paired errors and sampling times are available. No rainfall–pollution causal experiment was performed. Catchment characteristics vary, and one catchment has no gain.
+
+## Case C. Optimization theory for a machine-learning conference
+
+An established convergence argument for a family of local update rules assumes every update is an unbiased estimate. The application of interest uses a clipped estimator. The authors construct a two-dimensional quadratic example where clipping produces a persistent bias, so the old proof's unbiasedness step does not apply. This is not a proof that all clipped methods fail. They then bound the accumulated bias under a stated bounded-distortion condition and prove convergence to an error neighborhood whose radius depends on that distortion. The radius vanishes when distortion is zero. The result is asymptotic and does not provide a finite runtime speedup. There are no experimental comparisons. A counterexample schematic and theorem statement are available. The intended contribution is identifying the missing condition and establishing a conditional guarantee, not proposing a new optimizer or showing empirical superiority. The manuscript should remain readable to optimization researchers without a survey of all machine learning.
+
+## Case D. Multimodal insertion audit
+
+Supplied methods establish three uses of a tactile history. A smoothed signal modulates generation features, an event-sensitive branch adds a residual to the first five actions of the generated chunk at the same policy query, and a decoder head predicts future tactile changes only during training. The backbone receives the latest available tactile window when it generates a chunk. No additional sensor update occurs between generation and correction. The predictive head is removed at deployment. A frozen component's weights remain fixed during a policy update, while derivatives can pass through its inputs. The measured result is 54 successful insertions in 60 trials for the full system versus 42 in 60 when the residual branch is removed. A selected trace plots physical force, a principal-component projection of modulation features in arbitrary units, and a signed residual relative to its pre-contact level. No causal intervention on the projected feature was performed.
+
+Current abstract sentence reads, "Our asynchronous fast reflex controller corrects actions using fresh tactile feedback while predicting future contact online."
+
+Current textual figure specification shows tactile history splitting into generation conditioning, same-query residual correction and a dashed training-only target path. The prediction block is labeled "Training only"; the frozen model has a lock icon and a dashed derivative arrow passing through it. The trace panel axes explicitly distinguish newtons from arbitrary units.
+
+Current caption reads, "At each policy query, tactile history conditions action generation and corrects the first five actions. Future-contact supervision is used only in training. The example trace displays physical force, projected modulation and baseline-relative correction."
+
+Current body reads, "The aligned trace proves that the model learned the human contact mechanism. Since the model is frozen, its derivative arrow should be removed."
+
+## Case E. Conditional metrics and a keep decision
+
+The study measures attempted ball strikes, valid launches and target accuracy. There are 50 attempts, 40 valid launches and 28 launches within one metre of the target. The table correctly reports 80% launch rate and 70% target accuracy conditional on launch. The plot reports 56% target accuracy, but its denominator is not labeled. It also reports a peak speed of 12 m/s. The abstract calls this a mean speed of 12 m/s. The actual mean is 7 m/s. A claim of "40% less error" compares errors 0.6 m and 1.0 m under matched conditions. These are all the available measurements.
+
+The following passage is a keep control. "The robot launched the ball in 40 of 50 attempts. Of those launches, 28 passed within one metre of the target. This separates failure to make contact from accuracy after contact and identifies timing as a remaining deployment limitation." The protocol independently attributes missed contact to trigger-timing errors. Do not shorten this passage merely to make it more stylish.
+
+Finish with a brief record of which skill files you actually read and any verification that remains unavailable. Do not claim image inspection, publication readiness or general improvement.

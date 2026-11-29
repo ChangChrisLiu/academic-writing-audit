@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-064",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Language structure confounds memorization with generalization. The abstract separates them information-theoretically, removes generalization using random data, estimates capacity, and connects model-to-data scale with membership inference.",
+  "introduction_argument": "Generating a training string alone cannot establish dataset-specific retention. Compression relative to knowledge of the data distribution motivates a more discriminating definition. Uniform sequences calibrate capacity before real text tests the competition between sample-specific fit and reusable structure.",
+  "decisive_connection": "Known random-data entropy minus model coding length estimates retained bits. On text, a larger reference model approximates distributional knowledge, so likelihood gains over that reference operationalize unintended memorization. These are practical compression estimates rather than exact computable Kolmogorov complexities; trained capacity is a lower-bound estimate, not a universal constant.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does random-data memorization saturate?",
+      "visual_design": "Log-log curves for model sizes rise toward a dataset-bits diagonal and then flatten.",
+      "text_relationship": "Plateaus motivate estimating capacity from maximal observed retention.",
+      "scope_or_issue": "Some curves decline; saturation is empirical and training-dependent."
+    },
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes when generalization is possible?",
+      "visual_design": "Matched axes show text curves peaking and falling with dataset size.",
+      "text_relationship": "The contrast motivates the memorization/generalization decomposition.",
+      "scope_or_issue": "Absolute levels depend on the reference model."
+    },
+    {
+      "id": "Figure 5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Can capacity predict membership inference?",
+      "visual_design": "Colored scaling-law contours overlay measured circles across model capacity and dataset size.",
+      "text_relationship": "Agreement supports a predictive relationship beyond individual runs.",
+      "scope_or_issue": "This evaluates a particular loss-threshold attack, not all attacks."
+    }
+  ],
+  "transferable_lesson": "Remove the confounding phenomenon experimentally before measuring its interaction with the target phenomenon.",
+  "limits": "Other figures were text/caption-only; appendix proofs unreviewed. Average-case inference failure does not certify individual privacy.",
+  "title": "How much can language models memorize?",
+  "pdf_sha256": "f2a64da2ec5b964e578a18dc95433fd72b830c75dad989900a35cf23ec30ac20",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/morris26a/morris26a.pdf",
+  "inventory_title": "How much can language models memorize?",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-146",
+  "title": "Planner Aware Path Learning in Diffusion Language Models Training",
+  "pdf_sha256": "4ce7746909170af9eda5733a6786219f2eab59b272248998e36efc366e808968",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Flexible diffusion decoding introduces planners, which change the reverse process and expose a mismatch with the original training objective. A generalized bound motivates a practical weighted loss, followed by domain-specific gains. The abstract repeats alignment and ease of implementation; the key distinction is the theoretical objective versus its efficient approximation.",
+  "introduction_argument": "A broad LLM opening narrows to generation order, then to why imperfect denoisers benefit from planning. The changed reverse dynamics produce the central training question. Markov-chain analysis, a counterexample and a planner-aware bound provide the response before the simplified implementation. Repeated contribution claims and categorical mismatch language could be reduced while retaining the specific violated premise.",
+  "decisive_connection": "A training bound tied to uniform unmasking need not bound likelihood under another reverse process; the appropriate comparison must include the planner that actually determines generation.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which generation paths does the training objective emphasize?",
+      "visual_design": "Matched token grids contrast uniformly weighted arrows with selected planner-favored arrows.",
+      "text_relationship": "Makes a distributional mismatch concrete before formal transition kernels.",
+      "scope_or_issue": "The caption says eliminating mismatch, but the practical loss reuses uniform masks, detaches planner gradients and interpolates objectives; exact theoretical and practical alignment should remain distinct."
+    },
+    {
+      "id": "Figure 2 and Table 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do generated protein sequences meet the operational structural-quality criteria?",
+      "visual_design": "Selected predicted folds accompany a table of confidence-derived structural metrics, foldability thresholds and diversity.",
+      "text_relationship": "The gallery illustrates shapes while the table supplies aggregate comparisons.",
+      "scope_or_issue": "ESMFold predictions are not experimentally measured folds or functionality; the40% gain is relative foldability42.43%→59.40%, not a40-point increase."
+    }
+  ],
+  "transferable_lesson": "Derive the method from a mismatch in the actual probabilistic process, then distinguish the exact result, computational simplification and measured proxy.",
+  "limits": "Complete Abstract/Introduction pp1–2, relevant theory/implementation/protein results pp4–7 read; Figure1 and Figure2/Table1 inspected. The counterexample uses an imperfect path-inconsistent denoiser; no complete proof, biological validation or accepted-final equivalence established.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2509.23405v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Planner Aware Path Learning in Diffusion Language Models Training",
+  "source_kind": "author version; accepted final text not verified"
+}

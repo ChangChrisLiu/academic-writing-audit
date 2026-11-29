@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-122",
+  "title": "Neon: Negative Extrapolation From Self-Training Improves Image Generation",
+  "pdf_sha256": "5e5b21b86208448acbfc0b0c2981c84224bd777db55af59d3202b80b5a578030",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from scarce real data through self-training degradation to using that degradation as a corrective direction. The operation and proposed gradient explanation precede broad architecture claims and a concrete FID result. Ten sentences and promotional modifiers obscure a strong central reversal; its guarantee requires the later local anti-alignment conditions.",
+  "introduction_argument": "The introduction narrows model scaling to data scarcity, contrasts naive self-training with expensive correction approaches, and turns the observed degradation into a parameter-space signal. A simple extrapolation equation makes the move clear. The contribution catalogue repeats exclusions and universality language that the conditional analysis and metric trade-off later qualify.",
+  "decisive_connection": "A harmful self-training direction can become useful when it is anti-aligned with the population-risk gradient; reversing it then improves risk locally under the specified conditions.",
+  "figures": [
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why might moving away from a degraded model improve the original model?",
+      "visual_design": "A two-dimensional Gaussian heatmap compares the reversed synthetic direction with an oracle additional-real-data direction.",
+      "text_relationship": "Makes the proposed geometric relationship intelligible before the theorem.",
+      "scope_or_issue": "The oracle direction is a diagnostic reference, not an input required by the method; a toy example does not establish universal anti-alignment."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What cost and quality trade-offs accompany the correction?",
+      "visual_design": "FID-versus-training-budget panels vary synthetic-set size; separate FID, precision and recall curves vary extrapolation strength.",
+      "text_relationship": "Connects the parameter operation to empirical quality and reveals that gains trade precision for recall.",
+      "scope_or_issue": "Minimum FID is selected over merge strengths, and training overhead excludes a complete accounting of synthesis/search. Some reported settings exceed1% overhead. No new real training data does not mean no real-data-based evaluation."
+    }
+  ],
+  "transferable_lesson": "Make a surprising operation understandable through its sign or compatibility condition, then show the trade-off that prevents a broad superiority claim.",
+  "limits": "Complete Abstract p1 and Introduction p2, local theorem/setup and evaluation pp4–6 read; Figures2–4 inspected. No full proof verification, FID recomputation or accepted-final equality; analyzed arXiv2510.03597v3.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.03597v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Neon: Negative Extrapolation From Self-Training Improves Image Generation",
+  "source_kind": "author version; accepted final text not verified"
+}

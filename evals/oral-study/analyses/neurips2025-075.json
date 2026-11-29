@@ -1,0 +1,58 @@
+{
+  "id": "neurips2025-075",
+  "title": "SAVVY: Spatial Awareness via Audio-Visual LLMs through Seeing and Hearing",
+  "pdf_sha256": "8506076944110e5cdfd6a20ee8864b688ca08310c4ba3f64260b43f73e859f91",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Dynamic spatial questions motivate an audio-visual benchmark and a tracking-to-map pipeline. Six sentences preserve the sequence, but the long two-stage sentence crowds out the concrete result. The ending should name the tested improvement instead of announcing a new standard.",
+  "introduction_argument": "A specific apartment question exposes temporal grounding, object localization and viewpoint transformation requirements. Static visual benchmarks leave these coupled demands untested, motivating both a benchmark and structured reasoning. Repeated capability lists and broad human-cognition language can be shortened around that example.",
+  "decisive_connection": "An object outside the current view can still be localized by spatial audio, but answering from another viewpoint also requires a consistent reference frame.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can the same event require different spatial answers?",
+      "visual_design": "Shared video/audio context feeds egocentric and object-centered questions with distinct reference arrows.",
+      "text_relationship": "Defines the task through an intelligible contrast.",
+      "scope_or_issue": "The illustrated robot is a hypothetical viewpoint, not deployed hardware."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which spatial and temporal conditions does the benchmark cover?",
+      "visual_design": "Task shares, polar-angle bins, distance and duration histograms expose coverage.",
+      "text_relationship": "Supports the dynamic/out-of-view motivation with distributions.",
+      "scope_or_issue": "Coverage in indoor captured scenes does not demonstrate outdoor generalization."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do different cues become a common spatial representation?",
+      "visual_design": "Three track sources feed static clusters and a smoothed dynamic trajectory.",
+      "text_relationship": "Maps each motivating requirement to an operation.",
+      "scope_or_issue": "The operational map is planar and uses SLAM trajectory information. The drawn CDR distance formula differs from the inverse-square-root formula in the body."
+    },
+    {
+      "id": "Figure 4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Which part of a spatial answer fails and how is it corrected?",
+      "visual_design": "Annotated responses align time, reference identification and spatial estimates with a shared timeline.",
+      "text_relationship": "Shows that correct grounding can coexist with wrong geometry.",
+      "scope_or_issue": "A closer distance estimate is not exact truth; two cases are illustrative rather than population-level validation."
+    }
+  ],
+  "transferable_lesson": "Introduce a demanding question, identify the information needed to answer it, and make each figure test one step. Preserve planar-map, sensor and viewpoint assumptions when shortening a 3D-reasoning claim.",
+  "limits": "Complete abstract/introduction pp.1–3 and main construction/method/results pp.4–10 read; Figures 1–4 inspected. Baselines use mono audio while the pipeline adds spatial channels/tools; gains are full-system comparisons. Raw annotations and coordinate implementation not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ac895e51849bfc99ae25e054fd4c2eda-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "SAVVY: Spatial Awareness via Audio-Visual LLMs through Seeing and Hearing",
+  "source_kind": "official proceedings PDF"
+}

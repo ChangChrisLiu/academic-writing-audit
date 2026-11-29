@@ -1,0 +1,77 @@
+{
+  "id": "rss2026-142",
+  "title": "When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering",
+  "pdf_sha256": "9577de54f8b6017006232d297ff374d2604f1a5d2449826b8d4e18db3e097ec7",
+  "abstract_intro_pages": [
+    1
+  ],
+  "abstract_progression": "Overconfident steering motivates separating semantic ambiguity from policy incapability; calibrated execution, clarification, and correction choices lead to residual learning and intervention-efficiency evaluation.",
+  "introduction_argument": "Generative policies motivate sample verification, but verification can confidently choose an unsuitable sample. The introduction distinguishes an unclear goal from unavailable behavior, introduces calibrated sets and resolution strategies, then evaluates steering, uncertainty, and continual learning separately.",
+  "decisive_connection": "An explicit rejection option grounds uncertainty in sampled policy capability; set composition determines whether language clarification or new action demonstrations are useful.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do different uncertainty sources produce different actions?",
+      "visual_design": "Shared colored action/narration rows feed three instruction columns; highlighted probabilities route to execution, clarification, or residual-training feedback.",
+      "text_relationship": "The surrounding formulation explains why linguistic options must represent actual predicted outcomes.",
+      "scope_or_issue": "The schematic coverage box uses 1−q-hat, while Theorem 1 uses 1−epsilon; these quantities should not be conflated."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do calibration and subsequent correction improve task execution?",
+      "visual_design": "Three stacked task plots share straightforward/ambiguous groups and colors separating base, steering, clarification, and residual variants.",
+      "text_relationship": "The text first interprets clarification gains, then reuses the comparison for continual learning.",
+      "scope_or_issue": "Twenty trials per scenario and error bars are shown; the caption does not define the bars. Success is not coverage."
+    }
+  ],
+  "transferable_lesson": "Carry one uncertainty distinction through the problem statement, decision diagram, and separately measured operational outcomes.",
+  "limits": "Coverage assumes faithful outcome narrations and calibration/test exchangeability at sequence level. Finite action samples bound detected capability. Human-effort accounting treats a clarification as one intervention step, not measured equal labor.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p142.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p142.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p142.pdf",
+  "inventory_title": "When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering",
+  "source_kind": "official proceedings PDF"
+}

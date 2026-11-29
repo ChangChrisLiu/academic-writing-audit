@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-139",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract locates overthinking failures in sequence-level rewards applied to token-level updates. Two misaligned incentives motivate decoupled rewards and curriculum scheduling, followed by reduced token use with competitive accuracy.",
+  "introduction_argument": "The Introduction separates suppressing useful exploration from rewarding redundancy. Long correct traces can receive negative advantages, while short traces still reward unnecessary continuations. Protecting an identified reasoning prefix addresses token assignment; controlling easy-prompt frequency addresses exploration suppression.",
+  "decisive_connection": "The detector operationalizes the prefix as the first chunk containing the correct answer, using ground truth during training. This is an annotation proxy, not evidence that every earlier token is necessary or later verification useless. Component ablations and pass@K comparisons support the accuracy-efficiency tradeoff more directly than claims about preserved creativity.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can shorter training targets give the wrong signal?",
+      "visual_design": "Colored token trajectories accompany accuracy-length tradeoff plots.",
+      "text_relationship": "Connects two reward failures to the desired outcome.",
+      "scope_or_issue": "The optimal curve is fitted to DECS budget measurements, not an independently proven frontier."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where are the two interventions applied?",
+      "visual_design": "Generated traces are split by a judge, assigned token rewards, and fed into a prompt-scheduling loop.",
+      "text_relationship": "Makes both intervention levels explicit.",
+      "scope_or_issue": "Viewed again enlarged to verify reward symbols; ground-truth-dependent detection is training supervision."
+    }
+  ],
+  "transferable_lesson": "A diagnostic claim becomes actionable when its visual identifies both the mistaken learning signal and the exact intervention point.",
+  "limits": "Complete opening, main text through page 10, and appendix pages 22–24 read. Other figures captions/body only; proofs unverified. Mean gains do not imply every-task gains; 7B token reduction is 49.50%, and GRPO retains higher mean accuracy.",
+  "title": "Overthinking Reduction with Decoupled Rewards and Curriculum Data Scheduling",
+  "pdf_sha256": "27e8e92dbb07a11eb5cec3084e9168579778f4835ffa07e2248c860abfc002cc",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2509.25827v2",
+    "author_version_url": "https://arxiv.org/abs/2509.25827v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2509.25827v2",
+  "inventory_title": "Overthinking Reduction with Decoupled Rewards and Curriculum Data Scheduling",
+  "source_kind": "author version; accepted final text not verified"
+}

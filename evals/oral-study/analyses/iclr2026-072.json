@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-072",
+  "title": "HATSolver: Learning Gröbner Bases with Hierarchical Attention Transformers",
+  "pdf_sha256": "ccf5af6900af062cf347ca43bffe4f7003d3c8329ca301ba780f4ce6ecc43e49",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The short abstract begins with a prior paper rather than the scientific bottleneck, then connects hierarchical structure to reduced attention cost and larger solvable systems. Its final qualitative result is clear, although a scoped scale or accuracy would make the answer more concrete.",
+  "introduction_argument": "Applications and algebraic background narrow to learned basis computation, then the sequence-length growth that forced previous work to sparse small systems. Hierarchical attention follows from polynomial structure, while curriculum learning is introduced as a separate learning aid. The introduction’s strongest link is the concrete input-size bottleneck, not the broad application catalogue.",
+  "decisive_connection": "Polynomial systems already have a term-equation-system hierarchy, so the representation itself supplies the structure needed to reduce flat attention cost.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What hierarchy is available before learning?",
+      "visual_design": "A minimal worked polynomial system becomes a tree of equations, terms and coefficient/exponent tokens.",
+      "text_relationship": "Makes the inductive bias visible before the bottom-up/top-down equations.",
+      "scope_or_issue": "The tree is a representation example, not evidence that arbitrary polynomial solving becomes easy."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the attention change improve learning under the same training time?",
+      "visual_design": "Four aligned panels separate losses, token accuracy and exact sequence accuracy, retaining method colours and training-step endpoints.",
+      "text_relationship": "Shows both optimization behavior and the task-relevant complete-basis outcome.",
+      "scope_or_issue": "Runs share 52 hours on eight V100s but reach different step counts. High token accuracy must not replace much lower exact sequence success."
+    },
+    {
+      "id": "Table 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How does learned solving compare on larger systems?",
+      "visual_design": "Density columns align exact success, support/token accuracy and runtime with classical solver outcomes.",
+      "text_relationship": "Provides the scaling result promised by the introduction.",
+      "scope_or_issue": "Learned runtime is inference-only, classical failures use a two-hour cutoff, and completed-run timing must be kept separate from whole-population cost. Learned answers can be wrong; classical timeouts are a different failure mode."
+    }
+  ],
+  "transferable_lesson": "Expose the natural structure with a small worked example and measure the actual end task separately from convenient partial metrics. Preserve training cost and timeout semantics in comparisons.",
+  "limits": "Complete Abstract/Introduction pp1–2, relevant formulation/method/results pp3–8, Figures1–2/Table1 inspected. Scope is backward-generated shape-position systems, primarily finite fields, not arbitrary polynomial ideals or a cryptographic break. Title diacritics/version identity recorded; no full correctness or algebraic-proof audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2512.14722v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "HATSolver: Learning Gröbner Bases with Hierarchical Attention Transformers",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-072",
+    "status": "matched-work-author-version",
+    "basis": "Matching HAT/Groebner abstract and all authors; umlaut transliteration differs.",
+    "accepted_final_text_verified": false
+  }
+}

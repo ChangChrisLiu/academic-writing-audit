@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-062",
+  "title": "OpenHOI: Open-World Hand-Object Interaction Synthesis with Multimodal Large Language Model",
+  "pdf_sha256": "499bb677d5deb5d8c2bd643ca4e632c3963b1b4f7d7d6ec0c5afbf52c4ff4624",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Applications motivate unseen-object and open-language synthesis. Affordance grounding, task decomposition and refined diffusion provide the response; broad generalization closes six substantive sentences. Concrete examples help, but the final claim does not identify a measured result or its split.",
+  "introduction_argument": "HOI applications narrow to language-conditioned generation and closed-set limitations. 3D affordance priors then connect language intent to interaction regions and motion generation. The same broad novelty and capability claims recur in a contribution list instead of advancing the argument.",
+  "decisive_connection": "Instructions must be grounded in actionable object regions before their sub-tasks can condition physically plausible hand-object motion.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes from closed-set commands to the proposed synthesis task?",
+      "visual_design": "Seen/unseen examples and a bottle-opening sequence contrast input scope and task horizon.",
+      "text_relationship": "Makes the target behavior concrete.",
+      "scope_or_issue": "Illustrative outputs do not establish category-wide generalization or executable robotic manipulation."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do language decomposition, affordances and refinement enter?",
+      "visual_design": "An input-to-affordance path feeds separately labeled diffusion training and training-free refinement branches.",
+      "text_relationship": "Connects each proposed capability to a computation and stage.",
+      "scope_or_issue": "Training-free describes the refinement stage only; the MLLM and diffusion model are trained."
+    },
+    {
+      "id": "Tables 2–3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How does generated motion compare on seen and unseen settings?",
+      "visual_design": "Dataset-specific tables separate motion accuracy, distributional realism and diversity.",
+      "text_relationship": "Supplies quantitative support beyond the opening examples.",
+      "scope_or_issue": "The main-text 80/20 split does not by itself specify object-category disjointness; Diversity is closeness to ground truth rather than simply larger is better."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What do long and multi-object sequences look like?",
+      "visual_design": "Three instruction/response strips align rendered poses along time arrows.",
+      "text_relationship": "Illustrates composition and unseen-object output.",
+      "scope_or_issue": "Still frames cannot establish continuous contact stability; listed motion metrics are not robot task success or direct penetration measures."
+    }
+  ],
+  "transferable_lesson": "Carry the same instruction-grounding example from problem to computation and output, but label synthesis, physical plausibility and executed task success separately.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected method/evaluation pp.4–9 read; Figures 1–3 and Tables 2–3 viewed. Full split provenance, videos and physical-validity evaluation not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/f376f5dff6f6ec6364aea7a46ab49574-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "OpenHOI: Open-World Hand-Object Interaction Synthesis with Multimodal Large Language Model",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-036",
+  "title": "Faithful Contouring: Near-Lossless 3D Voxel Representation Free from Iso-surface",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 ends contributions; 2. Related Work begins page 3"
+  },
+  "abstract_progression": "Voxelized learning needs accurate geometry, but field conversion and rendering optimization lose detail. Direct contour tokens preserve surfaces and interiors, support editing and autoencoding, and receive separate representation/reconstruction results.",
+  "introduction_argument": "The argument first justifies regular voxel structure, then traces losses through distance fields and rendering-based reconstruction. Progress in generative networks is used to argue that representation remains a shared bottleneck. Direct local mesh encoding is proposed before the autoencoder extension.",
+  "decisive_connection": "If information disappears during mesh-to-field conversion, a stronger generator cannot recover representation fidelity by architecture alone. Fitting local anchors and recording connectivity bypasses that intermediate loss.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What geometric properties are intended to survive voxelization?",
+      "visual_design": "A gallery combines detailed surfaces, translucent interiors, thin structures, and magnified joints across varied objects.",
+      "text_relationship": "The teaser concretizes sharpness, internal structure, and topology claims in the abstract.",
+      "scope_or_issue": "Without paired ground truth or errors, the gallery illustrates capacity rather than near-lossless accuracy."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does the conventional pipeline discard information?",
+      "visual_design": "A bulb's multi-stage field conversion is contrasted with a direct green anchor/connectivity route; internal geometry makes the alleged loss visible.",
+      "text_relationship": "The method returns to this comparison when motivating direct candidate vertices and connections.",
+      "scope_or_issue": "Schematic contrast, not an ablation; inspected at enlarged resolution for labels."
+    }
+  ],
+  "transferable_lesson": "Separate representation fidelity from learned reconstruction quality, and visualize the transformation where information is lost.",
+  "limits": "Complete abstract/Introduction and representation rationale read. Figures 3–7 caption starts only; supplementary material uninspected. Near-lossless is not literal losslessness or a guarantee for every mesh.",
+  "pdf_sha256": "97821661ff6535836b73bc704a321ff162ea90a50d6fe7f99d12564b7259131b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_Faithful_Contouring_Near-Lossless_3D_Voxel_Representation_Free_from_Iso-surface_CVPR_2026_paper.pdf",
+  "inventory_title": "Faithful Contouring: Near-Lossless 3D Voxel Representation Free from Iso-surface",
+  "source_kind": "official proceedings PDF"
+}

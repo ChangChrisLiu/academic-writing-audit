@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-071",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from sparse measurement constraints and static layouts to a predictive latent model and active sensor policy, ending with reconstruction improvements across physical fields.",
+  "introduction_argument": "Sensor placement affects reconstruction even with the same reconstructor. Offline population-level layouts cannot adapt to individual evolving fields, so the introduction couples sensing, reconstruction, and evaluation through a partially observed decision process.",
+  "decisive_connection": "Predicted next-step latents condition sensor displacements; group-relative optimization uses reconstruction errors and short lookahead rollouts. Crucially, training queries stored full-field trajectories and compares predictions with ground truth. The reward is therefore supervised reconstruction fidelity, not independently available intrinsic information gain at deployment.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What closes the sensing loop?",
+      "visual_design": "A circular agent–world-model diagram connects actions, sparse observations, and error rewards, with a physical-state/latent timeline.",
+      "text_relationship": "It communicates repeated adaptation rather than a single optimized layout.",
+      "scope_or_issue": "The abstracted environment conceals the training dataset's full-field ground-truth role."
+    },
+    {
+      "id": "Figure 6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Where does adaptive placement reduce reconstruction error?",
+      "visual_design": "Three field examples align sensor markers with method-specific error maps and highlighted regions.",
+      "text_relationship": "Spatial errors make the placement argument tangible alongside aggregate reconstruction tables.",
+      "scope_or_issue": "No numeric colorbar ticks establish comparable magnitudes; selected snapshots do not show complete trajectories."
+    }
+  ],
+  "transferable_lesson": "Distinguish forecasting without new measurements from reconstruction with continuing sensing when presenting world-model benefits.",
+  "limits": "Read pages 1–8; Figures 2–5 text/caption only, appendices uninspected. Table 4 includes PPO wins, so overall superiority is not universal. Retrospective fields and clipped displacement constraints do not validate a deployed sensor system.",
+  "title": "LASER: Learning Active Sensing for Continuum Field Reconstruction",
+  "pdf_sha256": "ef04dbbd0c033219d90e4648f7cd0464fc620a806967c861dee4dc12a3aa677e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26y/deng26y.pdf",
+  "inventory_title": "LASER: Learning Active Sensing for Continuum Field Reconstruction",
+  "source_kind": "official proceedings PDF"
+}

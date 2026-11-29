@@ -1,0 +1,44 @@
+{
+  "id": "cvpr2026-082",
+  "title": "PAI-Bench: A Comprehensive Benchmark For Physical AI",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Unclear physical perception/prediction capability motivates a unified three-track benchmark; model failures distinguish visual quality from physical/domain adequacy.",
+  "introduction_argument": "A broad physical-AI motivation is narrowed explicitly to video perception and prediction. Generation, controlled generation, and understanding tracks operationalize those abilities through different tasks and metrics, followed by a measured capability-gap claim.",
+  "decisive_connection": "A visually convincing video is insufficient; evaluation must separately ask whether required events, relations, and control signals are satisfied.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does each track ask the model to do?",
+      "visual_design": "Three colored regions pair generation QA, control-map comparisons, and video multiple-choice examples with their scoring paths.",
+      "text_relationship": "Turns the umbrella concept into concrete inputs, outputs, and judgments.",
+      "scope_or_issue": "Some domain questions concern object presence/perspective rather than physical laws. The simplified MLLM scoring branch obscures that Quality Score uses VBench metrics."
+    },
+    {
+      "id": "6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Do automated scores align with human judgments?",
+      "visual_design": "Three scatterplots relate overall, domain, and quality scores to human-preference Elo, with fitted lines and confidence bands.",
+      "text_relationship": "Provides metric-validation evidence distinct from model rankings.",
+      "scope_or_issue": "Aggregate correlation supports preference agreement, not per-video error validity, causal physics understanding, or deployment readiness; plotted score ranges are truncated."
+    }
+  ],
+  "transferable_lesson": "For broad benchmark claims, show both task operationalization and independent evidence that the scoring procedure captures the intended judgment.",
+  "limits": "Figures 2–5 and 7 caption/text only; selected metric and human-study context read. Domain Score is VLM QA accuracy over physical and semantic expectations. No action execution is evaluated. Default generation settings and unequal seed counts limit strict controlled comparisons; supplementary study details uninspected.",
+  "pdf_sha256": "fbbb382777e409569705eb86208e668ec0dcc5fbfb0bd84631b6a1629de497f9",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_PAI-Bench_A_Comprehensive_Benchmark_For_Physical_AI_CVPR_2026_paper.pdf",
+  "inventory_title": "PAI-Bench: A Comprehensive Benchmark For Physical AI",
+  "source_kind": "official proceedings PDF"
+}

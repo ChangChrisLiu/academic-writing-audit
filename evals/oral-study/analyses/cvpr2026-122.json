@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-122",
+  "title": "Spectrum from Defocus: Fast Spectral Imaging with Chromatic Focal Stack",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Works."
+  },
+  "abstract_progression": "Photon-starved spectral imaging creates resolution tradeoffs; simple chromatic optics and fast physical inversion promise accurate, compact hyperspectral recovery.",
+  "introduction_argument": "Filters and dispersion reduce photon efficiency; compressive alternatives introduce computation, while learned shortcuts risk spectral hallucination. Wavelength-dependent defocus supplies structured measurements whose inversion combines physical modeling and learned denoising. The contribution therefore spans optics, reconstruction, and practical simplicity.",
+  "decisive_connection": "Chromatic aberration changes from defect to encoding mechanism. Showing both reconstructed spatial detail and measured spectral curves is essential because a convincing RGB projection cannot establish wavelength accuracy.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do simplicity, speed, and spectral recovery coexist?",
+      "visual_design": "Hardware photograph, runtime/component scatter with PSNR color, and five-image focal stack lead to a sharp book image and spectral curve.",
+      "text_relationship": "Maps the three claimed benefits to distinct observable quantities.",
+      "scope_or_issue": "Broken axes compress comparisons; subsecond label denotes reconstruction, not total capture."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does real hardware recover spectra as well as appearance?",
+      "visual_design": "Four scenes align raw stacks, reconstructed channels, and ground truth; 24 color patches have overlaid spectral curves and error metrics.",
+      "text_relationship": "Tests the physical encoding on real measurements and exposes the pinwheel’s poor long-wavelength contrast discussed in text.",
+      "scope_or_issue": "Representative channels and scenes; the 700-nm pinwheel visibly fails despite the broadly affirmative caption."
+    }
+  ],
+  "transferable_lesson": "Pair appearance with the latent quantity actually claimed, and discuss visible failure rather than relying on overall visual plausibility.",
+  "limits": "Figures 2–3,5 caption/text only. Method/results read. Five-shot capture, narrow field/depth range, low-rank spectral prior, and learned denoiser remain. Simulated equal-exposure comparisons omit readout/transition noise; dynamic-scene robustness is future work.",
+  "pdf_sha256": "d4461aa4abfcd1150af34e2f391db490b31705b2a1d1e9481e906fd4b04bc2f9",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Aydin_Spectrum_from_Defocus_Fast_Spectral_Imaging_with_Chromatic_Focal_Stack_CVPR_2026_paper.pdf",
+  "inventory_title": "Spectrum from Defocus: Fast Spectral Imaging with Chromatic Focal Stack",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-109",
+  "title": "SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Sequential generation motivates caching; raw differences mix meaningful change and noise. A timestep-aware spectral metric yields a training-free schedule and improved fidelity-cost tradeoffs.",
+  "introduction_argument": "The introduction shifts attention from where to cache toward what distance should govern reuse. Coarse-to-fine denoising motivates filtering; an output-space oracle isolates this premise before an inexpensive input-feature proxy makes it practical.",
+  "decisive_connection": "The oracle experiment removes input-output approximation error, testing the proposed distance itself before combining it with a deployable scheduler.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why should equal raw feature differences matter differently over time?",
+      "visual_design": "Matched caching diagrams add two SEA filters; a cat sequence progresses from blurred structure to fine fur and lettering.",
+      "text_relationship": "Connects the intuitive denoising progression to the intervention point.",
+      "scope_or_issue": "The sequence illustrates spectral evolution rather than measuring frequency-specific error."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does filtering improve the scheduling criterion independently?",
+      "visual_design": "Blue filtered and orange raw-output curves compare PSNR against refresh ratio for image and video models.",
+      "text_relationship": "Supplies the introductory diagnostic experiment supporting the metric change.",
+      "scope_or_issue": "These oracle decisions require outputs; refresh ratio is a computation proxy, not directly measured latency. PSNR targets the original generated sample, not ground-truth realism."
+    }
+  ],
+  "transferable_lesson": "Use a deliberately impractical oracle to isolate a premise, then explicitly explain the approximation needed for deployment.",
+  "limits": "Figures 3–10 caption/text only; caching definitions and filter derivation read. Linear-MMSE and power-spectrum assumptions motivate the filter rather than prove nonlinear denoiser optimality. Input proxy, filtering overhead and perceptual quality require separate empirical evidence.",
+  "pdf_sha256": "fcd86dcc10e9b24fa2ffed9dd06e05ac553a290624bdb096be73bae1ee3693af",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chung_SeaCache_Spectral-Evolution-Aware_Cache_for_Accelerating_Diffusion_Models_CVPR_2026_paper.pdf",
+  "inventory_title": "SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models",
+  "source_kind": "official proceedings PDF"
+}

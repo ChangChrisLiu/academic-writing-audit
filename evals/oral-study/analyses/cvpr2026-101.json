@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-101",
+  "title": "RetimeGS: Continuous-Time Reconstruction of 4D Gaussian Splatting",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after representation/training summary, before 2. Related Work."
+  },
+  "abstract_progression": "Retiming needs unobserved timestamps; discrete-frame fitting causes temporal aliasing; constrained opacity, spline trajectories, and targeted supervision improve interpolation.",
+  "introduction_argument": "The introduction separates canonical-deformation failures from freely varying temporal-opacity failures. It then tests an intuitive remedy—widening temporal support—and explains why that remedy additionally requires reliable trajectories. Three design principles emerge from this causal chain.",
+  "decisive_connection": "A primitive must both remain active between observed frames and move consistently across them; opacity regularization alone cannot ensure correct interpolation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does arbitrary-time reconstruction add to captured frames?",
+      "visual_design": "Two views of a dancer alternate integer and shaded fractional timestamps, followed by overlaid original and interpolated trajectories.",
+      "text_relationship": "The teaser makes the missing temporal samples visible and connects them to retiming applications.",
+      "scope_or_issue": "Static overlays show sampling density, not verified temporal smoothness or ground-truth intermediate motion."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are motion and temporal visibility represented together?",
+      "visual_design": "Bidirectional-flow inputs feed a 4D representation; aligned spline and opacity plots distinguish dynamic support from stretched static primitives.",
+      "text_relationship": "The paired plots directly instantiate the introduction's trajectory and lifespan requirements.",
+      "scope_or_issue": "Curves are explanatory, not measured ablations; triple rendering is clarified in prose as separate supervision of neighboring primitive groups."
+    }
+  ],
+  "transferable_lesson": "Explain why the obvious fix is insufficient before introducing a second mechanism, then visualize the coupled quantities on a common timeline.",
+  "limits": "Figures 2 and 4–7 caption/text only. Representation and training strategies read; optical-flow accuracy remains a dependency. Continuous-time query support does not establish exact unsampled dynamics or extrapolation beyond the captured interval. Videos unviewed.",
+  "pdf_sha256": "40d99b6d3116274ab066788e4951e0ab21360847ff45102df0f6e606bb8038b1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_RetimeGS_Continuous-Time_Reconstruction_of_4D_Gaussian_Splatting_CVPR_2026_paper.pdf",
+  "inventory_title": "RetimeGS: Continuous-Time Reconstruction of 4D Gaussian Splatting",
+  "source_kind": "official proceedings PDF"
+}

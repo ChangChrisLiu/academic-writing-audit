@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-022",
+  "title": "X-Loco: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation",
+  "pdf_sha256": "15b8585e67b7fd52f155a4b78999288ef84470c0658fa34bf2cfdbbf2930e02a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Isolated locomotion abilities motivate a generalist policy; specialist selection and distillation combine them, with hardware and ablations supporting breadth and training efficiency.",
+  "introduction_argument": "The opening catalogs progress, then identifies missing transitions between abilities. Three challenges—unguided exploration, conflicting skills, and perception—motivate specialist guidance. Adaptive selection, gradually reduced expert rollouts, and injected falls target different training deficiencies before the contribution list consolidates them.",
+  "decisive_connection": "A collection of experts becomes useful generalist training only when the student encounters the states and transitions where their guidance applies.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can locomotion continue through different behavioral regimes?",
+      "visual_design": "Photo sequences pair stairs, rolling, climbing, and disturbance-induced recovery.",
+      "text_relationship": "Results revisit these as hardware examples of integrated abilities.",
+      "scope_or_issue": "Gallery supports examples, not comprehensive reliability."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are expert abilities consolidated?",
+      "visual_design": "Three specialist lanes feed selected demonstrations and mixed rollouts; fall injection links regimes before a single deployment output.",
+      "text_relationship": "Method separates oracle specialists from the visual student.",
+      "scope_or_issue": "Specialist selection occurs during training, not a required deployment switch."
+    }
+  ],
+  "transferable_lesson": "Show the transitions that make a capability set operational, and place training-only coordination on the training side of the figure.",
+  "limits": "Full abstract/Introduction and relevant method/result references read. Figure 7 caption only; remaining quantitative figures not visually inspected. Reference-free claim concerns inference.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p022.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p022.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p022.pdf",
+  "inventory_title": "X-Loco: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation",
+  "source_kind": "official proceedings PDF"
+}

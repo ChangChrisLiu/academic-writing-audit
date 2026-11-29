@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-048",
+  "title": "UP-Fuse: Uncertainty-guided LiDAR-Camera Fusion for 3D Panoptic Segmentation",
+  "pdf_sha256": "6ccf271f63aff371c3a7de139136407d9b363d5c86fb2e4d88a26372ff8ab2d0",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Camera fusion improves sparse LiDAR perception but introduces failure sensitivity; feature uncertainty gates fusion, a hybrid decoder resolves projection ambiguity, and benchmarks test robustness.",
+  "introduction_argument": "The Introduction distinguishes feature relevance from feature reliability. Informative-looking camera cues can become invalid, so attention alone does not answer when to trust them. Corruption-induced feature divergence supplies a trainable reliability signal; the range-view decoder addresses a separate geometric consequence of the representation.",
+  "decisive_connection": "A modality can provide useful semantics in normal conditions and actively damage the fused result when degraded.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can adding a camera make segmentation worse?",
+      "visual_design": "Three aligned pipelines compare LiDAR-only, functioning fusion, and camera failure using green/red correctness overlays.",
+      "text_relationship": "Caption turns the intuitive benefit of fusion into a concrete reliability question.",
+      "scope_or_issue": "The example motivates the problem; the small overlays do not quantify the benchmark-wide effect."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does predicted uncertainty respond to unreliable visual input?",
+      "visual_design": "Camera-view rows align with range-view heatmaps under brightness, domain-style corruption, and dropout.",
+      "text_relationship": "Method defines the supervised target as feature instability, and caption explains unmapped black regions.",
+      "scope_or_issue": "Heatmaps show a learned proxy, not independently calibrated probabilities of segmentation error."
+    }
+  ],
+  "transferable_lesson": "Explain the additional decision a module must make, then visualize that decision under a controlled change in its input.",
+  "limits": "Full abstract/Introduction and uncertainty passages read. Figure 2 caption only; quantitative robustness and decoder ablations not visually reviewed. Derived Waymo panoptic labels are distinct from native ground truth.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p048.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p048.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p048.pdf",
+  "inventory_title": "UP-Fuse: Uncertainty-guided LiDAR-Camera Fusion for 3D Panoptic Segmentation",
+  "source_kind": "official proceedings PDF"
+}

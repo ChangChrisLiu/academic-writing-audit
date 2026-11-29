@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-133",
+  "title": "Understanding Task Transfer in Vision-Language Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "Perception weaknesses motivate finetuning, whose collateral effects motivate a transfer study. PGF supplies normalization, three model sizes and thirteen tasks supply evidence, and task personas plus data selection translate observations into use.",
+  "introduction_argument": "The opening moves from broad benchmark success to elementary perception failures. It distinguishes source-only finetuning followed by zero-shot target evaluation from conventional source-and-target adaptation. Transferability and malleability then separate outgoing influence from incoming susceptibility before broader patterns and practical applications are promised.",
+  "decisive_connection": "An intervention-by-evaluation matrix turns unpredictable collateral change into directed relationships. PGF measures change relative to remaining accuracy headroom; it does not independently establish task difficulty or representational mechanism.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What exactly is transferred?",
+      "visual_design": "Repeated finetune/evaluate cards feed a signed numerical matrix, then a directed green/red graph.",
+      "text_relationship": "The body specifies rows as sources, columns as targets, and graph retention of the strongest twenty percent of positive and negative edges.",
+      "scope_or_issue": "The graph is a thresholded empirical summary, not a causal feature map."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does structure change with scale?",
+      "visual_design": "Three aligned matrices retain task order and a common diverging color scale.",
+      "text_relationship": "Their stronger positive columns motivate subsequent aggregate transfer analyses.",
+      "scope_or_issue": "Some printed negative values exceed the displayed minus-one color endpoint; saturation hides magnitude differences."
+    }
+  ],
+  "transferable_lesson": "Make intervention direction explicit before naming patterns; keep metric assumptions beside intuitive interpretations.",
+  "limits": "Figures 3–10 were caption-only. Body checks covered normalization, four-seed setup, data-selection scope, and limitations. Three variants share one model family; multiple-choice evaluation and ceiling-sensitive, asymmetric PGF restrict generalization. Data selection remains preliminary.",
+  "pdf_sha256": "02111ac96774c8552f5951bce5c4c672606e82d2786d28c7dd4d50c459ac6072",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sachdeva_Understanding_Task_Transfer_in_Vision-Language_Models_CVPR_2026_paper.pdf",
+  "inventory_title": "Understanding Task Transfer in Vision-Language Models",
+  "source_kind": "official proceedings PDF"
+}

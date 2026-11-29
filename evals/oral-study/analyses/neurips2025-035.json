@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-035",
+  "title": "From Condensation to Rank Collapse: A Two-Stage Analysis of Transformer Training Dynamics",
+  "pdf_sha256": "95daf980fbb91ef3ce4846c64440fb4cd706b738fb2f6330ddb348f2c3334be6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Task-specific theory and small-initialization observations motivate a linearized gradient-flow analysis. Condensation of outer parameters precedes normalized key-query rank collapse, ending in a theoretical generalization rather than a benchmark number.",
+  "introduction_argument": "The opening asks for task-independent dynamics, then connects small initialization to a two-stage separation of parameter groups. The long generalization/implicit-regularization paragraph exceeds what is needed to establish that question. Contributions name assumptions and theorems, preserving conditionality.",
+  "decisive_connection": "Different parameter groups evolve on different time scales, allowing sequential analysis of outer alignment and key-query collapse.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do parameter groups change in a sequential pattern?",
+      "visual_design": "Loss curve with similarity-matrix snapshots, relative-update curves and effective-rank trajectories.",
+      "text_relationship": "Three complementary observables connect the proposed phases to measured training dynamics.",
+      "scope_or_issue": "The plot includes a third further-training period; this is not a contradiction of a theory focused on the first two stages."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Are the analytical conditions plausible in the synthetic experiment?",
+      "visual_design": "Condition-satisfaction proportions, adjacent-step direction similarities and parameter norms are plotted separately.",
+      "text_relationship": "Checks assumptions rather than merely plotting final task accuracy.",
+      "scope_or_issue": "Finite experiments support plausibility; they do not establish universal validity of the conditions or equivalence to realistic LLM training."
+    }
+  ],
+  "transferable_lesson": "Preserve the model class and assumptions when summarizing theory. A figure can test whether the premises of an explanation hold; it need not advertise a performance gain.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected definitions/experiments pp.3,8–9 read; Figures 1–2 viewed. Proofs and the full real-task experiment were not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3b576711b12ab036b45130fc8eb78504-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "From Condensation to Rank Collapse: A Two-Stage Analysis of Transformer Training Dynamics",
+  "source_kind": "official proceedings PDF"
+}

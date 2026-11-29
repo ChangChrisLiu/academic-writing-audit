@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-005",
+  "title": "NOVA: A Benchmark for Rare Anomaly Localization and Clinical Reasoning in Brain MRI",
+  "pdf_sha256": "cae172b95b860bedc4ed69a4204872eaac2dfc94d84f2158a9ede4ea7d8ea84f",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Distribution shift narrows to rare clinical anomalies. Familiar test categories can conceal failure, motivating evaluation-only heterogeneous MRI and multiple diagnostic tasks. Baseline degradation supplies the empirical ending, although the unknown-condition claim exceeds what evaluation-only status alone establishes.",
+  "introduction_argument": "Generalization becomes a brain-MRI validation problem; narrow disease benchmarks and synthetic anomalies motivate real heterogeneity. The next paragraph explains why detection alone cannot satisfy diagnostic work, justifying localization, description and reasoning together.",
+  "decisive_connection": "A benchmark must vary the conditions that challenge generalization and assess the linked decisions required by its intended workflow.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What clinical chain is evaluated?",
+      "visual_design": "MRI boxes, caption and history feed a diagnosis; adjacent bars juxtapose dataset breadth and performance.",
+      "text_relationship": "Connects task design to the introduction’s diagnostic-workflow argument.",
+      "scope_or_issue": "The 65% annotation corresponds to a 64.2-point bar difference for one model, not a 65% relative drop; cross-benchmark metrics need checking."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What heterogeneity is visible?",
+      "visual_design": "Annotated MRI gallery varies plane, sequence and pathology.",
+      "text_relationship": "Provides concrete examples of the proposed coverage.",
+      "scope_or_issue": "Examples cannot establish population frequencies."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How broad and reliable are labels?",
+      "visual_design": "Category shares accompany inter-reader violins and overlap histogram.",
+      "text_relationship": "Annotation text explains adjudication.",
+      "scope_or_issue": "Six broad category shares do not alone demonstrate the claimed disease-level long tail."
+    }
+  ],
+  "transferable_lesson": "Connect benchmark scope to actual decisions, and pair illustrative cases with distribution and annotation evidence.",
+  "limits": "Full Abstract/Introduction pages1–3 plus related annotation text read; Figures1–3 viewed. No clinical validation or pretraining-contamination audit performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/96a9caf416c8951812a666eca742e050-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "NOVA: A Benchmark for Rare Anomaly Localization and Clinical Reasoning in Brain MRI",
+  "source_kind": "official proceedings PDF"
+}

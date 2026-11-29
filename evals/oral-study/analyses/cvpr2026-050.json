@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-050",
+  "title": "ImmerIris: A Large-Scale Dataset and Benchmark for Off-Axis and Unconstrained Iris Recognition in Immersive Applications",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Immersive devices introduce off-axis distortion, variation, and degraded textures absent from most datasets. A large headset dataset and protocols reveal normalization's weakness, motivating direct learning from cropped ocular images.",
+  "introduction_argument": "The acquisition scenario changes before the algorithm does. Three specific challenges justify new data; established methods then expose a shared preprocessing bottleneck. The proposed baseline removes fragile unwrapping while retaining a detector crop and strong feature learning.",
+  "decisive_connection": "Normalization formerly manufactured useful invariance under controlled capture, but can now discard or distort the evidence needed for recognition. The dataset makes that changed assumption testable rather than merely proposing another architecture.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes when eye images come from a worn headset?",
+      "visual_design": "Two scenario rows pair acquisition cartoons with same-person sample groups, contrasting stable frontal eyes and distorted variable off-axis images.",
+      "text_relationship": "The introduction uses these groups to explain why conventional dataset coverage is insufficient.",
+      "scope_or_issue": "Examples establish acquisition differences, not demographic or device generality."
+    },
+    {
+      "id": "6",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Which preprocessing assumption is being removed?",
+      "visual_design": "Aligned pipelines show contour segmentation and unwrapped strips above versus bounding-box cropping below, both ending in identity templates.",
+      "text_relationship": "Method prose explains why modern feature extractors may tolerate variation better than unreliable normalization.",
+      "scope_or_issue": "Normalization-free retains detection/cropping and periocular context; different example inputs make this a schematic rather than paired failure test."
+    }
+  ],
+  "transferable_lesson": "Use a changed deployment condition to re-examine a formerly helpful preprocessing assumption, then evaluate the simplified alternative.",
+  "limits": "Full abstract/Introduction, acquisition, protocols, and method context read. Figures 2–5 captions or caption starts only. One headset and Asian adults aged 20–40 limit coverage; staged variation differs from natural deployment.",
+  "pdf_sha256": "a515ae5772de3d6efd58977821f600a65b6d7b1f87303b07cba90c9e8a135fb2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Mi_ImmerIris_A_Large-Scale_Dataset_and_Benchmark_for_Off-Axis_and_Unconstrained_CVPR_2026_paper.pdf",
+  "inventory_title": "ImmerIris: A Large-Scale Dataset and Benchmark for Off-Axis and Unconstrained Iris Recognition in Immersive Applications",
+  "source_kind": "official proceedings PDF"
+}

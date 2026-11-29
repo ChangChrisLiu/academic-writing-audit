@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-119",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract motivates state-tracking failures, introduces automaton-derived recurrence beside attention, and connects expressivity claims, parallel scans, and synthetic length-generalization results.",
+  "introduction_argument": "The Introduction recasts attention versus recurrence as an avoidable tradeoff. Input-driven matrix products offer an associative computation and a formal automaton interpretation; repeated injection makes the same tracked state available throughout the Transformer.",
+  "decisive_connection": "Constructive finite-state examples explain what the added recurrence can represent. They must be distinguished from learnability: bounded gradients and contractive error bounds do not alone prove gradient descent reaches exact counting, whose conserved regime is noncontractive.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does recurrence interact with the attention backbone?",
+      "visual_design": "A separate automaton state fans into layer-specific projections at each Transformer depth.",
+      "text_relationship": "The diagram exposes the input-driven side path supporting parallel scan computation.",
+      "scope_or_issue": "Logarithmic scan depth is not total model work or end-to-end latency; attention remains present."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does learned tracking survive longer sequences?",
+      "visual_design": "Two accuracy-versus-length plots contrast a near-flat proposed curve with a baseline falling toward chance.",
+      "text_relationship": "These show strong synthetic extrapolation under the specified training protocol.",
+      "scope_or_issue": "The baseline uses untrained absolute-position embeddings beyond length forty. The proposed curve dips near 1000 despite the perfect-generalization caption; the footnote attributes precision error."
+    }
+  ],
+  "transferable_lesson": "Keep representational constructions, optimization assumptions, and measured extrapolation as separate evidential steps.",
+  "limits": "Full opening and main theoretical/empirical text read; Figures 2–3 and 5–6 captions/body only. AC0 proof sketches do not by themselves establish the stated broader soft-attention impossibility. Appendix proofs and large-scale language transfer were not validated.",
+  "title": "Rational Transductors",
+  "pdf_sha256": "238fadab7d69781f2b4f656f658c0a3ebfd72854012b3a34ed3ee72534708c36",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/mohri26a/mohri26a.pdf",
+  "inventory_title": "Rational Transductors",
+  "source_kind": "official proceedings PDF"
+}

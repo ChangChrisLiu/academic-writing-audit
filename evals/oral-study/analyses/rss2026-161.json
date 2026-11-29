@@ -1,0 +1,77 @@
+{
+  "id": "rss2026-161",
+  "title": "Consensus-based optimization (CBO): Towards Global Optimality in Robotics",
+  "pdf_sha256": "465f9b8ad1ab812ee316302b892ba6ff11874ba75ae357e4d1a61b4bae00b24b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract questions the local behavior of familiar zeroth-order optimizers, introduces CBO with theoretical motivation, and tests long-horizon, underactuated and high-dimensional trajectory problems.",
+  "introduction_argument": "The Introduction connects difficult contacts and costly demonstration dependence to function-evaluation optimization. It argues that local parametric sampling remains restrictive, whereas persistent particles permit more flexible exploration.",
+  "decisive_connection": "The contribution is a robotics interpretation and demonstration of an existing optimization framework, explicitly not a newly invented global-search paradigm.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why could distribution shape limit exploration?",
+      "visual_design": "Nested Gaussian ellipses contrast with irregular blue contours across two iterations.",
+      "text_relationship": "Remark 9 connects asymmetry and elongated support to useful control directions before introducing particle dynamics.",
+      "scope_or_issue": "The contours are conceptual; no probability levels or empirical density estimates are supplied."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can particles pass local minima?",
+      "visual_design": "A labeled contour landscape distinguishes local/global optima, particles, current consensus and possible future consensus; arrows point toward consensus.",
+      "text_relationship": "Section III-B discusses named particles to separate directed drift, distance-dependent exploration and accumulated history.",
+      "scope_or_issue": "The consensus configuration is explicitly hypothetical. The figure illustrates intuition rather than proving finite-population global convergence."
+    }
+  ],
+  "transferable_lesson": "Use named elements in a conceptual figure to walk readers through a mechanism, and distinguish illustrative dynamics from actual optimization traces.",
+  "limits": "Global convergence is conditional/asymptotic. Reported finite experiments achieve lower costs, yet the tunnel task misses its exact goal and the cartpole example is not a perfect swing-up. Hardware validation remains future work.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      4,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p161.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p161.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p161.pdf",
+  "inventory_title": "Consensus-based optimization (CBO): Towards Global Optimality in Robotics",
+  "source_kind": "official proceedings PDF"
+}

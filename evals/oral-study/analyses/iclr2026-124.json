@@ -1,0 +1,40 @@
+{
+  "id": "iclr2026-124",
+  "title": "Non-Asymptotic Analysis of (Sticky) Track-and-Stop",
+  "pdf_sha256": "595e8892477e78fb9ce2665d7f37edd72f068ed9345613355e8843e24cdaea4d",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract narrows from fixed-confidence pure exploration to the successful Track-and-Stop family, the missing finite-confidence analysis, and bounds for single- and multiple-answer tasks. The result is an analysis of existing algorithms, not a newly invented optimizer. Seven sentences need not be copied as a universal template.",
+  "introduction_argument": "The opening defines the decision problem and error budget, explains why asymptotic optimality motivated TAS, then identifies the unresolved finite-confidence behavior despite empirical success. Related work within the introduction distinguishes analyses of modified alternatives from the original family. This creates a coherent reason to study an apparently mature algorithm rather than presenting a generic theory gap.",
+  "decisive_connection": "An asymptotic sample-complexity limit does not quantify the expected stopping time at the confidence level a user actually chooses; finite bounds must retain both remainder terms and task-dependent constants.",
+  "figures": [
+    {
+      "id": "Formal display, Theorem 1 and assumptions",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Under what conditions is the finite-confidence TAS bound valid?",
+      "visual_design": "Two assumptions precede the projection discussion and the expected-stopping-time bound.",
+      "text_relationship": "Makes the introductory promise precise through sub-Gaussian canonical exponential families, bounded parameters and a single-valued answer rule.",
+      "scope_or_issue": "This is a visually inspected theorem page, not a numbered figure. The convenient projected algorithm and subsequent removal argument must remain distinct."
+    },
+    {
+      "id": "Formal display, Theorem 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What changes when several answers can be correct?",
+      "visual_design": "A separate task-dependent stabilization time enters the displayed bound, followed by its interpretation.",
+      "text_relationship": "Explains the extra finite-confidence cost for Sticky-TAS while recovering the asymptotic result.",
+      "scope_or_issue": "No empirical plot is provided. Existence of a suitable neighborhood and eventual good-event behavior are not a uniform finite-time optimality claim."
+    }
+  ],
+  "transferable_lesson": "For a theory paper, the result may answer a practical uncertainty about an existing method. Preserve the assumption-to-bound connection; a theorem display can serve the central visual role without fabricating an experiment.",
+  "limits": "Full Abstract/Introduction including related work pages1–3, setup3 and theorem/proof discussion5–8 read; formal pages5,8 visually inspected. No numbered figures identified in the extracted paper. Full appendix proof verification and empirical validation were not performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2505.22475v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Non-Asymptotic Analysis of (Sticky) Track-and-Stop",
+  "source_kind": "author version; accepted final text not verified"
+}

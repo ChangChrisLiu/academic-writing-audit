@@ -1,0 +1,46 @@
+{
+  "id": "cvpr2026-077",
+  "title": "NuWa: Deriving Lightweight Class-Specific Vision Transformers for Edge Devices",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3 after remaining contribution bullets, before Section 2 Related Works."
+  },
+  "abstract_progression": "Edge applications need subsets of classes. Ordinary compression overlooks detrimental weights and expensive customization; mask-based purification plus closed-form pruning target accuracy and derivation cost.",
+  "introduction_argument": "The authors move from device constraints to class-specific demand, use random-pruning improvements to motivate selective removal, then add the many-model customization bottleneck. A reusable anchor and analytical compression address these different costs.",
+  "decisive_connection": "Specialization is framed as removing interference before compressing remaining useful capacity, rather than assuming every removed weight necessarily costs target-class accuracy.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can removing weights improve the target task?",
+      "visual_design": "Random-pruning accuracy scatter marks the small subset above a dashed base-model accuracy line, while most points decline.",
+      "text_relationship": "Supplies the motivating counterexample to preservation-only pruning.",
+      "scope_or_issue": "Selected class-subset behavior supports an empirical possibility, not a universal guarantee or proof that individual weights contain isolated harmful knowledge."
+    },
+    {
+      "id": "5",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What is learned, and what is solved analytically?",
+      "visual_design": "Frozen/learnable symbols separate mask training from lower MHA/MLP pruning diagrams, with a two-stage summary at right.",
+      "text_relationship": "Makes the no-post-pruning-retraining claim precise: the first stage still optimizes masks on labeled task data.",
+      "scope_or_issue": "Closed-form module solutions do not make the entire derivation training-free; dense equations require accompanying definitions."
+    }
+  ],
+  "transferable_lesson": "Use an empirical counterexample to motivate a changed objective, then disclose the learning and resource costs of each stage.",
+  "limits": "Figures 2–4 and 6–12 caption/text only. Resource constraints use GFLOPs; derivation timings and deployed latency are distinct endpoints. Selected method/results context read; supplementary device experiments not inspected.",
+  "pdf_sha256": "9b2a361d5f7909e029f573dba7ac18fd60f168cc5e8d9dcc5d059ddbb35c3ae8",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wei_NuWa_Deriving_Lightweight_Class-Specific_Vision_Transformers_for_Edge_Devices_CVPR_2026_paper.pdf",
+  "inventory_title": "NuWa: Deriving Lightweight Class-Specific Vision Transformers for Edge Devices",
+  "source_kind": "official proceedings PDF"
+}

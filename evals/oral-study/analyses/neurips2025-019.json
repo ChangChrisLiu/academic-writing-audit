@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-019",
+  "title": "Auto-Compressing Networks",
+  "pdf_sha256": "9c767753879dc04e42dbd14599d1c240ea4f51b0ed79317ef920dc028591797e",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Depth redundancy motivates a connection-pattern change; altered gradients concentrate useful representations earlier. Theory and several empirical benefits lead to compression/forgetting numbers. The many benefits and final broad applicability sentence dilute the central mechanism.",
+  "introduction_argument": "Deep-model cost leads to residual-path benefits, then a historical architecture catalogue. Prior redundancy observations are unified as shortcut underuse/overfit. Long output connections preserve useful paths while changing layer-wise learning, which motivates compression probes and broader tests.",
+  "decisive_connection": "The argument becomes coherent when multiple redundancy observations are explained through a shared connection-pattern mechanism, rather than treated as independent motivations.",
+  "figures": [
+    {
+      "id": "Table 1 schematic and formulas",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What exactly changes in connectivity and propagation?",
+      "visual_design": "Aligned architecture rows pair node-link drawings with forward/backward equations.",
+      "text_relationship": "Supplies the comparison required to reason about gradient pathways.",
+      "scope_or_issue": "Drawn connectivity is 2D while formulas describe a 1D linear case; caption and footnote correctly delimit this simplification."
+    },
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does layer utilization evolve during training?",
+      "visual_design": "Matched layer-by-epoch heatmaps compare gradient norms and incremental accuracy contributions.",
+      "text_relationship": "Connects proposed training dynamics to observable depth-dependent behavior.",
+      "scope_or_issue": "Left and right use different architectures/datasets; normalization and incremental contributions are distinct. Later ViT comparison uses unequal training epochs."
+    }
+  ],
+  "transferable_lesson": "Align structural comparisons with the quantities used by the explanation. Separate reduced inference depth from training cost and avoid turning several empirical benefits into a listing-style abstract.",
+  "limits": "Complete abstract/introduction pp.1–3 and central gradient/experimental discussion pp.4–6 read; selected table and Figure 1 visually inspected. Other figures/appendix proofs not reviewed visually.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/9ff1ac9a659085fed0735362cafe5e53-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Auto-Compressing Networks",
+  "source_kind": "official proceedings PDF"
+}

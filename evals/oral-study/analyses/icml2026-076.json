@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-076",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract proposes restoring a single degraded observation without external training, combines compression constraints with random-network structure, then connects error bounds and restoration results to a compact representation.",
+  "introduction_argument": "Compression favors structured signals over noise, while untrained architectures supply useful spatial priors. The introduction combines these complementary ideas to extend instance-level compression beyond denoising and uses randomness to produce multiple reconstructions for aggregation.",
+  "decisive_connection": "A frozen random network is selected through learned binary masks and modulated by entropy-regularized latents. Measurement consistency fits the observation while rate and structural restrictions resist overfitting. The theoretical finite-codebook bound motivates this tradeoff but does not directly certify the observation-adapted codec; signal recovery also needs restricted operator injectivity.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can an untrained network become an effective restoration prior?",
+      "visual_design": "Training and reconstruction stages distinguish optimized masks/latents from frozen random weights; a radar chart summarizes several tasks.",
+      "text_relationship": "The overview joins instance fitting, compact reconstruction, and the empirical breadth claim.",
+      "scope_or_issue": "Radar axes lack shared quantitative scales, and baseline applicability varies across tasks."
+    },
+    {
+      "id": "Figure 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How do entropy and architectural restrictions interact?",
+      "visual_design": "An upper latent-modulation branch feeds selected connections in a lower coordinate network, enclosed by measurement-error feedback.",
+      "text_relationship": "The diagram locates two priors in different trainable components.",
+      "scope_or_issue": "Effective network parameter counts do not summarize all optimization variables or ensemble cost."
+    }
+  ],
+  "transferable_lesson": "Explain complementary regularizers by showing which degrees of freedom each constrains.",
+  "limits": "Read main pages 1–9; other figures text/caption only. Single-prior fitting takes roughly minutes, and denoising ensembles longer. Highly ill-conditioned operators remain difficult; appendix proofs and ablations uninspected.",
+  "title": "Lottery Prior: Randomized Neural Compression for Zero-Shot Inverse Problems",
+  "pdf_sha256": "e38c979013a5e175356e3423d1bfd2cbb02b0b2397a94da4d9f6b76b5d55cd66",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bu/wu26bu.pdf",
+  "inventory_title": "Lottery Prior: Randomized Neural Compression for Zero-Shot Inverse Problems",
+  "source_kind": "official proceedings PDF"
+}

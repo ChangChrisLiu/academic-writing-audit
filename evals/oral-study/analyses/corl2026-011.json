@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-011",
+  "title": "Flow Policy Gradients for Robot Control",
+  "pdf_sha256": "75535af8a3b33a6507a4f183ca02de10eb98c59595304e5cf61106cb86065f11",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Six content sentences plus a project fragment move from likelihood-based control to expressive-flow difficulty, a practical objective, multiple settings and training-dynamics findings. It distinguishes adapting an existing framework from inventing flow policy gradients; the generic ablations sentence can give way to the actual mechanism/result.",
+  "introduction_argument": "Introduction pp.1–2 narrows successful policy gradients to expensive flow likelihoods, the opportunity to share a representation across scratch training and fine-tuning, then the gap between synthetic validation and robot control. Contributions repeat four aspects, but the likelihood-to-practical-stability connection is coherent.",
+  "decisive_connection": "Bypassing density computation is insufficient if updates collapse; per-sample clipping and a reward-sensitive trust region connect the representation opportunity to stable training.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where is the algorithm used?",
+      "visual_design": "Robot motion and manipulation gallery.",
+      "text_relationship": "Introduces tested control settings.",
+      "scope_or_issue": "Gallery is not a quantitative robustness comparison."
+    },
+    {
+      "id": "2–3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does training stabilize and transfer?",
+      "visual_design": "Training curves across four robots and separate real-robot sequences with command/force arrows.",
+      "text_relationship": "Links simulator training stability to qualitative deployment.",
+      "scope_or_issue": "FPO++ seed means versus many FPO hyperparameter runs differ in aggregation; photographs do not estimate perturbation failure rates."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which objective changes matter?",
+      "visual_design": "Train-return versus evaluation-return scatter with each point a seed/configuration.",
+      "text_relationship": "Shows consistency and return changes, retaining run variability.",
+      "scope_or_issue": "Different axis ranges and locomotion scope must be preserved."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What happens during manipulation fine-tuning?",
+      "visual_design": "Matched task columns with zero-noise versus random-noise sampling rows.",
+      "text_relationship": "Distinguishes evaluation sampling and baseline initialization.",
+      "scope_or_issue": "ASPO is disabled here; Square does not show universal dominance over DPPO."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What expressiveness is actually observed?",
+      "visual_design": "Before/during conditional action-correlation matrices.",
+      "text_relationship": "Supports learned cross-joint dependencies at one fixed observation.",
+      "scope_or_issue": "Not trajectory-state correlation, proof of multimodality, or evidence against full-covariance Gaussian models."
+    }
+  ],
+  "transferable_lesson": "A method narrative should retain which component applies in which regime. A useful negative ablation can sharpen the story rather than weaken it.",
+  "limits": "October2026 v2 with CoRL footer. Complete abstract/Introduction pp.1–2; background/objective/results pp.2–8 read; Figures1–6 inspected. No full appendix/proof/code audit. Sparse-reward ASPO failure and shaped-reward exploitation constrain the generalized stability story.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2602.02481",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Flow Policy Gradients for Robot Control",
+  "source_kind": "author version; accepted final text not verified"
+}

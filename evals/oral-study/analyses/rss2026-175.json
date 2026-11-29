@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-175",
+  "title": "Viser: Imperative, Web-based 3D Visualization in Python",
+  "pdf_sha256": "cbc14647816e35501206f3393d8fc08b2aad0ffb059a140b350a5f878846d87c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract presents a visualization toolkit through its composable primitives and two design decisions—imperative Python control and a browser viewer—then promises architecture, adoption and limitations rather than a new perception algorithm.",
+  "introduction_argument": "The Introduction sets up a practical trade-off between lightweight debugging libraries and specialized interfaces. Viser aims to combine minimal entry cost with composition into task-specific tools, motivating its API before detailing implementation.",
+  "decisive_connection": "Object handles expose lifecycle and state changes in ordinary Python, while background transport synchronizes the browser and returns interaction events.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can common primitives serve different research workflows?",
+      "visual_design": "Six screenshots pair three-dimensional scenes with controls across IK, human models, policy rollouts, batched robots and reconstructed environments.",
+      "text_relationship": "The caption names each application; the feature discussion maps gizmos, callbacks and scene elements to these workflows.",
+      "scope_or_issue": "These are visualization applications, not algorithms or robot capabilities introduced by Viser."
+    },
+    {
+      "id": "5",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What does imperative control change for a programmer?",
+      "visual_design": "Four colored code panels compare direct callbacks/state mutation with declarative function interfaces for matched slider and counter examples.",
+      "text_relationship": "Section III explains retained program flow and automatic synchronization, while acknowledging declarative advantages for independent client state.",
+      "scope_or_issue": "The examples illustrate an API trade-off; they do not establish measured learnability or universally lower implementation effort."
+    }
+  ],
+  "transferable_lesson": "For a systems contribution, connect interface examples directly to the workflow constraint they resolve, and use adoption as evidence of use rather than causal proof of productivity.",
+  "limits": "The PDF uses “in Python” rather than the inventory’s “for Python.” Benchmarks distinguish API overhead from visible-pixel latency. Stateful updates require network round trips; multiprocess integration, timestamping and logging support remain limited. Adoption counts are source-time observations.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Viser: Imperative, Web-based 3D Visualization for Python",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p175.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p175.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p175.pdf",
+  "source_kind": "official proceedings PDF"
+}

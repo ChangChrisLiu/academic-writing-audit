@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-097",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Synthetic-data mismatch motivates learned selection, whose underperformance is traced to noisy hypergradients and uninformative inputs; larger batches and distribution-aware features address both.",
+  "introduction_argument": "The authors first formalize normalized weighting and one-step meta-learning, then split failure into finding a good solution and having useful information to represent one. The two remedies are positioned as complementary.",
+  "decisive_connection": "Competitive normalized weights concentrate gradient influence on a few examples. Batch-size diagnostics motivate variance reduction, while neighbor, centroid, training-dynamics, and class features supply context absent from isolated raw images.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Is optimization especially noisy for the selector?",
+      "visual_design": "Log-scale GSNR curves distinguish network type by line style and training stage by color across batch sizes.",
+      "text_relationship": "Makes the diagnostic obstacle and proposed batch-size intervention visible before the analysis.",
+      "scope_or_issue": "Two settings and training snapshots, not all benchmark conditions."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What training dynamics could explain low GSNR?",
+      "visual_design": "Matched metric grids compare weight means, maximum normalized weight, variance, and effective batch size.",
+      "text_relationship": "Links observed concentration to the simplified competitive-weight analysis.",
+      "scope_or_issue": "Panels change vertical scales; concentration persists with larger batches and never becomes one-hot here."
+    }
+  ],
+  "transferable_lesson": "Separate optimization failure from insufficient input information, and design diagnostics and ablations for each proposed remedy.",
+  "limits": "Read main analysis, feature design, and results through page 9; Figure 3 caption/body only, page 8 rendered but not viewed. One-hot theory freezes gradient alignments. A looser GSNR upper bound does not itself prove improvement. Target-distribution validation data and substantial batch memory are required; reported gains are percentage points.",
+  "title": "On the Difficulty of Learning a Meta-network for Training Data Selection",
+  "pdf_sha256": "e65674f37f7fa7a4515c541c67ff86d0b9e10ef8bc6b5188169d3dbf6d3829b0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/du26u/du26u.pdf",
+  "inventory_title": "On the Difficulty of Learning a Meta-network for Training Data Selection",
+  "source_kind": "official proceedings PDF"
+}

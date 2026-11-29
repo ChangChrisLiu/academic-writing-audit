@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-122",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies missing physical symmetry in grid Transformers, proposes local invariant representations and hierarchical bases, and distinguishes exact discrete rotation behavior from approximate continuous behavior before reporting PDE accuracy gains.",
+  "introduction_argument": "The Introduction connects regular-grid scientific data to vision backbones while explaining why permutation-equivariant attention alone is insufficient for scalar/vector physics. The subsequent analysis separates tokenization, positional encoding, and rotating vector components into distinct architectural obstacles.",
+  "decisive_connection": "Locally co-rotating bases turn vector components into invariant features; relative coordinates preserve direction in those bases, and globalize–resample–localize operations maintain consistency across resolutions. Final rebasing returns a vector-valued prediction.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What prediction detail survives a rotated physical input?",
+      "visual_design": "Two rows compare magnetic and velocity volume renderings across methods and a reference.",
+      "text_relationship": "The example makes smoothing and structural distortion visible in the rotated MHD setting.",
+      "scope_or_issue": "Visual sharpness is qualitative accuracy evidence, not an independent equivariance test; no color scale quantifies local error."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How is a consistent coordinate frame maintained through hierarchy?",
+      "visual_design": "Blue invariant blocks alternate with orange transitions, fed by a shared purple basis pyramid.",
+      "text_relationship": "The diagram highlights basis mediation as the mechanism enabling ordinary attention and multiscale processing.",
+      "scope_or_issue": "Exactness depends on grid-compatible transformations and valid co-rotating bases; arbitrary rotations introduce resampling effects."
+    }
+  ],
+  "transferable_lesson": "State which transformations are exact, then show where architecture enforces each required constraint.",
+  "limits": "Full opening and relevant method/results read; Figures 3 and 5–7 captions/body, Figure 4 caption plus partial discussion only. Degenerate-basis fallbacks and continuous-error appendix proofs were not audited. Accuracy gains do not establish architectural necessity for all solvers.",
+  "title": "ReViT: Rotational-equivariant Vision Transformers for Neural PDE Solvers",
+  "pdf_sha256": "82ea3515b42c7a7ebe00c0fb24486192435f1b388c6ed46722176c0f50bd817d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wei26p/wei26p.pdf",
+  "inventory_title": "ReViT: Rotational-equivariant Vision Transformers for Neural PDE Solvers",
+  "source_kind": "official proceedings PDF"
+}

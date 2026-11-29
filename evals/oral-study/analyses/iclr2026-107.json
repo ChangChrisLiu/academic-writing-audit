@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-107",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Molecular proposals must combine desirable function with practical synthesis. A block-level chemical vocabulary links those requirements to language modeling, followed by predicted property improvements, accessibility comparisons, and iterative editing examples.",
+  "introduction_argument": "Concrete limitations of drugs and materials motivate targeted modification. Automated block chemistry supplies the bridge from manufacturing constraints to representation: function-bearing fragments resemble meaningful language units. Bilingual structure/text training and iterative property feedback extend that premise into a discovery workflow.",
+  "decisive_connection": "The tokenizer encodes permitted reactions before generation, while GNN block embeddings allow unseen fragments. Crucially, training also uses a less restrictive fallback; the main restricted-vocabulary evaluation and unrestricted case studies therefore support different makeability claims.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why choose intermediate molecular units?",
+      "visual_design": "Natural language, peptides, and small molecules appear as whole objects, colored modules, and individual characters or atoms.",
+      "text_relationship": "Makes the semantic-unit analogy visually immediate and links modules to assembly.",
+      "scope_or_issue": "The analogy motivates a representation; it does not establish synthesis success."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are feasibility and coverage reconciled?",
+      "visual_design": "Three coupling rules lead through constrained tokenization and a coverage check, with failure routed to a rule-only fallback.",
+      "text_relationship": "Reveals the operational qualification behind the opening guarantee.",
+      "scope_or_issue": "Both branches feed pretraining; only the constrained vocabulary supports the stated synthesis protocol."
+    }
+  ],
+  "transferable_lesson": "Make a representation correspond to available physical operations, and expose fallback behavior whenever coverage relaxes that correspondence.",
+  "limits": "Complete opening and body through page 9 read; Figures 2, 4–5 caption/body-only, appendices uninspected. Property oracles and retrosynthesis predictions are not laboratory validation or clinical rescue; improvement can sacrifice unmeasured properties.",
+  "title": "mCLM: A Modular Chemical Language Model that Generates Functional and Makeable Molecules",
+  "pdf_sha256": "e466053a8423bd4bff2009ceb2b95f90a5860641b9ee5ff0dbab278a7f52d805",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2505.12565v3",
+    "author_version_url": "https://arxiv.org/abs/2505.12565v3",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2505.12565v3",
+  "inventory_title": "mCLM: A Modular Chemical Language Model that Generates Functional and Makeable Molecules",
+  "source_kind": "author version; accepted final text not verified"
+}

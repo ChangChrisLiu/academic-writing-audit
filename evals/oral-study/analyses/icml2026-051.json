@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-051",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "An attention-dynamics gap leads directly to a focus–dilution cycle. The abstract narrates four causal stages before naming synthetic and language-corpus corroboration, making the proposed mechanism the organizing contribution.",
+  "introduction_argument": "Existing tractable analyses can obscure embedding–attention coupling. A small-initialization, one-layer Markov setting preserves that coupling while successive critical-point analyses explain different phases rather than forcing one approximation across training.",
+  "decisive_connection": "Frequency-driven rank-one condensation initially leaves attention almost frozen. Attention instability then amplifies frequent tokens, but its feedback redistributes embedding mass and weakens that focus. Low-frequency asymmetry opens transverse directions; recurrence beyond the first cycle remains partly an empirical interpretation.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is modeled and what must be explained?",
+      "visual_design": "Data-generation and architecture boxes sit beside three loss curves with colored stage markers and short mathematical stage statements.",
+      "text_relationship": "The overview connects controlled sequence subsets to the four-part theoretical roadmap.",
+      "scope_or_issue": "Loss separation illustrates stages but does not itself identify their mechanism."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do internal changes match the predicted stages?",
+      "visual_design": "Aligned loss snapshots, parameter-similarity matrices, PCA trajectories, attention heatmaps, entropy, and embedding norms track the same progression.",
+      "text_relationship": "Retraction and later orthogonal growth distinguish dilution from merely falling loss.",
+      "scope_or_issue": "Time scales differ across panels; PCA visualizes projections, while orthogonal norms supply the more direct new-direction diagnostic."
+    }
+  ],
+  "transferable_lesson": "For a staged mechanism, assign a measurable internal signature to each transition and coordinate the visual chronology.",
+  "limits": "Figure 3 was text/caption-only; later architecture visuals and appendix proofs unreviewed. Population/long-context and symmetry assumptions limit the theory; real-text experiments mainly retain the simplified architecture.",
+  "title": "Focus and Dilution: The Multi-stage Learning Process of Attention",
+  "pdf_sha256": "9b71fb901c0cbbf52dc38b7ca109e02868d343c1908d2f0e6031a98205a5f784",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26by/chen26by.pdf",
+  "inventory_title": "Focus and Dilution: The Multi-stage Learning Process of Attention",
+  "source_kind": "official proceedings PDF"
+}

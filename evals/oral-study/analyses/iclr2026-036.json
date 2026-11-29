@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-036",
+  "title": "DiffusionNFT: Online Diffusion Reinforcement with Forward Process",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "First paragraph on page 3 before Section 2 Background."
+  },
+  "abstract_progression": "Diffusion likelihoods obstruct language-style RL; reverse-process workarounds introduce restrictions. Forward-process contrastive fine-tuning removes that dependency, followed by efficiency and multi-reward results.",
+  "introduction_argument": "The likelihood mismatch explains why direct transfer fails. Three consequences establish the design requirements. A single-forward/multiple-reverse-process observation motivates the central question, then mechanism, operational benefits, and separately scoped comparisons answer it.",
+  "decisive_connection": "Reward-weighted positive and negative generations define an implicit improvement direction that can be learned through the existing supervised flow objective.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What practical gain follows from changing the optimization process?",
+      "visual_design": "GPU-hour learning curves compare GenEval progress with explicit CFG baselines and a broken vertical axis; an adjacent radar summarizes multiple rewards.",
+      "text_relationship": "The text distinguishes single-reward efficiency from multi-reward final performance.",
+      "scope_or_issue": "Radar axes mix metric scales and trained versus held-out rewards; Table 1 supplies that distinction. The 25-fold result is task-specific, not every comparison."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What information must training retain?",
+      "visual_design": "Aligned lanes contrast a bracketed reverse trajectory and likelihood ratios with black-box sampling, one clean image, and forward noising; stored data are explicitly marked.",
+      "text_relationship": "The introduction uses the schematic to explain solver freedom and reduced trajectory storage.",
+      "scope_or_issue": "It shows computational dependencies, not a finite-training policy-improvement guarantee; the theoretical optimum assumes unlimited data and capacity."
+    }
+  ],
+  "transferable_lesson": "Turn an incompatible inherited assumption into explicit requirements, and let the comparison diagram show exactly which dependency changes.",
+  "limits": "Full abstract/introduction and core method/results read. Figures 3–13 caption-only. Reward scores are evaluation proxies; no independent human-preference study audited. February 2026 arXiv v2.",
+  "pdf_sha256": "039c318729b457cf1f3611a2b905d679e31b8a0e6d7c50bea4a2c7bc4fc5059e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.16117",
+  "inventory_title": "DiffusionNFT: Online Diffusion Reinforcement with Forward Process",
+  "source_kind": "author version; accepted final text not verified"
+}

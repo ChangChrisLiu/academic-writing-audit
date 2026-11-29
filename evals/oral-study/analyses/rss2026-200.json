@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-200",
+  "title": "Active Surface-Driven Reconfigurable Gripper: Robust Grasping and Sequential Manipulation of Thin Objects",
+  "pdf_sha256": "922d029bd76cd843a03ea1935707a321c3a7b85ea3d2f90d4fa3fb370f8988b3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract presents thin-object grasping through books, combines active surfaces with compliance, derives configurations and structural choices, then reports object and sequential-task demonstrations.",
+  "introduction_argument": "The Introduction uses books’ separable layers and flat/shelved states to expose limits of precise finger gait and single-scenario grippers. A belt-driven thumb repositions the object while passive fingers maintain suitable contact.",
+  "decisive_connection": "Mechanical reconfiguration and continuous surface motion reduce coordinated control requirements across two distinct access geometries.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which two situations must one gripper solve?",
+      "visual_design": "A composite robot scene highlights tabletop and bookshelf grasps, with linked close-ups below.",
+      "text_relationship": "The Introduction makes these two states the reason for reconfiguration.",
+      "scope_or_issue": "The short caption presents capability rather than success frequency."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How does the same principle work in each state?",
+      "visual_design": "Parallel four-stage photo strips show setup, contact/insertion, belt repositioning, and final grasp, beside four-book examples.",
+      "text_relationship": "The body maps each stage to sequential control inputs; the adjacent table provides trials and failures.",
+      "scope_or_issue": "Shelf failures occur during insertion, before the successful belt stage."
+    }
+  ],
+  "transferable_lesson": "Use matched process strips to expose the common mechanism and the scenario-specific prerequisite.",
+  "limits": "Experiments use open-loop initial positioning. Shelf trials succeed 16–18 of 20 times per book; the stiffest tabletop book also fails twice. Vision-based automation remains future work, and the sequential demonstration does not establish autonomous library operation.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      5,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p200.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p200.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p200.pdf",
+  "inventory_title": "Active Surface-Driven Reconfigurable Gripper: Robust Grasping and Sequential Manipulation of Thin Objects",
+  "source_kind": "official proceedings PDF"
+}

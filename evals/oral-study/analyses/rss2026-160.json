@@ -1,0 +1,77 @@
+{
+  "id": "rss2026-160",
+  "title": "Muninn: Your Trajectory Diffusion Model But Faster",
+  "pdf_sha256": "6d836e42ecdb503c92e136bacb612fc6a9b2500ebaaa40637c8a6e3cf1ed7e2d",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract poses acceleration without retraining or uncontrolled trajectory change. Cheap representation probes and sampler sensitivity yield calibrated error budgets, then caching and benchmark/hardware evidence.",
+  "introduction_argument": "The Introduction asks how saved computation relates to lost planning fidelity. Existing visual-domain accelerations lack a trajectory-level connection; internal feature change and analytic sampler updates provide the proposed bridge.",
+  "decisive_connection": "A locally small reuse error matters only after its downstream amplification is accounted for; calibration converts a heuristic probe into a budgeted decision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is reused, and what behavior should stay close?",
+      "visual_design": "Dark/light denoising blocks contrast full computation and caching, with overlaid paths and a deviation inset.",
+      "text_relationship": "The caption preserves the underlying planner; the opening limits scope to state-space trajectory diffusion despite broad model/robot icons.",
+      "scope_or_issue": "The no-risk-violations slogan is stronger than the probabilistic deviation guarantee and nonzero empirical violation rates."
+    },
+    {
+      "id": "5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does a probe obtain an actionable error bound?",
+      "visual_design": "Four stages link calibration episodes, paired chains, output discrepancy and a regression scatter with an upper envelope.",
+      "text_relationship": "Section IV-C specifies held-out conformal residual calibration; Algorithm 1 spends sensitivity-weighted bounds before allowing reuse.",
+      "scope_or_issue": "The scatter is explanatory, not a reliability experiment; the guarantee requires compatible calibration/deployment samples and reuse rules."
+    }
+  ],
+  "transferable_lesson": "Explain an acceleration through the quantity it is allowed to change, then show how that quantity becomes a decision threshold.",
+  "limits": "Training-free still requires offline calibration and a fitted regressor. Fidelity to the original plan does not certify collision avoidance. Text extraction corrupts mathematical glyphs; selected rendered pages were checked.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p160.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p160.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p160.pdf",
+  "inventory_title": "Muninn: Your Trajectory Diffusion Model But Faster",
+  "source_kind": "official proceedings PDF"
+}

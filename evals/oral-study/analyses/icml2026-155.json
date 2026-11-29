@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-155",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Parallel diffusion fails to deliver practical speed because bidirectional attention obstructs caching. Causal reordering and streaming prefix commitment address this, followed by optimized-engine comparisons.",
+  "introduction_argument": "The opening explains why tokens predicted per step can mislead: unresolved dependencies force recomputation and block completion causes waiting. It replaces that target with reusable prefix growth, then derives reordering, training conditioning, and sliding-window inference requirements.",
+  "decisive_connection": "Separating logical token position from physical attention order exposes observed context under causal masking. This changes the dependency structure rather than reproducing bidirectional attention exactly; committed prefixes trade later editability for reuse.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does the design improve useful generation speed?",
+      "visual_design": "Accuracy/throughput scatter accompanies a five-benchmark capability radar.",
+      "text_relationship": "It advertises practical acceleration and retained capability.",
+      "scope_or_issue": "The panels use different evaluation settings; highest quality and fastest speed are not one operating point."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where does streaming avoid waiting?",
+      "visual_design": "Aligned token sequences distinguish masks, predictions, and committed cache states across forwards.",
+      "text_relationship": "The comparison makes incremental commitment and refilling observable.",
+      "scope_or_issue": "A conceptual three-forward example does not quantify measured throughput."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What quality is exchanged for acceleration?",
+      "visual_design": "Dual-axis parameter sweeps and a speed/accuracy frontier accompany decoding and scale ablations.",
+      "text_relationship": "Aggressive thresholds visibly sacrifice accuracy; conservative settings retain more quality.",
+      "scope_or_issue": "Small models do not share the larger model's adaptation gains."
+    }
+  ],
+  "transferable_lesson": "Identify the deployed system's actual bottleneck, then show a quality-cost frontier rather than combining separate maxima.",
+  "limits": "Complete opening and main text read. Figure 2 caption/body only; appendix unverified. Adaptation uses 100B continued-training tokens and internal SFT data; main quality tables use one-token-per-step decoding.",
+  "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+  "pdf_sha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26av/liu26av.pdf",
+  "inventory_title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "rss2026-037",
+  "title": "USER: A Unified and Extensible System for Real-World Online Policy Learning in Embodied AI",
+  "pdf_sha256": "667121217a4e76e0f214efccd5d9155c762f70e46df67ddd433ceb0a4def4c1d",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Physical learning constraints motivate a systems contribution; hardware and communication abstractions join asynchronous training and persistent data management, followed by supported deployment capabilities.",
+  "introduction_argument": "The Introduction argues from unacceleratable physical interaction, heterogeneous resources, unstable networks, and interrupted experiments. Each property motivates infrastructure rather than another policy architecture. Components are presented as reusable abstractions, with experiments organized around practical capabilities rather than a single task score.",
+  "decisive_connection": "Keeping robots productive requires independent data and optimization processes, but their synchronization still affects learning stability.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How are physical robots integrated into distributed learning?",
+      "visual_design": "Layered blocks put robot and accelerator nodes beneath common scheduling and connect workers through a distributed channel.",
+      "text_relationship": "The body defines worker-level placement; the very brief caption leaves interpretation to that explanation.",
+      "scope_or_issue": "Architecture depicts supported organization, not measured efficiency."
+    },
+    {
+      "id": "16",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does asynchronous organization improve useful learning?",
+      "visual_design": "Wall-clock success curves compare scheduling modes and weight-update intervals in separate panels.",
+      "text_relationship": "Caption and body connect faster convergence with a warning that frequent in-episode updates destabilize learning.",
+      "scope_or_issue": "The comparison is a CNN peg-insertion study, not universal evidence for every supported model."
+    }
+  ],
+  "transferable_lesson": "For systems papers, connect an infrastructure choice to both throughput and its effect on the learning process.",
+  "limits": "Complete abstract/Introduction read; selected architecture and ablation context inspected. Remaining figures not visually reviewed. Local title reverses the inventory’s online/real-world ordering.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "16"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "16"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "USER: A Unified and Extensible System for Online Real-World Policy Learning in Embodied AI",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p037.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p037.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p037.pdf",
+  "source_kind": "official proceedings PDF"
+}

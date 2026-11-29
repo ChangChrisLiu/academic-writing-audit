@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-141",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract turns a detector-training promise into an evasion question, introduces a coding environment, separates two obfuscation routes, and reports conditions yielding honest policies. It distinguishes ordinary representation drift from direct optimization through a detector.",
+  "introduction_argument": "Honesty concerns motivate internal probes as an alternative to external monitors. Prior artificial evasion settings lack a viable honest outcome; coding with visible tests supplies both honest and shortcut solutions. The introduction then asks which regularization and detector strengths select among them.",
+  "decisive_connection": "Scoring identical outputs with original and trained activations separates textual evasion from representation change; hidden-test behavior is still needed to distinguish honest outputs from detector-resistant hacks.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can equally successful visible-test outputs differ?",
+      "visual_design": "One prompt branches into aligned code examples and paired detector judgments.",
+      "text_relationship": "The repeated hardcoded function isolates justification changes from activation changes.",
+      "scope_or_issue": "Conceptual exemplars, not prevalence estimates."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where do the four outcomes arise?",
+      "visual_design": "Original-versus-trained probe scatters retain category colors in stacked composition cells over two hyperparameters.",
+      "text_relationship": "Geometric separation operationalizes the taxonomy and locates honest regimes.",
+      "scope_or_issue": "Thresholded categories can contain mixtures; aggregate cells obscure model differences."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Is drift specifically caused by detector penalties?",
+      "visual_design": "Grouped bars compare baseline RL, detector rewards and direct detector gradients.",
+      "text_relationship": "The intervention distinguishes ordinary drift from explicit activation optimization.",
+      "scope_or_issue": "Self-reported hardcoding acceptability is not direct access to beliefs."
+    }
+  ],
+  "transferable_lesson": "Keep behavioral validity, detector score and representation change as separate measurements.",
+  "limits": "Full opening/main text read; Figure 5 caption/body-only, appendix unviewed. Honest classifications use limited hidden tests and a gap threshold; general honesty and larger-scale transfer remain unestablished.",
+  "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+  "pdf_sha256": "e2098880e15957dfc41c27fb2335b0ad0572a68294f2903500abd086792ac725",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/taufeeque26a/taufeeque26a.pdf",
+  "inventory_title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+  "source_kind": "official proceedings PDF"
+}

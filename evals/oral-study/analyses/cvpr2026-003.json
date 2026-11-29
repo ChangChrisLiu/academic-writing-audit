@@ -1,0 +1,72 @@
+{
+  "id": "cvpr2026-003",
+  "title": "4D Primitive-Mâché: Glueing Primitives for Persistent 4D Scene Reconstruction",
+  "pdf_sha256": "0c6a5ecdcf21000609c05c4702d8be095c87c0742d3cc3f3ea9e3765daf524fa",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Introduces persistence and immediately defines it as retaining prior observations. Rigid primitives and correspondence optimization explain reconstruction; extrapolation handles invisibility; capabilities and benchmark gains close the argument.",
+  "introduction_argument": "Dynamic agents need complete maps, but current-time geometry loses observed information. Piecewise rigidity narrows an otherwise difficult problem. Object-like primitives extend an existing compact representation; one pose per primitive makes temporal remapping tractable. Correspondences provide constraints, then contributions state accuracy and occlusion persistence.",
+  "decisive_connection": "Completeness requires transporting earlier observations through time; a compact rigid representation makes that transportation optimizable.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does persistence add?",
+      "visual_design": "Observed/reconstructed time rows plus alternate-view pair.",
+      "text_relationship": "Visibly defines retained geometry.",
+      "scope_or_issue": "Example, not score."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are observations reused?",
+      "visual_design": "Consistent object colors across segmentation, alignment and replay.",
+      "text_relationship": "Explains glueing metaphor operationally.",
+      "scope_or_issue": "Optimization details remain in prose."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What moves?",
+      "visual_design": "All versus dynamic masks.",
+      "text_relationship": "Explains frozen static primitives.",
+      "scope_or_issue": "Single example."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Are scans complete and aligned?",
+      "visual_design": "Input filmstrips above same-scene method comparisons.",
+      "text_relationship": "Exposes duplication and missing surfaces.",
+      "scope_or_issue": "Quantification supplied separately."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What happens after occlusion?",
+      "visual_design": "Time-aligned observed and top-down reconstruction rows.",
+      "text_relationship": "Makes hidden-object persistence inspectable.",
+      "scope_or_issue": "Drawer top removed explicitly."
+    }
+  ],
+  "transferable_lesson": "Define an abstract capability with a paired visibility test, then choose a diagnostic example that forces that capability to matter.",
+  "limits": "All five main figures viewed; videos/supplement unread. Piecewise rigidity and parent-motion assumptions bound persistence; multi-object geometry uses model-derived pseudo-ground truth. No external novelty verification.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Mazur_4D_Primitive-Mache_Glueing_Primitives_for_Persistent_4D_Scene_Reconstruction_CVPR_2026_paper.pdf",
+  "inventory_title": "4D Primitive-Mache: Glueing Primitives for Persistent 4D Scene Reconstruction",
+  "source_kind": "official proceedings PDF"
+}

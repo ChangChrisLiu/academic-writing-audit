@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-049",
+  "title": "Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Background"
+  },
+  "abstract_progression": "Optical microphones work best on unusually responsive objects. Multi-point measurements and a modal forward model extend recovery to weak/resonant solids by reversing their transfer functions and fusing measurements.",
+  "introduction_argument": "The introduction moves from motion sensing to active speckle amplification, then identifies the remaining object-response limitation. It asks why many measurements cannot simply be averaged: frequency-dependent mechanical coupling differs from microphone-array delays. Modal structure supplies the missing relationship for inversion.",
+  "decisive_connection": "More measurements help only after accounting for how each surface location and axis filters the source. The object's modes turn destructive averaging into a physically structured inverse problem.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do measured vibrations become a cleaner sound estimate?",
+      "visual_design": "Hardware and a speckle grid feed two-axis traces, extracted modal patterns, forward/inverse equations, and four aligned spectrograms.",
+      "text_relationship": "The introduction invokes both naive averaging's failure and the complete recovery route shown here.",
+      "scope_or_issue": "The recovered spectrogram visibly differs from the source; this is not perfect reconstruction or auditory inspection."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why is a single delay or direct average inadequate?",
+      "visual_design": "Shared colored points connect two mode-gradient fields, integrated surfaces, in/out-of-phase traces, and differing spectra.",
+      "text_relationship": "The caption demonstrates frequency-dependent cancellation and vanishing-gradient locations underlying the forward model.",
+      "scope_or_issue": "The diagnostic uses a driven drum/chirp; the general model remains approximate."
+    }
+  ],
+  "transferable_lesson": "Before proposing fusion, show a concrete mechanism by which naive fusion loses signal, then connect that mechanism to the model variables.",
+  "limits": "Complete abstract/Introduction and modal recovery body read. Figures 3–7 caption starts only; audio/video and supplementary experiments uninspected. Active laser-based vibrometry is required; ordinary camera-only recovery is not demonstrated.",
+  "pdf_sha256": "c33b823ca811cbafb8b68e3ccb8d2623771ee1a013c483a5053c418c5d277f24",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Bagon_Hearing_the_Room_Through_the_Shape_of_the_Drum_Modal-Guided_CVPR_2026_paper.pdf",
+  "inventory_title": "Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations",
+  "source_kind": "official proceedings PDF"
+}

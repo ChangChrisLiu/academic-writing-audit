@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-120",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links long reasoning’s serving costs to FP4 degradation, localizes vulnerable low-entropy decisions, and introduces trace reuse, selective confidence sharpening, and cache calibration before reporting accuracy and throughput.",
+  "introduction_argument": "The Introduction separates weight bandwidth, compute, and KV memory costs, then explains why hardware support alone does not preserve reasoning. Token-level diagnosis motivates TAQ and SEM, while RoPE-dependent outliers motivate a distinct initialization intervention.",
+  "decisive_connection": "Mixed-precision routing and controlled logit perturbations test which token decisions matter; tail-mass analysis explains how sampling can deteriorate while argmax remains unchanged. The intervention therefore targets confidence at repeatedly observed symbolic decisions rather than global entropy reduction.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What accuracy–efficiency gap does the method close?",
+      "visual_design": "Four panels combine PTQ drops, training budgets, component bars, and an accuracy–throughput plane.",
+      "text_relationship": "The overview connects diagnostic need to practical deployment benefit.",
+      "scope_or_issue": "The +9.1-point arrow compares the untuned BF16 baseline, not BF16 fine-tuning; different panels use different quantization settings."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why are confident token decisions vulnerable?",
+      "visual_design": "Token examples, probability bars, routing cases, noise-response curves, and dual-axis tail statistics form a diagnostic chain.",
+      "text_relationship": "Equal-sized entropy extremes show unequal downstream sensitivity; tail inflation complements rank-change evidence.",
+      "scope_or_issue": "Injected multiplicative logit noise is a proxy for quantization, and routing examples are small."
+    }
+  ],
+  "transferable_lesson": "Connect system compression to a specific behavioral failure before choosing the corrective training signal.",
+  "limits": "Full opening and main diagnostics/method/results read; Figures 3–6 captions/body and Figure 7 caption only. Llama-8B remains below BF16 fine-tuning; tables contradict universally monotonic component gains. Throughput depends on batching and output length.",
+  "title": "ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training",
+  "pdf_sha256": "ad3574202b6318b08709c85c1f6cffd88a4d01a7cdc5925b2edfb4fa8c807d5f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26an/lee26an.pdf",
+  "inventory_title": "ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training",
+  "source_kind": "official proceedings PDF"
+}

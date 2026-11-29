@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-032",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Genomic modeling faces a segmentation-versus-cost tradeoff. Learned hierarchical chunks provide the proposed bridge, followed by compute scaling, downstream prediction, and biological-structure observations.",
+  "introduction_argument": "DNA lacks explicit token boundaries, making fixed vocabularies biologically awkward and nucleotide-level processing expensive. Dynamic language-model chunking supplies a candidate mechanism, but genomic meaning, scaling, and task utility remain open. The paper turns those three questions into architectural adaptation, compute-matched evaluation, and boundary analysis.",
+  "decisive_connection": "Keep nucleotide-resolution inputs and outputs while concentrating expensive processing on learned compressed representations. The recursive design links local segmentation to longer-context modeling without discarding the original prediction resolution.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does compression occur without losing nucleotide-level prediction?",
+      "visual_design": "A nested encoder–chunker–main-network–dechunker–decoder funnel shows residual routing and aligned input/output nucleotide rows.",
+      "text_relationship": "Makes hierarchy and restored resolution explicit.",
+      "scope_or_issue": "The caption usefully explains that the shifted output denotes next-token prediction, preventing an apparent copying interpretation."
+    },
+    {
+      "id": "6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do fewer operations translate into usable hardware gains?",
+      "visual_design": "Aligned sequence-length plots compare throughput, peak memory, and forward-pass latency across model sizes.",
+      "text_relationship": "Tests the practical consequence of hierarchical compression.",
+      "scope_or_issue": "Benefits depend on length; short-sequence latency does not uniformly favor dnaHNet. Measurements concern forward passes on one H100, not unrestricted generation throughput."
+    }
+  ],
+  "transferable_lesson": "When adapting an existing architecture, identify which domain-specific questions remain unanswered and connect each to its own evidence.",
+  "limits": "Full Abstract/Introduction and pages 3–9 read; Figures 2–5 caption/text only, appendices unreviewed. Biological structure is learned without boundary labels but with biologically motivated compression targets. Evidence is prokaryotic, zero-shot, and limited to the studied model scales.",
+  "title": "dnaHNet: A Scalable and Hierarchical Foundation Model for Genomic Sequence Learning",
+  "pdf_sha256": "dcfd3e74ace6cbf5e3c62cab195b9f8c0a0d2b1423bbbf3e067d240e8a7e0876",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shah26b/shah26b.pdf",
+  "inventory_title": "dnaHNet: A Scalable and Hierarchical Foundation Model for Genomic Sequence Learning",
+  "source_kind": "official proceedings PDF"
+}

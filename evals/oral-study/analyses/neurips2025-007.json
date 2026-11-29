@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-007",
+  "title": "WebGen-Bench: Evaluating LLMs on Generating Interactive and Functional Websites from Scratch",
+  "pdf_sha256": "a8656c7efea3f956c2232fce0b3d03a52347079884d9ad2deee7cc63e76804ed",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Code agents motivate from-scratch website evaluation. Instruction/test generation and automated interaction dominate the abstract; baseline failure and training improvement provide concrete outcomes. The construction detail could be compressed without dropping how expected outcomes are produced.",
+  "introduction_argument": "Existing-code repair serves developers, whereas non-experts need complete applications. This changes both construction and evaluation demands. Curated requirements become operational tests; functionality and appearance are evaluated separately before reporting training gains.",
+  "decisive_connection": "A rendered website can satisfy visual expectations while failing the intended interaction, so evaluation must execute requirement-specific actions against expected outcomes.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does a requested capability become a verified test?",
+      "visual_design": "Human/LLM provenance flows into aligned instructions/tests, then generated pages split into appearance scoring and interaction trajectories.",
+      "text_relationship": "The search example shows why screenshot quality cannot replace functional execution.",
+      "scope_or_issue": "Example successes do not validate the automated judge; human agreement is assessed separately."
+    },
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does additional training data help?",
+      "visual_design": "Three bars show weighted accuracy with increasing training samples beside its table.",
+      "text_relationship": "Supports the training contribution, using the same endpoint as evaluation.",
+      "scope_or_issue": "No uncertainty shown; the adjacent table duplicates all plotted values."
+    }
+  ],
+  "transferable_lesson": "Preserve the requirement-to-test-to-outcome chain. Remove redundant displays where a chart and table answer exactly the same question.",
+  "limits": "Full Abstract/Introduction pages1–3 and relevant evaluation passages read; Figures1,3 and Table4 visually checked. Accuracy weights PARTIAL as0.5 and differs from strict success; appendix unreviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/6841eed8bb6a2ec49e49235c8115efee-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "WebGen-Bench: Evaluating LLMs on Generating Interactive and Functional Websites from Scratch",
+  "source_kind": "official proceedings PDF"
+}

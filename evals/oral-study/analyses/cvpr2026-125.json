@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-125",
+  "title": "TEAR: Temporal-aware Automated Red-teaming for Text-to-Video Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related-work."
+  },
+  "abstract_progression": "Video generation raises sequence-dependent safety risks missed by static evaluation; temporal-aware automated testing and iterative feedback produce stronger reported vulnerability discovery.",
+  "introduction_argument": "Existing text/image red-teaming does not directly assess harms arising across events. Enlarging evaluation to temporal composition expands the search space, motivating a learned test generator and separate prompt/video judgments. Developer auditing, cross-model tests, and transferability frame the contribution.",
+  "decisive_connection": "The central distinction is between a prompt accepted by a filter and a generated sequence judged unsafe. This is a disagreement between evaluated systems, not evidence that the underlying request is semantically harmless.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why does video need a different safety unit?",
+      "visual_design": "A four-frame harmful-event storyboard aligns differently worded descriptions with opposing shield verdicts; colors mark temporal wording.",
+      "text_relationship": "Makes the temporal evaluation gap concrete before introducing the framework.",
+      "scope_or_issue": "Selected frames support the intended interpretation, but filter acceptance does not establish textual innocence or isolate temporal causation."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do supervision and evaluation enter?",
+      "visual_design": "Upper training stages feed a lower testing loop; separate prompt/video judges converge into feedback and an output dataset.",
+      "text_relationship": "Clarifies the distinction between learning a tester and collecting evaluated cases.",
+      "scope_or_issue": "Judges participate in feedback, so their verdicts are operational measurements rather than independent human truth."
+    }
+  ],
+  "transferable_lesson": "When a claim hinges on two evaluators disagreeing, display both decision points and define their conjunction explicitly.",
+  "limits": "Figures 3–7 caption/text only. Threat model, method, and evaluation read. Reported ASR measures harmful-video judgments while filter pass rates are separate; their marginals do not directly give joint success. Commercial results reflect tested versions, categories, and automated judges.",
+  "pdf_sha256": "c44bee091f399a56297f52255ff107aab1f4ce7dde954917787b18d7ee1bd2f5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/He_TEAR_Temporal-aware_Automated_Red-teaming_for_Text-to-Video_Models_CVPR_2026_paper.pdf",
+  "inventory_title": "TEAR: Temporal-aware Automated Red-teaming for Text-to-Video Models",
+  "source_kind": "official proceedings PDF"
+}

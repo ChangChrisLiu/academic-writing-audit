@@ -1,0 +1,81 @@
+{
+  "id": "rss2026-159",
+  "title": "NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception",
+  "pdf_sha256": "48f369066006f15a6356a1c8c9ce6a499c75ca4c9818be1c7a6fc4aa8816da60",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies imperfect actuator dynamics as a simulation bottleneck and connects torque modeling to force perception. It distinguishes pose-supervised torque learning from directly supervised force/condition heads before describing hardware breadth.",
+  "introduction_argument": "The Introduction explains why cheap servos violate a fixed current–torque mapping. Differentiable rollout supplies missing torque supervision; synchronized teleoperation data and temporal modeling support multiple useful outputs.",
+  "decisive_connection": "Learning actuator behavior is valuable both for predicting motion and for providing force feedback to downstream control.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does estimated force agree with an independent measurement and support tasks?",
+      "visual_design": "Three real/simulated posture pairs align with measured-versus-predicted force traces; lifting and placement sequences follow below.",
+      "text_relationship": "The caption supplies posture-specific errors; Section IV-F connects estimated-force inputs to a matched BC comparison.",
+      "scope_or_issue": "Selected force-gauge traces are not the full force benchmark or a direct torque validation."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can torque be learned without torque labels?",
+      "visual_design": "Telemetry/history enters a shared Transformer, branches into outputs, and feeds a simulator with a green gradient return path.",
+      "text_relationship": "Sections III-C and training losses distinguish indirect pose supervision from direct force, gate and condition supervision.",
+      "scope_or_issue": "The contact gate is not separately drawn; the force arrow’s simulator connection is clearer in the caption and equations than in the schematic."
+    }
+  ],
+  "transferable_lesson": "State which outputs receive which supervision, particularly when a headline claims sensorless operation.",
+  "limits": "Cross-platform models are trained from scratch. Known-weight labels omit dynamic terms; rubber-band degradation is a controlled proxy. Learned current–torque plots on the cheap arm are illustrative, not sensor-grounded validation.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p159.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p159.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p159.pdf",
+  "inventory_title": "NeuralActuator: Neural Actuation Modeling for Robot Dynamics and External Force Perception",
+  "source_kind": "official proceedings PDF"
+}

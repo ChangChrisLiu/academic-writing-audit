@@ -1,0 +1,77 @@
+{
+  "id": "iclr2026-167",
+  "title": "SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer",
+  "pdf_sha256": "e7f82354d314ac886914f50d4dad833e94bddfcc90f3294d8daa2b35933cda28",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Video token counts make attention expensive; linear computation and a constant memory cache enable efficient short and minute-long generation, supported by training-cost and latency comparisons.",
+  "introduction_argument": "The authors separate video efficiency into per-block attention cost and accumulated context storage. Spatial-temporal modifications stabilize linear DiT, while causal state accumulation and autoregressive continuation address duration. Filtered data and image-model initialization supply the training route.",
+  "decisive_connection": "The fixed-memory curve becomes intelligible only when the reader sees that past keys and attention statistics are accumulated rather than retained individually.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can a small model generate plausible videos without duration-dependent memory growth?",
+      "visual_design": "Filmstrips sit above latency bars and memory/runtime curves; green consistently identifies the proposed model.",
+      "text_relationship": "The opening combines qualitative scope with the efficiency claims subsequently explained by the cache mechanism.",
+      "scope_or_issue": "Panels use different resolutions; the 16-fold comparison is against the slowest displayed baseline, and stills cannot establish temporal quality."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What information survives between video blocks?",
+      "visual_design": "Dense attention, compact products, and triangular cached blocks lead to a separate previous-frame/zero-padding diagram.",
+      "text_relationship": "Section 3.3 explains cumulative statistics and causal convolution, connecting fixed storage to global compressed context.",
+      "scope_or_issue": "Compressed historical statistics do not mean exact retention of every token; training alignment also matters."
+    }
+  ],
+  "transferable_lesson": "Place the resource bottleneck beside the representation change that removes it, then distinguish efficiency evidence from output-quality evidence.",
+  "limits": "Author version dated October 2025; accepted-final equivalence unverified. Reported training cost builds on pretrained components, and timing settings vary across comparisons.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=mzAchylAtf",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.24695v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.24695v2",
+  "author_version_updated": "2025-10-13T09:12:27Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      3,
+      5,
+      6,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.24695v2",
+  "inventory_title": "SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer",
+  "source_kind": "author version; accepted final text not verified"
+}

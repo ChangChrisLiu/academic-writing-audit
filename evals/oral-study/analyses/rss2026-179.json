@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-179",
+  "title": "Vec-QMDP: Vectorized POMDP Planning on CPUs for Real-Time Autonomous Driving",
+  "pdf_sha256": "691bf1e0fe414a748e3a820119a708ed17f231f145fd1046de097069027a9038",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Uncertainty makes driving search expensive; CPU vectorization restructures QMDP search and trajectory refinement; throughput and nuPlan driving scores substantiate the computational payoff.",
+  "introduction_argument": "The introduction moves from interactive uncertainty to the cost of branching futures. GPU synchronization and irregular search motivate exploiting CPU parallelism. Global batching, local collision vectorization, and balanced expansion address different sources of wasted computation.",
+  "decisive_connection": "Assuming uncertainty resolves after the first action makes scenario subtrees independent, creating the computational structure that SIMD requires.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can a CPU inspect many driving futures?",
+      "visual_design": "Traffic predictions feed a chip-and-tree schematic with parallel threads and safe/collision alternatives.",
+      "text_relationship": "The opening maps uncertain traffic to the proposed search organization.",
+      "scope_or_issue": "Conceptual illustration; the traffic image is not evidence of physical driving."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does throughput survive increasingly crowded scenes?",
+      "visual_design": "Log-scale throughput curves compare Vec-QMDP with Hi-Drive; adjacent ratios rise with agent density.",
+      "text_relationship": "Section VII defines scenario-weighted edges and identical scenario counts before interpreting scaling.",
+      "scope_or_issue": "Edges per millisecond measure search capacity, not an equivalent end-to-end latency improvement."
+    }
+  ],
+  "transferable_lesson": "Make the approximation enabling acceleration explicit before presenting hardware speedups; define the denominator of every runtime comparison.",
+  "limits": "QMDP limits active information gathering. The 14 ms planning figure excludes perception/prediction; including QCNet gives 65 ms. Evaluation is nuPlan simulation on a Xeon CPU, with embedded performance extrapolated. Load balancing improves throughput without consistently improving safety scores.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "4",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4",
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p179.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p179.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p179.pdf",
+  "inventory_title": "Vec-QMDP: Vectorized POMDP Planning on CPUs for Real-Time Autonomous Driving",
+  "source_kind": "official proceedings PDF"
+}

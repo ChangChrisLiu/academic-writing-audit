@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-058",
+  "title": "Memory Mosaics at scale",
+  "pdf_sha256": "6f72d93c194317d7df0577dd09ef906f05fa6670b3215da8adb15923d765bd52",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A small-scale architecture motivates testing whether its learning advantages survive scaling. Training scale and modifications lead to three evaluation dimensions and a more-data comparison. Six sentences still contain a dense list; a clearer endpoint would specify which new-task regimes retain the advantage.",
+  "introduction_argument": "Composition and adaptation motivate associative memories, prior small-scale results and a scaling question. Contributions and a long roadmap dominate the remainder. The strongest underlying story is whether new-information use improves while persistent knowledge is retained, rather than the list of architectural changes.",
+  "decisive_connection": "An architecture can match familiar knowledge benchmarks yet differ in acquiring information during inference; scaling should test both abilities separately.",
+  "figures": [
+    {
+      "id": "Figures 1–2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What observation motivates separate short- and long-term memory?",
+      "visual_design": "Position-wise attention traces precede a memory-unit diagram and architecture with explicit masks.",
+      "text_relationship": "Connects a measured pattern to the design change.",
+      "scope_or_issue": "Averaged position dependence does not alone prove why the full architecture improves learning."
+    },
+    {
+      "id": "Figures 3–5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do extra demonstrations help under semantic and anonymous labels?",
+      "visual_design": "Task-wise shot curves and an architectural-control panel compare models.",
+      "text_relationship": "Tests new-task learning beyond benchmark recall.",
+      "scope_or_issue": "Small-shot semantic GoEmotion favors the baseline; the plotted evidence does not support superiority at every setting."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can more pretraining close the semantic-label gap?",
+      "visual_design": "Training-token variants share shot-wise panels.",
+      "text_relationship": "Qualifies the abstract’s more-data claim.",
+      "scope_or_issue": "The 8T baseline changes attention and training context as well as data; it matches or exceeds some semantic-label outcomes."
+    },
+    {
+      "id": "Figures 7–8",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What remains difficult and how quickly does context adaptation occur?",
+      "visual_design": "Anonymous-label curves and fine-tuning-step trajectories expose distinct regimes.",
+      "text_relationship": "Shows where additional data fails to match the architecture in these tests.",
+      "scope_or_issue": "Steps are not wall time; annotated accuracy differences are percentage points, and the finite comparison does not prove more data can never help."
+    }
+  ],
+  "transferable_lesson": "Organize evaluations around distinct capabilities and let exceptions narrow the abstract. Avoid turning architecture advocacy or research-strategy rhetoric into scientific conclusions.",
+  "limits": "Complete abstract/introduction pp.1–2 and relevant architecture/evaluation pp.3–6,8–10 read; Figures 1–8 viewed. Full appendix controls and training fairness not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3767842e2ebee900236f534855aa2c36-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Memory Mosaics at scale",
+  "source_kind": "official proceedings PDF"
+}

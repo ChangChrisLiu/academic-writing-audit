@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-134",
+  "title": "UnReflectAnything: RGB-Only Highlight Removal by Rendering Synthetic Specular Supervision",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "Appearance and perception damage introduce joint highlight localization and diffuse reconstruction. Architecture precedes the missing-supervision solution: geometry-conditioned synthetic specularities. The ending states cross-domain competitiveness rather than one universal improvement number.",
+  "introduction_argument": "Natural and surgical consequences establish relevance; single-image ambiguity and polarization hardware establish constraints. Classical prior failures and scarce paired data motivate two linked responses: synthetic training pairs and contextual token inpainting. Contributions map directly to those bottlenecks.",
+  "decisive_connection": "Adding controlled corruption supplies a reconstruction target only where the original image is trustworthy. Existing saturated highlights are excluded from supervision, although all highlighted regions still require completion.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How are training data, restoration, and outcomes connected?",
+      "visual_design": "Top-left synthetic augmentation, bottom-left token restoration, and right-hand before/after examples divide three roles with a vertical separator.",
+      "text_relationship": "The caption introduces the entire claim; the Introduction motivates its components.",
+      "scope_or_issue": "Natural and surgical outputs show suppression, but provide no diffuse ground truth for recovered texture."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why should synthetic highlights follow scene structure?",
+      "visual_design": "One object links RGB, estimated depth/normals, a point cloud with colored direction vectors, rendered intensity, and composited corruption.",
+      "text_relationship": "Matching vector colors and symbols connect the visual to rendering equations.",
+      "scope_or_issue": "Monocular geometry and randomized material/light assumptions produce plausible supervision, not measured reflection decomposition."
+    }
+  ],
+  "transferable_lesson": "Separate supervision provenance from inference outputs, then state exactly which pixels make valid targets.",
+  "limits": "Figures 3–6 were caption-only; masking, training, and evaluation text were checked. Luminance thresholding can exclude bright diffuse surfaces. Surgical examples lack paired diffuse references; perceptual and matching metrics cannot establish anatomical fidelity. Synthetic compositing is explicitly approximate.",
+  "pdf_sha256": "326880d5cf4c413490fadb395e3a31ba0892aba3c9db8189f8b55bfeca7c5caa",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Rota_UnReflectAnything_RGB-Only_Highlight_Removal_by_Rendering_Synthetic_Specular_Supervision_CVPR_2026_paper.pdf",
+  "inventory_title": "UnReflectAnything: RGB-Only Highlight Removal by Rendering Synthetic Specular Supervision",
+  "source_kind": "official proceedings PDF"
+}

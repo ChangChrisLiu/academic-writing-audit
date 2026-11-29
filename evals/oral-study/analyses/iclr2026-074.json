@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-074",
+  "title": "How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Interpretability",
+  "pdf_sha256": "8cbc5304aea2af69da8098a394f6fa05a8dd49b0228685bdccf0afb25030e7a4",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "A concrete word association motivates explaining how associations form during training. Leading-gradient terms yield interpretable compositions of corpus statistics, and experiments close the abstract. The phrase about real-world weights needs the later distinction between direct model-weight matching and covariance-based correspondence.",
+  "introduction_argument": "The introduction defines semantic association through examples, distinguishes observing learned features from explaining their emergence, and identifies unrealistic analytic settings as a gap. Early training is then justified as both behaviorally relevant and tractable. Repeated realism claims and contribution enumeration could be reduced while retaining the approximation’s regime.",
+  "decisive_connection": "Early-training expansion is not just a convenience: it supplies a tractable interval in which corpus statistics can be connected to emerging weights, then checked outside the idealized setting.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does the analysis connect data statistics to learned weights?",
+      "visual_design": "Semantic examples feed colour-coded basis matrices, which feed weight compositions and theoretical/learned heatmap pairs.",
+      "text_relationship": "Gives a visual dependency map for the argument before detailed definitions.",
+      "scope_or_issue": "The overview’s practical-match language should retain the distinct validation measurements used in the body."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What do the matrix compositions mean for token relations?",
+      "visual_design": "Small token diagrams separate output, value and query-key mappings, with a legend for local/long-range links and token roles.",
+      "text_relationship": "Turns algebra into interpretable operations immediately beside the theorem.",
+      "scope_or_issue": "Approximation signs and early-training conditions are essential; this is not an exact account of all trained transformers."
+    },
+    {
+      "id": "Figure 6",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do analogous correlation structures appear in a practical model?",
+      "visual_design": "Matched layer-by-checkpoint heatmaps compare attention and embeddings with/without MLP outputs.",
+      "text_relationship": "Provides a practical transfer check after direct validation in the simplified model.",
+      "scope_or_issue": "The quantity is cosine similarity of covariance matrices after token-basis conversion, not equality of raw weights or a causal explanation of every behavior."
+    }
+  ],
+  "transferable_lesson": "Connect each abstraction level explicitly: example, mathematical relation, controlled validation, and practical proxy. Preserve the change in what is actually measured across those levels.",
+  "limits": "Complete Abstract/Introduction pp1–3, model/theory pp4–5, interpretation/experiments pp7–9, Figures1,2,6 inspected. The theorem uses an attention-only model, small initialization and early full-batch gradient descent; practical Pythia analyses are empirical. No appendix proof or causal experiment audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2601.19208v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Interpretability",
+  "source_kind": "author version; accepted final text not verified"
+}

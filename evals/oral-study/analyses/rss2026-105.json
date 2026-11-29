@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-105",
+  "title": "asRoBallet: Closing the Sim2Real Gap via Friction-Aware Reinforcement Learning for Underactuated Spherical Dynamics",
+  "pdf_sha256": "dedf270307bdd3c21418da79a41a1b381a2a5eeb00c1d393e4009449fd0591e4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract announces hardware deployment, explains the wheel-ball-floor reality gap, and connects discrete roller simulation and friction-aware learning to a reused hardware platform and consumer-device interface.",
+  "introduction_argument": "The introduction treats accessible hardware, contact-sensitive control, and usable teleoperation as separate obstacles. Its prior-work discussion distinguishes balancing, recovery, and simulation-only learning from deployed locomotion. The contributions therefore span a practical platform and the contact model needed to control it.",
+  "decisive_connection": "Compliant, affordable actuators make ideal no-slip models less adequate, so deployment requires modeling the passive contact mechanics that the hardware actually exhibits.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is reused and what changes in the platform?",
+      "visual_design": "Colored component groups and arrows map a quadruped’s motors, electronics, and sensing into a new ballbot structure.",
+      "text_relationship": "Section II explains the retained core, replacement base actuators, and active/passive degrees of freedom.",
+      "scope_or_issue": "It demonstrates reconfiguration, not a measured cost comparison."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which mechanical details enter simulation?",
+      "visual_design": "Whole-body and base views are paired with an enlarged roller assembly and degree-of-freedom labels.",
+      "text_relationship": "Section III-A explains free roller joints, contact channels, and the virtual ball joint used for stable training exploration.",
+      "scope_or_issue": "The short caption needs the body to identify the modeling choices; visual detail alone cannot prove contact fidelity."
+    }
+  ],
+  "transferable_lesson": "In a system paper, assign hardware illustrations and mechanism close-ups different jobs, then state which modeling choice supports transfer.",
+  "limits": "Figure 2 was additionally inspected. The learned base policy outputs three wheel torques; upper-body motion is decoupled and randomized as payload, despite broader whole-body language.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p105.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p105.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p105.pdf",
+  "inventory_title": "asRoBallet: Closing the Sim2Real Gap via Friction-Aware Reinforcement Learning for Underactuated Spherical Dynamics",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-058",
+  "title": "Learning Native Continuation for Action Chunking Flow Policies",
+  "pdf_sha256": "bdf6a941c9ae18042f10d51581fe5082f8cf30b9ed0f09a9b04b6e8483923f28",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from chunk-boundary discontinuity to learned continuation, schedule-conditioned dynamics, and smoother, faster execution.",
+  "introduction_argument": "The Introduction turns the deployment symptom into two requirements: guidance at every denoising step and consistency with training. Randomized schedules then address latency changes and adjustable continuation strength.",
+  "decisive_connection": "The proposal changes the learned velocity target so that repeated guidance is represented during training, linking a visible execution problem to a specific modeling intervention.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does chunk inconsistency affect execution?",
+      "visual_design": "A time–smoothness scatter sits above paired action traces, magnified overlaps, and hesitation/motion snapshots.",
+      "text_relationship": "The caption links aggregate outcomes to a pouring example; the body defines smoothness on commanded actions rather than measured robot states.",
+      "scope_or_issue": "Some plotted timing locations do not match Table I means; the graphic should not substitute for tabulated values."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How is continuation maintained through denoising?",
+      "visual_design": "A truncation-and-padding pipeline feeds a schedule-conditioned model; an expanded lower strip repeatedly alternates guidance and denoising.",
+      "text_relationship": "The caption defines schedule parameters, while the method derives the altered dynamics and training target.",
+      "scope_or_issue": "The diagram conveys repeated conditioning but cannot establish the mathematical consistency claim by itself."
+    }
+  ],
+  "transferable_lesson": "Use the opening figure to connect an observable symptom with its metric, then let the method figure expose the operation that addresses it.",
+  "limits": "Several extracted figure labels are corrupted; rendered labels were checked. Figures 3–6 were caption-only, and the full derivation was consulted without a formal proof audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p058.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p058.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p058.pdf",
+  "inventory_title": "Learning Native Continuation for Action Chunking Flow Policies",
+  "source_kind": "official proceedings PDF"
+}

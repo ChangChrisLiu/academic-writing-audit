@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-147",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long reasoning exposes two attribution failures: repeated target-token computation and importance trapped in intermediate tokens. Span aggregation and recursive attribution address them, followed by efficiency and faithfulness evaluations.",
+  "introduction_argument": "The opening turns a broad interpretability need into two explicit obstacles. It connects each obstacle to one mechanism, then promises cross-task evidence and analysis of importance flowing backward through reasoning.",
+  "decisive_connection": "Weighted span aggregation makes recursion affordable. The underlying proximity score measures representation contribution, as the method explicitly clarifies; perturbation evaluations support causal relevance without making the score itself a causal effect.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why does reasoning require a different attribution procedure?",
+      "visual_design": "Parallel token-chain cartoons sit above input-weight, recovery, and runtime comparisons.",
+      "text_relationship": "The figure compresses both motivating failures and the proposed remedy.",
+      "scope_or_issue": "Percentage axis titles use fractional tick values; direct versus CoT comparisons are task-specific."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does importance reach the original input?",
+      "visual_design": "Layer components feed span aggregation; stacked shopping examples show successive weighted targets.",
+      "text_relationship": "Token highlights translate recursive equations into an intelligible traversal.",
+      "scope_or_issue": "Illustrative flow, not an independently validated causal explanation."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What efficiency is gained at what attribution quality?",
+      "visual_design": "Four runtime/memory curves precede a normalized tradeoff scatter.",
+      "text_relationship": "Generation-length scaling substantiates the headline speedup.",
+      "scope_or_issue": "Results use a 400GB-VRAM node; recovery and MAS tables show nonuniform wins."
+    }
+  ],
+  "transferable_lesson": "Give paired bottlenecks paired mechanisms, then evaluate their costs and explanatory quality separately.",
+  "limits": "Complete opening and pages 3–8 read. Figures 3 and 5 caption/body only; appendix analyses unverified. Evidence concerns input attribution, not complete circuit reconstruction.",
+  "title": "Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs",
+  "pdf_sha256": "74912a8aea941dd94ba1d93deed5d3ba4c43e7ff951610ebccba7a8e2f917a7a",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/pan26g/pan26g.pdf",
+  "inventory_title": "Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cvpr2026-078",
+  "title": "OccuFly: A 3D Vision Benchmark for Semantic Scene Completion from the Aerial Perspective",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Aerial SSC lacks suitable data, and airborne LiDAR complicates collection. Camera reconstruction and sparse 2D annotation create a real benchmark, whose baseline evaluations expose domain gaps.",
+  "introduction_argument": "After defining SSC, the authors identify an aerial task gap and explain why terrestrial annotation hardware/workflows transfer poorly. They propose a feasible acquisition-and-labeling route, then define dataset coverage and two evaluation tasks.",
+  "decisive_connection": "Multiview correspondences allow labels from a small image subset to cover reconstructed geometry, making annotation scale depend on scene coverage rather than every frame.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does one benchmark sample contain?",
+      "visual_design": "Two large semantic scene reconstructions connect boxed regions to RGB, occupancy, and depth triplets.",
+      "text_relationship": "Makes the scene-to-frame organization and aligned modalities concrete.",
+      "scope_or_issue": "Two scene examples illustrate content; they do not independently establish all-season diversity or ground-truth accuracy. Class colors need later definitions."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How is camera data converted into dense labeled volumes?",
+      "visual_design": "Four stages expose reconstruction, manual image labeling, class-specific instance/ground densification, and per-frame masks.",
+      "text_relationship": "Reveals both the annotation-saving mechanism and where geometry is completed algorithmically.",
+      "scope_or_issue": "Visual-hull carving and Poisson hole filling create targets beyond directly observed surfaces; these are reconstruction assumptions, not additional sensor measurements."
+    }
+  ],
+  "transferable_lesson": "A dataset figure should show how labels are produced and which completion assumptions enter the reference data, not only attractive examples.",
+  "limits": "Figures 3–5 caption starts only. The reported greater-than-99% labeling coverage concerns reconstructed points, not all physical surfaces. Nine scenes generate many correlated frame samples. Selected construction sections read; supplementary quality and split details uninspected.",
+  "pdf_sha256": "a4c2a3b9403fe1d4cf2c801ed03cd8a96bd1684da14bbad96f6c3a71f92a5e81",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gross_OccuFly_A_3D_Vision_Benchmark_for_Semantic_Scene_Completion_from_CVPR_2026_paper.pdf",
+  "inventory_title": "OccuFly: A 3D Vision Benchmark for Semantic Scene Completion from the Aerial Perspective",
+  "source_kind": "official proceedings PDF"
+}

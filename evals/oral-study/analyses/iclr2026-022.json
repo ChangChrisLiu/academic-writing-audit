@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-022",
+  "title": "Compositional Diffusion with Guided search for Long-Horizon Planning",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Background"
+  },
+  "abstract_progression": "Composing local generators offers long-horizon planning without long demonstrations, but incompatible modes produce incoherent plans. Search inside denoising combines resampling and pruning, followed by robotics and content-generation evidence.",
+  "introduction_argument": "Robotics, panoramas and videos establish a shared coherence problem. Expensive full-sequence data motivates composition; combinatorial multimodality explains why composition alone fails. The response targets compatibility among local modes rather than merely generating more local samples.",
+  "decisive_connection": "Candidate diversity must be coupled to information exchange across overlaps and rejection of locally implausible transitions. Resampling and pruning serve different parts of this requirement.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can plausible local distributions yield an invalid global plan?",
+      "visual_design": "Density islands and colored paths contrast averaged off-distribution transitions with a search, reject and select sequence.",
+      "text_relationship": "The introduction names mode averaging and assigns the two proposed operations their roles.",
+      "scope_or_issue": "Conceptual densities explain the failure, not measured prevalence or guaranteed search completeness."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What failures are removed, and when does additional search help?",
+      "visual_design": "Red failed robot transitions contrast a green feasible sequence and real frames; adjacent lines and heatmap vary population and resampling counts.",
+      "text_relationship": "Connects missing preconditions and impossible geometry to the pruning motivation, then tests joint compute scaling.",
+      "scope_or_issue": "Task-plan success differs from motion success; low-curvature likelihood proxies do not certify feasibility. Table 3 trails oracle plans, qualifying the abstract's broad matching claim."
+    }
+  ],
+  "transferable_lesson": "Translate an abstract distributional failure into a concrete invalid transition, then test the separate controls intended to repair it.",
+  "limits": "Figures 2–4 and 6–18 caption-only; appendix uninspected. July 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "893b2539753cd7a3d9a1c780749aa70fb0416165607b450b1192683c99e60822",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2601.00126",
+  "inventory_title": "Compositional Diffusion with Guided search for Long-Horizon Planning",
+  "source_kind": "author version; accepted final text not verified"
+}

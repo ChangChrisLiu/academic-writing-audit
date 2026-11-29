@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-162",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links consequential safety decisions to evidentiary weakness, identifies methodological failure modes, and proposes claim-sensitive evidence levels and a diagnostic checklist.",
+  "introduction_argument": "Trust in capable assistants introduces the stakes. Human-like failure descriptions then expose uncertainty about intent and confounding explanations. The paper calls for calibrated support rather than rejecting anthropomorphic terminology or requiring one universal evidentiary threshold.",
+  "decisive_connection": "Observed behavior, downstream consequences, and causal mechanisms answer different questions. Honest-framed stress tests, evaluator sensitivity, and benign fine-tuning controls show how measurements can exceed their warranted interpretation. Precautionary action can still be justified while scientific claims remain qualified.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where do evidence failures arise and how can researchers respond?",
+      "visual_design": "Four colored stages align challenge boxes above recommendations, using recurring identifiers.",
+      "text_relationship": "The diagram indexes the paper's diagnostic structure.",
+      "scope_or_issue": "The architectural metaphor organizes recommendations; it does not validate them."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Do deception probes also flag transparent falsehoods?",
+      "visual_design": "Paired bars report false positives across eight honest-labeled stress settings.",
+      "text_relationship": "High rates undermine interpreting probe activation as deceptive intent.",
+      "scope_or_issue": "Constructed labels depend on communicative framing; this does not identify the actual internal mechanism."
+    },
+    {
+      "id": "Figure 3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What separates observation from explanation?",
+      "visual_design": "A vertical evidence arrow combines example claims with detection and intervention cartoons.",
+      "text_relationship": "Body text defines claim-relative evidence categories.",
+      "scope_or_issue": "Its transfer shorthand understates L2's downstream-effect requirement; levels are not sequential prerequisites."
+    }
+  ],
+  "transferable_lesson": "Name the claim type before deciding what evidence can support it.",
+  "limits": "Complete opening/main text read; all main figures viewed. Appendix C.1 page 20 sampled; remaining appendices unverified.",
+  "title": "Position: Anthropomorphic Misalignment Research Needs Stronger Evidence",
+  "pdf_sha256": "cc1658a581f9f58dd6684492ccbbd329bc2465202ba602ce3cf2b9a56cf1ad0d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gupta26e/gupta26e.pdf",
+  "inventory_title": "Position: Anthropomorphic Misalignment Research Needs Stronger Evidence",
+  "source_kind": "official proceedings PDF"
+}

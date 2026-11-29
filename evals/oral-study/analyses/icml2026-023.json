@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-023",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Stable scaling motivates controlling both parameter magnitudes and updates. A spectral constraint defines the optimizer, implementation makes it practical, and experiments connect convergence with activation stability.",
+  "introduction_argument": "The authors diagnose a mismatch: update normalization can coexist with drifting weights. They ask whether steepest descent and stable feature scales can be enforced together, then derive a constrained geometry rather than add another architectural normalization. Distributed solver engineering addresses the resulting practical burden.",
+  "decisive_connection": "Constraining the current weight changes the admissible descent directions. A tangent-space multiplier search handles the first-order condition, while rescaling corrects accumulated departure from the target spectral radius.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What observable training behavior motivates stricter constraints?",
+      "visual_design": "Two log-scale step plots compare attention maxima and feed-forward RMS using consistent optimizer colors.",
+      "text_relationship": "Places the claimed stability symptom beside the introductory diagnosis.",
+      "scope_or_issue": "Cross-layer averages from Dense-1.7B; they do not establish every layer's behavior or universal optimizer superiority."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does constrained descent differ from rescaling an ordinary update?",
+      "visual_design": "Solid and dotted sphere arcs, a hatched feasible region, and three colored directions compare optimizer geometry.",
+      "text_relationship": "Makes the tangent constraint's role intelligible after the equations.",
+      "scope_or_issue": "A conceptual sketch, not a literal two-dimensional depiction of the matrix spectral sphere or convergence proof."
+    }
+  ],
+  "transferable_lesson": "Pair an observed failure with the constraint that directly targets it, then expose the computational price of enforcing that constraint.",
+  "limits": "Full Abstract/Introduction and pages 2–6 read. Figures 2–3 and 5–6 caption/text only; later results and appendix proofs unreviewed. Unique-leading-singular-value and numerical-solver assumptions qualify exact geometric language.",
+  "title": "Controlled LLM Training on Spectral Sphere",
+  "pdf_sha256": "0cc5510987676df122f86a767f04402b4a36c2b9e51b5c516560dff35a2e2476",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xie26r/xie26r.pdf",
+  "inventory_title": "Controlled LLM Training on Spectral Sphere",
+  "source_kind": "official proceedings PDF"
+}

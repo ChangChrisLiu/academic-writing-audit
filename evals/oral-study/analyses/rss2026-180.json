@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-180",
+  "title": "From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation",
+  "pdf_sha256": "a7a0a7f70fb681d04120e7225d4a5686f2277b9ad606445e734186b7b1a78e61",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Reactive recovery incurs delay; anticipated graph branches with compiled monitors move reasoning before execution; manipulation experiments demonstrate better average success and time.",
+  "introduction_argument": "The introduction traces failures from unavoidable disturbances to costly detection, replanning, and regressive backtracking. It separates anticipating a failure from preparing an executable recovery, motivating specialized agents that structure, augment, and compile the task graph.",
+  "decisive_connection": "Precompiling conditional recovery connects semantic anticipation to immediate executable intervention while retaining completed task progress.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes when recovery is prepared in advance?",
+      "visual_design": "One tipped-cup scenario branches into baseline explanations and the proposed graph; a colored execution strip follows below.",
+      "text_relationship": "The opening establishes the latency/progress problem and the caption maps nominal, disturbance, and recovery colors.",
+      "scope_or_issue": "The contrast is explanatory, not a controlled performance comparison."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What does recovery look like during actual tasks?",
+      "visual_design": "Six aligned vertical photo sequences retain blue nominal, red disturbance, and pink recovery marks.",
+      "text_relationship": "Section IV-C identifies each as one execution; the adjacent table supplies aggregate success and time.",
+      "scope_or_issue": "Selected successful examples do not show recovery frequency or failure distribution."
+    }
+  ],
+  "transferable_lesson": "Use a shared visual vocabulary from the motivating failure through real execution, then let aggregate measurements establish reliability.",
+  "limits": "Six hardware tasks use 20 trials each and induced disturbances. Timing includes initialization and model calls. Unanticipated failures, perception, and IK remain failure sources; forward progress constrains graph cost-to-go, not every physical movement. Policy-learning evidence is one simulated disturbance scenario, not demonstrated real-world transfer.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p180.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p180.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p180.pdf",
+  "inventory_title": "From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation",
+  "source_kind": "official proceedings PDF"
+}

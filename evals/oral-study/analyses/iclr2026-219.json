@@ -1,0 +1,81 @@
+{
+  "id": "iclr2026-219",
+  "title": "WebDevJudge: Evaluating (M)LLMs as Critiques for Web Development Quality",
+  "pdf_sha256": "941ecd8ea64ae9e5fd1f8d28b08e3cfc479149936d79cbf59a42b73fe2f9e849",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract asks whether judges remain reliable in interactive, open-ended tasks, introduces rubric-grounded web preferences, and identifies equivalence, feasibility, and bias failures.",
+  "introduction_argument": "The Introduction argues that static judging success cannot establish dynamic evaluation competence. Web implementations supply multiple valid solutions and executable interactions; structured annotation makes agreement with experts an assessable target.",
+  "decisive_connection": "The benchmark must distinguish an implementation failure from a judge failing to understand or operate a valid implementation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What constitutes the example, ground truth, and judge input?",
+      "visual_design": "Three panels separate filtering, hierarchical rubric annotation, and evaluators with code, screenshots, interaction, and scoring paradigms.",
+      "text_relationship": "The opening points to observation modes; Section 3 explains how expert labels replace raw preferences.",
+      "scope_or_issue": "The pipeline is a dataset construction account, not evidence of annotation independence or evaluator accuracy."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What does failure of functional equivalence actually mean?",
+      "visual_design": "A requirement and webpage crop face each other above contrasting model, agent, and human verdicts.",
+      "text_relationship": "Section 4.3 identifies literal label matching despite an explicit equivalence instruction.",
+      "scope_or_issue": "The selected example illustrates the authors’ equivalence judgment; it does not quantify its prevalence."
+    }
+  ],
+  "transferable_lesson": "Make the evaluation target visible before presenting a concrete error that explains why the target is difficult.",
+  "limits": "March 2026 author version lists Han Hu where inventory lists Winston Hu. Human annotation consistency and evaluator-human agreement are distinct measurements. Static-versus-agent results also vary models and workflows. Dataset construction filters restrict coverage; case visualization does not establish universal model deficiencies.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=CCSPm6V5EF",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.18560v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.18560v3",
+  "author_version_updated": "2026-03-03T02:58:16Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "visually_inspected_pages": [
+      3,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_tables": [
+    "6"
+  ],
+  "source_identity_note": "Title and first seven authors match; local PDF last author Han Hu differs from inventory Winston Hu. Alias equivalence not independently established.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.18560v3",
+  "inventory_title": "WebDevJudge: Evaluating (M)LLMs as Critiques for Web Development Quality",
+  "source_kind": "author version; accepted final text not verified"
+}

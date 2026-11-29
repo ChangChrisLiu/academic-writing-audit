@@ -1,0 +1,40 @@
+{
+  "id": "iclr2026-153",
+  "title": "Quotient-Space Diffusion Models",
+  "pdf_sha256": "81ac6224328dbfb520d16666c1648cb1a9a54b1879557cbfbbabbc5d3526486f",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Symmetry in scientific generation motivates removing redundant movement, but easier alignment-based learning can change the target distribution. Quotient-space diffusion is introduced as the way to achieve both aims, followed by molecular applications and performance. The seven-sentence abstract contains a strong universal-outperformance phrase that needs metric and comparator qualifications.",
+  "introduction_argument": "The introduction narrows diffusion applications to equivalent molecular representations, distinguishes respecting symmetry from exploiting it, then identifies a target–sampler mismatch introduced by alignment. The quotient construction and horizontal lift answer that precise incompatibility. The implementation and experiments follow from the mathematical move rather than an unrelated component inventory.",
+  "decisive_connection": "Removing within-equivalence-class movement is useful only if the resulting learning target and sampling process still recover the intended distribution.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Can removing redundant motion simplify trajectories while retaining the distribution?",
+      "visual_design": "A radial toy example contrasts jagged and projected paths, followed by two sample clouds against the same grayscale target.",
+      "text_relationship": "Makes the symmetry argument concrete before molecular details.",
+      "scope_or_issue": "A conceptual two-dimensional example explains the mechanism; it does not establish numerical accuracy or every molecular benchmark claim."
+    },
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why does aligning training targets change what a denoiser should predict?",
+      "visual_design": "Four panels keep a diatomic molecule fixed while distinguishing noisy input, samples, conditional mean and alternative alignment targets.",
+      "text_relationship": "Provides a visual counterexample for the target–sampler incompatibility motivating the paper.",
+      "scope_or_issue": "Ideal distribution guarantees require the derived process; finite learned models and numerical samplers remain approximations. Table2 includes exceptions to universal metric dominance and differing reproduced baseline values."
+    }
+  ],
+  "transferable_lesson": "State the compatibility condition that makes simplification legitimate. A carefully controlled toy diagram can establish the missing reasoning connection more clearly than a large architecture chart.",
+  "limits": "Complete Abstract/Introduction pp1–3 and mechanistic/results text pp8–9 read; Figures1 and3 inspected. Formal proofs and complete protein results not independently audited. Author version arXiv2604.21809v2; accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2604.21809v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Quotient-Space Diffusion Models",
+  "source_kind": "author version; accepted final text not verified"
+}

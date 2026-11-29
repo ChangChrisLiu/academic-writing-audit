@@ -1,0 +1,76 @@
+{
+  "id": "iclr2026-199",
+  "title": "Token-Importance Guided Direct Preference Optimization",
+  "pdf_sha256": "865893941b0fd6f7cbb9dc8cdcc1462fa99c8b9e12d404dfada3657ba07ef2e7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Identifies noisy sequence-level preference learning and inadequate token weighting, introduces gradient-plus-prior weights and a triplet objective, then claims stronger alignment, diversity, and training stability.",
+  "introduction_argument": "The introduction separates two needs: identifying influential tokens and shaping optimization beyond binary comparison. A centered Gaussian prior is motivated as compensation for position bias, while a generated anchor adds a structured preferred/nonpreferred relation. These mechanisms are presented as complementary rather than interchangeable.",
+  "decisive_connection": "Training curves show the claimed outcome, while weight distributions show task-dependent allocation; the latter describe behavior without independently proving preference relevance.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do the proposed updates improve measured task accuracy during training?",
+      "visual_design": "Two aligned line charts compare methods across training steps on truthfulness and instruction following.",
+      "text_relationship": "The results paragraph connects final performance with weighting and triplet guidance; the caption fixes the base model.",
+      "scope_or_issue": "Steps are not compute-equated time, and no uncertainty bands are shown."
+    },
+    {
+      "id": "4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does the weighting behave differently across tasks?",
+      "visual_design": "Six histograms use a shared weight range and inset boxplots, with separate frequency scales.",
+      "text_relationship": "The body interprets concentrated versus dispersed distributions as task-specific emphasis.",
+      "scope_or_issue": "Distribution shape alone cannot establish that high-weight tokens carry human preferences."
+    }
+  ],
+  "transferable_lesson": "Distinguish a mechanism’s observed behavior from evidence that it measures the intended semantic property.",
+  "limits": "Attribution differentiates a maximum final-token logit, not a human reward directly. Theory assumes unbiased estimates and structured noise. The viewed table does not support best performance on every task, and training incurs overhead. Matching author-version identity leaves accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=cMEnMVvMw9",
+  "source_pdf_url": "https://arxiv.org/pdf/2505.19653v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2505.19653v3",
+  "author_version_updated": "2026-03-02T10:07:43Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "visually_inspected_pages": [
+      8,
+      10
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2505.19653v3",
+  "inventory_title": "Token-Importance Guided Direct Preference Optimization",
+  "source_kind": "author version; accepted final text not verified"
+}

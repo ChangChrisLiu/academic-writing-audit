@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-136",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links jerky control to critic geometry, derives a sensitivity ratio, then introduces critic regularization and empirical smoothness/return comparisons. The causal framing is stronger than the theorem's local assumptions.",
+  "introduction_argument": "Deployment costs establish why return alone is insufficient. Actor penalties create the proposed conflict with volatile value gradients. Implicit differentiation separates mixed-partial volatility from action curvature, motivating two complementary controls plus temporal gradient consistency. The introduction therefore earns the method through a specific mathematical dependency.",
+  "decisive_connection": "The inverse action Hessian amplifies mixed-partial perturbations; suppressing variation while flattening the optimum can fail. Proxy losses encourage these quantities without guaranteeing the bound for a learned actor.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Did the targeted critic geometry change?",
+      "visual_design": "Five aligned 3D surfaces share color scaling and clipping; PAVE visibly suppresses sharp ridges.",
+      "text_relationship": "The surface depicts mixed-Hessian norms, not actions or the Q-value itself; Appendix A explains baseline-selected dominant axes.",
+      "scope_or_issue": "Missing numeric ticks/colorbar limit magnitude reading; one selected Walker slice is illustrative."
+    },
+    {
+      "id": "Tables 5–6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the mechanism persist beyond that slice?",
+      "visual_design": "Paired baseline/PAVE columns compare volatility, concavity frequency and temporal flips across environments.",
+      "text_relationship": "These quantify the proposed mechanism and expose incomplete assumption satisfaction.",
+      "scope_or_issue": "Reacher's volatility worsens; negative definiteness remains below universal coverage."
+    }
+  ],
+  "transferable_lesson": "Connect each loss to a mathematical failure mode, then measure that intermediate quantity separately from task outcomes.",
+  "limits": "Full opening/main text and visualization protocol read; appendix figures unviewed. Only one main figure exists. Simulation evidence and local greedy-policy theory do not establish universal physical-control causation.",
+  "title": "Stabilizing the Q-Gradient Field for Policy Smoothness in Actor-Critic Methods",
+  "pdf_sha256": "e801fb66cbafb0e9236e500a8077881f7e2352372ab4d7adc70b4610ae4086d0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26aj/lee26aj.pdf",
+  "inventory_title": "Stabilizing the Q-Gradient Field for Policy Smoothness in Actor-Critic Methods",
+  "source_kind": "official proceedings PDF"
+}

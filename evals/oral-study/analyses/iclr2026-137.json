@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-137",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract shifts attention from drafting to verification: joint acceptance promises speed but makes correction intractable. Hierarchical probability-mass redistribution preserves the target distribution while increasing accepted tokens.",
+  "introduction_argument": "The Introduction explains why tokenwise correction is accessible but sequencewise correction needs unavailable joint branches. HSD decomposes recovery across accessible prefixes; capped resampling removes the extra target calls of the naive hierarchy. Compatibility is an additional benefit.",
+  "decisive_connection": "Branch deficit/excess accounting supplies the correctness argument, while backward acceptance and one corrective sample make it implementable. The EAGLE integration is distinct: it retains mandatory first-token acceptance, and the authors attribute throughput gains to avoiding explicit loops; that experiment does not establish lossless superiority of the verifier.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can accepted prefixes survive later rejection?",
+      "visual_design": "Backward arrows traverse rejected draft tokens to a jointly accepted prefix, followed by one yellow resampled token.",
+      "text_relationship": "Visualizes execution order underlying the hierarchical argument.",
+      "scope_or_issue": "Probability conservation requires the derivation; arrows alone do not prove losslessness."
+    },
+    {
+      "id": "Table 1",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do additional accepted tokens yield practical speed?",
+      "visual_design": "Paired block-efficiency and tokens-per-second columns compare three verifiers across tasks and target sizes.",
+      "text_relationship": "Separates algorithmic acceptance gains from measured throughput.",
+      "scope_or_issue": "Reported percentages use tokenwise denominators, not blockwise; main timing uses quantized Qwen on H20."
+    }
+  ],
+  "transferable_lesson": "Pair a procedural visual with the invariant it preserves, and evaluate both intrinsic efficiency and deployment timing.",
+  "limits": "Complete opening and main text through page 10 read. Figure 2 example text/body read without visual inspection; appendices and code uninspected. Main proofs traced conceptually, not independently verified. Available PDF labels itself Preprint.",
+  "title": "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding",
+  "pdf_sha256": "910af2b7672c5a277cba1967688438525f3c334605301b1bdffa0441ee04cc17",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2601.05724v2",
+    "author_version_url": "https://arxiv.org/abs/2601.05724v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2601.05724v2",
+  "inventory_title": "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding",
+  "source_kind": "author version; accepted final text not verified"
+}

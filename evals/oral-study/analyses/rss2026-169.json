@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-169",
+  "title": "Motion-aware Event Suppression for Event Cameras",
+  "pdf_sha256": "345ce6e2d1ba3beb4921c07a389f4b4cc6f589c45c42dabae2fdfc7c29f6a4e1",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract turns intertwined ego-motion and object events into a suppression problem, couples segmentation with future flow, and closes with speed and downstream utility claims.",
+  "introduction_argument": "The Introduction explains why classifying sparse events needs context but collecting that context creates lag. A forecasted mask addresses this timing mismatch without reconstructing the entire three-dimensional scene.",
+  "decisive_connection": "Time-conditioned flow warps current mask logits toward when the filter will be used. Whether dynamic or static events are retained depends on the downstream task.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why predict motion before filtering?",
+      "visual_design": "A collect–detect–predict–suppress cascade leads to future-mask comparisons and separate token-pruning and odometry examples.",
+      "text_relationship": "The caption maps the mechanism and two applications onto the opening argument.",
+      "scope_or_issue": "Example masks demonstrate separation; quantified benefits require the experimental endpoints."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How far can anticipation remain reliable?",
+      "visual_design": "Six colored sequence curves and a dashed aggregate plot mIoU against a 0–100 ms horizon, all declining.",
+      "text_relationship": "Section IV-G attributes steeper fast/wall degradation to difficult motion and occlusions and recommends shorter horizons where possible.",
+      "scope_or_issue": "This is the small model with randomized horizon training, not the large-model headline accuracy; no uncertainty bands are shown."
+    }
+  ],
+  "transferable_lesson": "Make latency a scientific variable and plot the cost of extending the prediction horizon, rather than letting inference frequency stand in for temporal accuracy.",
+  "limits": "The PDF title differs from the inventory. Abstract/conclusion claim 13% odometry improvement; Section IV-H gives 8.7% for learned masks and 13% for the ground-truth upper bound. The 67% headline concerns future-object R@0.5, not general mIoU.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "Anticipatory Motion Suppression in Event-Based Cameras",
+  "title_discrepancy": "Local official PDF title differs from supplied inventory; record preserves both.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p169.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p169.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p169.pdf",
+  "source_kind": "official proceedings PDF"
+}

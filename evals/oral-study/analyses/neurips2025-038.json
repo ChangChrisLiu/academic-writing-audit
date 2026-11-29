@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-038",
+  "title": "Generalized Gradient Norm Clipping & Non-Euclidean $(L_0,L_1)$-Smoothness",
+  "pdf_sha256": "c192c0341d242936a87835026ee2c0f8743ea6323c211962fc45d13d46cd7543",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A hybrid optimizer is introduced through its two constituents, generalized smoothness, principled weight decay and stochastic rate, followed by applications and code. Theoretical conditions provide substance, but the opening could expose the motivating stability-versus-descent conflict earlier.",
+  "introduction_argument": "The introduction begins directly with conditional-gradient stability and its fixed-magnitude drawback near a solution. Steepest descent supplies the complementary property, naturally yielding the hybrid question. Generalized clipping and smoothness then connect the algorithm to the guarantees and deep-learning instantiations.",
+  "decisive_connection": "A method should retain large-step stability away from a solution while shrinking effective updates near it; clipping combines the two behaviors.",
+  "figures": [
+    {
+      "id": "Table 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does the general algorithm become under specific norms?",
+      "visual_design": "Aligned rows map norm balls to oracles, dual norms and named algorithms.",
+      "text_relationship": "Shows unification without separately re-explaining every variant in prose.",
+      "scope_or_issue": "The caption correctly restricts parameter-norm control to the constrained variant; do not transfer it to all rows automatically."
+    },
+    {
+      "id": "Figures 1–2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does the predicted clipping behavior appear in experiments?",
+      "visual_design": "Accuracy/loss curves sit beside gradient norms crossing a clipping threshold.",
+      "text_relationship": "Connects performance changes to when the hybrid switches regimes.",
+      "scope_or_issue": "Reported speedup is read from iteration axes, not measured wall time; fixed-step improvements do not transfer unchanged to decaying-step comparisons, where prose reports similar outcomes."
+    }
+  ],
+  "transferable_lesson": "Start a technical introduction with a precise unresolved tradeoff rather than generic field importance. Pair performance plots with the variable governing the mechanism, and retain the regime defining the result.",
+  "limits": "Complete abstract/introduction pp.1–2 and preliminary/method/result passages pp.3,9–10 read; Table 1 and Figures 1–2 viewed. Convergence proofs and full appendix experiments not independently checked.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1e6e0c2edb159b2ad2f9419b898f56d3-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Generalized Gradient Norm Clipping & Non-Euclidean $(L_0,L_1)$-Smoothness",
+  "source_kind": "official proceedings PDF"
+}

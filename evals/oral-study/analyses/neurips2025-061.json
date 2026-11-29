@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-061",
+  "title": "On the Closed-Form of Flow Matching: Generalization Does Not Arise from Target Stochasticity",
+  "pdf_sha256": "cb55f670f96592dcf8501333b04ad665013dec6a2c24432bf8befde89272a379",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Generative quality raises a generalization question and competing explanations. The study challenges target stochasticity through high-dimensional diagnostics and comparable image-model performance. Six sentences end in the empirical finding, though the initial broad quality claim is dispensable.",
+  "introduction_argument": "Memorization and generalization observations motivate distinguishing proposed causes. The closed-form empirical field permits an intervention on target stochasticity, then separates when and why fitted networks depart from memorization. Contribution bullets and a roadmap repeat a strong underlying hypothesis-testing story.",
+  "decisive_connection": "An empirical optimum can memorize exactly, so better generative behavior need not mean closer approximation to that optimum.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does a low-dimensional stochastic-target intuition survive high dimension?",
+      "visual_design": "Time-indexed cosine histograms, a vector schematic and resolution curves triangulate the diagnostic.",
+      "text_relationship": "Challenges a specific proposed explanation.",
+      "scope_or_issue": "Directional alignment is the measured quantity; it is not by itself a universal zero-variance proof."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Can low test FID coexist with memorization?",
+      "visual_design": "Shared dataset-size colors connect velocity error, test FID and nearest-training-sample distance.",
+      "text_relationship": "Shows why one quality metric cannot answer the generalization question.",
+      "scope_or_issue": "Distance from training samples does not alone establish useful distributional generalization."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "At what trajectory stage does the learned field enable novelty?",
+      "visual_design": "Switch-time curves link four colored examples to generated image strips.",
+      "text_relationship": "Makes the intervention and its visual consequence inspectable.",
+      "scope_or_issue": "The caption’s no-generalization threshold of 0.3 is stronger than the gradual nonzero distances and the body’s approximate transition around 0.4."
+    },
+    {
+      "id": "Figure 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does reducing target stochasticity impair image quality?",
+      "visual_design": "Two datasets and train/test embedding metrics share epoch trajectories.",
+      "text_relationship": "Directly tests the motivating hypothesis.",
+      "scope_or_issue": "EFM uses a finite Monte Carlo estimate, not exact full-dataset deterministic targets; comparisons by epoch do not equate compute cost."
+    }
+  ],
+  "transferable_lesson": "Build a hypothesis-testing story around an intervention and distinguish the metric from the latent property it approximates. Preserve empirical-distribution versus population-optimum notation.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected closed-form/diagnostic/training passages pp.3–9 read; Figures 1–4 viewed. Full proofs and all memorization controls not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0ca819b3e8126e19a008c38cd0c371ea-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "On the Closed-Form of Flow Matching: Generalization Does Not Arise from Target Stochasticity",
+  "source_kind": "official proceedings PDF"
+}

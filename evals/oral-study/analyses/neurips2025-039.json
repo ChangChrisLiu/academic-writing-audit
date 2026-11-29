@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-039",
+  "title": "Generalized Linear Mode Connectivity for Transformers",
+  "pdf_sha256": "3ac900d0746528db9a4f3ce456320dc4a224a8933ed62f1820c9d985db75f3a1",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Loss geometry narrows to connectivity obscured by parameter symmetries, then the insufficiency of permutations motivates richer transformations. Results and extensions follow; a broad implications sentence and code ending are less decisive than the actual connectivity result.",
+  "introduction_argument": "The opening defines LMC, explains parameter redundancy, and traces why permutation alignment can leave barriers in Transformers. The broader symmetry framework follows directly from that failure. Multi-model and heterogeneous-width extensions are coherent but contribution bullets repeat the same four-class catalogue.",
+  "decisive_connection": "Apparent separation may depend on representation; the alignment must use the architecture’s actual function-preserving symmetries.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why might distant minima become connected after alignment?",
+      "visual_design": "Illustrated contours contrast a barrier-crossing line with an aligned path.",
+      "text_relationship": "Supplies geometric intuition for the representational gap.",
+      "scope_or_issue": "This is a conceptual landscape, not a measured two-dimensional loss surface."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where can each transformation act without changing the function?",
+      "visual_design": "Matched Transformer diagrams label transformed attention, feedforward and residual weights.",
+      "text_relationship": "Makes component-specific algebra legible.",
+      "scope_or_issue": "Valid transformations depend on the operation and normalization; arbitrary invertible changes everywhere are not justified."
+    },
+    {
+      "id": "Figure 3 and Table 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the measured interpolation barrier shrink?",
+      "visual_design": "Loss curves against interpolation coefficient accompany dataset-level barrier statistics.",
+      "text_relationship": "Tests the proposed explanation on homogeneous and heterogeneous pairs.",
+      "scope_or_issue": "Zero barrier is not zero loss, although introductory wording sometimes says zero-loss; BookCorpus retains a nonzero barrier and narrower models have different endpoints."
+    }
+  ],
+  "transferable_lesson": "Separate conceptual geometry, function-preserving algebra and measured loss paths. Preserve the distinction between an absolute loss and excess loss above an interpolation baseline.",
+  "limits": "Complete abstract/introduction pp.1–2 and selected definitions/method/results pp.3,5,8 read; Figures 1–3 and Table 2 viewed. Symmetry proofs, all normalizations and multi-model results not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/c6eadcc507edc04c1baf00f05cd18b1a-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Generalized Linear Mode Connectivity for Transformers",
+  "source_kind": "official proceedings PDF"
+}

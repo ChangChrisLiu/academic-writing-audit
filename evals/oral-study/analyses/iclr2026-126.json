@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-126",
+  "title": "Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences",
+  "pdf_sha256": "5e2020cae9a553fd0a5dc75cdc1beb39d94f0d046a24d1e5cdb570132b25a715",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract names modality coverage and preference conditioning as two limitations, then lists evaluation, data and models. Very long list-filled sentences conceal the important connection: a reward judgment must depend on a stated criterion as well as the candidate responses. The ending reports generic strong performance rather than one interpretable finding.",
+  "introduction_argument": "The introduction moves from omni-modal models through alignment to reward modeling, then restates two gaps, three resources, two result lists and a contribution list. Its most useful scientific premise is narrower than this inventory: the same response pair can reverse preference under a different criterion. Evaluation and instruction-conditioned training should follow from that premise.",
+  "decisive_connection": "Free-form criteria change what counts as a preferred response; modality breadth and criterion sensitivity must therefore both appear in the evaluation rather than treating a scalar reward as context-independent quality.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can the same candidate pair receive different judgments?",
+      "visual_design": "Nine task panels pair two responses with two criteria and opposite preference labels around a central point cloud.",
+      "text_relationship": "Concrete preference reversals explain the central task better than the three-resource inventory.",
+      "scope_or_issue": "The central point cloud has no defined axes or embedding procedure in the caption, so it cannot substantiate representation geometry. Examples are illustrative."
+    },
+    {
+      "id": "Figure 2",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where does the preference criterion enter each reward model?",
+      "visual_design": "Two stacked architectures show instruction tokens, discriminative scores versus generative judgments, and frozen/trainable components.",
+      "text_relationship": "Links criterion-conditioned data to the learning objective and distinguishes the two model variants.",
+      "scope_or_issue": "The generative branch gives an explanatory critique, not evidence that the critique faithfully exposes internal reasoning."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which modalities remain difficult under the two tie settings?",
+      "visual_design": "Paired radars show task-level accuracy with and without ties for a selected subset of models.",
+      "text_relationship": "Supports nonuniform task performance; full tables retain models omitted from the radar.",
+      "scope_or_issue": "Radar area is not an aggregate score. Tie-excluded evaluation removes samples; discriminative tie accuracy optimizes a threshold, so the two panels are not one fixed-decision-rule comparison."
+    }
+  ],
+  "transferable_lesson": "Use an example that changes the decision criterion to reveal the task, then show where that criterion enters the method and how evaluation tests it. Avoid repeated benchmark/data/model lists.",
+  "limits": "Full Abstract/Introduction pages1–3, annotation5, architecture6 and evaluation7–9 read; Figures1–3 visually inspected. Benchmark covers nine tasks; training data mainly covers four, so benchmark breadth is not training coverage. Three CS PhD annotators and filtering do not establish population-wide human preference validity. Some aggregate rows omit unsupported modalities; no universal ranking inferred.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.23451v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences",
+  "source_kind": "author version; accepted final text not verified"
+}

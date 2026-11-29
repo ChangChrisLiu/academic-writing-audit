@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-081",
+  "title": "X-DiffVLA: X-Embodied Diffusion Action Heads for Vision-Language-Action Models",
+  "pdf_sha256": "3ee38a9efedb4d9f4cd0705a5da8ee62de80c1a50e29b76b80765d26cdd197c7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract narrows cross-embodiment learning to shared platforms with heterogeneous end-effectors, then introduces morphology-conditioned diffusion and cross-hand transfer.",
+  "introduction_argument": "The Introduction identifies two requirements: distinguish structural differences without separate action heads, and exploit shared behavior across effectors. Noise conditioning addresses discrimination while tree-guided denoising seeks functional correspondence.",
+  "decisive_connection": "Sharing an output representation is insufficient unless the model preserves morphology-specific control while using transferable demonstrations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is unified across embodiments?",
+      "visual_design": "Parallel specialized heads are contrasted with one segmented diffusion head serving a gripper and dexterous hands.",
+      "text_relationship": "The introductory post-training limitation becomes a concrete change in the action interface.",
+      "scope_or_issue": "The visual generality should be read within the paper’s shared-platform setting."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are difference and transfer handled together?",
+      "visual_design": "Colored action segments, spatial noise levels, and a four-stage denoising tree expose the two proposed mechanisms.",
+      "text_relationship": "The body defines embodiment-dependent noise and nearest-neighbor meta-actions used to value tree branches.",
+      "scope_or_issue": "Morphological correspondence is designed through functional blocks and dimensional alignment, not discovered without structural assumptions."
+    }
+  ],
+  "transferable_lesson": "Organize the method figure around the two competing needs stated in the Introduction and assign each mechanism a distinct explanatory role.",
+  "limits": "The method uses padded action spaces, embodiment prompts, and cross-effector reference actions. Figures 3 and 4 were read as captions and body interpretations only; their latent overlap and grasp examples were not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p081.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p081.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p081.pdf",
+  "inventory_title": "X-DiffVLA: X-Embodied Diffusion Action Heads for Vision-Language-Action Models",
+  "source_kind": "official proceedings PDF"
+}

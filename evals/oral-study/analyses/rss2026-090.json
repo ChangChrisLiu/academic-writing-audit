@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-090",
+  "title": "Betting for Sim-to-Real Performance Evaluation",
+  "pdf_sha256": "60575db4fc4ad309a50576bd265db6fbbd44843117bc2232ec3d1ce5a57aeaad",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract reframes fixed-system performance estimation as sequential betting, links ideal stakes to predictive advantage, and tests practical simulator-bank approximations.",
+  "introduction_argument": "Across three pages, the Introduction contrasts variance reduction and bias correction with using imperfect but informative distributions. It defines the estimation target and betting vocabulary before separating theoretical conditions from a practical adaptive bank.",
+  "decisive_connection": "The relevant simulator property is useful information about a scalar performance distribution, not necessarily physical fidelity to the robot.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do theory and implementation depend on each other?",
+      "visual_design": "A sparse directed roadmap links three theorems and two algorithms with questions about when and how betting helps.",
+      "text_relationship": "Section II’s organization follows these question labels and distinguishes ideal results from approximate procedures.",
+      "scope_or_issue": "A logical roadmap, not an empirical validation figure."
+    },
+    {
+      "id": "2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "When do practical bets improve estimation, and when do they fail?",
+      "visual_design": "Heatmaps compare wins against Monte Carlo, a wealth scatter tests the diagnostic, and curves cover placement estimation and simulated locomotion.",
+      "text_relationship": "The body defines paired sample budgets, synthetic banks, an estimated hardware reference, and the weak biased-bank case.",
+      "scope_or_issue": "Wealth is evidence against no predictive advantage, not a posterior probability of estimator superiority."
+    }
+  ],
+  "transferable_lesson": "Connect each theoretical promise to an empirical panel while showing a failure regime that qualifies the practical approximation.",
+  "limits": "Ideal Kelly uses privileged distribution statistics. Hardware reference error is itself estimated from 119 trials; locomotion is sim-to-sim. The paper leaves practical approximation guarantees and non-i.i.d. extensions open. Both main figures were viewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p090.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p090.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p090.pdf",
+  "inventory_title": "Betting for Sim-to-Real Performance Evaluation",
+  "source_kind": "official proceedings PDF"
+}

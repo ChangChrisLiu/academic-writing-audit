@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-049",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Graph heterogeneity motivates personalized geometry; Lorentz coordinates then motivate parameter separation, followed by empirical gains emphasizing compact embeddings.",
+  "introduction_argument": "Existing personalization adjusts sharing within Euclidean models. Client curvature variation instead suggests adapting representation geometry itself. The introduction turns this observation into two requirements: represent local structure and exchange common information without similarity modules.",
+  "decisive_connection": "Learnable client curvature and time-coordinate weights remain local, while space-coordinate matrices are averaged. Reconstructing the time coordinate preserves manifold membership after aggregation. The proposed information separation additionally depends on an isotropic angular-distribution assumption, explicitly found in Appendix D.2, rather than following from coordinates alone.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why would clients need different geometries?",
+      "visual_design": "Overlaid degree densities use matching colors and stars on three curved Lorentz surfaces above a shared plane.",
+      "text_relationship": "The paired observation and metaphor introduce tailored curvature and common information.",
+      "scope_or_issue": "Origins are aligned illustratively despite differing mathematically; density shapes do not independently prove coordinate disentanglement."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What exactly crosses the federation boundary?",
+      "visual_design": "Curvature bars lead to colored client surfaces and parameter boxes; only beige shared blocks connect to the server.",
+      "text_relationship": "The three-stage layout translates the geometric rationale into initialization, local training, and selective aggregation.",
+      "scope_or_issue": "Curvature is learned after initialization, not fixed by the plotted graph statistic."
+    }
+  ],
+  "transferable_lesson": "Use a shared visual vocabulary to connect the motivating heterogeneity to the precise communication rule.",
+  "limits": "Figures 2 and 4–7 were text/caption-only. Appendix D.2 assumptions were checked; other proofs unreviewed. Benchmark gains are not universal, and geometrical validity alone does not establish semantic disentanglement or privacy guarantees.",
+  "title": "FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space",
+  "pdf_sha256": "10e656867d41a99b3c640d5b3f0eeb46a51753f306729228211ae22e8cad14ad",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26b/liu26b.pdf",
+  "inventory_title": "FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space",
+  "source_kind": "official proceedings PDF"
+}

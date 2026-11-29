@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-092",
+  "title": "ProPhy: Progressive Physical Alignment for Dynamic World Simulation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 after contribution summary; 2. Related Work starts page 3."
+  },
+  "abstract_progression": "Realistic video still violates dynamics; global responses overlook local phenomena; semantic and token-level experts plus VLM alignment yield more physically coherent generation.",
+  "introduction_argument": "Prior approaches are divided by whether physical guidance is explicit and whether it is spatially selective. Those two deficits become two expert stages, with teacher localization supplying the missing regional supervision.",
+  "decisive_connection": "Scenes containing simultaneous phenomena motivate routing by token rather than assigning one expert to an entire video.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why does global physics conditioning fail in mixed scenes?",
+      "visual_design": "Routing cartoons precede matched three-frame strips for balls landing on water/sand and coffee poured near fire; red annotations identify baseline failures.",
+      "text_relationship": "The examples tie architecture granularity to distinct local responses, making the introduction's two challenges concrete.",
+      "scope_or_issue": "Static selected strips illustrate outcomes; neither annotations nor visible splashes certify physical laws or causal attribution."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are coarse semantics and local dynamics supervised differently?",
+      "visual_design": "A physical branch parallels denoising; expanded blocks show weighted learned maps, token top-k routing, and separate coarse, alignment, and balancing losses.",
+      "text_relationship": "The layout maps each stated challenge to an operation and its supervision signal.",
+      "scope_or_issue": "Physical priors are learned features; token targets derive from VLM attention differences, not measured forces or simulator states."
+    }
+  ],
+  "transferable_lesson": "Make the granularity mismatch visible in a mixed-phenomenon example, then align the method diagram's branches and losses with that mismatch.",
+  "limits": "Figures 3–8 caption/text only; routing and alignment sections read. VLM-derived localization is a proxy, not guaranteed physical understanding. Videos and supplemental experiments unviewed. PDF emitted syntax warnings; selected rendered pages remain legible.",
+  "pdf_sha256": "3b24522df2ee50b54e90942ba1745bf10c8d5996bc83a80597d5136d1a5ee3ec",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_ProPhy_Progressive_Physical_Alignment_for_Dynamic_World_Simulation_CVPR_2026_paper.pdf",
+  "inventory_title": "ProPhy: Progressive Physical Alignment for Dynamic World Simulation",
+  "source_kind": "official proceedings PDF"
+}

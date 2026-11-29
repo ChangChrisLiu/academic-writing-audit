@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-137",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract poses strategy versus trial-and-error, introduces human-authored document questions and effort-sensitive evaluation, then contrasts aggregate human parity with inefficient trajectories and an oracle gap.",
+  "introduction_argument": "Benchmark gaps are organized around format, scope and provenance. Six task properties separate enforced constraints from desired multi-hop, agentic and visual characteristics. This distinction matters because most questions are single-hop. Contributions connect corpus construction, discriminative split selection and behavioral comparison rather than treating benchmark size as the answer.",
+  "decisive_connection": "Answer accuracy alone cannot establish strategic competence; evidence attribution, effort trajectories and item-level human disagreement provide distinct diagnostics.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does a grounded collection-level answer require?",
+      "visual_design": "A concrete comparison query rises through document pages to an answer with two source labels.",
+      "text_relationship": "It instantiates the task properties, with operation icons beside the example.",
+      "scope_or_issue": "Conceptual workflow, not an observed agent trace."
+    },
+    {
+      "id": "Figures 6–7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What does similar final accuracy conceal?",
+      "visual_design": "Color identifies models, shapes identify systems in a cost scatter; aligned budget curves expose early human advantage.",
+      "text_relationship": "They substantiate cost and search-efficiency differences.",
+      "scope_or_issue": "Prices and tool steps are setup-specific; curve bands lack caption definitions."
+    },
+    {
+      "id": "Figure 8",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does effort track eventual correctness?",
+      "visual_design": "Cumulative-deviation lines compare effort-sorted outcomes.",
+      "text_relationship": "Curve range implements Kuiper dependence.",
+      "scope_or_issue": "Missing horizontal labels; low dependence is not sufficient calibration evidence."
+    }
+  ],
+  "transferable_lesson": "Define constructs and proxies separately before comparing behavioral competence.",
+  "limits": "Full opening/main text read; Figures 2–5 caption/body-only, appendix unviewed. Human-oracle performance does not isolate agent reasoning; public-document contamination and tool-dependent effort remain limitations.",
+  "title": "Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections",
+  "pdf_sha256": "17833af0bb348b8839a832048460be9f5fab05cfba3335be83ef847e319fc34d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/borchmann26a/borchmann26a.pdf",
+  "inventory_title": "Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections",
+  "source_kind": "official proceedings PDF"
+}

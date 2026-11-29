@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-105",
+  "title": "SAM 3D Body: Robust Full-Body Human Mesh Recovery",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "The model and representation arrive first, followed by promptability, annotation machinery, hard-case evaluation and quantitative/perceptual gains.",
+  "introduction_argument": "Failure on unusual poses, occlusion and hands is attributed to two coupled bottlenecks: supervision diversity/quality and conflicting body-hand optimization. Separate decoders, optional guidance and a mined data engine answer these diagnoses in parallel.",
+  "decisive_connection": "A unified full-body output need not require identical body and hand processing: shared encoding with specialized decoders reconciles integration with different resolution and supervision needs.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What level of reconstruction is intended?",
+      "visual_design": "Gray meshes overlay beach jumps, a contorted street pose and basketball players in three photographic scenes.",
+      "text_relationship": "Sets an immediately recognizable difficult-pose target before technical details.",
+      "scope_or_issue": "Overlays communicate plausibility; small hands and hidden surfaces cannot establish metric accuracy."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are integrated output and specialized processing compatible?",
+      "visual_design": "Body/hand crops enter one encoder, then separate cross-attention decoders; colored prompt/query tokens feed an MHR output.",
+      "text_relationship": "Explains the architectural response to optimization conflict.",
+      "scope_or_issue": "The hand decoder is optional; the body decoder already outputs hands. The diagram omits the data engine responsible for much of the broader argument."
+    }
+  ],
+  "transferable_lesson": "Separate a capability demonstration from the architectural and data reasons offered for achieving it.",
+  "limits": "Figures 3–5 caption/text only. Architecture and preference-study passages read. Study win rate counts majority-preferred stimuli, not participant accuracy or metric 3D truth; geometric and perceptual evidence remain distinct. Release claims were not independently checked.",
+  "pdf_sha256": "7ae3cbcd9dd0d8c297058ba6b9a3db20df58adabb8a08c7b3edd757c33cb9028",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_SAM_3D_Body_Robust_Full-Body_Human_Mesh_Recovery_CVPR_2026_paper.pdf",
+  "inventory_title": "SAM 3D Body: Robust Full-Body Human Mesh Recovery",
+  "source_kind": "official proceedings PDF"
+}

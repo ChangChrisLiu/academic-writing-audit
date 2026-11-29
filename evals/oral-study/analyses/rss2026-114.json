@@ -1,0 +1,84 @@
+{
+  "id": "rss2026-114",
+  "title": "CANINE: Coaching Visually Impaired Users for Interactive Navigation with a Robot Guide Dog",
+  "pdf_sha256": "0fbb435ffe1173776d85e777555666d93767f3d45ab3f2ed1b467338f2804fdd",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract reframes guide-dog use as a skill-learning problem, separates curriculum selection from diagnostic feedback, and distinguishes proxy-user, retention, and visually impaired case-study evidence.",
+  "introduction_argument": "The introduction asks how users lacking visual self-correction can learn precise coordination. Heterogeneous sub-skills motivate proficiency-based scheduling, while ambiguous errors motivate observation-based diagnosis and personalized terminal feedback.",
+  "decisive_connection": "The doorway example identifies coordination as the bottleneck; sub-skill results test whether the largest benefits occur precisely where coordination is demanding.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What must the user learn beyond following the robot?",
+      "visual_design": "Superimposed doorway poses, a dashed turning path, and a coaching bubble connect bodily alignment with navigation.",
+      "text_relationship": "The opening example explains the spatial and timing demands represented by the montage.",
+      "scope_or_issue": "The bubble illustrates coaching; feedback is delivered between attempts, not continuously during motion."
+    },
+    {
+      "id": "9",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which parts of navigation benefit from coaching?",
+      "visual_design": "Paired grouped bars show time improvement and final completion time for the same three sub-skills.",
+      "text_relationship": "Section VI.B identifies the randomized proxy population and explains gains for opening and entering, with no significant navigation-only difference.",
+      "scope_or_issue": "The full-system comparison changes several training components together; it is not a component ablation."
+    }
+  ],
+  "transferable_lesson": "Let the evaluation categories mirror the mechanism’s motivating difficulty, while retaining negative or unchanged categories that constrain the claim.",
+  "limits": "The main study has twenty blindfolded sighted participants; five-person retention and one visually impaired case study are preliminary. Human supervision remains necessary. Selected captions do not define the plotted error bars.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "body_pages_consulted": [
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "9",
+      "8",
+      "10"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "9"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "8",
+    "10"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p114.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p114.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p114.pdf",
+  "inventory_title": "CANINE: Coaching Visually Impaired Users for Interactive Navigation with a Robot Guide Dog",
+  "source_kind": "official proceedings PDF"
+}

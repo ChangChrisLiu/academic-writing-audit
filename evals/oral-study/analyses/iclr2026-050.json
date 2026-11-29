@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-050",
+  "title": "Exploratory Diffusion Model for Unsupervised Reinforcement Learning",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Background on page 3."
+  },
+  "abstract_progression": "Heterogeneous reward-free experience motivates diffusion-based intrinsic rewards and policy initialization, followed by efficient adaptation theory and exploration/fine-tuning experiments.",
+  "introduction_argument": "Exploration needs expressive distribution models, but multi-step diffusion sampling threatens interaction efficiency. ExDM separates a diffusion density model from a Gaussian behavior policy, then considers adapting either policy under a limited downstream budget.",
+  "decisive_connection": "Denoising error supplies a tractable novelty proxy; it is not exact state density. Separate exploration and adaptation evaluations test whether this proxy produces useful experience rather than merely high training reward.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How is expressiveness reconciled with efficient interaction?",
+      "visual_design": "A state-distribution sketch leads to a replay-buffer loop separating diffusion modeling from Gaussian actions, then two adaptation branches.",
+      "text_relationship": "Assigns the modeling and acting costs to different components.",
+      "scope_or_issue": "The fine-tuning branch headings and Gaussian/diffusion curve legends appear swapped."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does exploration cover more states within budget?",
+      "visual_design": "Seven maze learning curves share method colors, with shaded variation and highlighted red ExDM.",
+      "text_relationship": "Supports the introduction's emphasis on difficult branching layouts.",
+      "scope_or_issue": "Final complex-maze coverage remains around 0.71–0.75, qualifying almost-entire-maze wording."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does collected experience aid downstream learning?",
+      "visual_design": "Four aligned interval plots report normalized aggregate statistics across 160 runs.",
+      "text_relationship": "Uses Gaussian-policy DDPG fine-tuning to compare exploration methods.",
+      "scope_or_issue": "These are not diffusion-policy fine-tuning results."
+    }
+  ],
+  "transferable_lesson": "Distinguish representation, collection policy, and adapted policy in both diagrams and result labels so benefits can be attributed correctly.",
+  "limits": "Figures 2,5,6 caption-only; appendix visuals uninspected. May 2025 preprint. Extraction surrogates affected Figure 1 symbols; rendered page verified.",
+  "pdf_sha256": "01ea856424035124f23ecb7797b149e453101e6437f3e038afc02f1da15f32f0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2502.07279",
+  "inventory_title": "Exploratory Diffusion Model for Unsupervised Reinforcement Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

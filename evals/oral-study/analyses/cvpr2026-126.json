@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-126",
+  "title": "TESO: Online Tracking of Essential Matrix by Stochastic Optimization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Online calibration maintenance motivates robust manifold optimization; drift-tracking results lead to a diagnostic finding about inconsistent KITTI intrinsics and complementary stereo metrics.",
+  "introduction_argument": "Offline calibration cannot prevent operational drift, while small online batches create a speed–stability problem. Kernel correlation reduces outlier influence and adaptive updates preserve essential-matrix geometry. Contributions include tracking, lightweight optimization, and evaluation that detects calibration inconsistencies.",
+  "decisive_connection": "Evaluation addresses observability: improved epipolar alignment need not improve depth. Contradictory metrics reveal assumptions in reference calibration rather than automatically establishing estimator failure or success.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can tracking follow drift and recover useful depth?",
+      "visual_design": "Color-coded rotation traces pair tracked solid lines with injected dashed drift; a coordinate glyph and shared-scale depth-error maps connect parameters to perception.",
+      "text_relationship": "The caption identifies difficult Y rotation and its disproportionate depth consequences, grounding the abstract’s precision claims.",
+      "scope_or_issue": "One synthetic sequence; depth errors include unfilled regions and are not a population summary."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where does a nominally recalibrated real sequence remain inconsistent?",
+      "visual_design": "A signed keypoint-offset improvement curve crosses a bold zero baseline and dips near sequence ends.",
+      "text_relationship": "Supports the discussion of residual discrepancies around vehicle turns and corroboration by prior studies.",
+      "scope_or_issue": "Rectification evidence alone cannot certify depth accuracy or true parameter drift."
+    }
+  ],
+  "transferable_lesson": "Use disagreement between complementary measurements to expose a hidden assumption, explaining why each metric observes a different consequence.",
+  "limits": "Figure 2 caption/text only. Method and evaluation read. Known intrinsics/reference initialization and fixed baseline scale are assumed. MAN sequences repeat ten times with synthetic rotational drift; comparable errors do not prove statistical unbiasedness. Single-frame global optimization is distinct from online tracking.",
+  "pdf_sha256": "674afa72a4e4ae36889271ee44650ef556646f5c4122e72c263afb4b9d32be88",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Moravec_TESO_Online_Tracking_of_Essential_Matrix_by_Stochastic_Optimization_CVPR_2026_paper.pdf",
+  "inventory_title": "TESO: Online Tracking of Essential Matrix by Stochastic Optimization",
+  "source_kind": "official proceedings PDF"
+}

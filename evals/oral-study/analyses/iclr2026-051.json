@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-051",
+  "title": "Exploring Synthesizable Chemical Space with Iterative Pathway Refinements",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "After contributions, before Section 2 Related Work on page 3."
+  },
+  "abstract_progression": "Poor coverage of synthesizable molecules motivates pathway projection, bidirectional generation, and holistic editing, then reconstruction, optimization, and hit-expansion evaluations.",
+  "introduction_argument": "Heuristic synthesis scores omit stocks and reaction constraints. Generating pathways restricts the search space, but one-way traversal misses complementary information. Changing an intermediate requires compatible updates above and below it, motivating alternating subtree refinement and whole-pathway edits.",
+  "decisive_connection": "The search representation must permit both directions before a unified model can exploit them. Component comparisons then separate benefits from representation, bidirectional traversal, and Edit Bridge refinement.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does better search improve coverage without sacrificing diversity?",
+      "visual_design": "A four-axis radar overlays reconstruction, similarity, and two diversity measures, with numeric labels emphasizing ReaSyn and SynFormer.",
+      "text_relationship": "Gives an immediate result for the expanded-building-block ZINC setting before explaining the search mechanism.",
+      "scope_or_issue": "Axes have different maxima; polygon area is not an aggregate score, and variability is deferred to Table 1."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why combine three refinement operations?",
+      "visual_design": "A small tree defines traversal directions; persistent green, blue, and pink nodes show initialization, replaced subtree, and broader edits inside a loop.",
+      "text_relationship": "Makes the propagation rationale visible and explains repeated candidate refinement.",
+      "scope_or_issue": "This schematic demonstrates edit scope, not chemically validated reaction success."
+    }
+  ],
+  "transferable_lesson": "Explain how one local change creates dependencies elsewhere, then use persistent visual objects to justify each refinement direction.",
+  "limits": "Figures 3–4 caption-only; other visuals uninspected. January 2026 author preprint. Synthesizability is relative to specified reaction rules and building blocks, not laboratory confirmation.",
+  "pdf_sha256": "4c7f55a61db52e80e996eb97762e67d2e175305285b6508dd67e8698edb4f769",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.16084",
+  "inventory_title": "Exploring Synthesizable Chemical Space with Iterative Pathway Refinements",
+  "source_kind": "author version; accepted final text not verified"
+}

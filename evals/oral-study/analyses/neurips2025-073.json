@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-073",
+  "title": "Rethinking Multimodal Learning from the Perspective of Mitigating Classification Ability Disproportion",
+  "pdf_sha256": "f0e3f3f2fb7ed76c4c47af37ef831bd06d1426ca6df6ba045ece5e164dbde34a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Modality imbalance motivates strengthening weak classifiers through boosting and adaptive assignment, followed by convergence and benchmark claims. Eight content sentences plus code repeat the balancing objective; the abstract should identify the specific intervention and measured outcome without declaring one universal root cause.",
+  "introduction_argument": "Multimodal underperformance leads to unequal learning and a fixed-strong-modality toy experiment. Improving the weaker classifier raises joint accuracy, motivating adaptive capacity. The experimental bridge is useful, while repeated classifier-performance phrasing and contributions dilute it.",
+  "decisive_connection": "A targeted intervention on one modality can test whether its classifier limits the joint prediction, providing a more concrete motivation than generic imbalance terminology.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Can strengthening the weak modality improve joint accuracy?",
+      "visual_design": "Grouped video/audio/joint bars show the toy intervention and final method.",
+      "text_relationship": "Turns the motivation into an empirical question.",
+      "scope_or_issue": "One dataset does not identify the primary cause of all modality imbalance."
+    },
+    {
+      "id": "Figures 2–3 and Tables 2–3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What does adding classifiers change during learning?",
+      "visual_design": "Sensitivity curves and a dual-axis accuracy/classifier-count plot accompany objective and assignment ablations.",
+      "text_relationship": "Connects adaptive capacity with observed training behavior.",
+      "scope_or_issue": "Changing capacity and training dynamics requires controlled comparisons; the two axes are distinct quantities."
+    },
+    {
+      "id": "Figures 4–7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do feature structure, cost and gap trajectories support the explanation?",
+      "visual_design": "Modality-specific t-SNE panels accompany training-time scatter and separate loss/accuracy curves.",
+      "text_relationship": "Separates representation, resource and optimization evidence.",
+      "scope_or_issue": "Projected clusters do not prove class separation. Gap-loss convergence is not full-framework convergence or accuracy equality; the accuracy panel is incorrectly labeled loss value."
+    }
+  ],
+  "transferable_lesson": "Use a targeted motivating experiment before introducing machinery. Keep classification accuracy, confidence, optimization loss and theoretical convergence separate even when all support a balancing narrative.",
+  "limits": "Complete abstract/introduction pp.1–2 and main method/results pp.3–10 read; Figures 1–7 viewed. Algorithm 1 classifier-assignment direction conflicts with the adjacent prose and needs source checking; full convergence proof not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/bc1e2f74256538e3549e55c995dd59cf-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Rethinking Multimodal Learning from the Perspective of Mitigating Classification Ability Disproportion",
+  "source_kind": "official proceedings PDF"
+}

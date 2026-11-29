@@ -1,0 +1,67 @@
+{
+  "id": "corl2026-001",
+  "title": "Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization",
+  "pdf_sha256": "6253888be0b50fd682984cc769d3d60c82de21aba8c798738674a5b7aacbad35",
+  "abstract_intro_pages": [
+    2,
+    4,
+    5
+  ],
+  "abstract_progression": "Eight sentences move from heterogeneous robots and scarce data to human-centric pretraining, aligned actions, several architectural/deployment modules and benchmark results. The result ending is useful, but module enumeration and repeated universality language obscure which mechanism most directly addresses cross-embodiment transfer.",
+  "introduction_argument": "A multilingual-learning analogy motivates transfer across robot morphologies. Human interaction data and aligned action slots address scarcity and incompatible control spaces. The introduction repeatedly returns to this gap while introducing a collection system, sequence modeling, experts and deployment modules, making a coherent core story unnecessarily sprawling.",
+  "decisive_connection": "Shared physical action semantics can make heterogeneous demonstrations jointly useful, but representation alignment, data scale and deployment timing are separate design choices requiring separate evidence.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What connects the corpus, model and robot demonstrations?",
+      "visual_design": "A left-to-right pretrain/post-train pipeline combines data scale, model overview, result bars and task gallery.",
+      "text_relationship": "Provides a whole-system orientation.",
+      "scope_or_issue": "Figure1 aggregates specialist/generalist labels that are separated in Figure10; gallery examples do not establish universal transfer."
+    },
+    {
+      "id": "Figure 6",
+      "page": 15,
+      "visually_inspected": true,
+      "reader_question": "How is heterogeneous supervision assigned to common action slots and losses?",
+      "visual_design": "Semantic action inset, modality streams, shared attention and routed experts are linked.",
+      "text_relationship": "Turns the language analogy into actual representation and training operations.",
+      "scope_or_issue": "Slot alignment is not direct evidence that the model internalizes universal physics."
+    },
+    {
+      "id": "Figure 7",
+      "page": 20,
+      "visually_inspected": true,
+      "reader_question": "What changes between training, inference and asynchronous execution?",
+      "visual_design": "The reference-embedding label distinguishes GT from previous iterate, and chunk prefix/postfix enter a dual-thread buffer.",
+      "text_relationship": "Clarifies deployment mechanisms hidden by broad robustness language.",
+      "scope_or_issue": "Buffer is a correct execution-storage term here, not a synonym for dataset; diagram is not a stability proof."
+    },
+    {
+      "id": "Figure 10 and Table 4",
+      "page": 28,
+      "visually_inspected": true,
+      "reader_question": "Which checkpoint and setting produce each reported result?",
+      "visual_design": "Specialist/generalist/scratch bars and simulation rows keep training variants visible.",
+      "text_relationship": "Supports conditional cross-embodiment comparisons.",
+      "scope_or_issue": "Held-out task–embodiment pairs differ from wholly unseen robots; the quoted98.9% LIBERO result is specialist."
+    },
+    {
+      "id": "Figure 13 and Table 8",
+      "page": 33,
+      "visually_inspected": true,
+      "reader_question": "Do the ablations match the stated mechanism?",
+      "visual_design": "Component removals report task success; masked-motion ablation reports a similarity score.",
+      "text_relationship": "Should connect design choices to their intended outcome.",
+      "scope_or_issue": "Table8 higher-is-better values improve without masking, contrary to prose claiming a drop; Figure13 shows no generalization drop without UAC."
+    }
+  ],
+  "transferable_lesson": "Replace extended metaphors and module catalogs with the single transfer problem and the operations needed to solve it. Keep checkpoint, held-out unit and metric direction explicit across abstract, overview and ablations.",
+  "limits": "January2026 author version read, not verified conference-final text. Complete abstract p.2/introduction pp.4–5 and relevant methods/evaluation pp.15,20,25–28,33 read; Figures1,6,7,10,13 and linked tables viewed. Entire 44-page report and training provenance not independently audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2601.12993",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization",
+  "source_kind": "author version; accepted final text not verified"
+}

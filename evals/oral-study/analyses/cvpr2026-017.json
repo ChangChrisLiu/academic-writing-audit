@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-017",
+  "title": "Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "The gap in transferable Gaussian features motivates complementary 2D teachers; shared encoding and dedicated projectors lead to broad evaluations, point-cloud transfer, data efficiency and adaptation.",
+  "introduction_argument": "Rendering progress establishes a rich but underused representation. The proposal specifies complementary teacher roles, then distinguishes its breadth from semantic-only predecessors. Task diversity, probing, limited supervision and point-cloud transfer operationalize generality; render-and-distill adaptation addresses deployment on new scenes.",
+  "decisive_connection": "Geometry and appearance primitives can receive distinct semantic and object-structure signals through separate projectors while retaining one transferable scene embedding.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What makes the representation holistic?",
+      "visual_design": "Pretraining sketch, novel-scene feature PCA, task radar and training-scene counts occupy separate groups.",
+      "text_relationship": "Previews mechanism, qualitative structure and breadth corresponding to the introduction's evaluation plan.",
+      "scope_or_issue": "Unnumbered radar axes cannot independently establish comparative magnitudes; PCA colors are not semantic labels."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do heterogeneous teachers supervise one encoder?",
+      "visual_design": "Colored arrows distinguish collection, inference, supervision and adaptation; per-teacher losses sit before a clearly separated downstream-task panel.",
+      "text_relationship": "Body explains feature uplifting and teacher standardization that the schematic compresses.",
+      "scope_or_issue": "Task-specific decoders remain necessary; shared embedding is not a single universal output head."
+    }
+  ],
+  "transferable_lesson": "A breadth claim becomes understandable when each teacher's intended information and each evaluation's purpose are stated before listing benchmark scores.",
+  "limits": "Complete abstract/Introduction and core method references read. Figures 3–8 caption starts only; supplement uninspected. Scene-count ratios alone do not normalize teacher pretraining resources or information content.",
+  "pdf_sha256": "187de7999e48b5487a222575e41d5dd505a2254377c3b8011a93ac037e8ea2ae",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Chorus_Multi-Teacher_Pretraining_for_Holistic_3D_Gaussian_Scene_Encoding_CVPR_2026_paper.pdf",
+  "inventory_title": "Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-024",
+  "title": "CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of Large Language Models in Mental Health Question Answering",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Work"
+  },
+  "abstract_progression": "Fact-based benchmarks miss contextual mental-health answers. Expert ratings reveal quality and safety failures; judge comparisons question automated evaluation; expert-authored adversarial questions turn observed issues into targeted probes.",
+  "introduction_argument": "The opening narrows healthcare QA to ambiguous single-turn help-seeking, where empathy and professional boundaries matter alongside accuracy. Existing proxy tasks and limited expert review motivate six dimensions, repeated professional annotations and a separate stress-test dataset.",
+  "decisive_connection": "Rationales and marked spans make aggregate ratings actionable: they identify concrete failure categories from which experts can author new questions. Evaluation becomes a source of test design.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Who writes, answers and evaluates each component?",
+      "visual_design": "A blue natural-question pipeline pairs therapist/model responses with a survey and expert statistics; a red adversarial branch separates question authors from model responders.",
+      "text_relationship": "The research-pipeline paragraph supplies counts and explains how identified failures guide the second component.",
+      "scope_or_issue": "The failure-transfer link and separate adversarial annotators need prose; 2,000 annotations concern 400 responses, not 2,000 independent questions."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do model judges agree with expert judgments?",
+      "visual_design": "Six panels plot response providers along the horizontal axis, with a red expert line and blue judge-specific markers.",
+      "text_relationship": "Supports differences in rating levels and rankings, then motivates sentence-level detection analysis.",
+      "scope_or_issue": "Metric ranges and favorable directions differ; no uncertainty bands. Expert-defined advice flags measure rubric violations, not observed patient harm."
+    }
+  ],
+  "transferable_lesson": "Distinguish respondents from evaluators visually and connect qualitative annotations to the construction of targeted follow-up tests.",
+  "limits": "Figures 2 and 4–8 caption-only. Selected forum answers and single-turn ratings do not establish therapy effectiveness. May 2026 conference-marked arXiv text; accepted-final equivalence unverified.",
+  "pdf_sha256": "50afeb032024834ba245e9ee119f4d200528712c9dd73ad46a3e139b4ddc5764",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2506.08584",
+  "inventory_title": "CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of Large Language Models in Mental Health Question Answering",
+  "source_kind": "author version; accepted final text not verified"
+}

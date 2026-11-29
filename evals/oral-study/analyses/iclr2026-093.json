@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-093",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from excessive speech-token length to latent patching, then controlled-budget gains, scaling, and ASR/TTS transfer.",
+  "introduction_argument": "Speech-text transfer has not erased the modality gap. The authors propose mismatched information density as a bottleneck and adapt latent patching so expensive global modeling operates on comparable units. Aligned patches motivate a curriculum that removes alignment requirements at inference.",
+  "decisive_connection": "A lightweight local encoder/decoder preserves token-level prediction while the global transformer processes fewer speech units. Compute-controlled training therefore sees more underlying data; the separate data-controlled comparison tests whether gains survive that explanation. The curriculum retains early word-boundary supervision but ends with static patches.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does improvement survive controlling either resource?",
+      "visual_design": "Paired accuracy curves share modality colors and method markers, changing the horizontal axis from iterations to original tokens.",
+      "text_relationship": "The paired controls support both throughput and learning-efficiency claims.",
+      "scope_or_issue": "No uncertainty intervals; fixed iterations and sequence units operationalize compute control rather than measured wall-clock equality."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is compressed and what remains predicted?",
+      "visual_design": "Speech groups converge into latent patches while text bypasses grouping; a local decoder expands predicted patches.",
+      "text_relationship": "Silence and spoken-word examples explain the granularity argument.",
+      "scope_or_issue": "Illustrative aligned boundaries should not imply all inference patches are semantic words."
+    }
+  ],
+  "transferable_lesson": "When compression changes data exposure, show both equal-budget and equal-data comparisons beside the mechanism.",
+  "limits": "Complete opening and main body through page 8 read; other figures caption/body only. Appendices and audio uninspected. Synthetic spoken benchmarks and transcription-based TTS metrics do not establish natural conversational quality; shorter global sequences are not measured fourfold end-to-end speedup.",
+  "title": "Latent Speech-Text Transformer",
+  "pdf_sha256": "d0cf8dbd151f00fc239726fb69ca1e8a40ff462957f729d855cc74abce0a0749",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.06195v2",
+    "author_version_url": "https://arxiv.org/abs/2510.06195v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.06195v2",
+  "inventory_title": "Latent Speech-Text Transformer",
+  "source_kind": "author version; accepted final text not verified"
+}

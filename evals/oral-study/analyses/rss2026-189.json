@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-189",
+  "title": "Sampling-Based Follow-the-Leader Motion Planning for Manipulator-Mounted Continuum Robots",
+  "pdf_sha256": "41c5be93b63f3f0c5656449bce4ac18d2faeaa528efe297f7c4d1d842ae35f69",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Follow-the-leader methods restrict base motion; closed-form base alignment decouples shape search from six-dimensional pose selection; guarantees, simulation, and hardware demonstrate complementary aspects.",
+  "introduction_argument": "The introduction traces morphology-specific and added-mechanism solutions before identifying manipulator-mounted continuum robots as an underserved setting. A freely actuated base expands capability and search dimensionality. Analytic alignment removes that added search burden while an offline library accommodates complex forward models.",
+  "decisive_connection": "Translating the tip onto each waypoint and rotating about it preserves tip placement while shape matching determines the remaining geometry.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the planner avoid online nonlinear optimization?",
+      "visual_design": "Four ordered stages retain candidate shapes, target path, coordinate frames, and temporal colors through alignment, search, and interpolation.",
+      "text_relationship": "The caption defines every transformation and links the overview to the method decomposition.",
+      "scope_or_issue": "Resolution completeness applies to full-library search, not the accelerated clustered variant."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can the coordinated plan execute on a physical arm-mounted robot?",
+      "visual_design": "Simulation and hardware columns align three curve classes; translucent final poses show base movement.",
+      "text_relationship": "Section V-D reports optical tracking errors and attributes differences to open-loop model mismatch.",
+      "scope_or_issue": "The images demonstrate executable coordinated motion, not zero physical tip error."
+    }
+  ],
+  "transferable_lesson": "Assign analytical guarantees, modeled tests, and physical demonstrations separate evidential roles in the same narrative.",
+  "limits": "Zero tip error holds at modeled interpolation steps; continuous motion has an asymptotic bound. Full search assumes smooth feasible shapes and adequate library coverage; clustering sacrifices completeness. Three hardware paths have mean tip errors of 5.5–9.1% of robot length. Manipulator IK feasibility is downstream of free-base planning.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "extraction_limit": "Some method-page equations contain embedded latexit metadata; semantic text was read after excluding metadata, and selected figures were inspected from rendered pages.",
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p189.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p189.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p189.pdf",
+  "inventory_title": "Sampling-Based Follow-the-Leader Motion Planning for Manipulator-Mounted Continuum Robots",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-087",
+  "title": "Plant Taxonomy Meets Plant Counting: A Fine-Grained, Taxonomic Dataset for Counting Hundreds of Plant Species",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before 2. Related Work."
+  },
+  "abstract_progression": "Plant morphology makes generic counting insufficient; taxonomy plus organ annotations define TPC–268; exemplar-based benchmarks test biologically structured generalization.",
+  "introduction_argument": "The argument moves from benchmark-driven progress to botanical variation, then makes taxonomy and observation scale necessary annotation dimensions. Category proliferation motivates exemplar-conditioned counting and a split intended to measure taxonomic transfer.",
+  "decisive_connection": "The unit being counted is a species–organization pair, so dataset diversity and generalization cannot be described by species count alone.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why does plant counting warrant a distinct benchmark?",
+      "visual_design": "Opposed radial sectors pair botanical photos with generic-object examples across granularity, biodiversity, rigidity, and temporal/spatial variation.",
+      "text_relationship": "The visual supplies concrete referents for the introduction's challenge categories before annotation design is introduced.",
+      "scope_or_issue": "A conceptual contrast; labeling crowds rigid and homogeneous oversimplifies their real variability."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What exactly is an annotated counting example?",
+      "visual_design": "One fruit image combines yellow instance points, three exemplar boxes, a taxonomic chain, and an organ label.",
+      "text_relationship": "The example operationalizes four metadata roles and explains what exemplar-conditioned evaluation receives.",
+      "scope_or_issue": "It illustrates annotation structure, not species-identification accuracy or partition independence."
+    }
+  ],
+  "transferable_lesson": "Translate each claimed domain challenge into an explicit annotation or evaluation unit, then show one complete example readers can interpret.",
+  "limits": "Figures 2–4 and 6 caption/text only; annotation/partition sections read. Introduction's genus-exclusion example exceeds the species–organization partition rule stated in 3.4; supplementary constraints not checked. Extracted hidden JSON around Figure 5 differs from visible layout; analysis follows rendered figure.",
+  "pdf_sha256": "8e2cffce1aa6f9c92311d2c53d16aac98e005cacdc64033d4ab08c10c908e879",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Plant_Taxonomy_Meets_Plant_Counting_A_Fine-Grained_Taxonomic_Dataset_for_CVPR_2026_paper.pdf",
+  "inventory_title": "Plant Taxonomy Meets Plant Counting: A Fine-Grained, Taxonomic Dataset for Counting Hundreds of Plant Species",
+  "source_kind": "official proceedings PDF"
+}

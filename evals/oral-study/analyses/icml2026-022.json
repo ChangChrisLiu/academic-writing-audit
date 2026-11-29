@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-022",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Heterogeneous interacting signals create a generalization problem; sorting and patching make a shared forecasting model computationally practical. The abstract closes with breadth across training regimes and efficiency claims.",
+  "introduction_argument": "The opening river metaphor expands into two concrete obstacles: expensive cross-variable attention and fixed forecast lengths. Patching offers a precedent, but variable order lacks the locality of images or time. Sorting establishes that missing premise; a Fourier decoder addresses the separate horizon constraint.",
+  "decisive_connection": "The architectural justification is conditional: aggregate adjacent variables only after constructing a meaningful adjacency from their relationships. Residual unpatching preserves individual-variable information alongside shared patch processing.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How should dispersed input streams relate to the forecast?",
+      "visual_design": "A scenic river confluence carries labels for heterogeneous streams, sorting/patching, and unified prediction.",
+      "text_relationship": "Reinforces the introductory analogy and model name.",
+      "scope_or_issue": "An orienting metaphor; it supplies no evidence about forecasting or computational savings."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which operations turn that analogy into a model?",
+      "visual_design": "A vertical overview connects five association matrices and sorting to tokens; adjacent panels expand patch/unpatch residuals and sinusoidal reconstruction.",
+      "text_relationship": "Separates cross-variable compression from variable-length decoding.",
+      "scope_or_issue": "The caption explicitly discloses the omitted feed-forward block; the diagram does not establish total preprocessing cost."
+    }
+  ],
+  "transferable_lesson": "Explain why a borrowed operation becomes valid in the new domain before naming the architecture.",
+  "limits": "Full Abstract/Introduction and pages 3–5, 7 read; Figure 2 caption/text only, later figures and appendix guarantees unreviewed. Attention reduction alone does not establish end-to-end complexity including association matrices and sorting.",
+  "title": "ConFlux: Multivariate Time Series in Flux, One Unified Forecast in Confluence",
+  "pdf_sha256": "a69f0b22dfa5ade359ee5a6ff2b137cca27c960679839c725fe887d5dc0640da",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26fy/wang26fy.pdf",
+  "inventory_title": "ConFlux: Multivariate Time Series in Flux, One Unified Forecast in Confluence",
+  "source_kind": "official proceedings PDF"
+}

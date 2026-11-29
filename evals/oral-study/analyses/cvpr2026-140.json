@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-140",
+  "title": "WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "Convincing but unreliable generated worlds expose an evaluation gap. Five aspects define coverage; uneven model strengths motivate multidimensional judgment, human ratings, and a distilled evaluator.",
+  "introduction_argument": "Appearance-focused metrics motivate geometry, control, and task-specific tests. Each of five aspect paragraphs asks a distinct question and previews a failure. Human scores and rationales become supervision for an evaluator, closing the argument from fragmented measurement to reusable assessment.",
+  "decisive_connection": "Generated videos must survive transformations and downstream use. Reconstruction and planner/perception tests operationalize this distinction, while remaining dependent on chosen reconstruction and evaluation models.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does any model succeed across all evaluation aspects?",
+      "visual_design": "Model rows cross grouped metric columns; turquoise trophies and yellow cells mark each column's best and worst.",
+      "text_relationship": "The rank pattern gives the opening's uneven-capability claim an immediate visual basis.",
+      "scope_or_issue": "Winner markings omit magnitudes and uncertainty; numbered dimensions require later definitions."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What weakness appears when generated scenes are reconstructed?",
+      "visual_design": "A shared truck scene aligns reference and model columns across generated images, shifted-view renders, and depth maps, with artifact crops and metric labels.",
+      "text_relationship": "Lateral-view distortions make the reconstructability criterion tangible beside aggregate results.",
+      "scope_or_issue": "Reconstructed reference depth is not direct physical ground truth; one example cannot isolate generator from reconstruction failures."
+    }
+  ],
+  "transferable_lesson": "Operationalize realism through stress tests and show the artifact each reveals.",
+  "limits": "Figures 2–4 and 6–8 were caption-only. Evaluation/annotation definitions were read: 26,808 scoring records are not necessarily distinct videos; closed-loop tests are simulated. Page 6 prose reverses the displayed DiST-4D/OpenDWM view-consistency ranking. Several extracted figure labels are corrupted; actual selected renders were legible despite Poppler warnings.",
+  "pdf_sha256": "aac1ff40c4482faef36ef21b8560e4cfb205e953aac787e8056aeb588eff3c77",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liang_WorldLens_Full-Spectrum_Evaluations_of_Driving_World_Models_in_Real_World_CVPR_2026_paper.pdf",
+  "inventory_title": "WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World",
+  "source_kind": "official proceedings PDF"
+}

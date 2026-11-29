@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-145",
+  "title": "Universal Pose Pretraining for Generalizable Vision-Language-Action Policies",
+  "pdf_sha256": "5a25cdd44550ff0ed9c3e2907b258bbe28779377f9256ba7630518554cee74f4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Perception/action misalignment motivates camera-centric pose pretraining, shared discrete tokens and staged spatial/motion supervision, then simulation and limited-demonstration hardware results.",
+  "introduction_argument": "The introduction asks why semantic VLM competence fails to transfer to control. Fine geometric granularity and heterogeneous datasets are named separately, then both are addressed by a shared pose vocabulary. Architecture, successive pretraining stages, embodiment alignment and evaluations follow that bridge.",
+  "decisive_connection": "Objects and grippers can share a camera-frame pose target during pretraining even though deployment requires robot-specific continuous commands.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What supervision changes before policy adaptation?",
+      "visual_design": "An existing action-supervised pipeline sits above a two-stage alternative combining general 3D and robot data before action-expert adaptation.",
+      "text_relationship": "The introduction uses the comparison to separate spatial-prior acquisition from embodiment alignment.",
+      "scope_or_issue": "The 100-demonstration annotation describes downstream adaptation, not total training data."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do shared geometry and robot-specific outputs enter?",
+      "visual_design": "Dataset groups feed RGB/depth/ray encoders and structured category-location-pose tokens; a boundary separates the action expert and small result charts.",
+      "text_relationship": "Methods define additive geometry conditioning and explicitly state that pose prediction is a pretraining proxy.",
+      "scope_or_issue": "The diagram must not be read as explicit pose prediction at inference. Small embedded result plots have limited protocol context."
+    }
+  ],
+  "transferable_lesson": "Explain how one representation addresses each named mismatch, and mark whether it is a training target or runtime intermediate.",
+  "limits": "Pretraining includes roughly 1.55 million robot trajectories plus 3D annotations. Modality masking enables missing-depth inputs but does not erase depth advantages. Caption-only Figures 4 and 5 disagree on real-world trial count, 20 versus 60; no reconciliation inferred.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p145.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p145.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p145.pdf",
+  "inventory_title": "Universal Pose Pretraining for Generalizable Vision-Language-Action Policies",
+  "source_kind": "official proceedings PDF"
+}

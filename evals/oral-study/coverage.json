@@ -1,0 +1,73 @@
+{
+  "scope_count": 851,
+  "counts_by_venue": {
+    "rss2026": {
+      "eligible": 210,
+      "reading-complete-at-recorded-scope": 210
+    },
+    "cvpr2026": {
+      "eligible": 141,
+      "reading-complete-at-recorded-scope": 141
+    },
+    "icml2026": {
+      "eligible": 168,
+      "reading-complete-at-recorded-scope": 168
+    },
+    "neurips2025": {
+      "eligible": 87,
+      "reading-complete-at-recorded-scope": 87
+    },
+    "iclr2026": {
+      "eligible": 224,
+      "reading-complete-at-recorded-scope": 209,
+      "source-unresolved": 15
+    },
+    "corl2026": {
+      "eligible": 21,
+      "reading-complete-at-recorded-scope": 20,
+      "source-unresolved": 1
+    }
+  },
+  "completed_readings": 835,
+  "source_unresolved": 16,
+  "available_reading_pending": 0,
+  "notes": [
+    {
+      "id": "icml2026-052",
+      "note": "No numbered figure records; limits identify actually inspected tables, algorithms or formal displays."
+    },
+    {
+      "id": "icml2026-060",
+      "note": "No numbered figure records; limits identify actually inspected tables, algorithms or formal displays."
+    },
+    {
+      "id": "icml2026-061",
+      "note": "No numbered figure records; limits identify actually inspected tables, algorithms or formal displays."
+    },
+    {
+      "id": "icml2026-130",
+      "note": "No numbered figure records; limits identify actually inspected tables, algorithms or formal displays."
+    },
+    {
+      "id": "icml2026-163",
+      "note": "No numbered figure records; limits identify actually inspected tables, algorithms or formal displays."
+    },
+    {
+      "id": "icml2026-168",
+      "note": "No numbered figure records; limits identify actually inspected tables, algorithms or formal displays."
+    },
+    {
+      "id": "iclr2026-202",
+      "note": "No numbered figure records; limits identify actually inspected tables, algorithms or formal displays."
+    }
+  ],
+  "hashes_validated_against_local_pdfs": true,
+  "visual_scope": "Only the figures/pages explicitly recorded were inspected. Source PDFs and rendered images are not redistributed.",
+  "not_claimed": [
+    "Comprehensive technical replication",
+    "Every appendix or figure inspected",
+    "Accepted-final identity for author versions",
+    "Google Scholar citation authentication",
+    "Causal effect of writing style on oral selection"
+  ]
+}

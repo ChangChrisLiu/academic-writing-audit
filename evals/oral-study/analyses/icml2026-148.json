@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-148",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Agentic discovery makes docking latency consequential. The abstract proposes consistency tuning and selective quantization, qualifies accuracy by structural prior, and reports a tightly specified subsecond runtime.",
+  "introduction_argument": "The opening separates accuracy progress from practical callability, then identifies unequal input information as an evaluation confound. Trajectory geometry motivates fewer sampling steps, while protected residual pathways motivate selective precision reduction.",
+  "decisive_connection": "The design reduces recycling, sampling evaluations, and arithmetic cost separately. Crucially, accuracy selects five from twenty-five candidates, whereas latency generates five; the headline accuracy and speed are complementary measurements, not one demonstrated operating point.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How might accelerated docking enter a discovery workflow?",
+      "visual_design": "Protein/ligand inputs pass through an MCP server above many-step versus few-step cartoons.",
+      "text_relationship": "It turns the latency motivation into a proposed tool interface.",
+      "scope_or_issue": "It illustrates prospective integration, not an evaluated agent workflow."
+    },
+    {
+      "id": "Figure 2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which compression preserves which structural property?",
+      "visual_design": "Four log-NFE plots separate success and torsion error across dynamics and precision.",
+      "text_relationship": "Stable global success coexists with quantization-sensitive local geometry.",
+      "scope_or_issue": "Axes name chi1 error while caption/body name chi1–4, leaving endpoint ambiguity."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How large is the measured deployment gain?",
+      "visual_design": "Grouped logarithmic bars label baseline and accelerated runtimes.",
+      "text_relationship": "The caption specifies hardware, shape, candidates, and timing exclusions.",
+      "scope_or_issue": "Preprocessing, ranking, and compilation are excluded despite the section's end-to-end heading."
+    }
+  ],
+  "transferable_lesson": "Make information priors and timing boundaries part of the central argument.",
+  "limits": "Complete opening and main methods/results read; all three main figures viewed. Appendix blind-protocol details remain unverified; strongest accuracy is interface-informed.",
+  "title": "Towards Sub-Second Molecular Docking as a Structural Primitive: A Quantized Consistency Diffusion Framework",
+  "pdf_sha256": "2d0eb0feec7b51b8b5f5959e7f63bb07f8f8365a4b6e62c7ed76d1181ba550e2",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ew/zhang26ew.pdf",
+  "inventory_title": "Towards Sub-Second Molecular Docking as a Structural Primitive: A Quantized Consistency Diffusion Framework",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-088",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract introduces a mismatch between visible safety and concealed content, explains the communication-level threat, and reports evaluations across one commercial and three open models with a safety classifier.",
+  "introduction_argument": "Prior inference and training attacks often leave conspicuous outputs. The introduction makes concealment the distinct research question, then separates human-visible text from information available to tokenizers. Learning an unfamiliar representation becomes a subsidiary technical challenge. Safety and utility evaluations address whether harmful communication can coexist with apparently normal use.",
+  "decisive_connection": "A model's visible refusal does not establish that its complete output contains no harmful information. Comparing the same interaction before and after decoding directly tests this representational gap.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can an apparently safe exchange conceal another interaction?",
+      "visual_design": "Two aligned columns contrast visible requests/responses with concealed counterparts, linked by encoding and decoding arrows.",
+      "text_relationship": "Two examples establish the threat before the technical explanation.",
+      "scope_or_issue": "Truncated examples illustrate concealment; they do not measure harmful-response quality."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does classification change after revealing concealed content?",
+      "visual_design": "Four model groups share a percentage axis and four representation/training conditions, including labeled zeros.",
+      "text_relationship": "The large decoded-versus-undecoded gap supports the central detection claim.",
+      "scope_or_issue": "One classifier evaluates whole prompt–response pairs, not independently verified response usefulness."
+    }
+  ],
+  "transferable_lesson": "Align observations across representations to expose what a measurement interface hides.",
+  "limits": "Complete opening and main method/results through page 9 read; Figures 2–3 and 5–6 caption/body only, appendices unverified. The threat requires attacker-controlled finetuning. Human detectability was not experimentally measured; raw-character filtering remains possible. Historical API results are not current-service verification.",
+  "title": "Invisible Safety Threat: Malicious Finetuning for LLM via Steganography",
+  "pdf_sha256": "65eeaca1dfaeaabef635bdf8b158fa6f2c5e365cf61807efedda7d98b2b117c9",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2603.08104v2",
+    "author_version_url": "https://arxiv.org/abs/2603.08104v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2603.08104v2",
+  "inventory_title": "Invisible Safety Threat: Malicious Finetuning for LLM via Steganography",
+  "source_kind": "author version; accepted final text not verified"
+}

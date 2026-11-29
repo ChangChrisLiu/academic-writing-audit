@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-131",
+  "title": "U^2Flow: Uncertainty-Aware Unsupervised Optical Flow Estimation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "Unsupervised flow lacks reliability estimates; augmentation inconsistency trains uncertainty separately, which then guides refinement, smoothness, and fusion before benchmark validation.",
+  "introduction_argument": "Local flow errors propagate downstream, so predicting motion alone is insufficient. Two obstacles organize the story: learning confidence without truth and making confidence useful. Decoupled likelihood supervision addresses the first; recurrent feedback and confidence-guided objectives address the second.",
+  "decisive_connection": "Predictive inconsistency supplies a trainable proxy, but its usefulness must be checked against actual flow error. The paper therefore evaluates both estimation accuracy and the ranking quality of uncertainty, keeping the auxiliary output connected to its intended role.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does confidence change the estimator?",
+      "visual_design": "Matched input-pair pipelines contrast flow-only output with flow plus a heatmap whose arrow returns to the network.",
+      "text_relationship": "The feedback arrow summarizes why uncertainty is more than a diagnostic byproduct.",
+      "scope_or_issue": "An illustrative heatmap alone cannot establish reliability."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does uncertainty identify the worst errors?",
+      "visual_design": "Two normalized-error curves compare pixel-removal orderings with a dashed ground-truth oracle; legends report AUSE.",
+      "text_relationship": "Operationalizes reliability as retained-error reduction and complements rank correlations in Table 2.",
+      "scope_or_issue": "Ranking metrics do not test calibrated probabilities or uncertainty magnitudes; evaluation uses benchmark training sets."
+    }
+  ],
+  "transferable_lesson": "When learning an auxiliary confidence signal, explicitly test its intended decision role separately from improvements in the main prediction.",
+  "limits": "Figures 2–3,5 caption/text only. Method/evaluation read. Augmentation agreement may share systematic errors. Homography regularization is restricted to KITTI because nonrigid Sintel motion violates its assumption. Additional-frame fusion is a distinct enhanced variant; uncertainty gradients are detached to stabilize training.",
+  "pdf_sha256": "4d897e4ed3bb7b24f3b255b9ace43ee5e2d16867b3e464846d8f547359901f26",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_U2Flow_Uncertainty-Aware_Unsupervised_Optical_Flow_Estimation_CVPR_2026_paper.pdf",
+  "inventory_title": "U^2Flow: Uncertainty-Aware Unsupervised Optical Flow Estimation",
+  "source_kind": "official proceedings PDF"
+}

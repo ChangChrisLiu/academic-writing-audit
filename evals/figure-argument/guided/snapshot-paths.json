@@ -1,0 +1,8 @@
+{
+  "reason": "Entrypoint filenames changed for public evidence storage to avoid duplicate skill discovery; file contents and frozen hashes are unchanged.",
+  "mapping": {
+    "skills/research-manuscript-writing/SKILL.md": "skills/research-manuscript-writing/SKILL.snapshot.md",
+    "skills/scientific-story-audit/SKILL.md": "skills/scientific-story-audit/SKILL.snapshot.md",
+    "skills/figure-caption-audit/SKILL.md": "skills/figure-caption-audit/SKILL.snapshot.md"
+  }
+}

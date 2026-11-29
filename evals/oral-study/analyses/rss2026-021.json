@@ -1,0 +1,67 @@
+{
+  "id": "rss2026-021",
+  "title": "Ψ₀: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation",
+  "pdf_sha256": "a135f74db226c22a62cd4ee2a7331a8908610435a1249200fd4f28783eff520b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The model is introduced before the co-training limitation; staged learning assigns heterogeneous data different objectives, then a data-quality claim and hardware results support the recipe.",
+  "introduction_argument": "The Introduction moves from humanoid manipulation data cost to the promise and embodiment mismatch of human videos. It asks how motion priors can transfer without conflating action distributions. Task-level pretraining and robot-specific action learning answer that question; teleoperation and latency mechanisms support deployment.",
+  "decisive_connection": "Transferring task representations need not require sharing the final motor distribution.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does loco-manipulation mean in practice?",
+      "visual_design": "Multiple robot poses occupy one pantry scene, spanning navigation-linked object interactions.",
+      "text_relationship": "Caption enumerates behaviors rather than architecture.",
+      "scope_or_issue": "Composite gallery does not prove simultaneous execution or universal coverage."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is learned from each data source?",
+      "visual_design": "Separated training stages show discrete human action tokens becoming robot action chunks; deployment branches to lower-body control.",
+      "text_relationship": "Caption and method distinguish task-space pretraining from robot control.",
+      "scope_or_issue": "Lower-body controller remains a separate learned component."
+    }
+  ],
+  "transferable_lesson": "Make a data-recipe argument by stating what knowledge transfers and what must be relearned for the target embodiment.",
+  "limits": "Full abstract and page-2 Introduction read. Selected method context checked; data-volume comparisons and later ablation figures not visually audited. Title matches inventory apart from subscript typography.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p021.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p021.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p021.pdf",
+  "inventory_title": "Ψ₀: An Open Foundation Model Towards Universal Humanoid Loco-Manipulation",
+  "source_kind": "official proceedings PDF"
+}

@@ -39,6 +39,8 @@ Before repairing a section, establish the concrete question, audience, contribut
 
 Preserve a coherent author narrative. A missing premise, an unsupported premise and an unnecessary repetition require different repairs. Remove imagined-reviewer defenses while keeping the shortest definition or condition needed for the next inference. Do not invent evidence or author deliberation to make the account smoother.
 
+When the argument relies on a figure, read [figure and argument development](references/figure-argument.md). Trace the passage that creates the reader question, what the visual actually shows, and the conclusion drawn in the body. An illustration can explain a mechanism without estimating its prevalence or proving its cause. Preserve a sound visual when only the prose overstates it, and state whether the review used an actual image or only a specification.
+
 ## Compare the expected and current argument
 
 Use the subfield, design, audience, and retained claim to identify what the passage must establish, why, what it currently establishes, and the remaining gap. Separate actual reviewer requests from inferred reader needs. A coherent sequence can fail to answer its question, while a demanded experiment can exceed that question.

@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-110",
+  "title": "TinySDP: Real Time Semidefinite Optimization for Certifiable and Agile Edge Robotics",
+  "pdf_sha256": "8925be8000e0f72d1435b9966170c4c272e4c5554fc7bb6a61d390cab111613e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract connects embedded computation limits to semidefinite obstacle constraints, introduces structured optimization plus posterior certification, and ends with navigation and microcontroller demonstrations.",
+  "introduction_argument": "The introduction contrasts fragile local geometry with expensive general SDP solvers. It argues that small stagewise lifts and cached Riccati structure make global geometric constraints computationally accessible, while a separate certificate checks the relaxed answer.",
+  "decisive_connection": "The hardware sequence establishes deployment; the certificate trace explains what part of that deployment is mathematically checked.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Can the embedded solver guide a real avoidance maneuver?",
+      "visual_design": "Two camera views show before, during, and after a quadrotor passing a sweeping arm.",
+      "text_relationship": "The caption identifies temporal order; Section IV.D supplies onboard rate, iteration cap, and low-level tracking details.",
+      "scope_or_issue": "Images alone cannot establish certified clearance."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the geometric certificate remain satisfied during flight?",
+      "visual_design": "A time series compares lifted margin, trace gap, and tolerance; shaded separation marks the accepted region.",
+      "text_relationship": "Section III.D derives clearance from margin minus gap; hardware prose reports five trials and the numerical tolerance.",
+      "scope_or_issue": "Per-step geometric certification does not imply recursive feasibility or a closed-loop safety guarantee."
+    }
+  ],
+  "transferable_lesson": "When an algorithm separates optimization from verification, let a behavioral figure and a diagnostic trace carry those separate evidential duties.",
+  "limits": "Hardware lifts planar position only; the 3D simulation shown in Figure 4 is not onboard validation. The fallback is reactive, and extreme motion or model error can defeat it. The certificate permits nonzero trace gap within available margin.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3"
+    ],
+    "body_pages_consulted": [
+      5,
+      6,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      2,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p110.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p110.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p110.pdf",
+  "inventory_title": "TinySDP: Real Time Semidefinite Optimization for Certifiable and Agile Edge Robotics",
+  "source_kind": "official proceedings PDF"
+}

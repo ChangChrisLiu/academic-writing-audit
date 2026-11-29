@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-059",
+  "title": "FRABench and UFEval: Unified Fine-grained Evaluation with Task and Aspect Generalization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before Section 2 Related Work on page 2."
+  },
+  "abstract_progression": "Specialized judges motivate cross-aspect and cross-task transfer; a hierarchical taxonomy enables a mixed-annotation resource, which trains a unified evaluator and supports held-out generalization experiments.",
+  "introduction_argument": "Shared evaluation concepts supply the hypothesis, but missing aspect-level multimodal supervision blocks testing it. The paper therefore makes taxonomy, dataset, evaluator, transfer tests and preference-alignment application successive dependencies.",
+  "decisive_connection": "Generalization is operationalized differently: seen universal aspects assess unseen tasks, while unseen task-specific aspects test aspect transfer. GPT-generated labels and separately human-annotated subsets provide distinct reference populations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why can identical responses receive different aspect judgments?",
+      "visual_design": "Two radial taxonomies route a bus-image example through blue task-specific and orange modality-specific selections to separate feedback boxes.",
+      "text_relationship": "Equal grammatical scores but unequal contextual scores concretize the need for fine-grained evaluation.",
+      "scope_or_issue": "The grammar feedback unexpectedly describes a living room despite the bus example; illustrative feedback is not automatically reliable evidence."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What transfers, and against whose judgments?",
+      "visual_design": "Six radars align task families across GPT and human rows; black sectors distinguish unseen aspects from seen aspects on new tasks.",
+      "text_relationship": "The encoding preserves two generalization questions that aggregate accuracy would merge.",
+      "scope_or_issue": "Dense abbreviations need taxonomy lookup; strong coverage does not imply superiority to GPT or Claude on every human-referenced task."
+    }
+  ],
+  "transferable_lesson": "Keep benchmark construction and evaluator validity as separate claims, and encode the held-out dimension and reference judge visibly.",
+  "limits": "September 2025 preprint, accepted-final unverified. Figures 2 and 4 caption-only; appendix visuals uninspected. Transfer evidence does not independently prove the proposed semantic-synergy mechanism.",
+  "pdf_sha256": "242a8896ac867662c77c0d9e079cc631790e4611ed4d8dd61cf1c0c57efa75bf",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2505.12795",
+  "inventory_title": "FRABench and UFEval: Unified Fine-grained Evaluation with Task and Aspect Generalization",
+  "source_kind": "author version; accepted final text not verified"
+}

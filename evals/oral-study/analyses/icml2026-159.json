@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-159",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Two problems—precision and heterogeneous data—motivate a joint visual-motion representation, three training stages, and broad real-robot evaluation.",
+  "introduction_argument": "The generalist-agent objective narrows to perception-to-control uncertainty and embodiment differences. Action-only and video-only codes each omit useful information. A cognition analogy motivates joint coding; the actual justification comes from paired robot supervision and ablations.",
+  "decisive_connection": "Robot data aligns both code branches, whereas actionless human video trains visual reconstruction only. Auxiliary code prediction transfers this representation into policy pretraining; deployment uses task adaptation. Alignment is learned correspondence, not demonstrated causal identification.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What breadth does the framework claim?",
+      "visual_design": "Dataset inputs surround a central model, robot photographs, capability examples, and a performance radar.",
+      "text_relationship": "The overview previews the later evaluation categories.",
+      "scope_or_issue": "Capability montage mixes distinct training and evaluation settings."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does representation learning reach the deployed policy?",
+      "visual_design": "Three stage panels connect paired reconstruction branches to auxiliary-token supervision and task training.",
+      "text_relationship": "Arrows clarify which supervision disappears at deployment.",
+      "scope_or_issue": "Body text specifies the human-video exception absent from the diagram."
+    },
+    {
+      "id": "Figures 6–7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What transfers without or with limited adaptation?",
+      "visual_design": "Task-wise grouped bars separate average performance from individual outcomes.",
+      "text_relationship": "The two charts distinguish omitted post-training from twenty-demonstration adaptation.",
+      "scope_or_issue": "Out-of-box tasks occur in pretraining; novel embodiment adaptation is supervised. No uncertainty shown."
+    }
+  ],
+  "transferable_lesson": "Tie each generalization claim to its exact training exposure.",
+  "limits": "Complete opening/main text and Table 3 viewed. Figures 3–5 caption/body only; appendices unverified. Scaling prose contradicts Table 3's post-training checkmarks.",
+  "title": "XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations",
+  "pdf_sha256": "42532efd4ebe96a5f2bf8952037553eabf03780075e3c88a0d3bfe90cedea471",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/fan26f/fan26f.pdf",
+  "inventory_title": "XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations",
+  "source_kind": "official proceedings PDF"
+}

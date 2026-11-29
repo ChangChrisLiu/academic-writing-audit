@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-056",
+  "title": "Learning Diffeomorphism for Medical Image Registration with Time-Embedded Architectures Using Semigroup Regularization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Works."
+  },
+  "abstract_progression": "Defines topology-preserving registration, replaces integration plus multiple constraints with semigroup regularization, states a theoretical connection, and separates strict-topology from relaxed-accuracy results.",
+  "introduction_argument": "Reviews increasingly amortized registration while identifying continued dependence on explicit velocity integration and auxiliary penalties. The contribution is an inductive constraint applied to standard time-embedded backbones, rather than architectural novelty.",
+  "decisive_connection": "Composing deformations consistently across time links a learnable objective to flow structure. Varying enforcement strength exposes the accuracy/topology trade-off within the same framework.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do the two enforcement regimes compare?",
+      "visual_design": "Dataset-grouped bars use color for method and hatching for diffeomorphic/deformable settings, with values printed above.",
+      "text_relationship": "Previews both regimes instead of presenting relaxed accuracy as strict-topology performance.",
+      "scope_or_issue": "No labeled vertical scale or metric appears in the panel; compressed baseline and averaging definitions require the text and tables."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does preserving deformation structure look like?",
+      "visual_design": "Moving/fixed brain slices anchor warped images overlaid with dense red grids, grouped by method family.",
+      "text_relationship": "Makes the topology concern behind the opening motivation visible alongside alignment.",
+      "scope_or_issue": "Smooth-looking grids do not certify invertibility or reveal all 3D folds; Jacobian statistics remain necessary."
+    }
+  ],
+  "transferable_lesson": "When one control changes the meaning of success, label the operating regimes consistently in the abstract and the first comparison.",
+  "limits": "Figures 2 and 4–8 caption starts only. Exact semigroup conditions differ from finite-penalty empirical enforcement; near-zero folding is not universal zero folding. Supplementary theorem proof and continuous-time diagnostics uninspected.",
+  "pdf_sha256": "6b75f0765688d7b8df7189de6cc382442c549407b38e9261ca14133069de2c0d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Matinkia_Learning_Diffeomorphism_for_Medical_Image_Registration_with_Time-Embedded_Architectures_Using_CVPR_2026_paper.pdf",
+  "inventory_title": "Learning Diffeomorphism for Medical Image Registration with Time-Embedded Architectures Using Semigroup Regularization",
+  "source_kind": "official proceedings PDF"
+}

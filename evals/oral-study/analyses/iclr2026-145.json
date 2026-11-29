@@ -1,0 +1,40 @@
+{
+  "id": "iclr2026-145",
+  "title": "Pinet: Optimizing hard-constrained neural networks with orthogonal projection layers",
+  "pdf_sha256": "307e1fb800607a61eb1f2e77805c3325beaf5fa83e6cf18f10af6d90326310ae",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "A direct contribution-first abstract defines a convex-constraint output layer, its forward/backward operations and the modest-accuracy speed trade-off, then reports comparisons and an application. The bounded accuracy description is useful; broad orders-of-magnitude language needs separate metric/baseline attribution.",
+  "introduction_argument": "The introduction defines the constrained problem before explaining repeated context-dependent optimization. Learned solution maps create the requirement to enforce feasibility. Prior methods are surveyed by constraint strategy, then projection structure and implicit differentiation support the proposed layer. Much of the categorized literature and repeated contributions could be reduced while preserving the difference between satisfying constraints and optimizing preferences.",
+  "decisive_connection": "A learned proxy can amortize solution finding while a structured projection separately enforces a convex feasible set; a nonconvex objective does not imply support for nonconvex constraints.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the network output become feasible and remain trainable?",
+      "visual_design": "A backbone output enters a projection block illustrated by a point moving into a set; backward arrows return through the layer.",
+      "text_relationship": "Explains the decomposition of prediction, feasibility and loss before algorithmic detail.",
+      "scope_or_issue": "The projection guarantees concern the mathematical convex set; numerical iterations have tolerances, and feasibility is not objective optimality."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do candidates satisfy both feasibility and solution-quality requirements?",
+      "visual_design": "Two log–log scatter panels separate small and large nonconvex-objective problems, with threshold lines for constraint violation and relative suboptimality.",
+      "text_relationship": "Prevents a low objective value from concealing an infeasible candidate.",
+      "scope_or_issue": "The body defines low-accuracy acceptance as CV≤1e-3 and RS≤5%; solver-relative RS is clipped, not a proof of global optimality. Training budgets and backbone details differ across baselines."
+    }
+  ],
+  "transferable_lesson": "Keep distinct requirements visible through the opening, architecture and evaluation. A two-axis result can communicate a trade-off more accurately than one undifferentiated quality score.",
+  "limits": "Complete Abstract/Introduction including notation pp1–3, relevant setup/results pp6–8 read; Figures1–2 inspected. Nonempty closed convex feasible sets are required; no full numerical or proof audit, accepted-final equality unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2508.10480v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Pinet: Optimizing hard-constrained neural networks with orthogonal projection layers",
+  "source_kind": "author version; accepted final text not verified"
+}

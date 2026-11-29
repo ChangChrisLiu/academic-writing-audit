@@ -1,0 +1,72 @@
+{
+  "id": "iclr2026-061",
+  "title": "From movement to cognitive maps: recurrent neural networks reveal how locomotor development shapes hippocampal spatial coding",
+  "pdf_sha256": "4de18408e93429c2dcbdaa6d01c292a47e1a6459a7cde6cc97ce588ca3aa8b37",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract moves from developing navigation and uncertain sensory mechanisms to a developmental prediction model, correspondence with neural recordings, and control experiments. Its eleven sentences include generic significance after the main empirical answer; the useful progression is the mechanistic question, controlled model, and independently checked prediction.",
+  "introduction_argument": "Spatial-cell development and locomotor development are placed on parallel timelines. Difficulty manipulating natural early experience motivates a computational model. Existing predictive RNN accounts then supply the mechanism, while their lack of developmental sensorimotor progression supplies the specific missing link. The introduction ends with a prediction about conjunctive place and head-direction cells that is checked in existing recordings.",
+  "decisive_connection": "Temporal alignment alone is not a mechanism. Manipulable predictive models make a developmental hypothesis testable, and a new neural-recording prediction gives a stronger bridge back to biology than resemblance alone.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do measured trajectories become developmental model inputs?",
+      "visual_design": "Age-labelled correlation and embedding panels precede cluster selection, a virtual arena, trajectory and simulated retinal frame.",
+      "text_relationship": "Connects empirical locomotion stages to the simulated experience used for training.",
+      "scope_or_issue": "The retinal frames and trajectories are simulations; the embedding is descriptive, not causal evidence."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What predicts sensory input, and where does spatial coding enter?",
+      "visual_design": "A compact recurrent schematic sits beside losses, predicted frames and unit tuning maps.",
+      "text_relationship": "Links the predictive objective to emergent coding and explicitly marks the adult grid-input variant.",
+      "scope_or_issue": "The grid variant is separately trained from scratch and receives periodic grid initialization; it is not simply the final stage of the same training history."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which developmental patterns agree with recordings?",
+      "visual_design": "Shared stage axes, solid model versus dotted recording curves, and separate grid-input diamonds align positional, directional and conjunctive measures.",
+      "text_relationship": "Provides the quantitative correspondence and the conjunctive-cell prediction promised by the introduction.",
+      "scope_or_issue": "Normalized trends and percentages differ in magnitude. Adult place coding needs the added grid-input condition; model correspondence does not prove a biological intervention effect."
+    },
+    {
+      "id": "Figure 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Could faster visual change alone explain the representation?",
+      "visual_design": "Black developmental curves and grey matched-gap controls repeat across decoding, lesions, representational similarity and frame change; paired embeddings illustrate their differences.",
+      "text_relationship": "Tests a concrete alternative explanation before interpreting the model mechanism.",
+      "scope_or_issue": "The embeddings illustrate quantified model effects. Controlled model changes and observational animal recordings have different causal scope."
+    }
+  ],
+  "transferable_lesson": "Build a mechanism narrative around a prediction that can return to independent measurements. Pair a visually aligned developmental result with the control that discriminates the proposed explanation from a plausible alternative.",
+  "limits": "Complete Abstract and Introduction pp1–3, relevant model/results pp3–9, and Figures1,2,4,5 inspected. This is the explicitly linked bioRxiv author version, not a verified accepted final PDF. No independent validation of the biology, full appendix or statistical pipeline.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696864v1.full.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "From movement to cognitive maps: recurrent neural networks reveal how locomotor development shapes hippocampal spatial coding",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-061",
+    "decision": "matched-author-preprint; accepted-final-text-not-verified",
+    "official_title": "From movement to cognitive maps: recurrent neural networks reveal how locomotor development shapes hippocampal spatial coding",
+    "retrieved_url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696864v1.full.pdf",
+    "version": "2025-12-30 v1, under review",
+    "evidence": "Exact title and same author group with fuller names and different ordering. Official ICLR metadata links author repository marcoabrate/movement2cogmaps; its README explicitly identifies this ICLR2026 oral, links forum8bM7MkxJee and the retrieved bioRxiv preprint.",
+    "differences": [
+      "Author ordering differs: Francesca Cacucci appears before Joshua Bassett and Hui Tan in the preprint.",
+      "Preprint expands author names: Joshua P. Bassett, Hui Min Tan, Thomas J. Wills.",
+      "Preprint says under review; accepted final text not verified."
+    ],
+    "accepted_final_text_verified": false
+  }
+}

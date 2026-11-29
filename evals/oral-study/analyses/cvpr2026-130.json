@@ -1,0 +1,44 @@
+{
+  "id": "cvpr2026-130",
+  "title": "Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before Section 2 Related works."
+  },
+  "abstract_progression": "Digital zoom degrades inputs assumed clean by bokeh methods; a unified diffusion model combines restoration and blur control, supported by alternating training and robust depth estimation.",
+  "introduction_argument": "Sequential super-resolution and bokeh incur error propagation and two inference stages. A shared generative prior offers integration, but sharpening subjects and blurring backgrounds conflict. Task-specific adaptation, focus-restricted attention, and degradation-aware depth address those different failure sources.",
+  "decisive_connection": "Unification does not mean applying one objective everywhere. The method’s rationale depends on separating training updates and spatial attention while sharing a single image-generation pass.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What fails on actual zoomed photographs?",
+      "visual_design": "Three diagonal before/after photographs mark yellow crops; paired enlargements compare low-resolution input, two-stage baselines, and proposed output on edges, petals, and fur.",
+      "text_relationship": "Makes subject-detail restoration and background defocus jointly inspectable before the introduction explains conflicting objectives.",
+      "scope_or_issue": "Selected crops demonstrate appearance, without matched optical ground truth; texture sharpness does not establish recovered truth."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are restoration and blur controlled without interference?",
+      "visual_design": "Three labeled modules connect depth/defocus conditioning, shared generation, and a blocked attention matrix; a bottom schedule marks alternating datasets and trainable adapters.",
+      "text_relationship": "Separates inference information flow from training responsibilities, explaining why the unified architecture remains task-aware.",
+      "scope_or_issue": "Snowflake/fire symbols require reading the schedule; depth estimation remains an additional module."
+    }
+  ],
+  "transferable_lesson": "When combining opposing tasks, draw both where information is blocked and when parameters are updated.",
+  "limits": "Figures 2,4–7 caption/text only. Method/evaluation read. Depth supervision is teacher-based and degradation is synthetic. Real-image preference uses 50 photos/50 participants, not optical accuracy. Reported runtime uses 512-square inputs on L40s, not a measured phone deployment.",
+  "pdf_sha256": "6d69adc5add1a936c3a70ad568ccb998c9fc66f54a18516ae01d01337041c350",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Towards_Photorealistic_and_Efficient_Bokeh_Rendering_via_Diffusion_Framework_CVPR_2026_paper.pdf",
+  "inventory_title": "Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework",
+  "source_kind": "official proceedings PDF"
+}

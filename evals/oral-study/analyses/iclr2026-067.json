@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-067",
+  "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+  "pdf_sha256": "ab3a5139bac83f192ad67529368d77b84b0d807e95a8e4fd0daa8d45fd046bec",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Costly RL rollouts motivate a concrete alternative premise: language traces contain richer diagnostic information than scalar rewards. The optimizer description follows that premise and closes with task-level performance and rollout comparisons, then a release line. The mechanism occupies one long sentence that could be split without losing the idea.",
+  "introduction_argument": "The introduction makes rollout cost consequential through tool expense, inference budgets and inaccessible weights. It then identifies already available language traces as an unused learning signal. Reflection and Pareto search answer this opportunity, followed by quantitative and qualitative evaluation, without a separate repetitive contribution list.",
+  "decisive_connection": "Before the method name, the reader learns why existing trajectories contain actionable information lost by scalarization; this explains why prompt updates could be sample-efficient.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do held-out quality and rollout cost compare?",
+      "visual_design": "Two task panels combine validation learning curves with test-set stars and a shared rollout axis.",
+      "text_relationship": "Places the claimed sample-efficiency result beside the abstract.",
+      "scope_or_issue": "IFBench uses a separate right axis for test scores, so stars and validation curves cannot be compared by height. Rollout counts do not account for every reflection token or hardware cost."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do reflection and diverse candidate selection interact?",
+      "visual_design": "A score matrix feeds per-task best candidates and a filtered pool, then mutation/merge and acceptance branches return to the loop.",
+      "text_relationship": "Explains why selecting only the aggregate best candidate would miss useful complementary prompts.",
+      "scope_or_issue": "The diagram labels evaluation on all tasks while body specifies the selection set; it must not be read as tuning on held-out test instances."
+    }
+  ],
+  "transferable_lesson": "Use an existing resource as the premise for the proposed mechanism, then pair a resource-performance plot with an operation-level diagram. Retain the exact resource unit and evaluation split.",
+  "limits": "Complete Abstract p1 and Introduction p2, relevant algorithm and evaluation pp3–8, and Figures1,3 inspected. Fixed weights apply to GEPA; GRPO changes weights. The same rollout budget is not a complete compute-cost match. No full appendix or independent benchmark replication.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2507.19457v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

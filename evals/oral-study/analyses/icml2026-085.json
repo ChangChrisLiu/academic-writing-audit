@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-085",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Unknown mixture order and parameters motivate moment-based approximation, semidefinite hierarchies, conditional finite recovery, and clustering initialization.",
+  "introduction_argument": "Likelihood methods face local optima and external order selection; moment methods retain nonconvexity. Optimizing a mixing measure over a compact semialgebraic parameter set instead uses polynomial family moments to build convex relaxations without fixing component count.",
+  "decisive_connection": "Moment/localizing positivity converts measure optimization into SDPs. Increasing order supplies convergent lower bounds under stated determinacy assumptions; a flat-rank condition is presented as the finite recovery certificate. Numerical rank thresholds and approximate extraction need distinction from that exact condition.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where does an infinite problem become computable?",
+      "visual_design": "Five horizontal boxes map inputs through measures and moments to the SDP hierarchy and output, marking tractability.",
+      "text_relationship": "The adjacent theorem supplies the conditional certificate missing from the simplified pipeline.",
+      "scope_or_issue": "Tractable at fixed order does not imply scalable high-dimensional recovery."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does extracted initialization help clustering?",
+      "visual_design": "Four iteration-count plots compare sorted synthetic instances; MNIST histograms contrast random starts with fixed SDP starts.",
+      "text_relationship": "Initialization often reduces iteration counts, with weaker consistency for five-component EM.",
+      "scope_or_issue": "Sorted indices are not training time. MNIST uses two PCA dimensions; preprocessing cost remains additional."
+    }
+  ],
+  "transferable_lesson": "Separate representation, relaxation, extraction certificate, and application benefit in the narrative.",
+  "limits": "Full abstract/introduction and main pages 1–8 read; Figure 2 caption/text only, appendix proofs unverified. Finite moment agreement alone is not equality of measures. High-order empirical moments, numerical rank, and rapidly growing PSD matrices limit practical guarantees.",
+  "title": "Mixtures Closest To A Given Measure: A Semidefinite Programming Approach",
+  "pdf_sha256": "00ce8d28718fa78b5603ec8d11dcbef099d32dd8c8b793b704eddb8a1a49c6b5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/durasinovic26a/durasinovic26a.pdf",
+  "inventory_title": "Mixtures Closest To A Given Measure: A Semidefinite Programming Approach",
+  "source_kind": "official proceedings PDF"
+}

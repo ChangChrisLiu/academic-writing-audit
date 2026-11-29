@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-087",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Potentially fragile reasoning visibility motivates a metric and evaluation taxonomy, followed by scope comparisons, compute tradeoffs, and follow-up elicitation.",
+  "introduction_argument": "Useful oversight need not reconstruct every internal computation. Monitorability instead concerns a monitor's ability to infer a specified property from available signals. Intervention, process, and outcome evaluations supply complementary ways to obtain labels and track regression.",
+  "decisive_connection": "Comparing CoT-only, action-only, and full trajectories tests the added observation channel. Metric details matter: intervention sensitivity uses a minimum attributable fraction, while process evaluation fixes specificity to one; the headline TPR×TNR is not identical across archetypes.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does access to reasoning materially aid monitoring?",
+      "visual_design": "Effort/length curves with error bars, scope curves, and a model comparison summarize three complementary comparisons.",
+      "text_relationship": "CoT substantially improves detection relative to actions, with longer traces usually more informative.",
+      "scope_or_issue": "The cross-family panel uses a non-tool subset; figures can exclude different environments."
+    },
+    {
+      "id": "Figures 4 and 5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which compute expenditure buys monitorability?",
+      "visual_design": "Scale-colored compute/capability frontiers and separate monitor-effort curves show agent and observer tradeoffs.",
+      "text_relationship": "Smaller agents with more reasoning and stronger or longer-thinking monitors can improve detection.",
+      "scope_or_issue": "Frontiers interpolate capability; one seed per scale and unmodeled latency limit deployment extrapolation."
+    }
+  ],
+  "transferable_lesson": "Define the observable decision target and its labeling procedure before comparing systems or claiming explanatory faithfulness.",
+  "limits": "Full abstract/introduction and main pages 1–9 read; other figures caption/text only. Positive-effect conditioning, model-judged outcomes, assumed solution paths, and shared monitor-family characteristics constrain interpretation. Current detectability does not establish resistance to future adversarial concealment.",
+  "title": "Monitoring Monitorability",
+  "pdf_sha256": "66752bfc1a123fa189578cf0f288aa4571844a8dc765a86575afbc8cb2cd72d6",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/guan26h/guan26h.pdf",
+  "inventory_title": "Monitoring Monitorability",
+  "source_kind": "official proceedings PDF"
+}

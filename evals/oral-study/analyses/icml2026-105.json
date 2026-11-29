@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-105",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Discrete posterior sampling becomes sequential construction, but limited policy representations can alias states and learn slowly. The abstract introduces learned trajectory memory, extends balance objectives, and reports improved fitting and exploration.",
+  "introduction_argument": "Momentum-augmented continuous samplers supply an analogy. The Introduction then separates existence of a suitable Markov policy from the representational and learning limits of practical networks, motivating a lifted state rather than changing terminal rewards.",
+  "decisive_connection": "Adding deterministic latent dynamics preserves a finite lifted construction graph, allowing balance conditions to imply the desired terminal marginal. Expressivity gains concern specified policy classes; they do not refute existence of unrestricted Markov solutions.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What information becomes available to the next construction step?",
+      "visual_design": "A blue state chain is paired with a green recurrent latent chain and cross-links.",
+      "text_relationship": "The drawing makes state-conditioned memory updates and memory-conditioned decisions explicit.",
+      "scope_or_issue": "The augmented process is Markov even when its state-only marginal is not."
+    },
+    {
+      "id": "Figure 5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does memory help distinguish adjacent states needing different actions?",
+      "visual_design": "A sparse line environment leads to policy-divergence curves, normalizer trajectories, and a distribution snapshot.",
+      "text_relationship": "Earlier policy separation connects to earlier recovery of the two target modes.",
+      "scope_or_issue": "The Markov baseline eventually improves; the snapshot demonstrates a training-budget difference, not absolute impossibility."
+    }
+  ],
+  "transferable_lesson": "Distinguish representational impossibility, optimization difficulty, and sampling correctness using different evidence.",
+  "limits": "Figures 2–4 and 6–7 were caption/body-read only. A Markov backward policy can yield a Markov optimum despite recurrent parameterization. Appendix proofs and stochastic extensions were not audited.",
+  "title": "Path-dependent Discrete Amortized Inference",
+  "pdf_sha256": "2be9460b57b12b968a6125c89b064e68f6faba308cf4b234f294f31248030da4",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/silva26a/silva26a.pdf",
+  "inventory_title": "Path-dependent Discrete Amortized Inference",
+  "source_kind": "official proceedings PDF"
+}

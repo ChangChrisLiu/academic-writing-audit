@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-146",
+  "title": "EigenSafe: A Spectral Framework for Learning-Based Probabilistic Safety Assessment",
+  "pdf_sha256": "92bbcce03a9e69d8dd4e7aaaae8f0bf955d720f9edcc079bc7b15187feb86fd9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Stochastic safety motivates probability-linked critics; an operator and its dominant eigenpair provide local/global measures, followed by learnable estimation and RL/IL applications.",
+  "introduction_argument": "The opening replaces binary safety with survival probability over time, identifies the calibration gap in surrogate critics, then organizes contributions around spectral interpretation, data-driven estimation, policy optimization, and test-time filtering.",
+  "decisive_connection": "Repeated application of the safety operator makes long-horizon survival depend on a global decay factor and state-dependent relative weight, connecting a learned critic to probabilistic meaning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What distinct safety information does an eigenpair contain?",
+      "visual_design": "A small arrow-policy grid marks three starts, paired with log-survival curves and a numerical eigenfunction heatmap.",
+      "text_relationship": "The caption and asymptotic equation connect common eventual slopes to global decay and differing levels to relative state safety.",
+      "scope_or_issue": "This is exact finite-grid eigendecomposition, not learned-critic calibration; eigenfunction values are scale-dependent. Same-page Figure 2 extends the example to actions."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does ranking candidates improve safety without merely stopping task completion?",
+      "visual_design": "Stacked bars separate safe success, safe failure, and unsafe failure across rank choices and two BC baselines.",
+      "text_relationship": "The text explains the best interior rank and why selecting the maximum score can encounter distribution shift.",
+      "scope_or_issue": "Twenty trials per condition; rank-one underperformance prevents interpreting the critic as uniformly reliable."
+    }
+  ],
+  "transferable_lesson": "Use a calculable toy example to establish the meaning of a new metric, then separate operational safety from task completion in evidence.",
+  "limits": "The spectral approximation requires stated operator/spectral assumptions and long horizons. Learned safety depends on failure labels, data coverage and estimation accuracy; it is not unconditional deployment certification.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      4,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p146.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p146.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p146.pdf",
+  "inventory_title": "EigenSafe: A Spectral Framework for Learning-Based Probabilistic Safety Assessment",
+  "source_kind": "official proceedings PDF"
+}

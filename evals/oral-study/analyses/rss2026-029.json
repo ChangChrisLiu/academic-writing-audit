@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-029",
+  "title": "PRIME: Physically-consistent Robotic Inertial and Motion Estimation for Legged and Humanoid Robots",
+  "pdf_sha256": "5b8d5ac7d196e6729373fbc928997e268cc2b62949a56b41102564306e9ba730",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Contact-rich motion requires dynamics-aware estimation; kinematics alone leaves forces and inertia unresolved. Joint MAP reconstruction with smooth contacts yields consistent motion and calibrated parameters, with downstream learning presented as a potential use.",
+  "introduction_argument": "The Introduction grounds the problem in intermittent contact, explains why even accurate pose sensing is insufficient, and introduces joint estimation before its numerical treatment. Smoothing resolves contact-transition optimization difficulty. Evaluation concerns reconstruction and identification; broader manipulation and foundation-model applications remain prospective.",
+  "decisive_connection": "Measured trajectories, contact forces, and inertial parameters constrain one another and should be inferred consistently.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What information is added beyond measured motion?",
+      "visual_design": "Sensor-derived kinematics and a dynamics model feed a reconstruction showing motion, inertia, and contact together.",
+      "text_relationship": "Introduction explains the latent physical variables.",
+      "scope_or_issue": "Schematic describes estimation, not direct force measurement."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What physical inconsistency is corrected?",
+      "visual_design": "Hardware sequence aligns with reconstructed and raw-kinematic rows; marker overlays expose pose changes and ground penetration.",
+      "text_relationship": "Body links the payload test to identification and contact-consistent reconstruction.",
+      "scope_or_issue": "Visual agreement is qualitative; runtime is batch optimization, not real-time estimation."
+    }
+  ],
+  "transferable_lesson": "Use aligned raw-versus-corrected evidence to show what a consistency criterion changes physically.",
+  "limits": "Full abstract/Introduction read. Figure 4 also inspected on page 7, contrasting humanoid reconstruction and hardware. Figure 5 caption only; force plots not inspected. Real humanoid ground-truth inertia is unavailable.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "5"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p029.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p029.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p029.pdf",
+  "inventory_title": "PRIME: Physically-consistent Robotic Inertial and Motion Estimation for Legged and Humanoid Robots",
+  "source_kind": "official proceedings PDF"
+}

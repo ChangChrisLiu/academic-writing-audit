@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-009",
+  "title": "A Clean Slate for Offline Reinforcement Learning",
+  "pdf_sha256": "ea6405acca14a723bcaa26ff6a2f2cf7377909e7821d0daac4472b590b791dd4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Ambiguous evaluation and entangled implementations prevent interpretable progress. Explicit tuning budgets and minimal implementations support a unified algorithm space, from which stronger algorithms are developed. Each deliverable addresses a diagnosed comparison failure.",
+  "introduction_argument": "The deployment purpose of offline RL exposes hidden online tuning. A second ambiguity concerns which component produced gains. Definitions and consistent implementations jointly enable interpretable algorithm development, although labeled problem/solution blocks are not a required writing template.",
+  "decisive_connection": "A reported policy score is only comparable after specifying both allowed environment interaction and the algorithmic implementation producing it.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "When can a method interact or adapt?",
+      "visual_design": "Rows share offline/pre-deployment/post-deployment columns; bandit and gradient symbols distinguish policy selection from updates.",
+      "text_relationship": "Makes evaluation variants operational instead of relying on the label offline.",
+      "scope_or_issue": "Application examples illustrate settings, not demonstrated deployments."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How is tuning budget measured reproducibly?",
+      "visual_design": "A collection stage produces policy scores; a separate bootstrap stage samples policies and runs a bandit.",
+      "text_relationship": "Explains how the proposed performance-versus-budget evaluation follows the definition.",
+      "scope_or_issue": "The right-hand curve is schematic; simulated tuning uses previously collected episodic scores."
+    }
+  ],
+  "transferable_lesson": "When the contribution changes an evaluation definition, make permitted information and adaptation visible before comparing scores.",
+  "limits": "Full Abstract/Introduction pages1–2 and evaluation procedure read; Figures1–2 visually inspected. Unified algorithm/results figures unreviewed, so no independent assessment of superiority or speedup.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ebd3fdd63c57df59a8ba523655e6c86f-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "A Clean Slate for Offline Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

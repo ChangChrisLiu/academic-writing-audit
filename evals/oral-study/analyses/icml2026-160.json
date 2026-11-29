@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-160",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract states a normative role for AI, distinguishes it from delegated representation, derives four design principles from prior evidence, names deployment risks, and changes the evaluation objective from engagement to deliberative quality.",
+  "introduction_argument": "A representation crisis establishes stakes. Democratic theory supplies the desired process, while useful language capabilities and their biases create a design tension. The argument proceeds through barriers, principles, supporting studies, safeguards, and alternative institutional choices.",
+  "decisive_connection": "Reducing access and coordination costs need not remove the reflective work that makes deliberation valuable. Agency-preserving assistance is therefore the organizing constraint. Evidence that components work in selected settings supports a research agenda, not an established scalable democratic remedy.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How do design principles constrain responses to different barriers?",
+      "visual_design": "A principle band sits above friction, capability, and goal columns; solid and dashed arrows distinguish primary and secondary links.",
+      "text_relationship": "The diagram prevents a mistaken one-principle-per-friction reading of the prose taxonomy.",
+      "scope_or_issue": "Links are conceptual proposals, not measured causal effects or a proof of sufficiency."
+    },
+    {
+      "id": "Figure 2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where could AI assist a deliberative process?",
+      "visual_design": "Four human stages align with green capability boxes and one shared constraint band.",
+      "text_relationship": "The caption expressly allows stages to be reordered or iterated.",
+      "scope_or_issue": "A workflow illustration, without experimental outcomes or implementation validation."
+    }
+  ],
+  "transferable_lesson": "Distinguish a normative objective, mechanisms that could serve it, and evidence for those mechanisms.",
+  "limits": "Complete opening and main argument read; both figures viewed. Cited studies were not independently checked. No new experiment establishes broad deployment benefits or the claimed sufficiency of four principles.",
+  "title": "Position: AI Should Facilitate Democratic Deliberation at Scale",
+  "pdf_sha256": "b2da1842af0ebdd33aa1c58961383c8af934f588b8096768794f05a5c1d594e8",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/enri-quez26a/enri-quez26a.pdf",
+  "inventory_title": "Position: AI Should Facilitate Democratic Deliberation at Scale",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cvpr2026-114",
+  "title": "SenCache: Accelerating Diffusion Model Inference via Sensitivity-Aware Caching",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Expensive sequential generation motivates caching; heuristic reuse becomes a sensitivity-estimation problem, yielding sample-dependent decisions and comparable-budget fidelity gains.",
+  "introduction_argument": "The introduction argues that both latent drift and timestep spacing affect denoiser output. A first-order expansion turns these two changes into an explicit tolerance rule, while explaining partial success of earlier proxies.",
+  "decisive_connection": "Practical sensitivity is calibrated once, but reuse remains sample-dependent because the current latent displacement changes; this separates offline profiling from online decisions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What degradation should caching avoid?",
+      "visual_design": "Baseline and three cache columns align car, cartoon and sunset scenes; dashed circles locate altered details.",
+      "text_relationship": "Gives the speed-quality claim a concrete visual target.",
+      "scope_or_issue": "Static frames show sample fidelity, not temporal coherence; equal budget is asserted in the caption rather than displayed numerically."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why account for both inputs, and is profiling affordable?",
+      "visual_design": "Two sensitivity-versus-time plots compare calibration sizes beside baseline, uniform and guided 25-step image rows.",
+      "text_relationship": "Connects nonzero sensitivities and small-set profiling to improved scheduling.",
+      "scope_or_issue": "Norm magnitudes alone do not compare contributions without displacement units; plotted profiles differ visibly. The diagnostic uses SiT images, not the video deployment models."
+    }
+  ],
+  "transferable_lesson": "Expose both the theoretical quantity and the inexpensive approximation that actually controls inference.",
+  "limits": "Figures 2 and 4 caption/text only; sensitivity and implementation sections read. Directional finite differences are not certified Jacobian-norm bounds; first-order tolerance needs a maximum reuse length. Calibration is not retraining. Broad claims that earlier caching is static were not independently verified.",
+  "pdf_sha256": "29f151874804ff4de2f626912126d3bc2826d13d2976c18590013d7d28142f3f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Haghighi_SenCache_Accelerating_Diffusion_Model_Inference_via_Sensitivity-Aware_Caching_CVPR_2026_paper.pdf",
+  "inventory_title": "SenCache: Accelerating Diffusion Model Inference via Sensitivity-Aware Caching",
+  "source_kind": "official proceedings PDF"
+}

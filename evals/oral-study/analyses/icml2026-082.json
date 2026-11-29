@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-082",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Clean-accuracy distillation leaves robustness unresolved. Two diagnosed gaps—hard-example prioritization and class separation—motivate curriculum plus contrastive loss, followed by attack-based gains.",
+  "introduction_argument": "Existing mean alignment can conceal vulnerable examples. C2R orders adversaries by estimated robust hinge and contrasts same-class clean/adversarial positives against competing classes; cached line-search attacks and memory queues address cost.",
+  "decisive_connection": "The two-component ablation supports complementarity. However, sorting all examples does not itself establish extra optimization weight, and an identity about the maximum hinge does not prove population risk depends only on the dataset minimum margin.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which weakness motivates each component?",
+      "visual_design": "Margin and boundary cartoons connect through arrows to attack scoring and contrastive learning.",
+      "text_relationship": "The overview mirrors the introduction's paired diagnosis.",
+      "scope_or_issue": "Robustness–accuracy axes are conceptual."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where do the objectives enter distillation?",
+      "visual_design": "Attack ordering feeds a shared network and separate performance/contrastive branches before synthesis.",
+      "text_relationship": "Equations specify the hinge ranking and class contrast omitted by the cartoon.",
+      "scope_or_issue": "Diagram labels original inputs; prose also describes synthetic adversarial companions."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What improves as synthetic sets grow?",
+      "visual_design": "Drop-rate curves/bars precede comparative synthetic-image grids.",
+      "text_relationship": "Lower normalized degradation accompanies clearer sample structure.",
+      "scope_or_issue": "Image clarity cannot establish robustness; drop rate is not absolute accuracy."
+    }
+  ],
+  "transferable_lesson": "Connect each diagnosed failure to an intervention and distinguish visual plausibility from measured outcomes.",
+  "limits": "Full abstract/introduction and pages 1–8 read; remaining figures caption/text only. Main attack budget is 2/255; AutoAttack appendix unverified. Clean accuracy is not uniformly best.",
+  "title": "Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?",
+  "pdf_sha256": "86811d0fe55280ae37aacf37a510b53ee9da1bebc2c42038d042a57c1a7c481f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26ec/li26ec.pdf",
+  "inventory_title": "Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-082",
+  "title": "SkillVLA: Tackling Combinatorial Diversity in Dual-Arm Manipulation via Skill Reuse",
+  "pdf_sha256": "3e64e7800dee108ec309d09033d69608aa1f221fc12531cefe8204c8aa3f2303",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract defines combinatorial diversity as a bimanual learning problem, proposes reusable arm skills, and highlights unseen-pairing success.",
+  "introduction_argument": "The Introduction argues that joint prediction can entangle familiar arm pairings. SkillVLA separates per-arm reasoning while selectively restoring communication for cooperative behaviors, then tests recomposition, cooperation, long horizons, and adaptation.",
+  "decisive_connection": "Evidence for reuse requires showing that skills already learned individually can be executed in combinations absent from training.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is reused, and what remains novel?",
+      "visual_design": "Dataset examples feed a hierarchy and a skill inventory, then branch into zero-shot combinations and few-shot cooperative adaptation.",
+      "text_relationship": "The figure gives operational examples for the Introduction’s definition of reuse.",
+      "scope_or_issue": "The two evaluation regimes must not be conflated as entirely zero-shot."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How is recomposition tested rather than ordinary task learning?",
+      "visual_design": "Separate left/right training skill images sit beside a labeled three-by-three grid of unseen pairings.",
+      "text_relationship": "The setup paragraph specifies stationary partner arms during training; adjacent tables show learned-skill competence and new-pairing results separately.",
+      "scope_or_issue": "The grid defines the test design; the numerical evidence resides in the tables."
+    }
+  ],
+  "transferable_lesson": "Make the train–test relation visible, then control for competence on the constituent skills before attributing failure to composition.",
+  "limits": "Claims concern the constructed skill combinations and robot setting. Cooperative tasks and continual learning involve distinct supervision conditions. Figures 2, 4, 5, and 6 were caption-only; their detailed visual evidence was not reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p082.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p082.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p082.pdf",
+  "inventory_title": "SkillVLA: Tackling Combinatorial Diversity in Dual-Arm Manipulation via Skill Reuse",
+  "source_kind": "official proceedings PDF"
+}

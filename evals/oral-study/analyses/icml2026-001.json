@@ -1,0 +1,57 @@
+{
+  "id": "icml2026-001",
+  "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+  "pdf_sha256": "a79068b7e4db091e303e4fbb9c660ceb85f787ae372306e02b898b24aa894eb9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Existing evaluations restrict users to information provision; technical support requires user action. Four benchmark components operationalize this gap, followed by the performance loss under dual control and its diagnostic value.",
+  "introduction_argument": "The opening defines the single-control assumption, then phone troubleshooting makes its missing capability concrete. Dual control introduces a second problem: granting agency without removing agent-user complexity asymmetry. Constrained tools answer this problem; four contribution paragraphs connect formalization, task validity, simulator reliability, and failure diagnosis to evidence.",
+  "decisive_connection": "Environment-grounded user actions both increase coordination demands and constrain simulation, enabling controlled comparisons of reasoning and communication.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Who can change what?",
+      "visual_design": "Parallel agent/user rows connect distinct tools to linked databases.",
+      "text_relationship": "Operationalizes shared control before formal definitions.",
+      "scope_or_issue": "Illustrative schema, not performance evidence."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does guidance become state change?",
+      "visual_design": "Colored conversation/tool blocks trace phone and carrier actions.",
+      "text_relationship": "Makes the transition mechanism concrete.",
+      "scope_or_issue": "One illustrative trajectory."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How reliable are agents across domains?",
+      "visual_design": "Four aligned model panels compare domains across repeated-success thresholds.",
+      "text_relationship": "Establishes difficulty, then motivates diagnosis.",
+      "scope_or_issue": "Domain differences alone do not isolate coordination."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which demands explain failure?",
+      "visual_design": "Aligned grouped bars compare control modes across two policies.",
+      "text_relationship": "Supports the no-user/default contrast and policy interaction.",
+      "scope_or_issue": "No uncertainty shown; interventions change information access too."
+    }
+  ],
+  "transferable_lesson": "Turn the motivating omission into an experimentally varied condition; let the explanatory figure expose that comparison.",
+  "limits": "Abstract and Introduction complete; body pages 3–4 and 6–8 read. Figures 5–6 captions/body only; appendices unreviewed. Selected evidence does not establish simulator realism universally.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/barres26a/barres26a.pdf",
+  "inventory_title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+  "source_kind": "official proceedings PDF"
+}

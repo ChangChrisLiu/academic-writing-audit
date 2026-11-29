@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-117",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from fragmented context-extension heuristics to a shared radix formulation, then proposes uniform and progressive scaling without additional training. Retrieval results and a frequency-based bound provide complementary support.",
+  "introduction_argument": "The Introduction attributes long-context failure to rotations unseen during pretraining. Expensive retraining motivates training-free interpolation, but YaRN leaves intermediate-frequency treatment open. Recasting existing methods as radix schedules makes that particular design choice experimentally comparable.",
+  "decisive_connection": "The useful bridge is cumulative frequency scaling: progressive intermediate radices preserve faster components while extending slower ones. Same-model comparisons isolate the schedule more directly than comparisons with unrelated long-context models. The cosine-root bound describes an encoding proxy, not a guarantee of successful reasoning at that length.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What is unified, and what changes?",
+      "visual_design": "Frequency bands feed a common equation, then colored radix bars contrast regressive, uniform, and progressive schedules.",
+      "text_relationship": "The opening turns a collection of methods into one adjustable design space.",
+      "scope_or_issue": "The radix analogy motivates parameterization rather than establishing perfect positional reconstruction."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where does retrieval remain reliable?",
+      "visual_design": "Matched heatmaps vary sequence length and needle depth.",
+      "text_relationship": "Greener regions support improved extension, while red cells qualify aggregate recall claims.",
+      "scope_or_issue": "Failures persist at particular lengths and depths."
+    }
+  ],
+  "transferable_lesson": "A unifying formulation is persuasive when it exposes a controllable difference and the result visual tests that difference across failure conditions.",
+  "limits": "Complete opening and main text through page 9 read; other figures body/captions only, appendix unread. Rendered Table 1 prints Qwen 32K perplexity 3.579, contradicting universal-best prose; no silent correction made.",
+  "title": "MrRoPE: Mixed-radix Rotary Position Embedding",
+  "pdf_sha256": "4ba199128e225191fff0313a8204cda22ebf445f01112518b2b8f40219f2b091",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2601.22181v1",
+    "author_version_url": "https://arxiv.org/abs/2601.22181v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2601.22181v1",
+  "inventory_title": "MrRoPE: Mixed-radix Rotary Position Embedding",
+  "source_kind": "author version; accepted final text not verified"
+}

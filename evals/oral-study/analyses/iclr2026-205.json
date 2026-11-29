@@ -1,0 +1,79 @@
+{
+  "id": "iclr2026-205",
+  "title": "True Self-Supervised Novel View Synthesis is Transferable",
+  "pdf_sha256": "7a08604acaf93f7c34e450de548871ac1aa61c299c084e01e298337d04a87da7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract defines transferability as the criterion for controllable NVS, diagnoses prior latent poses, introduces XFactor, and links its training construction to transfer and probing evidence.",
+  "introduction_argument": "The Introduction asks what NVS means without geometric parameterizations. Reusing a trajectory across scenes becomes the operational answer. It derives two obstacles—context interpolation and target-pixel leakage—then assigns single-context rendering and pose-preserving augmentations to those obstacles.",
+  "decisive_connection": "The proposed capability, training objective, and evaluation all concern transferring motion while changing appearance. This alignment explains why plausible reconstruction is insufficient evidence.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can unposed videos supervise pose transfer?",
+      "visual_design": "Complementarily masked image pairs split pose extraction from rendering context, then converge on reconstruction loss.",
+      "text_relationship": "Caption specifies the crossed information sources; Sections 3.4–3.5 explain prevention of interpolation and leakage.",
+      "scope_or_issue": "Oracle notation states an augmentation property, not a pose oracle used during training."
+    },
+    {
+      "id": "Table 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do transferred latent poses preserve a trajectory in another scene?",
+      "visual_design": "Rendered image strips sit beside color-coded oracle trajectories and dataset-specific quantitative columns.",
+      "text_relationship": "Section 4.1 links cross-scene pose agreement to TPS, while FID addresses rendering quality.",
+      "scope_or_issue": "RUST is a modified reimplementation; pose agreement alone cannot verify scene faithfulness.",
+      "visual_kind": "table"
+    }
+  ],
+  "transferable_lesson": "Define the desired capability operationally before choosing architecture or metric; depict the information pathway that excludes the easiest shortcut.",
+  "limits": "March 2026 author version. VGGT supplies evaluation poses, not training supervision. TPS needs a separate faithfulness check; probing alone does not establish transfer. Geometry-free refers to explicit representations, not absence of learned geometry. Inventory abbreviates Thomas W. Mitchel’s name.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=aJJppqAm6r",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.13063v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.13063v2",
+  "author_version_updated": "2026-03-05T00:38:13Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1"
+    ],
+    "selected_table_analysis_ids": [
+      "Table 1"
+    ],
+    "visually_inspected_table_ids": [
+      "Table 1"
+    ],
+    "visually_inspected_pages": [
+      5,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.13063v2",
+  "inventory_title": "True Self-Supervised Novel View Synthesis is Transferable",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-005",
+  "title": "Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Work"
+  },
+  "abstract_progression": "Rapid adoption lacks comparative understanding. The abstract names controlled variation axes, adds information-removal probes, and concludes with interaction-mode, heterophily and adaptive-reliance findings.",
+  "introduction_argument": "Text-rich node classification makes LLMs plausible, but application-specific successes do not guide mode selection. The introduction converts that gap into factorized comparisons and perturbations, then states practical findings before methodological detail.",
+  "decisive_connection": "The question concerns how access interfaces expose useful information. Code can query unrelated labeled nodes after edge deletion; its robustness therefore includes access-scope advantages, not solely superior reasoning over identical supplied contexts.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What actually differs between interaction modes?",
+      "visual_design": "Three aligned columns contrast one-way textual prompting with iterative graph-tool and executable-code loops, using shared graph and agent icons.",
+      "text_relationship": "Gives the study's central independent variable a common visual grammar before Section 3 defines permissible actions.",
+      "scope_or_issue": "The schematic omits budgets and which labels remain accessible."
+    },
+    {
+      "id": "4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which information removals damage each mode?",
+      "visual_design": "Six numbered heatmaps align mode rows and dataset columns, with shared accuracy colors and edge/label deletion axes.",
+      "text_relationship": "Directional gradients make dependence patterns inspectable instead of reporting only aggregate rankings.",
+      "scope_or_issue": "Cornell prompting remains relatively stable, qualifying the prose's across-all-datasets brittleness. Mean cells omit uncertainty; no direct internal adaptation measurement."
+    }
+  ],
+  "transferable_lesson": "Pair a precise taxonomy with interventions whose axes match the proposed explanation; retain dataset-specific exceptions visible in the panels.",
+  "limits": "Figures 2–3 caption/text-only; appendix uninspected. Five-run perturbations concern node classification. March 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "92b16f1110af67b0876d8d083ef53d1329eee01f5905dab5510fae9e1229406f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2509.18487",
+  "inventory_title": "Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference",
+  "source_kind": "author version; accepted final text not verified"
+}

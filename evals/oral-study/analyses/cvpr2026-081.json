@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-081",
+  "title": "Optical Flow Matching: Reframing Optical Flow as Continuous Transport Dynamics",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Works."
+  },
+  "abstract_progression": "Discrete correspondence is framed as missing continuous dynamics. A velocity-field formulation, triangular target conversion, and Euler integration lead to accuracy, stability, and transfer claims.",
+  "introduction_argument": "The authors argue from motion's physical continuity to a transport formulation, then explain why ordinary Gaussian initialization conflicts with coordinate-based optical-flow networks. TVS reconciles stochastic transport with the familiar displacement target.",
+  "decisive_connection": "The practical bridge is an algebraic decomposition: predict the standard flow proxy, subtract the known initial-coordinate offset, and integrate the adjusted velocity.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes in the estimation viewpoint?",
+      "visual_design": "Two input frames condition a field above a path joining coordinate distributions, with intermediate flow maps and endpoint grids.",
+      "text_relationship": "Introduces the transport interpretation before technical definitions.",
+      "scope_or_issue": "Conceptual intermediate states are not observed physical trajectories; the visual does not prove dynamical correctness."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why does the proposed target differ from naive flow matching?",
+      "visual_design": "A single perturbed vector is contrasted with a three-vertex triangle whose colored edges separate proxy flow, offset, and transport velocity.",
+      "text_relationship": "Makes the vector identity behind training/inference conversion immediately legible.",
+      "scope_or_issue": "Panel (a) labels its vector using epsilon while the derivation uses x0; the surrounding equations are needed for precise interpretation."
+    }
+  ],
+  "transferable_lesson": "When importing a theoretical framework, visualize the exact interface between its target and the task's available supervision.",
+  "limits": "Figures 2, 4–5 caption/text only; selected formulation and algorithms read. Continuous transport time and endpoint-flow accuracy do not establish true intermediate physical motion. Theoretical equivalence and benchmark superiority were not independently audited; videos unviewed.",
+  "pdf_sha256": "7d4ca24b4d66cbaba5f0bae7614689bdcc68282a39f70ff936a0c63523a6a449",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Luo_Optical_Flow_Matching_Reframing_Optical_Flow_as_Continuous_Transport_Dynamics_CVPR_2026_paper.pdf",
+  "inventory_title": "Optical Flow Matching: Reframing Optical Flow as Continuous Transport Dynamics",
+  "source_kind": "official proceedings PDF"
+}

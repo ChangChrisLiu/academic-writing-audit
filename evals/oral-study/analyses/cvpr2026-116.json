@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-116",
+  "title": "SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Works on page 2."
+  },
+  "abstract_progression": "Fixed-strength instruction edits motivate per-instruction sliders; shared low-rank adapters replace per-concept training, enabling continuous compositional control across two editing models.",
+  "introduction_argument": "A dragon example distinguishes random output variation from systematic edit intensity. Localized instruction-token semantics motivate selective adaptation, trained by matching a full prompt with suppressed tokens to a prompt missing that instruction; scaling the learned update supplies control.",
+  "decisive_connection": "Instruction deletion provides a self-generated endpoint for learning suppression, avoiding densely labeled intermediate edit strengths.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does independent edit control look like?",
+      "visual_design": "A dragon grid varies fire horizontally and lava vertically, with a separate gold-skin column; colored prompt phrases match arrows while sunset stays present.",
+      "text_relationship": "Defines compositional control more precisely than a single before/after pair.",
+      "scope_or_issue": "Selected discrete settings illustrate trajectories, not guaranteed continuity or independence."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can suppression be learned without edited-pair targets?",
+      "visual_design": "Adapted full-prompt and frozen reduced-prompt paths share an image; selected token bypasses and denoising-vector matching explain the loss.",
+      "text_relationship": "Makes the deletion-based supervision mechanism explicit.",
+      "scope_or_issue": "Car outputs are explanatory illustrations; the actual loss matches denoising directions. Main experiments use the simplified whole-prompt suppression variant."
+    }
+  ],
+  "transferable_lesson": "Use an edit grid to define the desired control, then show where its training endpoint comes from.",
+  "limits": "Figures 2 and 4–7 caption/text only; training/scaling passages read. Both earlier beta and later alpha definitions assign 1 to suppression, conflicting with the stated alpha=1−beta relation. Single-instruction global adaptation and multi-instruction token selection differ. Continuous weights do not guarantee perceptually monotonic edits.",
+  "pdf_sha256": "63603d3d0bd823cfacb421d8c3bf5711c529c78869fff124e89d3204ba75e985",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine-Grained_Instruction_Control_CVPR_2026_paper.pdf",
+  "inventory_title": "SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control",
+  "source_kind": "official proceedings PDF"
+}

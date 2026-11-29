@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-144",
+  "title": "Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories",
+  "pdf_sha256": "54abcc66eda39f8e071b666cbbefc11aa466134b0da603107c0a2db4a28a6ed4",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long-horizon learning faces a choice between unstructured networks and handcrafted symbols; learned automata plus residual control offer another representation, ending with low-data performance and interpretability.",
+  "introduction_argument": "The opening links planning and control, then uses a cognitive hierarchy analogy to expose both monolithic-policy and fixed-symbol limitations. Hybrid systems motivate discovering discrete modes from continuous trajectories. Clustering, automaton inference, and residual imitation instantiate that question.",
+  "decisive_connection": "The learned state machine supplies coarse action structure while a reactive residual retains continuous precision; discovery uses demonstrations rather than prespecified task predicates.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What useful logical structure emerges from trajectories?",
+      "visual_design": "Time-ordered filmstrips sit beside state graphs and representative cluster images, with cycles, branches, and a dashed recovery edge.",
+      "text_relationship": "The caption identifies structural motifs and discloses GPT-generated semantic names.",
+      "scope_or_issue": "Human-readable names are post-hoc interpretations, not evidence that language labels were used to train the structure."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can continuous demonstrations yield an executable automaton?",
+      "visual_design": "Numbered colored regions connect clustered observations, history-based table refinement and equivalence checks, then additive residual control.",
+      "text_relationship": "Methods explain that queries access a static dataset and relax discrete closedness/consistency geometrically.",
+      "scope_or_issue": "This is an algorithmic schematic, not proof of complete environment identification; unobserved transitions remain outside dataset queries."
+    }
+  ],
+  "transferable_lesson": "Pair an emergent representation with representative observations and show its operational control role, distinguishing interpretability annotation from training supervision.",
+  "limits": "Policy-enhancement experiments reuse learned encoders; policy-discovery experiments train from demonstrations. Structure depends on clustering and similarity thresholds. Low-data gains and selected motifs do not establish unrestricted compositional generalization.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p144.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p144.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p144.pdf",
+  "inventory_title": "Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories",
+  "source_kind": "official proceedings PDF"
+}

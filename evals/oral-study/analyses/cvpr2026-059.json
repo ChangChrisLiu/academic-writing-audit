@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-059",
+  "title": "Learning Like Humans: Analogical Concept Learning for Generalized Category Discovery",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Locates brittle fine-grained boundaries in visual-only discovery and weak knowledge transfer, introduces analogical text embeddings, explains fusion and compatibility, and reports gains across known and novel categories.",
+  "introduction_argument": "Prior GCD methods separate supervised learning from novel discovery too loosely. A human analogy example motivates retrieving known visual/textual concepts. Pseudo-GCD trains the generator on withheld known categories before actual discovery uses its embeddings.",
+  "decisive_connection": "The pseudo-discovery stage turns the rhetorical appeal to analogy into a trainable transfer problem: predict a held-out category's text embedding from its image and other known concepts.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How could familiar concepts help describe a novel category?",
+      "visual_design": "Known coupe and BMW examples recombine into a new vehicle concept, followed by a compact embedding input/output diagram.",
+      "text_relationship": "Provides an accessible compositional analogy before the implementation.",
+      "scope_or_issue": "The human example is illustrative; the actual output is an embedding, not a generated category name or validated cognitive process."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where do the novel-sample textual features come from?",
+      "visual_design": "Two large stage boxes distinguish pseudo-labeled training from discovery, with separate visual/text streams and fusion losses.",
+      "text_relationship": "Clarifies the supervision path hidden behind concept generation language.",
+      "scope_or_issue": "A process schematic establishes neither improved separation nor anatomical equivalence to human memory."
+    }
+  ],
+  "transferable_lesson": "Use a familiar analogy to introduce the question, then immediately expose the exact prediction target and source of supervision.",
+  "limits": "Figures 3–4 caption starts only. Novel labels are unavailable during actual GCD; labeled-category text and pretrained encoders remain inputs. Both inspected figures are explanatory, not empirical evidence; supplementary materials uninspected.",
+  "pdf_sha256": "865e688da7b62e6e8f2d54c7ad15c4ba8c1a26961a76e53c3a4952a50dc83d77",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Han_Learning_Like_Humans_Analogical_Concept_Learning_for_Generalized_Category_Discovery_CVPR_2026_paper.pdf",
+  "inventory_title": "Learning Like Humans: Analogical Concept Learning for Generalized Category Discovery",
+  "source_kind": "official proceedings PDF"
+}

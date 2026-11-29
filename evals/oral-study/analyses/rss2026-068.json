@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-068",
+  "title": "LongNav-R1: Horizon-Adaptive Multi-Turn RL for Long-Horizon VLA Navigation",
+  "pdf_sha256": "3dc9b3729970c64ec21108dd76e7f908de16679fe44845a31c2d2c752da62398",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces multi-turn navigation RL, motivates horizon-sensitive credit assignment, and reports a short RL improvement phase plus zero-shot transfer.",
+  "introduction_argument": "The Introduction moves from isolated action imitation to sequential consequences, then identifies critic cost and unsuitable critic-free baselines as optimization bottlenecks. Kernel regression over rollout time supplies a baseline sensitive to changing horizons.",
+  "decisive_connection": "The multi-turn formulation creates the need for temporal credit assignment; HAPO supplies the specific mechanism that supports the long-horizon claim.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How is a navigation episode represented for learning?",
+      "visual_design": "A floor-plan trajectory with action labels is paired with repeated observation–action exchanges between a VLA and the environment.",
+      "text_relationship": "The caption explains cumulative sequential outcomes; the Introduction connects that formulation to recovery and delayed reward.",
+      "scope_or_issue": "The conversation schematic is not direct evidence of causal reasoning or behavioral diversity."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What changes when the baseline uses a temporal neighborhood?",
+      "visual_design": "Return scatter and baseline curves share a time axis; a companion plot compares estimation error for finite versus infinite bandwidth.",
+      "text_relationship": "The caption defines the comparison, while nearby tables connect it to horizon-specific success.",
+      "scope_or_issue": "One sampled buffer illustrates the mechanism. Figure 6 on the same page shows bandwidth/discount sensitivity, with degradation at long horizons still visible."
+    }
+  ],
+  "transferable_lesson": "Link the training formulation to the optimization problem it creates, then show an internal diagnostic alongside the behavioral endpoint rather than only overall success.",
+  "limits": "SFT warm-up precedes the reported RL phase. Comparisons to REINFORCE++ also change reward density; the finite-versus-infinite HAPO comparison more narrowly tests horizon adaptation. Figures 2 and 4 were caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p068.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p068.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p068.pdf",
+  "inventory_title": "LongNav-R1: Horizon-Adaptive Multi-Turn RL for Long-Horizon VLA Navigation",
+  "source_kind": "official proceedings PDF"
+}

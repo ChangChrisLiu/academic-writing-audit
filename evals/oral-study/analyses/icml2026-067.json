@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-067",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Token billing creates an information-asymmetry problem. Transparency makes optimal manipulation computationally hard, yet a profitable heuristic remains possible. Character-based additive pricing removes this incentive, with experiments illustrating vulnerability and transition costs.",
+  "introduction_argument": "A same-string, different-tokenization example exposes a mismatch between what users value and what providers report. The introduction tests transparency before motivating a contract change, asking whether incentives survive successive constraints.",
+  "decisive_connection": "Holding the output string fixed isolates reporting manipulation from output quality. A plausibility check restricts alternate tokenizations but does not eliminate profitable choices. Invariance of revenue across equivalent tokenizations characterizes incentive-compatible additive prices as sums of character prices; equal character rates give the proposed special case.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why does naive token splitting need a plausibility constraint?",
+      "visual_design": "Paired curves show overcharged-token growth and the falling fraction of plausible sequences as splitting increases.",
+      "text_relationship": "The tradeoff motivates both transparency and the constrained-search problem.",
+      "scope_or_issue": "The two panels use different iteration ranges; high overcharge alone is not a viable audited strategy."
+    },
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does manipulation remain profitable after verification cost?",
+      "visual_design": "Model panels plot utility gains against provider margin, with sampling thresholds and break-even markers.",
+      "text_relationship": "They turn extra tokens into a net-incentive argument.",
+      "scope_or_issue": "Results use selected iteration counts, temperature 1.3, and a GPU-energy cost model."
+    }
+  ],
+  "transferable_lesson": "When claiming an exploit is economically relevant, connect the behavior to net utility under explicit constraints.",
+  "limits": "Figure 2 was text/caption-only; appendix visuals and proofs unreviewed. This is a proof-of-concept, not evidence of deployed overbilling. Character pricing does not prevent verbosity inflation or cover all pricing contracts.",
+  "title": "Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",
+  "pdf_sha256": "e973e84f00eab30b9ab6d5f38a853282dfce0a5bd55b77090b46906de2d360e1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/velasco26a/velasco26a.pdf",
+  "inventory_title": "Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",
+  "source_kind": "official proceedings PDF"
+}

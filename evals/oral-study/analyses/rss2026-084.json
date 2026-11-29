@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-084",
+  "title": "GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
+  "pdf_sha256": "200539b8932405aa344b22f976a72cc90604e893adc53dff6d70f094ab12ff45",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract attributes generalization failures to implicit feature selection, proposes specialized action-attention heads, and reports gains with factor-quality correlations.",
+  "introduction_argument": "The Introduction moves from inconsistent attention to three candidate factors: objects, skill phase, and geometry. Rather than trusting a monolithic decoder to discover them, the method supplies distinct supervision or restricted information pathways.",
+  "decisive_connection": "The argument requires linking each factor to a control-relevant failure and showing precisely how that factor is introduced.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which task failures motivate explicit guidance?",
+      "visual_design": "Skill sequences, object-attention overlays, and geometry examples sit beneath benchmark summaries.",
+      "text_relationship": "The Introduction refers to these cases when explaining distracted attention and inconsistent execution.",
+      "scope_or_issue": "Selected heatmaps and examples motivate the hypothesis; they do not alone establish causal understanding."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are factor-specific roles assigned inside attention?",
+      "visual_design": "Parallel head groups expand into object-mask supervision, skill classification, and a frozen depth-feature pathway, with ordinary heads retained.",
+      "text_relationship": "The body distinguishes two auxiliary losses from the depth head’s architectural restriction.",
+      "scope_or_issue": "Depth specialization is not trained with an additional depth-label loss."
+    }
+  ],
+  "transferable_lesson": "Keep a shared visual vocabulary from the failure examples to the intervention pathways, while stating when the evidence is correlation rather than causation.",
+  "limits": "Plug-and-play refers to architectural integration followed by training, not training-free steering. Annotation uses model assistance plus human verification. Figures 3–5 were caption-only; detailed result and probing figures were not comprehensively inspected.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p084.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p084.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p084.pdf",
+  "inventory_title": "GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
+  "source_kind": "official proceedings PDF"
+}

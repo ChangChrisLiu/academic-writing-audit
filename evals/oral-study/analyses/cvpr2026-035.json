@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-035",
+  "title": "Evidential Neural Radiance Fields",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Trustworthy reconstruction requires uncertainty; existing approaches miss a source, degrade images, or cost extra computation. Evidential modeling promises separate data/model uncertainty in one pass, evaluated under standardized comparisons.",
+  "introduction_argument": "Definitions precede an explicit question about distinguishing missing knowledge from irreducible variability without sacrificing speed or fidelity. The prior-method taxonomy exposes the tradeoff; a second argument identifies inconsistent evaluation setups, motivating a benchmark alongside the formulation.",
+  "decisive_connection": "The contribution connects pixel-supervised rendering to point-level uncertainty propagation. A higher-order distribution alone is insufficient unless uncertainty survives volumetric aggregation with meaningful semantics.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What different scene phenomena should the two uncertainty maps identify?",
+      "visual_design": "Training/test imagery and reconstruction accompany separate heatmaps; enlarged edge, illumination, occlusion, and transient-object regions localize interpretations.",
+      "text_relationship": "The introductory distinction receives scene-specific examples later explained in the results body.",
+      "scope_or_issue": "These are interpreted associations, not independently measured ground-truth uncertainty sources."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What changes between deterministic, Gaussian, and evidential rendering?",
+      "visual_design": "Three aligned colored pipelines hold point-to-pixel geometry fixed while adding distributional outputs and propagation equations.",
+      "text_relationship": "Equation references connect the conceptual hierarchy to its mathematical implementation.",
+      "scope_or_issue": "Tractable propagation uses independence assumptions and deterministic density."
+    }
+  ],
+  "transferable_lesson": "Define distinct unknowns before showing separate outputs, and align the schematic across alternatives to isolate the added modeling capability.",
+  "limits": "Complete abstract/Introduction, pipeline context, and interpretation/limitations body read. Figures 3–8 caption or caption-start coverage only; no visual inspection. Spatial density uncertainty remains outside the model.",
+  "pdf_sha256": "25523f99310cfad7936b29fec1b8e02fdc4319b00648e4c070c389835aa66fb9",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Duan_Evidential_Neural_Radiance_Fields_CVPR_2026_paper.pdf",
+  "inventory_title": "Evidential Neural Radiance Fields",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-069",
+  "title": "QoQ-Med: Building Multimodal Clinical Foundation Models with Domain-Aware GRPO Training",
+  "pdf_sha256": "a99db7151a495fd5f835b8f2cbcdd4df7e7082df6f86f90c89f8216b7e20a872",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Clinical heterogeneity motivates joint modality support and domain-aware reward scaling. Dataset scope and diagnostic/localization outcomes follow in six sentences, ending in a release list. The measured improvements would be a stronger endpoint than openness or an unmeasured claim about trust.",
+  "introduction_argument": "The clinical task narrows to modality imbalance and inspectable outputs. These requirements motivate scaling training contributions and producing localized evidence. The two-contribution structure is understandable, but broad claims about reasoning and trust require their own measurements.",
+  "decisive_connection": "Balancing responses within one prompt does not balance scarce clinical domains across prompts; this distinction explains why an additional weighting mechanism is proposed.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do modalities enter the model and training objective?",
+      "visual_design": "Encoder paths above a domain/cluster scaling schematic separate input integration from optimization.",
+      "text_relationship": "Maps the two opening requirements to different mechanisms.",
+      "scope_or_issue": "Caption counts eleven domains while abstract says nine; corpus categories and evaluated modalities need reconciliation."
+    },
+    {
+      "id": "Figure 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Where do improvements occur?",
+      "visual_design": "Signed dataset differences accompany a cross-domain radar.",
+      "text_relationship": "Tests whether aggregate gains conceal heterogeneous outcomes.",
+      "scope_or_issue": "Negative differences and the MRI comparator exception contradict blanket superiority wording."
+    },
+    {
+      "id": "Figure 3 and Table 4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Are localization, runtime and modality fusion independently supported?",
+      "visual_design": "Separate bars show ECG accuracy, box IoU and runtime; modality ablations report two outcomes.",
+      "text_relationship": "Provides distinct evidence for distinct claims.",
+      "scope_or_issue": "Box overlap does not validate reasoning faithfulness. Full inputs do not maximize every metric; DRPO reward time 9.86/429 seconds exceeds the stated two-percent ceiling."
+    },
+    {
+      "id": "Figure 4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What do experts find relevant in the generated explanations?",
+      "visual_design": "Clinical images and outputs use relevance-colored text and include a wrong final answer.",
+      "text_relationship": "Makes relevance and final-answer correctness visibly separable.",
+      "scope_or_issue": "Illustrative relevance labels do not establish causal explanation fidelity, clinician trust or clinical utility."
+    }
+  ],
+  "transferable_lesson": "Separate capability, localization, explanation relevance and clinical usefulness. A figure that includes a failure can clarify these distinctions better than a uniformly positive narrative.",
+  "limits": "Complete abstract/introduction pp.1–2 and main method/results pp.3–10 read; Figures 1–4 and Table 4 viewed. No independent clinical validation, full dataset reconciliation or headline-percentage reconstruction performed.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/359ffa88712bd688963a0ca641d8330b-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "QoQ-Med: Building Multimodal Clinical Foundation Models with Domain-Aware GRPO Training",
+  "source_kind": "official proceedings PDF"
+}

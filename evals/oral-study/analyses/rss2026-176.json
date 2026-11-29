@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-176",
+  "title": "Motion-Uncertainty-Aware Next-Best-View Planning for Moving Object Reconstruction",
+  "pdf_sha256": "b668935d68c95659213e578f38e0857c2f81d5832b2bd8ae26bd08b831647e05",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies execution delay as the missing link between static reconstruction and moving-target tracking, then proposes expected viewpoint utility under a predicted motion belief and reports completeness improvements.",
+  "introduction_argument": "The Introduction makes viewpoint diversity the objective and explains why uncertainty changes visible surfaces before execution. Three challenges motivate prediction, Monte Carlo scoring and reachability filtering respectively.",
+  "decisive_connection": "The contribution evaluates an existing coverage surrogate over plausible future camera–object configurations; predicting only the mean or merely following the target cannot answer the same coverage question.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What uncertainty changes the reconstruction decision?",
+      "visual_design": "A depth-camera robot and moving toy are annotated with position/heading uncertainty; colored voxel snapshots show accumulated coverage beside ground truth.",
+      "text_relationship": "The caption connects the platform to an offboard planner and successive new surface observations.",
+      "scope_or_issue": "The orange uncertainty graphics are explanatory overlays; the experiment uses an external position source and injected noise."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does scoring a belief help beyond predicting a mean?",
+      "visual_design": "Completeness curves compare random selection, predicted-mean scoring and three Monte Carlo sample counts with shaded standard deviations.",
+      "text_relationship": "Section V-B holds trajectories and measurements fixed across ten seeds and separates this scoring ablation from candidate-geometry Table I.",
+      "scope_or_issue": "Bands overlap and the plot reports simulation averages, not a guarantee for every trajectory."
+    }
+  ],
+  "transferable_lesson": "When combining established components, design the central ablation around the missing relationship between them, rather than presenting integration alone as the evidence.",
+  "limits": "Assumptions include known robot pose, rigid planar object motion and heading aligned with velocity. Completeness is relative to robot-accessible reference views. Hardware uses four trials per noise setting; whale monitoring motivates the work but is not demonstrated.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p176.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p176.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p176.pdf",
+  "inventory_title": "Motion-Uncertainty-Aware Next-Best-View Planning for Moving Object Reconstruction",
+  "source_kind": "official proceedings PDF"
+}

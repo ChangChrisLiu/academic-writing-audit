@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-008",
+  "title": "1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities",
+  "pdf_sha256": "8861c50546978b8c43cd7c336c6ce1fca127749d51a47267b3078b64419e2a38",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Scaling succeeds elsewhere but remains uncertain in RL. Depth, a self-supervised goal-reaching setting and substantial simulated gains lead to qualitatively different behavior. The result-specific ending is stronger than the subsequent website sentence.",
+  "introduction_argument": "Shallow RL practice motivates a scaling question. Sparse feedback suggests self-supervision; exploration data and stable deep residual networks make that proposal testable. Contributions restate the empirical scaling observation rather than introducing unrelated tasks.",
+  "decisive_connection": "Testing depth requires a learning objective, data throughput and stable architecture capable of exploiting it; depth is investigated within this configuration, not in every RL algorithm.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does depth change learning across tasks?",
+      "visual_design": "Small-multiple learning curves share depth colors while retaining task-specific scales and horizons.",
+      "text_relationship": "Presents the central empirical question before implementation.",
+      "scope_or_issue": "Shows depths4–64, not the1024-layer headline; time near goal is not episode success rate."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What behavior lies behind the score increase?",
+      "visual_design": "Rows of ordered simulator frames compare shallow/deep policies for walking and obstacle crossing.",
+      "text_relationship": "Turns discontinuous gains into interpretable policy changes.",
+      "scope_or_issue": "Selected sequences illustrate behaviors; they do not establish their frequency or universal emergence."
+    }
+  ],
+  "transferable_lesson": "Pair aggregate curves with behavior that explains their scientific meaning. Define the measured endpoint and keep the tested configuration attached to scaling claims.",
+  "limits": "Full Abstract/Introduction pages1–3 and relevant experimental text read; Figures1,3 viewed. Architecture/remaining ablations were text-only or unreviewed; no independent verification of1024-layer results.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e74ee34cc0f2d0780f34ee77d8fba25b-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities",
+  "source_kind": "official proceedings PDF"
+}

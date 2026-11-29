@@ -1,0 +1,79 @@
+{
+  "id": "iclr2026-215",
+  "title": "Visual symbolic mechanisms: Emergent symbol processing in Vision Language Models",
+  "pdf_sha256": "08152f1cdfbbddd603eb7588e9516776f6d66c69e9fee451571ca27ac8aec223",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces visual binding through a feature-swap example, asks whether language-model indexing mechanisms extend to vision, then connects spatial indices to binding success and failure.",
+  "introduction_argument": "The Introduction turns compositional representation into a concrete problem: features must remain assigned to their objects. Prior textual binding IDs motivate a visual hypothesis, while familiar counting/search failures explain its importance. Three head roles organize representational, mediation, and intervention evidence.",
+  "decisive_connection": "A spatial index predicts not merely where information is encoded, but how editing that index should redirect feature retrieval independently of object content.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What mechanism could bind features without confusing objects?",
+      "visual_design": "A three-stage schematic is paired with layer-specific PCA, similarity curves, and a head/layer mediation map.",
+      "text_relationship": "Sections 3.2–3.4 connect retrieval, target selection, and feature access to distinct analyses.",
+      "scope_or_issue": "Representational separation and causal patching are complementary, not interchangeable evidence."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can manipulating the proposed index redirect perception?",
+      "visual_design": "An additive ID swap appears beside intervention-accuracy bars across seven models and three head groups.",
+      "text_relationship": "Section 4.2 specifies output/query intervention sites and position-embedding estimates.",
+      "scope_or_issue": "Bars report best swept intervention settings; photorealistic scenes are controlled PUG renderings."
+    }
+  ],
+  "transferable_lesson": "Make a mechanistic hypothesis generate an intervention prediction, then align schematic stages with independent measurements and targeted edits.",
+  "limits": "December 2025 author version. Relative-position preference varies by model family; controlled scenes retain clear positional labels. Steering selected outputs does not prove a complete symbolic architecture. Figure 2 was additionally inspected; broader error analyses and real-image appendix experiments were not visually audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=3RQ863cRbx",
+  "source_pdf_url": "https://arxiv.org/pdf/2506.15871v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2506.15871v2",
+  "author_version_updated": "2025-12-12T21:38:27Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      4,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2506.15871v2",
+  "inventory_title": "Visual symbolic mechanisms: Emergent symbol processing in Vision Language Models",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-072",
+  "title": "Rethinking Joint Maximum Mean Discrepancy for Visual Domain Adaptation",
+  "pdf_sha256": "b8b5a8b3f972fdcba574efcb5d561fdde82cd1516ef59286db7b670614b1a93d",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The difficulty of optimizing joint distribution discrepancy leads to a finite kernel form, unification of existing losses, a discriminability diagnosis and a corrective objective. Six sentences retain the sequence but dense mathematical noun phrases and a generic experimental ending reduce accessibility.",
+  "introduction_argument": "Domain adaptation narrows to distribution distances and then to the specific subspace-learning obstacle. The new formulation exposes opposite within-class graph effects, motivating a combined loss. This is a genuine derivation-to-diagnosis-to-intervention progression, although explanations and contributions repeat it.",
+  "decisive_connection": "Aligning source and target distributions can conflict with within-domain class compactness; the rewritten objective reveals why a separate discriminative term is needed.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can alignment and discrimination pull representations differently?",
+      "visual_design": "Consistent colors denote domains, shapes classes, and arrows attraction or repulsion through four conceptual stages.",
+      "text_relationship": "Gives geometric meaning to the algebraic argument.",
+      "scope_or_issue": "This is a schematic under the stated kernel/objective construction, not observed trajectories or a universal failure of every JMMD formulation."
+    },
+    {
+      "id": "Figure 2",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Do learned features exhibit the proposed tradeoff?",
+      "visual_design": "Four t-SNE panels reuse class colors and domain marker shapes.",
+      "text_relationship": "Illustrates alignment versus class separation and motivates quantitative checks.",
+      "scope_or_issue": "Two-dimensional layout cannot prove the original-space geometry or theoretical result."
+    },
+    {
+      "id": "Figure 3",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Do direct objective metrics and sensitivity support the illustration?",
+      "visual_design": "Distribution/independence bars and parameter-sensitivity lines accompany the feature plots.",
+      "text_relationship": "Adds measurable diagnostics beyond visual clusters.",
+      "scope_or_issue": "Ground-truth target labels are used only for verification, not training. The sensitivity graph omits the fourth dataset, so stability claims must retain scope."
+    }
+  ],
+  "transferable_lesson": "A useful theory-guided figure exposes the competing relations in an objective, then empirical diagnostics test their consequences. Keep schematics, projections, direct metrics and formal proofs distinct.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant objective/evaluation pp.7–10 read; Figures 1–3 inspected. Formal kernel proofs, full derivative derivation and appendix comparisons not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/de2bc3eed995c24307e8011161ac1438-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Rethinking Joint Maximum Mean Discrepancy for Visual Domain Adaptation",
+  "source_kind": "official proceedings PDF"
+}

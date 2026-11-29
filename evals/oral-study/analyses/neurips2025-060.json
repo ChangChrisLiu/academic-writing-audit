@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-060",
+  "title": "On Linear Mode Connectivity of Mixture-of-Experts Architectures",
+  "pdf_sha256": "33be4b8ac10910f7ab59b3ef3a0165a0da2d774272017f4bc26cb5e3b1649cc3",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Low-loss interpolation motivates studying MoE symmetries, alignment and empirical connectivity. Seven content sentences plus code describe the program but dilute the result with broad significance. The abstract’s complete-symmetry wording needs the gating-specific assumptions supplied in the body.",
+  "introduction_argument": "Optimization behavior narrows to mode connectivity and permutation alignment, then MoE functional equivalence. Several literature-category paragraphs and a section roadmap interrupt the main argument. A tighter line would connect routing symmetry directly to why existing neuron alignment is insufficient.",
+  "decisive_connection": "MoE alignment must account for expert ordering as well as internal neurons; gating translations preserve function but do not change the loss barrier.",
+  "figures": [
+    {
+      "id": "Equation 9 and surrounding scope discussion",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Which symmetries matter for the barrier?",
+      "visual_design": "A displayed invariance identity follows dense/sparse assumptions and a top-1 exception.",
+      "text_relationship": "Connects symmetry characterization to the alignment strategy.",
+      "scope_or_issue": "The result concerns gating under specified assumptions, not every internal expert symmetry; top-1 routing is excluded from the main characterization."
+    },
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does alignment reduce interpolation barriers in representative models?",
+      "visual_design": "Four loss-versus-interpolation panels compare naive and matched paths.",
+      "text_relationship": "Provides the empirical counterpart to the symmetry motivation.",
+      "scope_or_issue": "Models share pretrained backbones and independently fine-tuned MoE parameters. Loss is sampled at 25 points, not proven uniformly along every path."
+    },
+    {
+      "id": "Figure 2 and Table 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "How good are the proposed expert orderings relative to all small-case permutations?",
+      "visual_design": "Two selected paths overlay 24 permutations at early and late layers, with ranking statistics.",
+      "text_relationship": "Shows algorithm quality and layer dependence.",
+      "scope_or_issue": "Matching is near-best rather than invariably optimal; vertical scales vary, and nonzero last-layer barriers should not become an exact convexity claim."
+    }
+  ],
+  "transferable_lesson": "Keep architecture symmetries, empirical low-barrier observations and universal connectivity guarantees distinct. Define the comparison regime before compressing its result into an abstract.",
+  "limits": "Complete abstract/introduction pp.1–3 and selected theory/alignment/evaluation pp.4–9 read; Figures 1–2 and key equation display viewed. Full proofs and extensive appendix curves not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fad7c708dda11f3e72cc1629bb130379-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "On Linear Mode Connectivity of Mixture-of-Experts Architectures",
+  "source_kind": "official proceedings PDF"
+}

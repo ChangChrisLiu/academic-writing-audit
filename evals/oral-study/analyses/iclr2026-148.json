@@ -1,0 +1,40 @@
+{
+  "id": "iclr2026-148",
+  "title": "Pre-training under infinite compute",
+  "pdf_sha256": "760e8ef2fb875219accf705cf0259928827d756fbef8fa96148ca245291e6875",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Fixed data with abundant compute defines a changed optimization regime. Overfitting under familiar recipes leads to regularization, an asymptotic comparison criterion, ensembling and distillation, with downstream results at the end. The eight-sentence abstract contains several layers of evidence that should remain distinguishable if compressed.",
+  "introduction_argument": "The introduction begins with a resource imbalance and asks how the training objective changes when compute is no longer binding. A fixed-token experiment shows that naive repetition or parameter growth eventually hurts. Tuning regularization restores empirical monotone scaling, allowing fitted asymptotes to compare recipes; ensembling, joint scaling and distillation then follow. Each stage answers a consequence of the previous one, although the introductory roadmap is long.",
+  "decisive_connection": "Changing the constrained resource changes the relevant comparison: under fixed data, a recipe’s fitted limiting loss can matter more than its performance at one compute budget.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do the candidate scaling recipes differ in their estimated limits?",
+      "visual_design": "Measured points, fitted curves and horizontal asymptotes share a loss axis; a secondary axis expresses estimated data efficiency.",
+      "text_relationship": "Previews the successive argument from overfitting to regularization and ensemble scaling.",
+      "scope_or_issue": "Infinite-compute results are fitted extrapolations, not measured unlimited runs; total parameters represent different constructions across curves."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What tuning change produces the monotone curve?",
+      "visual_design": "A matched loss plot sits beside the parameter-specific learning-rate, epoch and weight-decay table.",
+      "text_relationship": "Connects the observed trend to the changed recipe rather than an unexplained fitted line.",
+      "scope_or_issue": "Several hyperparameters are jointly tuned; the figure does not isolate weight decay alone or establish a global optimum beyond the searched settings."
+    }
+  ],
+  "transferable_lesson": "Let a change of scientific regime determine both the question and the comparison. Visually separate observations, fitted relationships and extrapolated limits.",
+  "limits": "Complete Abstract/Introduction pp1–3 and relevant setup/tuning pp4–5 read; Figures1 and3 inspected. Author version2509.14786v1; accepted-final equality and all downstream analyses unverified. Fitted asymptotes and predicted higher-token behavior remain extrapolations.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2509.14786v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Pre-training under infinite compute",
+  "source_kind": "author version; accepted final text not verified"
+}

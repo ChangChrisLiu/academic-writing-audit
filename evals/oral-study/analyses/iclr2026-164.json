@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-164",
+  "title": "Rodrigues Network for Learning Robot Actions",
+  "pdf_sha256": "1d650f1a633e7003d4037bd62a8a73e45addcc391d418c50958a7bd03ef95cbb",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "General-purpose architectures omit articulated kinematics. A learnable Rodrigues operator becomes a full action network, tested first on synthetic mappings and then manipulation and hand reconstruction.",
+  "introduction_argument": "The introduction distinguishes graph connectivity from the computations of kinematics. Its CNN analogy explains the intended move: preserve a classical operator’s structure while learning coefficients and higher-dimensional features. This makes the architecture’s inductive bias the contribution.",
+  "decisive_connection": "Joint-dependent trigonometric factors and structure-dependent coefficients provide the bridge from a fixed forward-kinematics calculation to trainable feature propagation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is retained and relaxed from classical control?",
+      "visual_design": "Matched classical/learnable panels replace fixed coefficients and scalar joint states with weight tensors and feature channels, followed by application thumbnails.",
+      "text_relationship": "The caption previews the derivation in Section 3 and the opening’s classical-filter analogy.",
+      "scope_or_issue": "Application thumbnails identify evaluation domains rather than quantify gains."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does the operator become a complete network?",
+      "visual_design": "Consistent link, joint, and global-token colors run through Rodrigues updates, joint updates, and global attention.",
+      "text_relationship": "Sections 4.1–4.3 specify which features each layer changes and why attention complements local propagation.",
+      "scope_or_issue": "The learned representation preserves a computational bias, not exact physical constraints on every hidden feature."
+    }
+  ],
+  "transferable_lesson": "Show the precise correspondence between a familiar operator and its learnable generalization before presenting the larger architecture.",
+  "limits": "The formulation assumes a loop-free articulated tree. Manipulation evidence is simulated with object-state inputs, not real-robot visual control; gains are task-dependent and do not fix missing contact information. The local April 2026 v2 matches the title and author list, with accepted-final equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=IZHk6BXBST",
+  "source_pdf_url": "https://arxiv.org/pdf/2506.02618v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2506.02618v2",
+  "author_version_updated": "2026-04-22T01:15:06Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "source_identity_note": "Exact title and seven-author match. Local arXiv 2506.02618v2 dated 2026-04-22 carries an ICLR 2026 conference-paper label.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2506.02618v2",
+  "inventory_title": "Rodrigues Network for Learning Robot Actions",
+  "source_kind": "author version; accepted final text not verified"
+}

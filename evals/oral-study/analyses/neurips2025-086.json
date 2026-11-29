@@ -1,0 +1,30 @@
+{
+  "id": "neurips2025-086",
+  "title": "Position: If Innovation in AI systematically Violates Fundamental Rights, Is It Innovation at All?",
+  "pdf_sha256": "e8aab531b85b2b5e41a985b4d88c181f4393cae9722ddbd99554520314942a93",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "AI harms motivate a challenge to the regulation/innovation dichotomy, historical analogies and an EU governance case. Nine sentences repeatedly restate the stance and enumerate mechanisms. The closing normative definition suits a position paper, but analogies and proposed benefits are presented more conclusively than their evidence warrants.",
+  "introduction_argument": "Deregulation claims lead to the timing problem of governing embedded technologies, then to a rights-based conception of sustainable innovation. The introduction uses cross-sector analogies and a legislative case to support that position. A full section-by-section roadmap and existential-risk escalation dilute the direct argument.",
+  "decisive_connection": "Early, adaptive oversight may preserve room for experimentation while reducing later irreversible harm; this is a conditional institutional argument, not proof that every regulation improves innovation.",
+  "figures": [
+    {
+      "id": "Table 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How could particular governance mechanisms address claimed burdens?",
+      "visual_design": "Two-column rows pair an objection with a named mechanism or claimed benefit, grouped by testing, SME support and wider advantages.",
+      "text_relationship": "Serves as the main visual synthesis of the paper’s stance; no numbered figure is present.",
+      "scope_or_issue": "The label Actual Benefits overstates a table that combines statutory mechanisms with expected outcomes. Benefit claims lack row-level measures, conditions and countervailing costs."
+    }
+  ],
+  "transferable_lesson": "A normative paper should distinguish its value premise, empirical examples, causal inference and proposed institutional mechanism. A comparison table can organize those arguments but cannot turn asserted benefits into measured ones; address concrete counterarguments rather than replacing them with general harm examples.",
+  "limits": "Complete abstract/introduction pp.1–2, historical argument p.3 and relevant governance/alternative-view discussion pp.6–10 read; Table 1 p.8 visually inspected. This is a rhetorical/evidence-scope audit, not verification of current law, historical causation or the cited legal cases.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/1ae5c1db7569a6c2f395020765b119a4-Paper-Position_Paper_Track.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Position: If Innovation in AI systematically Violates Fundamental Rights, Is It Innovation at All?",
+  "source_kind": "official proceedings PDF"
+}

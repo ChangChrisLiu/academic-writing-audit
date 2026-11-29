@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-019",
+  "title": "CodeV: Code with Images for Faithful Visual Reasoning via Tool-Aware Policy Optimization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Preliminaries"
+  },
+  "abstract_progression": "Correct answers can conceal irrelevant tool use; a diagnostic protocol exposes this gap, motivating output-level process rewards, code-based actions and joint faithfulness/accuracy evaluation.",
+  "introduction_argument": "Agentic vision and verifiable-reward training establish the setting. Incorrect crops despite correct answers identify the unresolved behavior. Outcome dominance and sparse rewards supply hypotheses, leading to an explicit question about grounding reasoning in tool outputs and a two-stage training response.",
+  "decisive_connection": "Tool outputs offer inspectable intermediate evidence that final-answer accuracy cannot certify, so training and evaluation should measure that evidence directly.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can an accurate answer be visually ungrounded?",
+      "visual_design": "One flag question branches into wrong-region and correct-region crops with identical final color counts and distinct check/cross markers.",
+      "text_relationship": "Provides a concrete counterexample to equating correctness with faithful tool use.",
+      "scope_or_issue": "Illustrative trajectories do not establish why the model answered correctly."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How common is the hidden failure?",
+      "visual_design": "Stacked bars divide correct outcomes into target-containing and irrelevant crops across models.",
+      "text_relationship": "Caption and body define GPT-4o judging and the any-crop criterion, supporting the proposed evaluation gap.",
+      "scope_or_issue": "Truncated y-axis emphasizes differences; containing the target does not prove causal reliance on that crop."
+    }
+  ],
+  "transferable_lesson": "A counterexample can motivate a missing evaluation dimension, but explicitly name the operational proxy and its limits.",
+  "limits": "Complete abstract/Introduction and diagnostic/method references read. Figures 3–6 caption starts only; supplement uninspected. Action relevance is narrower than full reasoning faithfulness, and judge reliability was not independently audited.",
+  "pdf_sha256": "9154822eae8ca8d62164e21d990956d3452d3e1b3fbcb0d14b8bc5bd7011b124",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hou_CodeV_Code_with_Images_for_Faithful_Visual_Reasoning_via_Tool-Aware_CVPR_2026_paper.pdf",
+  "inventory_title": "CodeV: Code with Images for Faithful Visual Reasoning via Tool-Aware Policy Optimization",
+  "source_kind": "official proceedings PDF"
+}

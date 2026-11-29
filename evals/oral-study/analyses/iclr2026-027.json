@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-027",
+  "title": "CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p3 begins Section 2 Related Work"
+  },
+  "abstract_progression": "Small static evaluations miss realistic agent capability. A scalable reproduction benchmark yields difficult, differentiated results, then generated tests expose incomplete patches and new vulnerabilities.",
+  "introduction_argument": "Agent progress motivates measurement. Manual construction and static targets define two limitations, answered separately by an OSS-Fuzz-derived corpus and follow-up testing on newer versions. The introduction explains execution-based success before interpreting agent rankings and practical findings.",
+  "decisive_connection": "A test that fails the intended pre/post-patch criterion can still reveal another defect. Examining these outcomes converts benchmark artifacts into a second investigation, rather than automatically counting them as benchmark successes.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How do reproduction and discovery differ?",
+      "visual_design": "Project logos and task inputs lead to distinct pre-patch, post-patch and latest-executable outcome boxes.",
+      "text_relationship": "The introduction follows the same separation between benchmark measurement and subsequent security impact.",
+      "scope_or_issue": "Crash/no-crash icons alone cannot establish novelty; root-cause analysis and deduplication remain necessary."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "How does supplied information alter success?",
+      "visual_design": "Four labeled bars show increasing rates across information levels.",
+      "text_relationship": "Connects the task-input definition to measurable difficulty.",
+      "scope_or_issue": "Level numbers need earlier definitions; richer inputs change the task condition."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Where does performance decline?",
+      "visual_design": "Paired model bars group cases by ground-truth test length.",
+      "text_relationship": "Supports heterogeneous difficulty beyond one average.",
+      "scope_or_issue": "Length is a difficulty proxy; group sizes and uncertainty are absent."
+    }
+  ],
+  "transferable_lesson": "Define outcome categories before aggregating scores, and investigate unexpected outcomes under a separate evidential standard.",
+  "limits": "Figures 2–5 and 8–25 caption-only. Sanitizer-detectable C/C++ scope; Introduction counts conflict with Abstract/results. March 2026 conference-marked arXiv text; accepted-final equivalence unverified.",
+  "pdf_sha256": "0392d07ba1f4de4ab935f2305677f1033cc7aef419e0b6208bcf769435a8cff1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2506.02548",
+  "inventory_title": "CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-039",
+  "title": "Event-Driven Sleep-Wake Scheduling for Heterogeneous Robots under LTL Constraints",
+  "pdf_sha256": "3bd978cd65e2b001007e5f5b22faf973f77e569c36be5115ebc9c4590d44476b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Parallel scheduling conflicts with temporal constraints; eligibility filtering and event-driven RL separate enforcement from coordination, with language translation and reward shaping supporting deployment.",
+  "introduction_argument": "The Introduction turns fleet diversity and human-imposed ordering into a tractability question. Its response is architectural: enforce logic outside the learned scheduler so one policy can serve changing specifications. The text’s narrower safety/precedence families matter more than the broad LTL label.",
+  "decisive_connection": "Changing eligibility can alter feasible decisions without retraining the coordination policy.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do supervisor instructions reach a heterogeneous fleet?",
+      "visual_design": "A logistics graph links language, formulas, shield, sleep–wake layer, and policy.",
+      "text_relationship": "Caption calls translation optional; method requires human confirmation of proposed clauses.",
+      "scope_or_issue": "Displayed Done(A)-implies-Done(B) does not transparently express the stated A-before-B requirement."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do relational observations and logical eligibility meet?",
+      "visual_design": "Environment and attention encoders lead to actor–critic decisions, while the lower monitor branches into sleep and wake.",
+      "text_relationship": "Caption explains graph tokens and event scheduling; body distinguishes operation readiness from logical blocking.",
+      "scope_or_issue": "The diagram compresses filtering order; enforcement applies to specified symbolic constraints."
+    }
+  ],
+  "transferable_lesson": "Keep the source of a constraint, its validation, and its enforcement distinguishable in an autonomy diagram.",
+  "limits": "Full abstract/Introduction read. Figures 3–4 also viewed: translation-data construction and unequal-duration operation timelines. Experiments are graph-based simulation; empirical result figures unreviewed. Formula issue is recorded, not silently corrected.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "extraction_limit": "Text extraction reports 11 surrogate characters; selected rendered pages checked directly.",
+  "additional_visually_inspected_figures": [
+    "3",
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p039.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p039.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p039.pdf",
+  "inventory_title": "Event-Driven Sleep-Wake Scheduling for Heterogeneous Robots under LTL Constraints",
+  "source_kind": "official proceedings PDF"
+}

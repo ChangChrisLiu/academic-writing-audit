@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-042",
+  "title": "Optimal UGV–UAV Cooperative Partitioning and Inspection of Shortest Paths",
+  "pdf_sha256": "f3f9e2b04dbe479869375fa0c55a8ac89516a2258a3960e1acd139b02b772627",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Unknown blockages motivate cooperative scouting; a simplified competitive-ratio analysis precedes optimal candidate-path partitioning with transit costs, then road-network simulations.",
+  "introduction_argument": "The Introduction changes two assumptions of the Canadian Traveller Problem: damage is discovered at its location and inspection is shared. It explicitly separates a tractable disjoint-path guarantee from the general-graph subproblem. This progression preserves motivation without presenting local inspection optimality as globally optimal online navigation.",
+  "decisive_connection": "The theoretical cooperation benefit motivates balancing prefix and suffix inspection times when real transit costs return.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What exactly is partitioned between the two vehicles?",
+      "visual_design": "Red and blue path portions meet at a marked split vertex, with separate current vehicle positions.",
+      "text_relationship": "Body defines a minimax inspection-time objective over candidate split points.",
+      "scope_or_issue": "The selected path is already given; the picture does not solve the entire uncertain graph problem."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why is inspecting a suffix more than traversing its length?",
+      "visual_design": "Dashed initial travel, solid required edges, and dotted repositioning distinguish three cost components.",
+      "text_relationship": "Body walks through an interior entry and deadheading example.",
+      "scope_or_issue": "Line styles encode different travel purposes, not different robots."
+    }
+  ],
+  "transferable_lesson": "State the exact subproblem optimized, and use a small graph to make otherwise hidden cost terms visible.",
+  "limits": "Full abstract/Introduction read. Figure 3 also viewed on page 4 as the simplified disjoint-path model; later road-network results unreviewed. Proof completeness was not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p042.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p042.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p042.pdf",
+  "inventory_title": "Optimal UGV–UAV Cooperative Partitioning and Inspection of Shortest Paths",
+  "source_kind": "official proceedings PDF"
+}

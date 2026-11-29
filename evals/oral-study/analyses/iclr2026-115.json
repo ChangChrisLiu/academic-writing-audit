@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-115",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Plausible normal-map colors can conceal inaccurate geometry. RoSE changes supervision to canonical shading sequences, predicts them with a video model, analytically recovers normals, and evaluates synthetic and real objects.",
+  "introduction_argument": "The opening attributes lost detail to a compact target whose geometry changes appear subtly. Shading offers stronger brightness variation without material effects, while an invertible lighting relationship ties the target to normals. Video priors and material-diverse training operationalize this change.",
+  "decisive_connection": "Recovery uses positive shading values to avoid clamping bias and requires enough independent lighting equations. Analytical recoverability under those conditions does not make predicted shading exact. Same-dataset comparisons and augmentation ablations distinguish target design from data improvements.",
+  "figures": [
+    {
+      "id": "Figures 2–3",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What error does the new target address?",
+      "visual_design": "Matched teapot normal crops and reconstructed reliefs expose smoothing; adjacent gradient maps compare shading and normal total variation.",
+      "text_relationship": "Makes the color-versus-geometry mismatch visible and motivates sensitivity.",
+      "scope_or_issue": "One example and representation-dependent variation do not establish the sole cause of prediction errors."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does shading prediction become normal estimation?",
+      "visual_design": "Grayscale conditioning through frozen encoders feeds video diffusion, then an analytic solver; a ring-light diagram defines canonical illumination.",
+      "text_relationship": "Connects trainable generation to the fixed geometric conversion.",
+      "scope_or_issue": "These are predicted canonical shadings, not additional captured views or physical relighting measurements."
+    }
+  ],
+  "transferable_lesson": "Redesign supervision when the target obscures useful variation, while preserving an explicit conversion to the final quantity.",
+  "limits": "Complete opening and body through page 9 read; Figures 1 and 6 caption/body-only, appendices uninspected. Object benchmarks use selected illuminations; boundary-error gains are small against NiRNE.",
+  "title": "Monocular Normal Estimation via Shading Sequence Estimation",
+  "pdf_sha256": "6de1e6c1af3ecb10c28abda6397f0fd38d1dcbd561c62a506dc894008fc222d5",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2602.09929v5",
+    "author_version_url": "https://arxiv.org/abs/2602.09929v5",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2602.09929v5",
+  "inventory_title": "Monocular Normal Estimation via Shading Sequence Estimation",
+  "source_kind": "author version; accepted final text not verified"
+}

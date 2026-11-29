@@ -1,0 +1,55 @@
+{
+  "id": "iclr2026-097",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies uniform feature prediction as an acceleration bottleneck and proposes dimension-specific hybrid solvers, followed by cross-model speed claims.",
+  "introduction_argument": "Caching avoids expensive transformer passes, but feature dimensions exhibit different trajectories. Stable clustering across prompts motivates selecting predictors once per model instead of repeatedly adapting token-level decisions. The ODE interpretation supplies a candidate solver family.",
+  "decisive_connection": "Offline probes choose a solver by next-step feature error for each cluster; deployment reuses those assignments between full computations. Cluster stability supports amortization, but does not itself prove that a single prompt identifies universally optimal solvers or that oscillation establishes numerical stiffness.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What output quality survives acceleration?",
+      "visual_design": "A montage spans animals, people, landscapes, and objects.",
+      "text_relationship": "It previews retained visual plausibility.",
+      "scope_or_issue": "Selected outputs lack matched originals and cannot quantify loss."
+    },
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why separate dimensions?",
+      "visual_design": "Two projected trajectories contrast smoothness; adjacent ARI histograms show assignment agreement.",
+      "text_relationship": "Heterogeneity motivates different predictors; consistency motivates offline selection.",
+      "scope_or_issue": "Projected shapes and empirical agreement are limited evidence for universal dynamics."
+    },
+    {
+      "id": "Figure 3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is selection reused?",
+      "visual_design": "Feature grids become descriptors, clusters, and solver comparisons above three compute/skip timelines.",
+      "text_relationship": "Separate offline and inference rows locate the optimization cost.",
+      "scope_or_issue": "Predictor formulas require details beyond this schematic."
+    }
+  ],
+  "transferable_lesson": "Pair evidence of variation with evidence of stability when proposing reusable specialization.",
+  "limits": "Complete opening and main body read; Figures 4–7 caption/body only. Solver implementation unverified. Headline factors primarily measure FLOPs: FLUX latency improves 4.01× at 5.55× FLOP reduction. Qwen's strongest setting loses 13.84% ImageReward, qualifying near-lossless language.",
+  "title": "Let Features Decide Their Own Solvers: Hybrid Feature Caching for Diffusion Transformers",
+  "pdf_sha256": "20dd6db1454dafd8a6e353ede299c0d7ec8235aaf12e3d4101064eaf3259ca38",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2510.04188v1",
+    "author_version_url": "https://arxiv.org/abs/2510.04188v1",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2510.04188v1",
+  "inventory_title": "Let Features Decide Their Own Solvers: Hybrid Feature Caching for Diffusion Transformers",
+  "source_kind": "author version; accepted final text not verified"
+}

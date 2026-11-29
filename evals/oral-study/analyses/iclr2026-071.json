@@ -1,0 +1,50 @@
+{
+  "id": "iclr2026-071",
+  "title": "Hallucination Begins Where Saliency Drops",
+  "pdf_sha256": "7527e33c2b5780b7dba63dd1d91c70ce149c7ff7a85b75eefbd43afbb01beb9d",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "The abstract identifies a limitation of attention-only diagnostics, introduces gradient-weighted saliency, states an observed pattern and proposes two decoding interventions. It ends with generic improvement and a code link rather than a quantified or scoped answer.",
+  "introduction_argument": "The introduction narrows hallucination mitigation to interpretation of attention maps, then uses a correct/hallucinated token contrast to motivate an additional diagnostic signal. Filtering weakly salient candidates and reinforcing recent context follow from that observation. Repeated root-cause and causal-link language exceeds the diagnostic contrast by itself, and the contributions repeat the two interventions.",
+  "decisive_connection": "An observation can motivate an intervention, but a diagnostic association and improved benchmark scores do not by themselves isolate a general causal mechanism.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does gradient-weighted saliency reveal beyond attention?",
+      "visual_design": "The same caption’s correct and incorrect tokens connect to paired attention/saliency maps with consistent semantic highlighting.",
+      "text_relationship": "Makes the proposed diagnostic contrast immediately readable before defining the metric.",
+      "scope_or_issue": "The selected pair demonstrates the intended reading, not the detector’s sensitivity or a universal cause."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which previous tokens contribute to the displayed saliency?",
+      "visual_design": "A map key divides system, prompt and output regions, then coloured token links unpack the comparison.",
+      "text_relationship": "Explains the matrix semantics needed to read Figure1.",
+      "scope_or_issue": "Saliency toward prior outputs measures textual dependence, not automatically visual factual grounding."
+    },
+    {
+      "id": "Figure 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What changes after local coherence reinforcement?",
+      "visual_design": "Before/after token choices and saliency maps share images and highlighted answer positions.",
+      "text_relationship": "Connects the intervention to the diagnostic observation.",
+      "scope_or_issue": "The target token also changes; a causal explanation needs more than this illustrative contrast. Fixed model weights do not mean the complete SGRS system is gradient-free."
+    }
+  ],
+  "transferable_lesson": "Use an early diagnostic figure to earn a mechanism hypothesis, then keep association, intervention effect and causal explanation at their respective evidence levels.",
+  "limits": "Complete Abstract/Introduction pp1–4, relevant methods/results pp4–9, and Figures1–3 inspected. The body specifies a best-saliency fallback when candidates fail, so acceptance is not a correctness guarantee. Conflicting beta recommendations and some metric deltas need reconciliation in the source; no independent experiments or full appendix audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2601.20279",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Hallucination Begins Where Saliency Drops",
+  "source_kind": "author version; accepted final text not verified"
+}

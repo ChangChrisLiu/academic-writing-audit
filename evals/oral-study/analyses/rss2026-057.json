@@ -1,0 +1,67 @@
+{
+  "id": "rss2026-057",
+  "title": "Semantically Structured Mixture-of-Experts for Compositional Robotic Manipulation",
+  "pdf_sha256": "2f88790d59c160bbf92da781fb81ea3165d3afa064b328fe39f69ae9c84e1d45",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames a capacity–efficiency problem, diagnoses semantically inconsistent routing, and introduces offline skill annotation plus two alignment losses before reporting transfer.",
+  "introduction_argument": "The Introduction progresses from diffusion scalability to sparse experts, then identifies behavioral fragmentation as the remaining gap. Language-defined skills organize routing inside the policy, while lightweight prediction avoids inference-time VLM calls.",
+  "decisive_connection": "Compositional reuse requires related behaviors to activate compatible experts; semantic routing is therefore an architectural hypothesis, not merely an interpretability label.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does semantic routing change?",
+      "visual_design": "Two matched routing cartoons show similar apple-reaching states selecting inconsistent experts on the left and a shared expert on the right.",
+      "text_relationship": "The caption provides the conceptual failure and the Introduction ties it to phase transitions and fragmented reusable behaviors.",
+      "scope_or_issue": "This is a schematic hypothesis rather than measured evidence of baseline routing."
+    },
+    {
+      "id": "7",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Do learned expert activations reflect related skills?",
+      "visual_design": "Rows pair related approach, pick, and place skills; dashed layer divisions organize four expert columns per layer, with probability encoded by color.",
+      "text_relationship": "The caption specifies averaging over evaluation occurrences; the body interprets shared patterns cautiously as qualitative specialization evidence.",
+      "scope_or_issue": "Averaging hides transition-level errors, and similar colors alone do not establish causal transfer."
+    }
+  ],
+  "transferable_lesson": "Follow a conceptual contrast with a measurement of the same internal property, while retaining the distinction between suggestive structure and demonstrated behavioral benefit.",
+  "limits": "Novel-task transfer involves fine-tuning the predictor and router. Coarse verb–noun labels, annotation errors, and rare skills remain explicit limitations.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p057.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p057.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p057.pdf",
+  "inventory_title": "Semantically Structured Mixture-of-Experts for Compositional Robotic Manipulation",
+  "source_kind": "official proceedings PDF"
+}

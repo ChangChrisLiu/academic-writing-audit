@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-058",
+  "title": "Learning Latent Concepts for Detecting Out-of-Distribution Objects",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Work."
+  },
+  "abstract_progression": "Identifies unknown-object learning without real unknown examples as the difficulty, proposes contextual slots plus detector binding, adds image-guided scoring, and closes with detection gains.",
+  "introduction_argument": "Image-level OOD assumptions fail when known and unknown objects coexist. Instance-only extensions inherit localization errors and miss context. Human abstraction motivates independently learned object-centric slots, relational refinement and inference-time fusion into a frozen detector.",
+  "decisive_connection": "An independent scene representation can supply contextual evidence that detector-derived synthetic outliers cannot, but must be bound back to localized candidates to become useful detection evidence.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where does the additional unknown-object information enter?",
+      "visual_design": "Matched top/bottom pipelines contrast regularizing trainable detector features with refined slots entering a frozen detector's instance stream.",
+      "text_relationship": "Makes the proposed change of information source explicit.",
+      "scope_or_issue": "Unknown-concept injection is an interpretation; the diagram does not establish human-like or causal reasoning."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do refined slots separate objects from background more coherently?",
+      "visual_design": "Four image rows compare baseline/proposed activation heatmaps and colored segmentation overlays.",
+      "text_relationship": "Shows the object-centric intermediate behavior needed by the contextual argument.",
+      "scope_or_issue": "Qualitative grouping is not itself calibrated unknown detection; no heatmap scale or causal intervention is provided."
+    }
+  ],
+  "transferable_lesson": "When adding context, show both its independent source and the bridge back to the task's decision unit.",
+  "limits": "Figures 2 and 4–5 caption starts only. Frozen detector and training-free binding do not mean training-free pipeline: slot/refinement models train on VOC. Human reasoning language is motivational; supplementary detector comparisons uninspected.",
+  "pdf_sha256": "9e50057fbb2d16bc07a5261e663c673450250cd463f89707c9dc08648319d206",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_Learning_Latent_Concepts_for_Detecting_Out-of-Distribution_Objects_CVPR_2026_paper.pdf",
+  "inventory_title": "Learning Latent Concepts for Detecting Out-of-Distribution Objects",
+  "source_kind": "official proceedings PDF"
+}

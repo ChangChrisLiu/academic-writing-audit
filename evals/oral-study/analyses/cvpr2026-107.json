@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-107",
+  "title": "Scalable Multi-View Subspace Clustering with Tensorized Anchor Guidance",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related work on page 2."
+  },
+  "abstract_progression": "Anchor quality limits scalable clustering; direct cross-view coupling through a low-rank anchor tensor promises better representations without sample-dependent regularization, followed by seven-dataset evidence.",
+  "introduction_argument": "Fixed anchors are initialization-sensitive; adaptive anchors still neglect cross-view interaction; graph-mediated interaction inherits graph errors. This successive narrowing motivates moving regularization onto anchors themselves and jointly optimizing anchors, projections and the consensus graph.",
+  "decisive_connection": "The same change of regularization target supports both representational coherence and a smaller tensor, making effectiveness and scalability consequences of one design decision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What changes relative to anchor clustering?",
+      "visual_design": "Matched vertical pipelines insert a red-boxed anchor tensor and FFT feedback stage before the consensus graph.",
+      "text_relationship": "Makes the intervention's location explicit.",
+      "scope_or_issue": "Generic image/audio/text icons illustrate views; they do not establish experiments on those raw modalities."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which tensor axis enables cross-view coupling?",
+      "visual_design": "Colored view matrices stack into a dimension-labeled tensor, rotate, and connect frequency slices to the consensus graph with bidirectional arrows.",
+      "text_relationship": "Explains the low-dimensional anchor interaction claimed in the introduction.",
+      "scope_or_issue": "Low-frequency consistency versus high-frequency specificity/noise is an interpretation, not a measured spectral separation shown here."
+    }
+  ],
+  "transferable_lesson": "A method overview is stronger when it exposes where the regularizer acts and why that also changes computational cost.",
+  "limits": "Figures 3–6 caption/text only; complexity and experimental setup read. Only the tensor regularizer is sample-independent; total storage/time remain linear in sample count. Hyperparameter and anchor-count dependence remain. Optimization proofs were not independently audited.",
+  "pdf_sha256": "e08a4127b1a6469c6e6c73bb2ea6a00d77e1b45eb0b67b3bed8c4e72298689e7",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jia_Scalable_Multi-View_Subspace_Clustering_with_Tensorized_Anchor_Guidance_CVPR_2026_paper.pdf",
+  "inventory_title": "Scalable Multi-View Subspace Clustering with Tensorized Anchor Guidance",
+  "source_kind": "official proceedings PDF"
+}

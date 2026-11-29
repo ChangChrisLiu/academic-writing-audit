@@ -1,0 +1,80 @@
+{
+  "id": "rss2026-088",
+  "title": "StereoVLA: Enhancing Vision-Language-Action Models with Stereo Vision",
+  "pdf_sha256": "4e8bfbbe5b388510fb9b180e751df34ddea2784d84fb2c22a7455058abfe703c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies missing geometry, proposes fused stereo-semantic features and two auxiliary objectives, and reports precision and viewpoint gains.",
+  "introduction_argument": "The Introduction links camera limitations to representation limitations: merely adding another RGB image is insufficient. Stereo foundation features, synthetic trajectories, local-depth supervision, and camera estimation jointly address geometric perception and coordinate alignment.",
+  "decisive_connection": "The method must exploit stereo correspondence while retaining the semantics needed to follow instructions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why is stereo relevant to the control problem?",
+      "visual_design": "Camera configurations and their illustrated failure modes lead to paired RGB inputs, auxiliary tasks, and a camera-orbit robustness sketch.",
+      "text_relationship": "The opening discussion ties the proposed sensor choice to depth ambiguity, occlusion, and deployment constraints.",
+      "scope_or_issue": "The montage motivates a system design; it does not isolate the effect of the camera alone."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are stereo cues and semantic cues combined?",
+      "visual_design": "A full policy diagram expands the encoder into stereo cost features plus left-view semantic branches, with bypassed disparity components faded.",
+      "text_relationship": "The method explains spatial alignment and channel fusion, avoiding longer token sequences and full disparity refinement.",
+      "scope_or_issue": "Geometric features are used directly; the policy does not require a fully decoded depth map at every step."
+    }
+  ],
+  "transferable_lesson": "Explain both why a sensing modality helps and why the representation must change to use it effectively.",
+  "limits": "The evaluation distinguishes matched-stereo architectural comparisons from different-camera system comparisons. Synthetic transfer uses quasi-static control. Figure 3 was also viewed; Figures 4–7 were caption-only.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p088.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p088.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p088.pdf",
+  "inventory_title": "StereoVLA: Enhancing Vision-Language-Action Models with Stereo Vision",
+  "source_kind": "official proceedings PDF"
+}

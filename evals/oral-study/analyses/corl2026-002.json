@@ -1,0 +1,75 @@
+{
+  "id": "corl2026-002",
+  "title": "RoboTTT: Context Scaling for Robot Policies",
+  "pdf_sha256": "6e3cbcbc0ab4db0c20e693c905c9ff4e7f7afe726b15f8fb6dc3a6d7415e4ca0",
+  "abstract_intro_pages": [
+    2,
+    3
+  ],
+  "abstract_progression": "A short-context limitation leads to scalable memory, new behaviors, the fast-weight mechanism, training recipe and measured gains. Nine sentences include a clear result-focused core, but the capability list and repeated scaling claim could be shortened. Abstract62% versus introduction/results63% is an internal mismatch.",
+  "introduction_argument": "Short robot histories contrast with the value of long context, motivating a direct question about learning and using histories without growing inference cost. Capacity, useful compression and constant per-step cost explain the mechanism. Quantitative capability enumeration interrupts an otherwise focused problem-to-design progression.",
+  "decisive_connection": "Retaining history and exploiting it are different requirements; fast-weight updates and training over long sequences aim to make retained context useful for action selection.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What behaviors need information beyond the current frame?",
+      "visual_design": "Task timelines show human demonstration, robot response, failed attempts and externally removed parts.",
+      "text_relationship": "Makes context-dependent behavior visible.",
+      "scope_or_issue": "Selected successful rollouts are illustrative; recovery is evaluated after perturbation-data co-training."
+    },
+    {
+      "id": "Figures 2–3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which weights change at deployment?",
+      "visual_design": "Training and inference panels separate frozen backbone operations from propagated fast weights, with a gated residual detail.",
+      "text_relationship": "Explains test-time training without implying full-policy optimization at inference.",
+      "scope_or_issue": "Context memory differs from a growing stored history or unrestricted online reinforcement learning."
+    },
+    {
+      "id": "Figure 7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How much task progress is achieved?",
+      "visual_design": "Matched bars compare normalized rubric scores.",
+      "text_relationship": "Quantifies the main improvement.",
+      "scope_or_issue": "Task completion score is not full success rate; the87% is relative improvement over42%, not87points."
+    },
+    {
+      "id": "Figure 8 and Table 1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does longer pretraining context help, and how often are tasks fully completed?",
+      "visual_design": "Context-length curves sit beside full-success counts.",
+      "text_relationship": "Separates the scaling claim from complete task execution.",
+      "scope_or_issue": "Scaling experiment predates DAgger; GearBot succeeds2/10, not reliably every run. Limited tested range does not establish indefinite scaling."
+    },
+    {
+      "id": "Figure 9 and Tables 2–3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "What information identifies a new assembly and what counts as recovery?",
+      "visual_design": "Human demonstration/reset/robot sequence accompanies success counts.",
+      "text_relationship": "Shows the source of the target configuration.",
+      "scope_or_issue": "One-shot concerns an unseen configuration after task-specific training; perturbation recovery is a different endpoint."
+    },
+    {
+      "id": "Figures 10–11",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "Does correction training improve recovery behavior?",
+      "visual_design": "Matched-data ablation is paired with an annotated drilling-progress trace.",
+      "text_relationship": "Connects aggregate effects to a concrete behavior.",
+      "scope_or_issue": "Progress time has no units; illustrative retries do not alone quantify general improvement."
+    }
+  ],
+  "transferable_lesson": "Let the opening behavior specify the missing information, the architecture show how it is retained, and results distinguish progress, complete success and recovery. Preserve pretraining/post-training/online-update boundaries.",
+  "limits": "July2026 author version read, not verified conference-final text. Complete abstract/introduction pp.2–3 and relevant method/results pp.4–10 read; Figures1–3,7–11 and linked tables viewed. Full latency profiling, rubric implementation and statistical uncertainty not independently audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2607.15275",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "RoboTTT: Context Scaling for Robot Policies",
+  "source_kind": "author version; accepted final text not verified"
+}

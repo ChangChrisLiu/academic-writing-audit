@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-218",
+  "title": "WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM",
+  "pdf_sha256": "4fc29a25d929d483c7f3958e338e0ffc57f15be00a6d172b30259c43a7e2ce34",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from neglected dynamic modalities to unified embeddings, architectural fusion, joint training, and retrieval plus question-conditioned evaluation.",
+  "introduction_argument": "The Introduction motivates shared semantic space through interoperability, simultaneous audio/video understanding, and instructions. Existing image-focused embedding models leave these capabilities disconnected; contributions distinguish modality coverage from task-conditioned meaning.",
+  "decisive_connection": "The key bridge is that a useful representation depends on the question: one video can require different semantic neighborhoods.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do heterogeneous inputs yield comparable representations?",
+      "visual_design": "Colored token rows converge on shared LLM layers; a branching output distinguishes final-layer text pooling from multilayer multimodal fusion.",
+      "text_relationship": "Section 3 explains dual audio encoders, temporal interleaving, and mandatory textual prompts.",
+      "scope_or_issue": "The diagram specifies information flow, not evidence that every modality pair improves."
+    },
+    {
+      "id": "2",
+      "page": 16,
+      "visually_inspected": true,
+      "reader_question": "Does changing only the prompt redirect similarity?",
+      "visual_design": "A labeled four-by-four heatmap pairs one video under four questions with four textual answers.",
+      "text_relationship": "Appendix D narrates row-wise shifts; Section 5.2 separately tests generic versus question-specific prompts.",
+      "scope_or_issue": "A single selected example has narrow winning margins; it does not establish dataset-wide robustness."
+    }
+  ],
+  "transferable_lesson": "Connect architecture to a controlled semantic contrast, then use aggregate evaluation to establish its prevalence.",
+  "limits": "February 2026 author version. QA selects among answer embeddings rather than generating answers. Joint training wins seven of eight reported tasks; reverse audio retrieval also trails its reference. Broader tables were text-consulted, not visually audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=MiV3WXDYJb",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.21990v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.21990v2",
+  "author_version_updated": "2026-02-23T08:15:44Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      15,
+      16
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      3,
+      16
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_tables": [
+    "8"
+  ],
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.21990v2",
+  "inventory_title": "WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM",
+  "source_kind": "author version; accepted final text not verified"
+}

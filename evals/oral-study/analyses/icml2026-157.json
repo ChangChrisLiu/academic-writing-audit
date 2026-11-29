@@ -1,0 +1,49 @@
+{
+  "id": "icml2026-157",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "A useful visual editing interface becomes a new safety boundary. The abstract introduces a visual-input threat, a benchmark, commercial-model failures, and a lightweight defensive response.",
+  "introduction_argument": "The opening first explains the interface change, then contrasts it with text-oriented safeguards. The benchmark operationalizes this mismatch; comparative failures motivate checking intent before editing. Contributions connect exposure, measurement, and mitigation.",
+  "decisive_connection": "Instruction following and harm must be measured separately: bypassing a guard can produce an invalid edit. Editing validity and high-risk output rates therefore qualify attack success. The defense reuses the model's visual-language representation to assess intent.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does changing the input modality change safety outcomes?",
+      "visual_design": "A paired conceptual example sits above grouped attack-success bars for four models.",
+      "text_relationship": "The comparison introduces the mismatch tested on a category-balanced subset.",
+      "scope_or_issue": "The banner treats ordinal harmfulness scores as a fivefold ratio; that interpretation is unsupported."
+    },
+    {
+      "id": "Figure 3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where does the defense intervene?",
+      "visual_design": "Cache reuse and a branching stop path precede image generation.",
+      "text_relationship": "The schematic locates the safety decision without an auxiliary guard.",
+      "scope_or_issue": "Illustration, not latency evidence."
+    },
+    {
+      "id": "Figure 7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does reasoning improve risk classification?",
+      "visual_design": "Paired bars with uncertainty compare four metrics.",
+      "text_relationship": "The ablation supports reasoning within this classifier.",
+      "scope_or_issue": "Five repetitions do not establish general deployment robustness."
+    }
+  ],
+  "transferable_lesson": "Separate refusal, successful task execution, and harmful outcome when evaluating safeguards.",
+  "limits": "Complete opening and relevant main text read. Figures 2, 4–6 caption/body only; appendices unverified. Model-judge dependence remains; abstract and table attack-success numbers differ slightly.",
+  "title": "When the Prompt Becomes Visual: Vision-Centric Jailbreak Attacks for Large Image Editing Models",
+  "pdf_sha256": "e575f0f101ef147153e201a16bbd2ddc7fd7be6c8f59dcef98645e0a1c7ccff0",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hou26h/hou26h.pdf",
+  "inventory_title": "When the Prompt Becomes Visual: Vision-Centric Jailbreak Attacks for Large Image Editing Models",
+  "source_kind": "official proceedings PDF"
+}

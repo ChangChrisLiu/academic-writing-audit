@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-038",
+  "title": "FedAdamom: Adaptive Momentum for Improved Generalization in Federated Optimization",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Adaptive federated optimization converges faster without reliably generalizing better. Diffusion analysis separates saddle escape from flat-minimum selection, motivating adaptive momentum rather than adaptive learning rates, followed by convergence and experimental claims.",
+  "introduction_argument": "FedAvg establishes the baseline and heterogeneity problem. The discussion then distinguishes local from global landscapes, preventing local SGD behavior from explaining global generalization automatically. Analysis assigns different effects to momentum and learning-rate adaptation before introducing the algorithm.",
+  "decisive_connection": "The design preserves the mechanism helping saddle escape while avoiding the mechanism weakening flat-minimum preference. Optimization speed and generalization are presented as separate objectives requiring separate explanations.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why examine global sharpness under heterogeneous clients?",
+      "visual_design": "Three paired wireframe/solid loss surfaces compare FedAvg and FedAdam at different heterogeneity levels.",
+      "text_relationship": "The introduction uses the landscapes to motivate global-minimum analysis.",
+      "scope_or_issue": "Selected low-dimensional landscape views illustrate curvature, not a causal proof of generalization."
+    },
+    {
+      "id": "3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does escape behavior follow the proposed curvature dependence?",
+      "visual_design": "Three fitted scatter plots compare transformed sharpness against log escape time, with confidence bands and correlations.",
+      "text_relationship": "The body specifies a Styblinski–Tang test and 100 repetitions, connecting empirical scaling to theoretical predictions.",
+      "scope_or_issue": "Panel c labels minus-log tau while axes/caption use minus-log Gamma; notation is inconsistent."
+    }
+  ],
+  "transferable_lesson": "Separate competing desirable behaviors, derive a design choice from that separation, and test the predicted mechanism directly.",
+  "limits": "Full abstract/Introduction and escape-test body read. Figure 2 caption/body only, not visually inspected. Proof assumptions and appendix not independently audited; toy-function scaling is not itself downstream generalization evidence.",
+  "pdf_sha256": "4a8a693c2e288e6220f1f8ded828070580bf69d0ce5fc0173e105d7806142142",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hou_FedAdamom_Adaptive_Momentum_for_Improved_Generalization_in_Federated_Optimization_CVPR_2026_paper.pdf",
+  "inventory_title": "FedAdamom: Adaptive Momentum for Improved Generalization in Federated Optimization",
+  "source_kind": "official proceedings PDF"
+}

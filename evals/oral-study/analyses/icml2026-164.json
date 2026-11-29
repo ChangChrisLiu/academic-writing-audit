@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-164",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract ties accelerated AI deployment to corporate influence, states a normative causal position, then orders the case through research influence, social/environmental consequences, economic incentives, and collective action.",
+  "introduction_argument": "AI's public prominence introduces benefits and harms. Defining big tech identifies the actors whose responsible-AI narratives contrast with documented adverse outcomes. The opening addresses researchers as implicated participants and explains why technical fixes alone may miss institutional causes.",
+  "decisive_connection": "Control of compute, funding, talent, and infrastructure can favor scale and general-purpose systems; growth incentives help explain why those priorities persist despite external costs. The paper combines descriptive affiliation data with literature and political-economic reasoning, rather than experimentally identifying this entire causal chain.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How are research, corporate power, harms, and action connected?",
+      "visual_design": "A hand-drawn factory and academic tower exchange funding, talent, and technology, alongside pollution and collective alternatives.",
+      "text_relationship": "The explicitly artistic overview makes the position memorable and previews its institutional scope.",
+      "scope_or_issue": "Persuasive metaphor, not measured flows or causal evidence."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How extensive is corporate authorship?",
+      "visual_design": "Year-grouped horizontal bars overlay affiliation counts on venue totals and annotate percentages.",
+      "text_relationship": "Counts substantiate participation while showing absolute growth and declining recent shares.",
+      "scope_or_issue": "Affiliation measures presence, not agenda control; declining fractions require careful interpretation."
+    }
+  ],
+  "transferable_lesson": "Keep descriptive evidence distinguishable from a broader explanatory and normative argument.",
+  "limits": "Complete opening/main argument and Appendix A read; both figures viewed. Automated affiliation extraction misses 1.3–3.2% yearly. External sources unverified; alternative-actor counterfactuals are explicitly outside scope.",
+  "title": "Position: Irresponsible AI: big tech’s influence on AI research and associated impacts",
+  "pdf_sha256": "fc287fb1fa7a0d65612510e7ea023c7be7155aa3ed35d54ad0f494584e69e1cd",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hernandez-garci-a26a/hernandez-garci-a26a.pdf",
+  "inventory_title": "Position: Irresponsible AI: big tech’s influence on AI research and associated impacts",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "neurips2025-070",
+  "title": "RAG4GFM: Bridging Knowledge Gaps in Graph Foundation Models through Graph Retrieval Augmented Generation",
+  "pdf_sha256": "778eb79a8c1a62cff3ce15e7ea002d3b9505b9a773a51edfe4238377955de6c4",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Updating graph knowledge and reasoning faithfulness motivate retrieval augmentation. Seven sentences largely enumerate indexing, retrieval and fusion before a generic improvement claim. The abstract needs operational endpoints for updating cost and factual accuracy instead of repeated module descriptions.",
+  "introduction_argument": "Graph foundation models lead to the cost of fixed-parameter knowledge and the need for external evidence. Graph structure creates indexing, retrieval and integration requirements. This progression is reasonable, but each module is summarized repeatedly and benchmark accuracy is later treated as reasoning faithfulness.",
+  "decisive_connection": "External information must preserve graph relationships as well as semantic similarity to support graph prediction without repeatedly updating model parameters.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does new knowledge enter the prediction process?",
+      "visual_design": "Two paths contrast parameter updating with retrieval and graph fusion around a shared query.",
+      "text_relationship": "Concretizes the deployment distinction.",
+      "scope_or_issue": "An illustrated corrected answer does not ensure factual faithfulness."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is external graph information combined with the query?",
+      "visual_design": "A main pipeline expands retrieval/reranking and feature/topology fusion into separate insets.",
+      "text_relationship": "Explains the graph-specific operations behind the high-level comparison.",
+      "scope_or_issue": "The visual does not establish alignment validity across different retrieved graphs; this requires method details."
+    },
+    {
+      "id": "Figure 3",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which components change predictive performance?",
+      "visual_design": "Paired accuracy/AUC bars compare architecture and feature ablations.",
+      "text_relationship": "Links components to task metrics.",
+      "scope_or_issue": "The History link-prediction numbers differ from the corresponding Table 2 rows and resemble node-classification rows; task identity needs reconciliation."
+    },
+    {
+      "id": "Tables 3–4",
+      "page": 10,
+      "visually_inspected": true,
+      "reader_question": "What predictive and update-cost benefits are reported?",
+      "visual_design": "Task performance and time/memory at fixed accuracy targets are separated.",
+      "text_relationship": "Distinguishes quality from resource claims.",
+      "scope_or_issue": "Classification/AUC are not direct hallucination measurements. Mixed hours/minutes require conversion; the displayed second time ratio exceeds the stated up-to-seven-fold summary."
+    }
+  ],
+  "transferable_lesson": "Build a graph paper around the information relationship that retrieval must preserve. Make every abstract capability claim correspond to a defined evaluation, and check task labels and units across figures and tables.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant architecture/evaluation pp.4,7–10 read; Figures 1–3 and Tables 3–4 viewed. Retrieval complexity, graph alignment implementation and complete contamination controls not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0c3ce12ad831324fff8144c8025eb17b-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "RAG4GFM: Bridging Knowledge Gaps in Graph Foundation Models through Graph Retrieval Augmented Generation",
+  "source_kind": "official proceedings PDF"
+}

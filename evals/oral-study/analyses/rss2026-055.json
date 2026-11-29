@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-055",
+  "title": "GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation",
+  "pdf_sha256": "109524a50dabe13159bba050c98bc930d68631f563f0a746ad3230e0c32a8e91",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract first establishes hierarchy and a spatial interface as improvements over flat control, then presents human video as optional supervision for novel variants.",
+  "introduction_argument": "The Introduction identifies expensive teleoperation, proposes phase-boundary end-effector goals, and deliberately separates two benefits: better robot-only learning and additional transfer through human demonstrations.",
+  "decisive_connection": "The shared goal representation connects embodiments while preserving robot-specific low-level action supervision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which training data affect which component?",
+      "visual_design": "Robot demonstrations feed both policy levels; a dashed optional human branch enters only the goal predictor. A separate rollout strip alternates plan and act.",
+      "text_relationship": "The caption states the supervision split that the Introduction later turns into two distinct contributions.",
+      "scope_or_issue": "The rollout illustrates transfer, rather than isolating its cause quantitatively."
+    },
+    {
+      "id": "7",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does a 3D goal become usable by an image policy?",
+      "visual_design": "A three-stage strip moves from gripper geometry to projected keypoints and a dense colored distance field.",
+      "text_relationship": "The caption names the conversion; the preceding method text explains camera projection, three non-collinear points, normalization, and separate image encoding.",
+      "scope_or_issue": "The image explains spatial conditioning; it is not evidence that heatmaps outperform every alternative."
+    }
+  ],
+  "transferable_lesson": "Keep the primary mechanism and optional data benefit distinct in prose, then depict the exact interface that makes their combination possible.",
+  "limits": "Calibrated RGB-D cameras, recognizable hand poses, similar grasp types, and human subgoal annotation constrain transfer. Figures 2 and 6 were caption-only; later qualitative results were not viewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "6"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p055.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p055.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p055.pdf",
+  "inventory_title": "GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation",
+  "source_kind": "official proceedings PDF"
+}

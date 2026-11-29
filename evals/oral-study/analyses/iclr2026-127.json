@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-127",
+  "title": "On the Generalization Capacities of MLLMs for Spatial Intelligence",
+  "pdf_sha256": "6472b25f431953b165d5487e9a579b92945eab1f85f59d58260f92fc8e689aca",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract starts with RGB spatial models, identifies missing camera information, introduces conditioning, augmentation and geometric priors, and ends on generalization. Its strong necessity language outruns the specific evidence: better robustness under selected camera shifts is not proof that every spatial task requires explicit intrinsics.",
+  "introduction_argument": "The introduction has a strong geometric line from image projection to focal-depth ambiguity and therefore camera-conditioned tokens. Augmentation then addresses limited camera diversity, while pretrained geometry supplies priors. Repeated three-part contributions and broad claims about true spatial intelligence dilute that clear line. The size-depth ambiguity written in the same equation also survives known intrinsics without size or other scene information.",
+  "decisive_connection": "Identical image scale can arise from different focal lengths and depths, so a metric prediction requires additional information or priors; conditioning on camera rays addresses one ambiguity but does not uniquely recover all 3D structure.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why can the image fail to identify a metric location?",
+      "visual_design": "Two projection configurations connect cameras, equal-sized animals and image planes with labeled focal lengths.",
+      "text_relationship": "Provides a concrete counterexample for the opening equation before presenting the method.",
+      "scope_or_issue": "An indistinguishability example limits unique recovery; it does not prove universal failure of learned statistical priors or qualitative spatial reasoning."
+    },
+    {
+      "id": "Figure 4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Where does camera information enter the visual representation?",
+      "visual_design": "An expanded encoder adds ray, appearance and geometric-prior embeddings before language processing; frozen and trainable symbols mark components.",
+      "text_relationship": "Maps each proposed source of geometric information to an actual data path.",
+      "scope_or_issue": "The body uses an MMDE estimator when intrinsics are unknown. RGB-only sensor input does not mean no additional geometry computation or priors."
+    },
+    {
+      "id": "Figure 6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does performance remain stable as image geometry changes?",
+      "visual_design": "Three rescaling sweeps compare detection and grounding, including an estimated-intrinsics curve.",
+      "text_relationship": "Tests the failure mode that motivated the opening, closing the problem-to-evaluation loop.",
+      "scope_or_issue": "Rescale-and-crop/pad tests are a controlled proxy for camera shift. Estimated-intrinsics performance falls at extremes; results do not establish universal camera invariance."
+    }
+  ],
+  "transferable_lesson": "Use a minimal geometric counterexample, show the information that resolves its specific ambiguity, then perturb that same factor experimentally. Keep necessity claims narrower than the illustration.",
+  "limits": "Full Abstract/Introduction pages1–2, analysis3–5 and method/evaluation6–8 read; Figures1,4,6 viewed. Figure5 was visible on the inspected method page but not separately analyzed. General spatial tables contain non-improvements, including VSI average, so no all-task superiority claim is adopted. Full appendix not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2603.06704v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "On the Generalization Capacities of MLLMs for Spatial Intelligence",
+  "source_kind": "author version; accepted final text not verified"
+}

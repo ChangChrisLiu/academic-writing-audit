@@ -1,0 +1,67 @@
+{
+  "id": "corl2026-018",
+  "title": "PACE: Temporal-Role Tactile Conditioning for Chunk-Based Insertion Policies",
+  "pdf_sha256": "13c506b9291ac87f0158a15f092e999fdb619ccc2286e1a701ede3d4ce2d1696",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Seven content sentences plus a resource sentence connect contact ambiguity to a single fusion pathway, introduce three temporal roles, and report insertion success. The final sentence lists ablations, signatures and generality together; ending at the best scoped result would make the logical close clearer.",
+  "introduction_argument": "Introduction pp.2–3 narrows visual occlusion through action-chunk coherence to distinct contact states and events. A human analogy makes the distinction intuitive, then Phase/Event/Pred answer it. Four repeated contribution statements lengthen the opening; the real hinge is when the same signal should influence action generation.",
+  "decisive_connection": "Slow contact state, abrupt changes and future consequences have different temporal roles. That motivates separate generation conditioning, same-query residual correction and training-only prediction, rather than simply a larger tactile encoder.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why give one tactile stream different jobs?",
+      "visual_design": "Human analogy, three role boxes and a collision-retreat-insertion sequence.",
+      "text_relationship": "Connects the temporal distinction to a recognizable failure/recovery pattern.",
+      "scope_or_issue": "Analogy motivates design, not evidence of human-equivalent mechanism."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "When does each pathway act?",
+      "visual_design": "Shared tactile bus branches to encoder modulation, training-only prediction and corrected chunk prefix.",
+      "text_relationship": "Makes the proposed information routing explicit.",
+      "scope_or_issue": "Event uses the latest window at the same policy query; not an independently faster asynchronous controller. Future tactile targets are training supervision, not leakage at inference."
+    },
+    {
+      "id": "Tables1–2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do the temporal pathways improve insertion?",
+      "visual_design": "Task-specific counted trials and component removals.",
+      "text_relationship": "Tests success gains and incremental contributions.",
+      "scope_or_issue": "136/150 full-system successes; ablations support useful components, not uniquely identifiable semantic roles. RDP comparison covers only two tasks."
+    },
+    {
+      "id": "4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do pathway outputs have different temporal signatures?",
+      "visual_design": "Aligned force, modulation-PC2 and baseline-relative residual traces with event labels.",
+      "text_relationship": "Provides an interpretable bridge from architecture to observed behavior.",
+      "scope_or_issue": "Arbitrary-unit projected activations differ from physical force. One trace plus rollout associations supports alignment, not causal proof; effective units matter for aggregate statistics."
+    },
+    {
+      "id": "Tables3–4",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the organization extend beyond one input or backbone?",
+      "visual_design": "Separate signal-source and Diffusion Policy comparisons.",
+      "text_relationship": "Tests transfer of the design idea beyond its default ACT/tactile configuration.",
+      "scope_or_issue": "Only Key and2-pin tasks; vision-only DP versus DP+PACE jointly adds tactile access and routing, so does not isolate routing alone."
+    }
+  ],
+  "transferable_lesson": "Organize a method story by the distinct decisions made from a shared input. Label training-only branches and actual update timing, and pair attractive mechanistic traces with ablations and appropriately scoped aggregate evidence.",
+  "limits": "October2026 v1 with CoRL footer. Complete abstract p.1/Introduction pp.2–3 and methods/results pp.4–9 read; Figures1,2,4 and Tables1–4 inspected. Main comparisons share force-feedback demonstrations; feedback-source intervention is separate. No full appendix or statistical recomputation.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2610.16308",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "PACE: Temporal-Role Tactile Conditioning for Chunk-Based Insertion Policies",
+  "source_kind": "author version; accepted final text not verified"
+}

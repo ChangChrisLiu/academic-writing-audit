@@ -1,0 +1,81 @@
+{
+  "id": "rss2026-143",
+  "title": "ReSteer: Quantifying and Refining the Steerability of Multitask Robot Policies",
+  "pdf_sha256": "18f549e83f238df7e24dd71be256ea9bed9e6c48b0ae96926ed614eeb1954051",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A concrete mid-execution instruction failure motivates steerability measurement, a data-overlap diagnosis, a behavioral proxy, targeted transition generation and self-refinement, followed by simulation and interactive-robot results.",
+  "introduction_argument": "The introduction separates nominal multitask competence from responsiveness at intermediate states. Independent demonstrations can make language redundant once execution starts. Conditional action–language dependence motivates selecting weak states, adding cross-task transitions, then reinforcing successful switched rollouts.",
+  "decisive_connection": "The proposed fix follows the diagnosis: instruction-contrasting actions at shared states provide supervision missing from independent single-task trajectories.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What fails even when both individual tasks are learned?",
+      "visual_design": "One kitchen photo overlays diverging orange and blue paths tied to original and revised instruction bubbles.",
+      "text_relationship": "The introduction names the same teabag example before explaining why fixed-instruction evaluations miss it.",
+      "scope_or_issue": "The arrows illustrate the desired intervention, not measured trajectories or a success statistic."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does the diagnosis become a data-generation procedure?",
+      "visual_design": "Four aligned robot scenes show dependence-based sampling, a transition bridge, success-filtered refinement, and broader responsive regions.",
+      "text_relationship": "The caption separates three components; methods explain stage-compatible endpoints and actual rollout collection.",
+      "scope_or_issue": "The first panel labels both orange and blue as high CMI; the last correctly labels orange low. Figure 4 on the same page is conceptual set geometry."
+    }
+  ],
+  "transferable_lesson": "Use the same counterfactual state across the failure example, proposed supervision, and evaluation so that responsiveness is distinguishable from ordinary task competence.",
+  "limits": "CMI is a proxy/necessary-condition argument, not sufficient task success. The implementation uses stage labels and interpolation despite the general arbitrary-state formulation; sampled states and task pairs delimit empirical coverage.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p143.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p143.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p143.pdf",
+  "inventory_title": "ReSteer: Quantifying and Refining the Steerability of Multitask Robot Policies",
+  "source_kind": "official proceedings PDF"
+}

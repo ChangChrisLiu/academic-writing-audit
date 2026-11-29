@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-135",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract challenges a loss-based sparsity frontier by separating memorization and reasoning outcomes. Active compute and tokens per total parameter explain divergent trends, which persist under the tested post-training and inference extensions.",
+  "introduction_argument": "The Introduction first limits the portability of scaling laws, then introduces sparsity as an additional architectural choice. Measuring training loss, task loss, and accuracy separately exposes where parameter growth stops helping. GRPO and self-consistency test whether later computation removes that pretraining tradeoff.",
+  "decisive_connection": "Increasing expert count at fixed width and active experts changes capacity while approximately retaining active compute. The fixed 125B-token corpus makes tokens-per-parameter another view of this capacity sweep. The observed optimum near twenty is therefore conditional on the corpus and architecture, not an independently established universal token allocation law.",
+  "figures": [
+    {
+      "id": "Figures 1–2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Where does better training loss cease to predict improvement?",
+      "visual_design": "Matched task panels contrast monotone training/knowledge curves with turning mathematical-loss curves.",
+      "text_relationship": "Makes the central proxy-versus-capability gap visible before explaining sparsity.",
+      "scope_or_issue": "Answer-token cross-entropy and generated-answer accuracy are different endpoints."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How does the preferred density change with compute?",
+      "visual_design": "Density sweeps encode active size by color; marked turning points and auxiliary GRPO/self-consistency plots expose persistent tradeoffs.",
+      "text_relationship": "Supports compute-dependent optima and the limited recovery claim.",
+      "scope_or_issue": "Compute is matched within active-size curves, not across colors; later-compute tests cover specific settings."
+    }
+  ],
+  "transferable_lesson": "Evaluate an architectural scaling decision against the intended capability, showing the intermediate loss relationship rather than assuming it.",
+  "limits": "Complete opening and main text through page 9 read. Figures 3–4 and 7–8 body/captions only; appendices unread. Memorization/reasoning labels group benchmarks, not isolated cognitive mechanisms.",
+  "title": "Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks",
+  "pdf_sha256": "4e70ccc8b5f57f76a176b83e0dac2c2a330e6d72ee1c202f9f7069b082e99e3a",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2508.18672v3",
+    "author_version_url": "https://arxiv.org/abs/2508.18672v3",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2508.18672v3",
+  "inventory_title": "Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks",
+  "source_kind": "author version; accepted final text not verified"
+}

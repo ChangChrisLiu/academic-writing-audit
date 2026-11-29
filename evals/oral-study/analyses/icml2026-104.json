@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-104",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract frames efficient erasure as a conflict between removing concepts and retaining generation quality, diagnoses geometric interference, and proposes closed-form orthogonal editing with a multi-concept subspace objective.",
+  "introduction_argument": "After separating inference interventions, training, and direct editing, the Introduction narrows the gap to unconstrained weight changes. A controlled geometric experiment motivates rotating directions together while retaining magnitudes and relative angles.",
+  "decisive_connection": "Shared orthogonal transformations preserve column norms and inner products exactly. That invariant motivates the Procrustes solution and preservation terms, but does not itself guarantee semantic retention; the latter requires the image and classifier evaluations.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can target changes coexist with preserved non-target images?",
+      "visual_design": "Before/after image strips cover style, object, and celebrity edits beside additive-versus-multiplicative weight diagrams.",
+      "text_relationship": "It combines the practical promise and proposed parameterization in one entry point.",
+      "scope_or_issue": "Selected images and the runtime label do not establish comprehensive erasure or attack resistance."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which geometric changes affect semantics and image quality?",
+      "visual_design": "Three sphere diagrams identify preserved properties above corresponding generated image groups.",
+      "text_relationship": "Magnitude scaling retains cats; independent rotations degrade images; a shared rotation changes their semantics.",
+      "scope_or_issue": "This toy comparison motivates the design rather than proving a universal semantic mechanism."
+    }
+  ],
+  "transferable_lesson": "Connect a controlled intervention to an explicit mathematical invariant, then evaluate the downstream behavior separately.",
+  "limits": "Figures 3–4 were caption-read only. Main evaluations use detector and similarity proxies. Orthogonal edits can also be written additively; the meaningful distinction is the constraint, not multiplication alone.",
+  "title": "Orthogonal Concept Erasure for Diffusion Models",
+  "pdf_sha256": "9f50c2110edde20f7d1b3151c04485b57ad504fadf5e4e7741d055bd450cf528",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sun26ax/sun26ax.pdf",
+  "inventory_title": "Orthogonal Concept Erasure for Diffusion Models",
+  "source_kind": "official proceedings PDF"
+}

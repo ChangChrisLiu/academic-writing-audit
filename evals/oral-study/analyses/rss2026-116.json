@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-116",
+  "title": "Robots That Know What to Ask: Recovering Misaligned Rewards through Targeted Explanations",
+  "pdf_sha256": "032d30fc240d6458854983489f849b938511ff9b2f22b52af194a797681c7212",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies incomplete feature supervision, proposes variance-based diagnosis and targeted explanation-guided demonstrations, then evaluates reward recovery in simulation and physical teaching.",
+  "introduction_argument": "The introduction’s cup-carrying example distinguishes genuine indifference from neglected preferences. Variability can flag ambiguity but cannot resolve its meaning, so the robot asks the human to attend explicitly to uncertain features before relearning.",
+  "decisive_connection": "The explanation is both a communication device and information about which objectives the new demonstrations were intended to express.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does missing attention become misaligned behavior, and how is it repaired?",
+      "visual_design": "Feature-weight thought bubbles connect an initial failure to three colored stages: diagnosis, targeted querying, and weighted learning.",
+      "text_relationship": "The introduction supplies the ambiguity; Section IV explains reference variance distributions and feature-specific demonstration treatment.",
+      "scope_or_issue": "High variance is a calibrated statistical cue, not direct access to human intent."
+    },
+    {
+      "id": "5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Is improvement due to explanation alone or the learning interpretation it permits?",
+      "visual_design": "Paired weighted/unweighted distributions, participant points, and hatched ablations share a zero-improvement reference.",
+      "text_relationship": "The caption defines weighting availability; Section VI.B explicitly reports nonsignificant condition differences when all demonstrations are weighted.",
+      "scope_or_issue": "The human study supplies correct feature diagnoses, isolating communication from detector accuracy."
+    }
+  ],
+  "transferable_lesson": "Include the ablation that qualifies the headline result, then explain how the qualified mechanism still answers the original research question.",
+  "limits": "Twelve participants teach predefined objectives. Simulation-calibrated feature variability and relevance filtering constrain diagnosis. The reported human benefit combines targeted explanations with justified weighting; it does not establish an explanation-only reward advantage.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4"
+    ],
+    "body_pages_consulted": [
+      4,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p116.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p116.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p116.pdf",
+  "inventory_title": "Robots That Know What to Ask: Recovering Misaligned Rewards through Targeted Explanations",
+  "source_kind": "official proceedings PDF"
+}

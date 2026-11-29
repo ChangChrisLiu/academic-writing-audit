@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-034",
+  "title": "Energy-GS: Image Energy-guided Pose Alignment Gaussian Splatting with redesigned pose gradient flow",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Accurate poses are difficult; NeRF-style joint optimization transfers poorly to Gaussian splatting without extra cues. Two diagnosed obstacles motivate stable primitive updates and progressive image-energy alignment, followed by synthetic/real evaluation and prospective SLAM relevance.",
+  "introduction_argument": "The introduction moves from imperfect pose acquisition through prior joint optimizers' extra dependencies to an RGB-only objective. Changing primitive participation destabilizes pose gradients, while missing sampling control prevents NeRF's coarse-to-fine strategy. Each challenge receives a corresponding intervention.",
+  "decisive_connection": "Removing extra sensing constraints is tied to changing the optimization itself: stabilize which primitives influence pose, then simplify and progressively restore the image target.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Are both scene appearance and camera estimates improved?",
+      "visual_design": "Three scene rows pair renderings with pose plots across methods, ending in ground-truth images and initial-pose references.",
+      "text_relationship": "The teaser exposes the two outputs named by the abstract rather than relying on image quality alone.",
+      "scope_or_issue": "Selected qualitative examples do not quantify pose accuracy or general success."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do the two interventions enter one optimization?",
+      "visual_design": "Initialization and primitive-update branches meet rendering; an opposite image-energy branch supplies progressively detailed photometric targets.",
+      "text_relationship": "The overview maps directly to gradient-flow and energy-control subsections.",
+      "scope_or_issue": "Stage-specific fixed positions and densification require body clarification; imperfect initial poses remain inputs."
+    }
+  ],
+  "transferable_lesson": "Pair each diagnosed failure with a visible intervention, and show both outputs when the claim is joint optimization.",
+  "limits": "Complete abstract/Introduction and overview/gradient-flow body read. Figures 3–7 captions or caption starts only, not visual inspection. SLAM remains an application prospect here.",
+  "pdf_sha256": "77d3b0e2989dc4d1a6b66fa9cf9758ebdec665db72efe2dc92e05d4a77862adf",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_Energy-GS_Image_Energy-guided_Pose_Alignment_Gaussian_Splatting_with_redesigned_pose_CVPR_2026_paper.pdf",
+  "inventory_title": "Energy-GS: Image Energy-guided Pose Alignment Gaussian Splatting with redesigned pose gradient flow",
+  "source_kind": "official proceedings PDF"
+}

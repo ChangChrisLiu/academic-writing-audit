@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-125",
+  "title": "Non-Convex Federated Optimization under Cost-Aware Client Selection",
+  "pdf_sha256": "3b91bd23c55fc4b4240189d9fbd71032f28197b0a9fe816736772f491744a0d2",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies a mismatch between client-selection strategies and common communication metrics, introduces a cost model, then gives its algorithm and estimator refinements. The final estimator inventory obscures the main comparative result; the technical dependence matters more than naming each component.",
+  "introduction_argument": "The introduction narrows from federated learning to communication constraints and the inadequacy of counting all rounds equally. SARAH and SAGA provide a concrete tension: exploiting similarity can require expensive synchronization, while easier partial participation has weaker known bounds. The cost model makes that tradeoff comparable. Five contribution bullets partly repeat the abstract and could be replaced by the dependency from model to estimator to bound.",
+  "decisive_connection": "One communication round is not a common unit when algorithms require different client access; comparison becomes meaningful only after specifying the cost of each access strategy.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What information moves in one round, and what counts as local work?",
+      "visual_design": "A server-to-client-to-server diagram highlights selected clients, preserves inactive states, and expands a local oracle loop below.",
+      "text_relationship": "Operationalizes the information-based model used to define communication and local complexity.",
+      "scope_or_issue": "The model does not constrain transmitted bytes, memory or arithmetic cost. The diagram is a protocol definition, not a measured system-speed result."
+    },
+    {
+      "id": "Table 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do the guarantees compare under explicit costs and assumptions?",
+      "visual_design": "Parallel columns report communication complexity, assumptions, local complexity and estimator family.",
+      "text_relationship": "Makes the central comparison inspectable instead of relying on the best-known claim alone.",
+      "scope_or_issue": "Big-O bounds concern specified problem classes, not a universal wall-clock ranking. Unknown local bounds remain unknown, not zero."
+    }
+  ],
+  "transferable_lesson": "A useful opening can expose a faulty comparison unit before proposing a better algorithm. A protocol diagram and a conditional-bound table then answer different necessary questions.",
+  "limits": "Full Abstract/Introduction pages1–2 and model3–4, estimator9–10 read; Figure1 and Table1 visually inspected. The SAGA implementation uses initial full synchronizations; avoiding periodic synchronization does not mean never synchronizing. Approximate initialization has a separate error-dependent bound. Full proofs and deployment performance unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2512.05327v1",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Non-Convex Federated Optimization under Cost-Aware Client Selection",
+  "source_kind": "author version; accepted final text not verified"
+}

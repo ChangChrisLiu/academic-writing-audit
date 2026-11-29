@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-089",
+  "title": "RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models",
+  "pdf_sha256": "e8a6291bb5cf77d9c7e9f3cfb47e41bd37685cc43b8f3c22c7c3d8516ed3cfa3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from fragmented VLA reinforcement learning to a common interface, resource scheduling, and empirical training throughput and task performance.",
+  "introduction_argument": "The Introduction argues that embodied RL differs from language-model training because simulation, rendering, inference, and optimization compete for hardware while repeatedly depending on one another. A reusable platform needs both compatible interfaces and efficient scheduling.",
+  "decisive_connection": "Standardization enables comparisons, while pipelining addresses the specific idle-time bottleneck created by model–environment interaction.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does the framework contribute beyond another trained policy?",
+      "visual_design": "Separate bands show supported components, GPU allocation modes with throughput plots, and benchmark performance.",
+      "text_relationship": "The caption distinguishes single multitask models from six task-specific RoboTwin models.",
+      "scope_or_issue": "Infrastructure speed and task success are different outcomes with different comparison conditions."
+    },
+    {
+      "id": "7",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does the proposed schedule reduce waiting?",
+      "visual_design": "Colored GPU timelines interleave two simulator partitions with generation, then reuse all devices for training.",
+      "text_relationship": "The numbered body explanation follows observations and actions through the alternating sub-simulators.",
+      "scope_or_issue": "The nearby prose incorrectly refers to Figure 6 for the pipelined illustration; Figure 7 is the matching visual."
+    }
+  ],
+  "transferable_lesson": "Use a resource timeline to make a systems bottleneck concrete, then keep throughput evidence separate from downstream policy quality.",
+  "limits": "Figures 5 and 6 were also viewed for scheduling contrast. Figures 3, 4, and 8 were caption-only. Reported speedups concern tested configurations; no claim of universal hardware efficiency or physical-robot validation is inferred.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7",
+      "5",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "5",
+    "6"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p089.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p089.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p089.pdf",
+  "inventory_title": "RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models",
+  "source_kind": "official proceedings PDF"
+}

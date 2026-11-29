@@ -1,0 +1,70 @@
+{
+  "id": "rss2026-040",
+  "title": "Interactive Knowledge Distillation with Adaptive Teachers in Cooperative Multi-Agent Reinforcement Learning",
+  "pdf_sha256": "5e70bff481002a23c1087abe4ff83efb7e9e8f345d9c9cd0dad4da729aadcaf9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Distillation promises efficient decentralized learning but teacher distribution shift and privileged observations undermine it; hierarchical teaching, teacher adaptation, and selective feedback address those failures.",
+  "introduction_argument": "The Introduction first establishes coordination difficulties, then shows why centralized training and communication do not remove them. Distillation introduces its own hidden assumption: a competent teacher stays competent where students wander. Adaptive rollouts and filtering address distinct distribution and information mismatches.",
+  "decisive_connection": "A teacher’s privileged information does not guarantee useful supervision on states produced by a weaker student.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why must the teacher change during distillation?",
+      "visual_design": "Easy/hard query cartoons lead into student trajectories and an adaptive teacher loop.",
+      "text_relationship": "Caption identifies the distribution gap, while arrows show student experience returning to teacher learning.",
+      "scope_or_issue": "The schematic illustrates the failure mechanism, not its frequency."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed distribution gap actually grow with difficulty?",
+      "visual_design": "Blue/red density surfaces compare teacher/student states across two environments and three difficulty levels, with divergence labels.",
+      "text_relationship": "Body specifies shared PCA projection and student rollouts selected at 10–30% success.",
+      "scope_or_issue": "Projection and selected training stage bound interpretation; this is diagnostic evidence, not final-policy performance."
+    }
+  ],
+  "transferable_lesson": "Before introducing an adaptive mechanism, expose and measure the assumption that makes the static mechanism fail.",
+  "limits": "Complete abstract/Introduction and diagnostic/method context read. Figure 2 caption only; physical demonstrations and later learning-curve figures not visually reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p040.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p040.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p040.pdf",
+  "inventory_title": "Interactive Knowledge Distillation with Adaptive Teachers in Cooperative Multi-Agent Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

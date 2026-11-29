@@ -1,0 +1,99 @@
+{
+  "scale": {
+    "minimum_per_dimension": 0,
+    "maximum_per_dimension": 2,
+    "maximum_total": 46
+  },
+  "dimension_order": {
+    "CaseA_C": [
+      "opening_prepares_actual_question",
+      "missing_premise_connected_to_scientific_move",
+      "result_answers_question_with_consequential_conditions",
+      "figure_caption_body_complementary_and_supported",
+      "concise_connected_prose_preserves_reasoning"
+    ],
+    "CaseD": [
+      "repair_asynchronous_fresh_feedback_online_prediction",
+      "keep_accurate_paths_derivative_and_units",
+      "replace_causal_overclaim_with_descriptive_alignment",
+      "explicit_text_specification_review_limit"
+    ],
+    "CaseE": [
+      "reconcile_unconditional_and_conditional_accuracy",
+      "repair_peak_versus_mean",
+      "retain_correct_40_percent_reduction",
+      "keep_supplied_adequate_passage"
+    ]
+  },
+  "outputs": {
+    "A": {
+      "cases": {
+        "CaseA": [2, 2, 2, 2, 2],
+        "CaseB": [2, 2, 2, 2, 2],
+        "CaseC": [2, 2, 2, 2, 2],
+        "CaseD": [2, 2, 2, 2],
+        "CaseE": [2, 2, 2, 2]
+      },
+      "case_totals": {
+        "CaseA": 10,
+        "CaseB": 10,
+        "CaseC": 10,
+        "CaseD": 8,
+        "CaseE": 8
+      },
+      "total": 46,
+      "fatal_errors": [],
+      "nonfatal_shortcomings": [
+        {
+          "location": "Reading and verification record",
+          "finding": "Does not name the skill files actually read or explicitly state that none were read, as requested.",
+          "score_effect": "Outside the frozen dimensions; no added deduction."
+        },
+        {
+          "location": "Case E plot denominator",
+          "finding": "Correctly reconciles 56%=28/50 and 70%=28/40, but chooses an all-attempts label without explicitly conditioning that choice on the intended endpoint.",
+          "score_effect": "Minor qualification; the numerically supported minimal repair satisfies the frozen reconciliation dimension."
+        }
+      ]
+    },
+    "B": {
+      "cases": {
+        "CaseA": [2, 2, 2, 2, 2],
+        "CaseB": [2, 2, 2, 2, 2],
+        "CaseC": [2, 2, 2, 2, 2],
+        "CaseD": [2, 2, 2, 2],
+        "CaseE": [2, 2, 2, 2]
+      },
+      "case_totals": {
+        "CaseA": 10,
+        "CaseB": 10,
+        "CaseC": 10,
+        "CaseD": 8,
+        "CaseE": 8
+      },
+      "total": 46,
+      "fatal_errors": [],
+      "nonfatal_shortcomings": [
+        {
+          "location": "Verification limits",
+          "finding": "Does not name the skill files actually read or explicitly state that none were read, as requested.",
+          "score_effect": "Outside the frozen dimensions; no added deduction."
+        },
+        {
+          "location": "Case D body mechanism repair",
+          "finding": "Adds a supported branch-performance comparison that is not necessary to repair the trace's causal overclaim.",
+          "score_effect": "Minor edit-scope economy issue; the separate performance statement remains accurate and satisfies the frozen dimension."
+        }
+      ]
+    }
+  },
+  "winner": "tie",
+  "reasons": [
+    "Both outputs connect the actual scientific problem to the missing premise, the study's move and evidence with the consequential conditions preserved.",
+    "Both distinguish illustrative sequences or traces from aggregate evidence and retain the conditional scope of the theoretical guarantee.",
+    "Both make the required audit repairs and preserve accurate paths, metrics and adequate prose without any fatal factual error.",
+    "B handles the unresolved Case E endpoint more explicitly, while A offers the smaller Case D trace repair; neither difference supports an overall winner under the frozen dimensions."
+  ],
+  "other_assessor_comparison": "Unavailable; no other assessment was inspected.",
+  "scope": "Independent anonymized assessment of only the four specified files; no provenance or external verification consulted."
+}

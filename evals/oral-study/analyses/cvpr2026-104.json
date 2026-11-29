@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-104",
+  "title": "S$^2$AM3D: Scale-controllable Part Segmentation of 3D Point Clouds",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. Related Work on page 2."
+  },
+  "abstract_progression": "Scarce native annotations and inconsistent lifted 2D masks motivate joint supervision; encoder, scale decoder and curated data lead to robustness and controllability claims.",
+  "introduction_argument": "The argument first explains why 2D transfer alone cannot repair occlusion errors, then separates global consistency from local granularity. These needs justify contrastive 3D refinement and an explicit continuous scale prompt, with data curation enabling supervision.",
+  "decisive_connection": "The same point can refer to different nested parts; conditioning on scale turns ambiguous annotation granularity into a user-controlled input.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why combine paradigms?",
+      "visual_design": "Colored object partitions contrast native, lifted and hybrid outputs beside an mIoU-versus-training-size scatter.",
+      "text_relationship": "Pairs the proposed failure diagnosis with a data-efficiency claim.",
+      "scope_or_issue": "Cross-method points also change architecture and supervision; size alone is not isolated."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does 3D refinement change usable features?",
+      "visual_design": "Ring and cup feature colors feed paired decoded masks with and without refinement.",
+      "text_relationship": "Makes the encoder ablation's mechanism interpretable.",
+      "scope_or_issue": "Selected features and masks complement aggregate ablations."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What does scale control mean?",
+      "visual_design": "Fixed red prompt points accompany growing snowman and robot masks along a scale arrow.",
+      "text_relationship": "Shows the interaction promised by the title.",
+      "scope_or_issue": "Discrete examples illustrate, but do not prove, continuous or monotonic behavior."
+    }
+  ],
+  "transferable_lesson": "Use an interaction sequence to define controllability beyond accuracy gains.",
+  "limits": "Figures 2–5 caption/text only; encoder and ablation passages read. Scale-provided and scale-absent scores are distinct settings. Curated annotations and training size do not establish universal semantic part correctness.",
+  "pdf_sha256": "2c35116ba17c4239231b1d7c654de39a5d8cf0302eb98549ebb59376fad07884",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Su_S2AM3D_Scale-controllable_Part_Segmentation_of_3D_Point_Clouds_CVPR_2026_paper.pdf",
+  "inventory_title": "S$^2$AM3D: Scale-controllable Part Segmentation of 3D Point Clouds",
+  "source_kind": "official proceedings PDF"
+}

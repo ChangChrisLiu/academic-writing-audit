@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-135",
+  "title": "VGGT-Segmentor: Geometry-Enhanced Cross-View Segmentation",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "Cross-view segmentation difficulty leads to a specific diagnosis: VGGT projections drift while object attention remains useful. A union segmentation head converts that residual capacity into masks; correspondence-free pretraining and supervised benchmark gains complete the argument.",
+  "introduction_argument": "The opening defines same-instance matching and its source-mask query. Ego/exo viewpoint differences explain why ordinary correspondence fails. Semantic-only alternatives motivate geometry, but VGGT's remaining projection failure prevents treating geometry as sufficient. Three head stages and augmented-image training respond to this narrower gap.",
+  "decisive_connection": "The useful representation and unreliable readout belong to the same backbone. Keeping geometry features while replacing direct projection with learned mask reasoning makes the architectural intervention intelligible.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What fails, and what survives?",
+      "visual_design": "Two direction-specific rows align source images, misplaced target points, and target attention maps; red and blue arrows distinguish failure from retained alignment.",
+      "text_relationship": "The Introduction uses this contrast to motivate object-level decoding.",
+      "scope_or_issue": "Selected attention maps illustrate approximate localization, not universal instance consistency."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does the head exploit imperfect geometry?",
+      "visual_design": "Colored source/target tokens and point embeddings feed grouped fusion and bidirectional-attention stages, ending in mask-token dot products.",
+      "text_relationship": "Symbols correspond to equations for mask injection, point prompts, and target decoding.",
+      "scope_or_issue": "The depicted repeated attention layers are not the separate iterative mask-refinement procedure described afterward."
+    }
+  ],
+  "transferable_lesson": "A diagnostic figure becomes persuasive when the method explicitly preserves the surviving capability and repairs the demonstrated failure.",
+  "limits": "Figures 3–4 were caption-only. Method and result checks distinguish supervised scores from lower correspondence-free results. Self-supervision uses SAM pseudo-masks and pretrained VGGT; synthetic augmentations replace paired annotations, not all supervision.",
+  "pdf_sha256": "2ddcff011fafceeab0302f8ff49a8c0f3236ad912b169b7f5279c58be6896da1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_VGGT-Segmentor_Geometry-Enhanced_Cross-View_Segmentation_CVPR_2026_paper.pdf",
+  "inventory_title": "VGGT-Segmentor: Geometry-Enhanced Cross-View Segmentation",
+  "source_kind": "official proceedings PDF"
+}

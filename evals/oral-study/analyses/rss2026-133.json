@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-133",
+  "title": "Seeing Danger Before Moving: Learning Environment-Centric Risk for Safe Robot Navigation",
+  "pdf_sha256": "8e6248847a345fdd91c8064a7dbc474510d18510795129143a8196cba4690622",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Infrastructure sensing extends hazard visibility beyond the robot. Multimodal observations become a persistent Bayesian risk belief, then a navigation cost intended to reduce exposure.",
+  "introduction_argument": "The Introduction identifies two separate shortcomings: onboard sensing discovers hazards late, and instantaneous risk fluctuates. External perception addresses anticipation; latent-state filtering addresses temporal stability before conventional planning.",
+  "decisive_connection": "The proposed mechanism depends on separating noisy evidence from persistent belief, making the filtering plot central rather than decorative.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Where is risk perceived and how does it affect navigation?",
+      "visual_design": "Camera and sensor branches merge into a temporal encoder, then feed belief, costmap, planner, and rover execution.",
+      "text_relationship": "The caption assigns hazard perception to infrastructure; method text defines grid projection and Bayesian updates.",
+      "scope_or_issue": "The diagram shows negative log belief, whereas Equation 13 uses negative log one-minus-belief."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does filtering stabilize risk without missing hazard onset?",
+      "visual_design": "An onset comparison sits above path-specific risk curves with warning and unsafe thresholds.",
+      "text_relationship": "The caption claims filtered tracking; the body reports reduced error with increased delay.",
+      "scope_or_issue": "The visible purple filtered line in panel a stays near zero across the risk step, contradicting the claimed tracking."
+    }
+  ],
+  "transferable_lesson": "When a figure carries the causal claim, compare its visible trace and formula directly with the accompanying explanation.",
+  "limits": "Calibrated infrastructure, synchronization, and coverage are assumed; dynamic obstacles are excluded. The selected filtering panel cannot visually substantiate its caption as rendered, although separate tabulated results claim improvement.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "3"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p133.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p133.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p133.pdf",
+  "inventory_title": "Seeing Danger Before Moving: Learning Environment-Centric Risk for Safe Robot Navigation",
+  "source_kind": "official proceedings PDF"
+}

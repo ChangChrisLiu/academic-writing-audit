@@ -1,0 +1,49 @@
+{
+  "id": "iclr2026-070",
+  "title": "Half-order Fine-Tuning for Diffusion Model: A Recursive Likelihood Ratio Optimizer",
+  "pdf_sha256": "3d036d88b72c272d5d5c56e6d07548865da945a9930223b43e57a28e4e2dd0b8",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract moves from diffusion alignment to the cost/bias/variance difficulty and a recursive likelihood-ratio estimator. Theoretical properties follow, but generic experimental superiority and an additional prompting technique replace a concrete result-focused ending.",
+  "introduction_argument": "A recursive generative chain makes full differentiation costly. Truncation reduces memory but biases the gradient; reward-only estimation saves memory with high variance. A diagnostic training curve makes the first failure concrete, then local pathwise differentiation using existing noise motivates the proposed combination. The contribution list repeats these claims.",
+  "decisive_connection": "The method is justified by where gradient information is retained along the chain, rather than simply by combining two named approaches.",
+  "figures": [
+    {
+      "id": "Figures 2 and 3",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where is the estimation problem, and what failure motivates repair?",
+      "visual_design": "A recurrent diffusion sketch sits beside reward curves for different truncation lengths.",
+      "text_relationship": "The structural diagram locates the operation and the curves supply an observed failure before the proposal.",
+      "scope_or_issue": "This specific training failure does not establish that every truncated-gradient method collapses; reward decline alone is not direct measurement of estimator variance."
+    },
+    {
+      "id": "Figure 4",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which chain segments use which gradient operations?",
+      "visual_design": "A horizontal chain distinguishes forward, perturbation and differentiation arrows, with a local half-order segment and direct reward differentiation.",
+      "text_relationship": "Provides the operational meaning of the half-order label.",
+      "scope_or_issue": "The estimator also uses parameter perturbations outside the local segment; describing it only as borrowed inherent noise would omit part of the method."
+    },
+    {
+      "id": "Figure 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How do reward trajectories differ during training?",
+      "visual_design": "Matched method colours across aesthetic and preference-reward panels show early gains, plateaus and collapse.",
+      "text_relationship": "Returns to the instability raised in the introduction.",
+      "scope_or_issue": "The horizontal unit is training steps; equal steps alone do not establish equal samples, memory or wall time, and reward curves do not prove the variance theorem."
+    }
+  ],
+  "transferable_lesson": "Let the opening failure and final experiment concern the same operation. Explain a new term through its computational action, and avoid replacing a precise resource comparison with a generic efficiency claim.",
+  "limits": "Complete Abstract p1/Introduction pp2–3, relevant formulation/method/results pp4–7, and Figures2–5 inspected. No theorem proof verification or full resource accounting. The optimization is restricted to a selected estimator family and surrogate bound, which limits universal optimality wording.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2502.00639",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Half-order Fine-Tuning for Diffusion Model: A Recursive Likelihood Ratio Optimizer",
+  "source_kind": "author version; accepted final text not verified"
+}

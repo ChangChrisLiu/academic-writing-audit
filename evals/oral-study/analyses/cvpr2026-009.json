@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-009",
+  "title": "ARGUS: Defending Against Multimodal Indirect Prompt Injection via Steering Instruction-Following Behavior",
+  "pdf_sha256": "b4dc0de1a72692338fc3f30caac04d61a843624f0db7168351e57aeacd9782a7",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Works"
+  },
+  "abstract_progression": "Multimodal injection defeats text-oriented defenses; representation steering offers a hypothesis; discovered behavior directions reveal a utility cost; direction search and adaptive strength address it, with detection/filtering completing the defense.",
+  "introduction_argument": "Explains instruction/data confusion, then diagnoses three defense families. Harmfulness steering cannot address benign-looking hijacks, so the target becomes instruction provenance. Experiments identify controllable behavior and utility coupling; the method follows directly from those findings.",
+  "decisive_connection": "The relevant distinction is whose instruction is followed, not whether the instruction's content is intrinsically harmful.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Is behavior linearly distinguishable?",
+      "visual_design": "Three modality plots compare ordinary and orthogonal probes across layers.",
+      "text_relationship": "Supports a multidimensional behavioral subspace.",
+      "scope_or_issue": "Probe accuracy alone does not establish model awareness."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does steering work without losing utility?",
+      "visual_design": "Modality rows; user/attacker accuracy versus layer/strength; baseline and single-instruction references.",
+      "text_relationship": "Exposes the precise tradeoff motivating ARGUS.",
+      "scope_or_issue": "Dense 12-panel display; utility coupling is inferred."
+    },
+    {
+      "id": "3",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Where does each defense operate?",
+      "visual_design": "Colored early/middle/late layer links to detection, steering and filtering panels.",
+      "text_relationship": "Connects empirical layer findings to one-pass deployment.",
+      "scope_or_issue": "Conceptual direction drawing is not measured geometry."
+    }
+  ],
+  "transferable_lesson": "When an intervention works but creates a new cost, show both outcomes against explicit reference conditions before introducing the refinement.",
+  "limits": "All three main figures and result/ablation Table 1 viewed; appendix unread. Only single-user/single-injection settings tested. Near-zero attack metrics in this benchmark do not establish universal safety or independent utility-direction identification.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ARGUS_Defending_Against_Multimodal_Indirect_Prompt_Injection_via_Steering_Instruction-Following_CVPR_2026_paper.pdf",
+  "inventory_title": "ARGUS: Defending Against Multimodal Indirect Prompt Injection via Steering Instruction-Following Behavior",
+  "source_kind": "official proceedings PDF"
+}

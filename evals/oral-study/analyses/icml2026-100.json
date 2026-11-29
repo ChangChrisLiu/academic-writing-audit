@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-100",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Separates policy computation from parameters, gives existence results for expressivity and horizon generalization, and tests a minimal recurrent architecture across online/offline tasks.",
+  "introduction_argument": "Static networks conflate memory with deliberation. Complexity-theoretic policy classes make compute a separate resource; repeated shared computation supplies a practical analogue without requiring language pretraining or explicit world-model search.",
+  "decisive_connection": "Theoretical separations justify asking whether additional computation matters, while an interpolation recurrent unit varies internal steps at fixed parameter count. Longer-horizon held-out goals test the algorithmic-generalization hypothesis.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where can computation increase without increasing parameters?",
+      "visual_design": "A compact state-to-output diagram loops through one recurrent block with a cell-state feedback path.",
+      "text_relationship": "Locates the reusable computation between input projection and action/value heads.",
+      "scope_or_issue": "The figure needs equations to specify gating, initialization, and skip connections."
+    },
+    {
+      "id": "Figures 2–4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Do recurrent steps improve learning and longer-horizon evaluation?",
+      "visual_design": "Task-aligned learning curves separate recurrent-step scaling, continuous tasks, and horizon-generalization baselines.",
+      "text_relationship": "Shows benefits beyond parameter count and also their task dependence.",
+      "scope_or_issue": "More steps are not uniformly better; Figure 4 has six panels despite its five-task caption and mismatched Lightsout name."
+    }
+  ],
+  "transferable_lesson": "Separate resource axes experimentally and theoretically, then use a shifted evaluation distribution to test the proposed benefit.",
+  "limits": "Read main theory, architecture, and experiments through page 7; Figures 5–7 caption/body only. Theorems construct separating MDPs rather than guarantee learning generally. Curves compare separately trained compute levels, not free test-time scaling; environment-step efficiency is not wall-clock efficiency.",
+  "title": "On the Role of Computation in Reinforcement Learning",
+  "pdf_sha256": "f0073b73ca6542b51714e391c42a64e22a9f82974d4c76700e87ee71fc0dd8ca",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ghugare26a/ghugare26a.pdf",
+  "inventory_title": "On the Role of Computation in Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

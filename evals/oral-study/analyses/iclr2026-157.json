@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-157",
+  "title": "Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment",
+  "pdf_sha256": "6e102a1cc6f81721ccc05b67c45a06c94b024a14cacf3a28ec8665c5952db11e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links two questions about reasoning-based image quality assessment: what enables transfer and whether inference must retain the reasoning process. Compact text representations motivate contrastive transfer into a smaller scorer. The eight-sentence account has a clear discovery-to-design progression, but calling representation compression precisely the source of generalization is stronger than the inspected diagnostics establish.",
+  "introduction_argument": "Applications lead to supervised and reasoning-based IQA, then to unexplained transfer and deployment cost. A first question develops the textual-representation hypothesis; a second asks whether its useful mapping can be retained without an inference-time LLM. The two methods follow this shared premise, although lengthy step inventories and repeated claims weaken the narrative.",
+  "decisive_connection": "If useful quality representations can be transferred into the image encoder and scoring space, inference can retain scoring performance without generating the teacher’s reasoning text.",
+  "figures": [
+    {
+      "id": "Figures 3 and 4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What observations motivate the representation hypothesis?",
+      "visual_design": "An attention display separates visual/text token masses; paired t-SNE plots compare dataset overlap in two feature spaces.",
+      "text_relationship": "Provides interpretable diagnostics before the lightweight design.",
+      "scope_or_issue": "Attention and projected feature overlap are not causal identification or quantitative proof of domain invariance; fewer tokens alone do not establish preserved information."
+    },
+    {
+      "id": "Figure 5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What is learned offline and what remains during inference?",
+      "visual_design": "Four panels separate teacher, contrastive alignment, feature compression and final scorer; icons identify trained/frozen modules.",
+      "text_relationship": "Shows why the deployed model need not load the LLM.",
+      "scope_or_issue": "The caption explicitly identifies panel d as inference. Frozen parameters are distinct from whether a gradient passes through a module."
+    },
+    {
+      "id": "Figure 6 and Tables 4–5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Which resource reductions and component effects are measured?",
+      "visual_design": "Dual axes separate memory bars from inference-time curves across batch sizes; ablations report correlation metrics.",
+      "text_relationship": "Tests deployment efficiency and selected component contributions.",
+      "scope_or_issue": "At batch16 memory is 14.7% of the teacher while time is 3.4%; this contradicts the introduction’s claim of over95% reduction in both memory and time. Parameter, time and memory ratios must remain separate."
+    }
+  ],
+  "transferable_lesson": "A mechanistic hypothesis can organize the opening and motivate a practical simplification, but diagnostic figures need proportionate language and operational readback of every efficiency claim.",
+  "limits": "Complete Abstract/Introduction pp1–2 and analysis/method/results pp4,6,9 read; Figures3–6 and Tables4–5 inspected. Renderer emitted a font-collection warning, but selected key plots and labels were visible. No causal replication or accepted-final equivalence verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.11369v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "neurips2025-026",
+  "title": "Discovering Opinion Intervals from Conflicts in Signed Graphs",
+  "pdf_sha256": "51924bb494762b379809806d0d6d7a7a396dad3b3f2160b3b2c930b01e05817c",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Social disagreement motivates signed graphs and an interpretable interval question. A new optimization formulation receives hardness/approximation analysis, practical heuristics and a parliament case study. The result distinguishes expressivity from disjoint clustering.",
+  "introduction_argument": "Signed interactions lead to correlation clustering, whose hard partitions miss nontransitive agreement. Overlapping intervals supply the missing relation. Formal complexity, restricted approximation and scalable heuristics develop this representation, ending in empirical and interpretive use.",
+  "decisive_connection": "Two people can each agree with a third without agreeing with one another, which a partition cannot represent exactly.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What interpretable structure does the fitted model reveal?",
+      "visual_design": "Party-colored points and distribution shapes occupy overlapping interval bins along one axis.",
+      "text_relationship": "Shows the practical meaning of the proposed representation before formal results.",
+      "scope_or_issue": "Fine x-positions include affinity-based displacement and random jitter, not a direct continuous ideology estimate; appendix p.29 explicitly distinguishes visualization from algorithm output."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why are intervals strictly more expressive than partitions?",
+      "visual_design": "A three-node signed triangle is paired with three overlapping/disjoint horizontal intervals.",
+      "text_relationship": "Provides a minimal constructive explanation immediately after the objective.",
+      "scope_or_issue": "This example demonstrates representation capacity, not accuracy of social interpretation or empirical superiority."
+    }
+  ],
+  "transferable_lesson": "A minimal example can make a new representation necessary. Disclose display transformations so readers do not mistake visual spacing for estimated scientific quantities.",
+  "limits": "Complete abstract/introduction including related work/preliminaries pp.1–4; result text p.8 and figure-generation appendix p.29 read. Figures 1,2 viewed; full algorithms, proofs and remaining plots not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/fe4326696299485549b1896c4a1afe32-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Discovering Opinion Intervals from Conflicts in Signed Graphs",
+  "source_kind": "official proceedings PDF"
+}

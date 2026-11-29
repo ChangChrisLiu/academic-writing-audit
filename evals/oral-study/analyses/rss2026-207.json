@@ -1,0 +1,80 @@
+{
+  "id": "rss2026-207",
+  "title": "TAIL-Safe: Task-Agnostic Safety Monitoring for Imitation Learning Policies",
+  "pdf_sha256": "11456015f33b5f0fe8637cb2815b408614ea0acd7dd868d123e8724a6ae0de55",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Imitation failures motivate an empirical safe region learned from perturbed digital-twin rollouts. Three task-success criteria feed a long-term Q-function whose gradients drive recovery.",
+  "introduction_argument": "The introduction organizes the problem as identifying failure types, locating failure-prone states, and avoiding them. Missing dynamics and risky failure collection motivate learned scores and simulated perturbations, while explicitly limiting assurance to represented conditions.",
+  "decisive_connection": "A useful monitor must supply corrective directions, not merely classify failure. Energy shaping complements reach-avoid targets so the learned score can guide action modification.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Where do safety labels and recovery decisions originate?",
+      "visual_design": "A digital-twin construction path joins safe/unsafe rollouts, learned networks, and robot sequences aligned with signed Q traces.",
+      "text_relationship": "The introduction’s what/where/how structure becomes a training-to-deployment chain.",
+      "scope_or_issue": "The diagram’s robot-dynamics box should be read with the body’s kinematic-twin and contact-fidelity qualifications."
+    },
+    {
+      "id": "8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What changes when recovery activates?",
+      "visual_design": "A shared starting view branches into two photo sequences and Q traces, contrasting persistent negative values with a brief corrected excursion.",
+      "text_relationship": "Section V-C identifies the threshold crossing; Section IV-C specifies projected gradient ascent.",
+      "scope_or_issue": "One paired example illustrates intervention timing; Table I carries task-level evidence, not this trace."
+    }
+  ],
+  "transferable_lesson": "Connect a decision signal to the moment it changes behavior, and put empirical scope beside safety language.",
+  "limits": "Assurance is empirical, not formal invariance. Two grasping tasks use bounded position/orientation perturbations; contact predictions remain optimistic, including reported real failures predicted successful by the twin. Figure 7 was also viewed. Supplementary proofs were not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "8",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "8"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "7"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p207.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p207.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p207.pdf",
+  "inventory_title": "TAIL-Safe: Task-Agnostic Safety Monitoring for Imitation Learning Policies",
+  "source_kind": "official proceedings PDF"
+}

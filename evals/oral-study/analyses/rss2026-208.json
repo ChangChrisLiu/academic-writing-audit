@@ -1,0 +1,84 @@
+{
+  "id": "rss2026-208",
+  "title": "TMRL: Diffusion Timestep-Modulated Pretraining Enables Exploration for Efficient Policy Finetuning",
+  "pdf_sha256": "7933576fb2ab67acbc2978396e3f8c6709b2e1a3e4eecc8a024f3e65b046bf60",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Narrow behavior-cloning distributions obstruct RL exploration. Noising context during pretraining creates adjustable action coverage; downstream RL learns when to widen conditioning.",
+  "introduction_argument": "The introduction shifts attention from the RL optimizer to its initialization. Random action noise sacrifices coherence, whereas aliasing nearby contexts can reuse demonstrated action sequences. A learned noise level then balances broad exploration with precise execution.",
+  "decisive_connection": "The same conditioning-strength variable links the pretraining mechanism, downstream steering interface, and observed changes within a completed rollout.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can weakening observations improve adaptation?",
+      "visual_design": "Observed and corrupted scenes sit above distributions that overlap increasingly; borrowed reach/place behaviors produce the downstream task.",
+      "text_relationship": "The caption explains conditional-to-marginal interpolation and why nearby contexts merge first.",
+      "scope_or_issue": "Distribution dots are a conceptual mechanism, not measured coverage statistics."
+    },
+    {
+      "id": "13",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the policy use adjustable conditioning during execution?",
+      "visual_design": "Four robot frames annotate decreasing context-noise timesteps while approaching and placing the object.",
+      "text_relationship": "Section VI-E explains stronger early noise to escape the wrong-object bias, then sharper conditioning for familiar placement.",
+      "scope_or_issue": "A converged rollout supports this interpretation locally; it does not establish a universal monotonic schedule."
+    }
+  ],
+  "transferable_lesson": "Make a proposed control variable visible in an execution example, so readers can connect an abstract tradeoff to task phases.",
+  "limits": "Broadening behavior can introduce unsafe actions, as the discussion acknowledges. Real-world comparisons cover three tasks against DSRL; Figure 10 uses episodes, not wall-clock time. Figures 10–12 were also viewed; the under-one-hour claim is not inferred from those axes.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "13",
+      "10",
+      "11",
+      "12"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "13"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      9
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "10",
+    "11",
+    "12"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p208.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p208.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p208.pdf",
+  "inventory_title": "TMRL: Diffusion Timestep-Modulated Pretraining Enables Exploration for Efficient Policy Finetuning",
+  "source_kind": "official proceedings PDF"
+}

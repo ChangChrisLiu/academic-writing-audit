@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-040",
+  "title": "Fine-grained Image Aesthetic Assessment: Learning Discriminative Scores from Relative Ranks",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 ends contributions; Related Work begins page 3 after Figure 2"
+  },
+  "abstract_progression": "Choosing among similar photos motivates fine-grained assessment; absolute-score benchmarks miss subtle distinctions. A ranked-series dataset with refinement/calibration supports a three-part model preserving fine distinctions while retaining coarse assessment.",
+  "introduction_argument": "Applications establish the real decision unit as a photo series. Dataset history leads to semantic interference and subtle variation as specific obstacles. Collection and rank calibration establish supervision, then three modules translate relative rankings into discriminative scores.",
+  "decisive_connection": "The evaluation unit changes from independent images to within-series preferences. The method combines absolute-score grounding with relative-order constraints rather than assuming a globally good scorer must resolve nearby alternatives.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does fine-grained assessment differ from familiar aesthetic scoring?",
+      "visual_design": "Distinct individually scored images contrast with near-duplicate natural/generated/cropped series; highlighted model choices accompany a multi-metric performance radar.",
+      "text_relationship": "The introduction cites the radar for preserving both coarse and fine capabilities while examples define the task.",
+      "scope_or_issue": "Radar axes mix correlations and ranking measures; polygon area is not a unified performance quantity."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do relative differences affect tokens, representations, and scores?",
+      "visual_design": "A shared top-level pipeline expands into matched panels for selective patch detail, comparative language alignment, and ranking-constrained regression.",
+      "text_relationship": "The panels explain the three named modules from the abstract and introduction.",
+      "scope_or_issue": "Low patch similarity operationalizes salient difference; it does not independently prove aesthetic importance."
+    }
+  ],
+  "transferable_lesson": "Start from the user's actual comparison, then align annotation structure, method, and evaluation to that unit.",
+  "limits": "Full abstract/Introduction and architecture/tokenization body read. Figures 2–3 and 5 caption starts only. Filtered ambiguous preferences narrow the benchmark; subjective ranks are not universal aesthetic truth.",
+  "pdf_sha256": "4e2c53155132f310b44134059d6491278598335cbe701e1200d47ecb8853da6f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Fine-grained_Image_Aesthetic_Assessment_Learning_Discriminative_Scores_from_Relative_Ranks_CVPR_2026_paper.pdf",
+  "inventory_title": "Fine-grained Image Aesthetic Assessment: Learning Discriminative Scores from Relative Ranks",
+  "source_kind": "official proceedings PDF"
+}

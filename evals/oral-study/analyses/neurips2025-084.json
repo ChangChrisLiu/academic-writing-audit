@@ -1,0 +1,59 @@
+{
+  "id": "neurips2025-084",
+  "title": "Why Diffusion Models Don’t Memorize:  The Role of Implicit Dynamical Regularization in Training",
+  "pdf_sha256": "048e8660f7ca899a100b1a4afce56c7a34018d462b598074e3b535e937ae024f",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "A memorization puzzle leads to training dynamics, two distinct timescales and a dataset-size-dependent generalization window. Nine sentences contain a coherent conditional result but finish by restating evidence sources. The title is broader than the explicit finding that long training can still produce memorization.",
+  "introduction_argument": "Diffusion modeling narrows to why an empirical score that can memorize nevertheless generalizes in practice. Existing architectural/optimization explanations motivate studying finite training time. The introduction previews the regime diagram and mechanism, then connects empirical U-Nets to tractable random-feature theory. Related-work bullets and extensive setup make the opening long.",
+  "decisive_connection": "Learning useful population structure and learning training-sample detail can occur on different timescales; early stopping is effective only while those timescales remain separated.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can a model capable of memorization initially generalize?",
+      "visual_design": "A training-time cartoon pairs quality/memorization curves with a dataset-size/capacity phase diagram.",
+      "text_relationship": "Expresses the central conditional story before formal analysis.",
+      "scope_or_issue": "Explicitly qualitative; its boundaries are not themselves measured universal thresholds."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Are quality and memorization separate empirical outcomes?",
+      "visual_design": "FID and memorization curves, rescaled-time insets, train/test loss and nearest-neighbor examples are coordinated.",
+      "text_relationship": "Tests the two-timescale account and gives visual meaning to memorization.",
+      "scope_or_issue": "Lower FID can coexist with more memorization. Uncertainty uses test sets/noise/bootstrap, not necessarily independent training seeds."
+    },
+    {
+      "id": "Figure 3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does capacity change the available generalization window?",
+      "visual_design": "Original and rescaled learning curves lead to an empirical phase boundary.",
+      "text_relationship": "Connects scaling observations back to the opening diagram.",
+      "scope_or_issue": "Width, parameter count and training updates are distinct; finite runs estimate rather than observe infinite-time behavior."
+    },
+    {
+      "id": "Figures 4–5",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What mechanism produces separated timescales in the tractable model?",
+      "visual_design": "Random-feature architecture and spectral bulks accompany score error, loss curves and regime heatmaps.",
+      "text_relationship": "Links the theoretical spectrum to observed dynamics.",
+      "scope_or_issue": "Fixed-noise random-feature analysis is a controlled abstraction of the U-Net setting, not proof for all diffusion models."
+    }
+  ],
+  "transferable_lesson": "Use an opening schematic to state a conditional prediction, then return with measured curves and a tractable explanation. Keep quality, originality, training time and model capacity distinct; a caveat that defines the regime advances the story.",
+  "limits": "Complete abstract/introduction including related work and setup pp.1–4, relevant experiments/theory pp.5–9 read; Figures 1–5 viewed. Supplementary derivations, full-batch controls and asymptotic limits not independently validated.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ceb7f3cc876a6dcb15130a645b5a4507-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Why Diffusion Models Don’t Memorize:  The Role of Implicit Dynamical Regularization in Training",
+  "source_kind": "official proceedings PDF"
+}

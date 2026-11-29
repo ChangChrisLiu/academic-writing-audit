@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-073",
+  "title": "High-dimensional Analysis of Synthetic Data Selection",
+  "pdf_sha256": "a761ed6a502fb93e01181e1d921a3f6123c80a2c962220a51f9851578928521a",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Mixed usefulness of synthetic data motivates a specific question about which distribution properties affect test error. A high-dimensional linear analysis separates covariance from mean shift, proposes covariance matching under conditions, and ends with empirical selection performance across practical models.",
+  "introduction_argument": "The introduction contrasts the promise of abundant synthetic data with mixed downstream evidence, then states a concrete selection problem with real training data, synthetic augmentation and an independent target test distribution. A tractable single-class regression model supplies the analytic setting. Theory motivates a selection rule whose practical usefulness is tested separately in classification.",
+  "decisive_connection": "The central claim concerns adding synthetic data to sufficient real data, not training only on synthetic data; that distinction changes whether mean shift affects the theoretical error.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which distribution changes affect the predicted risk?",
+      "visual_design": "Three panels separately vary mean alignment, synthetic sample count and covariance scale; theoretical lines and empirical points share colours.",
+      "text_relationship": "Directly visualizes the independent variables in the theoretical question and checks finite simulations against the derived prediction.",
+      "scope_or_issue": "The Gaussian controlled setting and adequate real-data contribution constrain the conclusion; it is not a universal irrelevance of mean shift."
+    },
+    {
+      "id": "Tables 1 and 2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does the theory-inspired selection rule help practical classifiers?",
+      "visual_design": "The same selection rows and training-paradigm columns repeat for two generator pools, with means and standard deviations.",
+      "text_relationship": "Separates the practical transfer test from the formal linear-model result.",
+      "scope_or_issue": "The real-data reference exceeds the proposed method; an upper-reference row is not a filtering baseline. Overlapping deviations do not establish significant pairwise superiority."
+    }
+  ],
+  "transferable_lesson": "State the operational data mixture before the surprising result. Use one experiment to test the theorem’s variables and another to test whether the resulting heuristic transfers beyond its assumptions.",
+  "limits": "Complete Abstract/Introduction pp1–2, relevant assumptions/theory pp3–5,7 and practical evaluation pp8–9, Figure1/Tables1–2 inspected. Matching optimality is conditional; the overparameterized result uses isotropic target covariance. Classification transfer does not extend the proof to arbitrary nonlinear models. No full proof or appendix audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.08123",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "High-dimensional Analysis of Synthetic Data Selection",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-201",
+  "title": "Long-Context Robot Imitation Learning by Focusing on Key History Frames",
+  "pdf_sha256": "85d9ae4d4e71cb0e8aefb766c6b38b63ccf4152bb0c335c53d5f3ba4d3ff0d7f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from tasks needing memory to spurious history correlations, diagnoses limited coverage, and proposes semantic keyframes with real/simulated evaluation.",
+  "introduction_argument": "The Introduction explains why more temporal input can hurt: near-expert demonstrations poorly cover histories induced by mistakes. Selecting task-relevant events contracts the input space while retaining progress information.",
+  "decisive_connection": "The method changes the representation of history to address the diagnosed coverage problem.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why can a small history outperform the full sequence?",
+      "visual_design": "A trajectory crossing dataset-support regions feeds contrasting policy inputs, followed by average-success bars.",
+      "text_relationship": "The opening explains the schematic’s distribution-shift argument; Table I provides the underlying real-task averages.",
+      "scope_or_issue": "The highlighted 70% is relative improvement, not a seventy-point gain."
+    },
+    {
+      "id": "5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed representation retain state information under rollout shift?",
+      "visual_design": "Paired expert/rollout bars use identical colors across three methods and annotate degradation ratios.",
+      "text_relationship": "The caption names the two simulated tasks; surrounding analysis links the diagnostic to keyframe compression.",
+      "scope_or_issue": "This probes task-state decodability, not a direct measure of complete history coverage."
+    }
+  ],
+  "transferable_lesson": "Include an intermediate diagnostic that tests the proposed explanation, rather than relying only on final success rates.",
+  "limits": "Task-specific event definitions and a VLM remain necessary. Queries incur three-to-five-second latency, partly modeled during training. False positives and unseen failure histories still cause errors. Some extracted plot labels are corrupted; the selected rendered figures were read directly.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "5"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "5"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p201.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p201.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p201.pdf",
+  "inventory_title": "Long-Context Robot Imitation Learning by Focusing on Key History Frames",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "icml2026-110",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract contrasts pretrained VLAs with small scratch-trained policies, identifies effective replay, attributes benefits to pretraining, and distinguishes lost performance from recoverable task knowledge.",
+  "introduction_argument": "A stability–plasticity problem established for small models may change with pretrained representations. Three empirical questions organize the paper: replay effectiveness, initialization's role, and recovery after degradation.",
+  "decisive_connection": "Matched-architecture initialization comparisons strengthen the pretraining interpretation; component swaps and relearning probe different explanations of forgetting. Replay remains essential, and recovery uses the full original task dataset.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Do earlier skills survive later training?",
+      "visual_design": "Two model rows contain triangular task-by-checkpoint success heatmaps.",
+      "text_relationship": "Persistent dark columns show retention with replay.",
+      "scope_or_issue": "LIBERO-10 remains visibly weaker; models differ beyond pretraining."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What changes with initialization and replay size?",
+      "visual_design": "Per-task trajectories accompany aggregate forgetting curves.",
+      "text_relationship": "Success trajectories expose low-forgetting but weak-learning cases.",
+      "scope_or_issue": "Ten stored transitions still permit severe forgetting."
+    },
+    {
+      "id": "Figures 6–7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Which component changes impair old tasks?",
+      "visual_design": "Colored component swaps precede grouped success bars.",
+      "text_relationship": "Backbone replacement produces larger drops.",
+      "scope_or_issue": "Compatibility changes need not imply erased information."
+    },
+    {
+      "id": "Figure 8",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Can degraded skills return quickly?",
+      "visual_design": "Normalized success curves compare relearning with initial training.",
+      "text_relationship": "Pi0 recovers earlier, supporting retained useful structure.",
+      "scope_or_issue": "Recovery evidence is behavioral, not direct representation measurement."
+    }
+  ],
+  "transferable_lesson": "Separate retention, new-task learning, and recovery rather than treating one forgetting score as the mechanism.",
+  "limits": "Figures 2 and 5 were caption/body-read only. Fixed task order and shared embodiment limit generalization; real-robot evidence is a three-task single-run pilot.",
+  "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+  "pdf_sha256": "aa319e6f87a6e351e7dacc63d2a1a5850bdde99f7f9d2f356c274fa9b3a39ecc",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26bu/liu26bu.pdf",
+  "inventory_title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+  "source_kind": "official proceedings PDF"
+}

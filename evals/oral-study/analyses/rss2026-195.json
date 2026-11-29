@@ -1,0 +1,74 @@
+{
+  "id": "rss2026-195",
+  "title": "Latent Diffeomorphic Co-Design of End-Effectors for Deformable and Fragile Object Manipulation",
+  "pdf_sha256": "36ada91cf6f32839d17d47720f5a30c05674ca5ec21bcadedea8c1fb7bd933a3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract connects fragile-object contact difficulty to joint morphology/control optimization, a compact shape space, stress-aware search, and point-cloud policy transfer.",
+  "introduction_argument": "The Introduction identifies the opportunity lost when bespoke hardware uses simple control or sophisticated control assumes fixed fingers. Co-design is motivated through contact geometry and force distribution, then specialized to fragile objects.",
+  "decisive_connection": "Optimizing contact geometry can compensate for limitations of a practical controller.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why change the fingers as well as their motion?",
+      "visual_design": "An evolving simulated finger sequence leads into hardware photographs and intact/broken jelly insets.",
+      "text_relationship": "The caption translates co-design into preserved object integrity, matching the opening motivation.",
+      "scope_or_issue": "The illustrative damage contrast does not establish a uniform advantage across tasks."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What geometry and behavior transferred to hardware?",
+      "visual_design": "Four fabricated designs precede two three-frame grasping/pushing strips.",
+      "text_relationship": "The body explains concave contact surfaces and point-cloud distillation; adjacent Table V supplies trial counts.",
+      "scope_or_issue": "Caption mentions baseline rollouts, but both displayed strips are labeled ours."
+    }
+  ],
+  "transferable_lesson": "Show the geometric change that mediates the claimed behavior, then separate task success from damage evidence.",
+  "limits": "Hardware uses cylindrical dyed gelatin with nine grasp and twelve push trials per method. Damage counts tie the BO baseline; simulated scooping improves success while increasing stress. The controller uses optimized pre-contact poses and adaptive primitives, not globally optimal control.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p195.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p195.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p195.pdf",
+  "inventory_title": "Latent Diffeomorphic Co-Design of End-Effectors for Deformable and Fragile Object Manipulation",
+  "source_kind": "official proceedings PDF"
+}

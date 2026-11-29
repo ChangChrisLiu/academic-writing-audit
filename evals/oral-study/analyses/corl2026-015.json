@@ -1,0 +1,66 @@
+{
+  "id": "corl2026-015",
+  "title": "Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?",
+  "pdf_sha256": "696cf968a4d82ea5bf52955115297c8db8dde83c84b696a37030da7a15c71f5f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Eleven sentences move from dexterous assembly difficulty to play as preparation, then ask which preparation matters and report learning/transfer results. The play/perfect hook is memorable but repeated; the sharper result is that finger-based in-hand control, not merely moving a grasped object, transfers.",
+  "introduction_argument": "Introduction p.2 narrows expensive demonstrations and sparse assembly rewards through existing structural aids to a reusable play prior. It then identifies the actual research question, which properties of play aid precise assembly, and answers with a consistent in-hand manipulation finding. Method and study contributions follow naturally, though repeated lists can be shortened.",
+  "decisive_connection": "Free-space play supplies grasping and reorientation so sparse assembly learning can focus on final contact; finetuning and play-only comparisons test different halves of this argument.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does one prior support several assembly skills?",
+      "visual_design": "A shared policy fans into CAD goals and real execution sequences.",
+      "text_relationship": "Gives the transfer story a concrete physical endpoint.",
+      "scope_or_issue": "Separate task-specific finetuning remains necessary; shared initialization is not one unchanged policy."
+    },
+    {
+      "id": "4–5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does the prior improve learning and robustness?",
+      "visual_design": "Learning curves, grasp snapshots and force-perturbation curves.",
+      "text_relationship": "Connects training efficiency with a different learned grasp strategy.",
+      "scope_or_issue": "33x is downstream wall-clock comparison in the easy-grasp-fixture setting, excluding seven-day pretraining; not total-compute savings across every task."
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which preparation matters?",
+      "visual_design": "Four ablation panels share downstream success-versus-time axes.",
+      "text_relationship": "Turns an enumeration of design choices into tests of precise in-hand control.",
+      "scope_or_issue": "Averaged over four task stages and three seeds; keep that aggregation explicit."
+    },
+    {
+      "id": "7/Table1",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can play alone handle tight contact?",
+      "visual_design": "Clearance schematic, paired rollouts, separate simulation/real plots and counted trials.",
+      "text_relationship": "Shows why task finetuning is required and quantifies transfer.",
+      "scope_or_issue": "Clearance is hole-minus-peg dimension, not per-side gap. Conditional step rates and successful-trial times are distinct."
+    },
+    {
+      "id": "9–11",
+      "page": 15,
+      "visually_inspected": true,
+      "reader_question": "What limits transfer and complete assembly?",
+      "visual_design": "Pose-noise sensitivity, failure categories and two-step conditional counts.",
+      "text_relationship": "Connects tracking limitations to the full-task result.",
+      "scope_or_issue": "Beam overall12/20 differs from step2 12/16; screw overall5/10 is50%, not strictly over50%."
+    }
+  ],
+  "transferable_lesson": "An empirical study can organize several ablations around one discovered mechanism. Keep headline speedups and real-world success attached to their actual denominators and preparation costs.",
+  "limits": "October2026 v4 with CoRL footer. Complete abstract p.1/Introduction p.2; methods/results pp.4–8,15,20 read; selected figures pp.1,6–8,15 inspected. Real objects include scaled CAD parts and fixed fixtures, tracked with FoundationPose. No full appendix or causal-mechanism validation.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2606.26428",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?",
+  "source_kind": "author version; accepted final text not verified"
+}

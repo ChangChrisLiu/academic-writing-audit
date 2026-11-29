@@ -1,0 +1,39 @@
+{
+  "id": "neurips2025-015",
+  "title": "Advancing Expert Specialization for Better MoE",
+  "pdf_sha256": "9cdca9be931d178bcb0dfa7e9277469cb0f787747c3774a1f4b2ba404ead1f83",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sparse activation motivates MoE; post-training exposes a load-balance/specialization tension. Two losses target its interacting components, compatibility analysis precedes specialization and downstream outcomes. Enumerated objectives and promotional qualifiers are not a prose template.",
+  "introduction_argument": "Scaling cost leads to sparse experts and balancing. Narrower post-training distributions make overlap consequential. Expert similarity and routing uniformity form the proposed feedback mechanism; paired objectives and three outcome categories answer that mechanism.",
+  "decisive_connection": "The same aggregate balancing objective can coexist with differentiated token decisions; the paper must separate these levels rather than equate all uniformity with failure.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes in routing and expert behavior?",
+      "visual_design": "A dense montage combines score matrices, training curves, conceptual overlapping clusters and embedding projections.",
+      "text_relationship": "Introduces the two proposed effects before their losses are defined.",
+      "scope_or_issue": "Mixed schematic and measured elements need explicit provenance; small labels and overlapping arrows burden comparison."
+    },
+    {
+      "id": "Figures 2 and 3",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are balance and specialization simultaneously preserved/improved?",
+      "visual_design": "Three-dimensional separated trajectories compare losses, followed by aligned grouped bars for three behavior metrics.",
+      "text_relationship": "Tests the two objectives separately from downstream task accuracy.",
+      "scope_or_issue": "Depth separation makes similar trajectories harder to compare. Figure 2 small RMSE values do not explain introduction RMSE under 8.63; numerical scope should be reconciled."
+    }
+  ],
+  "transferable_lesson": "Organize paired mechanisms around a single tension and verify each with a distinct observable. Use aligned flat plots when the argument depends on similarity of curves.",
+  "limits": "Abstract/introduction complete; selected figures and associated results read. Gradient proofs, full experimental controls and appendix figures not audited. Table 1 inspected as extracted text only.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4598de7d243d528e38eb0c5d8155fb52-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Advancing Expert Specialization for Better MoE",
+  "source_kind": "official proceedings PDF"
+}

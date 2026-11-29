@@ -1,0 +1,55 @@
+{
+  "id": "iclr2026-002",
+  "title": "$PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2,
+      3
+    ],
+    "end": "Page 3, before Section 2 Related Work."
+  },
+  "abstract_progression": "Photorealism exposes unresolved physical fidelity. A hierarchical benchmark adds anti-physics instructions, human and automated scoring, twelve-model evaluation, and prompt-design analyses.",
+  "introduction_argument": "The opening asks whether realistic video implies physics understanding. Physical and deliberately impossible scenarios motivate broader coverage. Individually annotated prompts and standards enable evaluation, while an MLLM scorer addresses human cost. Aggregate failures justify further study.",
+  "decisive_connection": "Semantic adherence and physical standards are separate binary tests whose conjunction defines success. Anti-physics prompts instead probe deliberate deviation; performance differences alone cannot establish an internal understanding of physics.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How is coverage constructed?",
+      "visual_design": "A hierarchy pyramid sits beside colored category/subcategory cards, separating fundamental, composite, and anti-physics groups.",
+      "text_relationship": "The body explains scenario selection and three prompt variants behind the taxonomy.",
+      "scope_or_issue": "Enumerated categories establish designed coverage, not physical completeness."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What constitutes a failed video?",
+      "visual_design": "Football and apple frame strips align object/action checks with explicit physical criteria; circles and trajectories localize failures.",
+      "text_relationship": "The examples operationalize semantic and physical scoring.",
+      "scope_or_issue": "Criteria are stipulated annotations; a purely vertical fall assumes negligible initial lateral motion."
+    },
+    {
+      "id": "6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does evaluator context change judgment?",
+      "visual_design": "Identical frame strips accompany paired prompted assessments with highlighted discrepancies.",
+      "text_relationship": "Examples motivate context-aware prompting, then ROC-AUC and false-positive checks evaluate it.",
+      "scope_or_issue": "A changed explanation alone does not establish a more accurate judgment."
+    }
+  ],
+  "transferable_lesson": "Show the operational failure criterion before interpreting a benchmark score as an underlying capability.",
+  "limits": "Figures 2–4 caption-only. Automated scoring samples eight frames. The Abstract inconsistently lists five open-source models, whereas the Introduction specifies seven plus five proprietary. Conference-marked arXiv v3 was not independently compared with accepted-final text.",
+  "pdf_sha256": "2166fe422219c0cca04249e16a6cebf8d956bbc9b49f7a1b5041c406a06cf76e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2507.13428v3",
+  "inventory_title": "$PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models",
+  "source_kind": "author version; accepted final text not verified"
+}

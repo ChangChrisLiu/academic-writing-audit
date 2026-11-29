@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-046",
+  "title": "GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Transparency entangles interface and background radiance. Explicit interface/transmission/reflection components, supported by decomposition cues and relighting-model priors, enable scene-scale reconstruction improvements.",
+  "introduction_argument": "The introduction articulates a concrete contradiction: revealing the background encourages glass Gaussians to disappear, while recovering glass geometry needs a stable interface. Object-centric masks and first-surface methods do not resolve the scene-scale problem. Decomposition, hybrid transport, and a synthetic benchmark follow from that ambiguity.",
+  "decisive_connection": "Separate opacity for geometric visibility from transparency governing radiance routing. This removes the need for one primitive population to simultaneously represent a surface and the content seen through it.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can the same reconstruction explain appearance and retain transparent geometry?",
+      "visual_design": "Two scene groups pair RGB, normals, and transparency with three component images and reconstructed meshes.",
+      "text_relationship": "The teaser exposes the interpretable outputs claimed in the introduction rather than showing only final renderings.",
+      "scope_or_issue": "Component identities rely on caption order; no paired ground truth establishes geometric accuracy here."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are separated components recombined and constrained?",
+      "visual_design": "Interface rasterization produces buffers that direct secondary transmission/reflection rays; component images join under photometric supervision, with frozen-model geometry guidance below.",
+      "text_relationship": "The body specifies transport equations and how depth/albedo cues bootstrap transparency.",
+      "scope_or_issue": "The physical model assumes optically thin transmission and simplified first-order interactions."
+    }
+  ],
+  "transferable_lesson": "State the conflicting demands placed on one representation, then show how decomposition assigns each demand to a distinct variable or path.",
+  "limits": "Complete abstract/Introduction and transport/optimization/limitations body read. Figures 3–8 captions or caption starts only; appendix uninspected. Nested transparency and multibounce effects remain outside the demonstrated model.",
+  "pdf_sha256": "3c4a551605249c9a9f7df7b692d65c9a3dd2c33a1b3012907edcd2c9192f5d69",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Na_GLINT_Modeling_Scene-Scale_Transparency_via_Gaussian_Radiance_Transport_CVPR_2026_paper.pdf",
+  "inventory_title": "GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport",
+  "source_kind": "official proceedings PDF"
+}

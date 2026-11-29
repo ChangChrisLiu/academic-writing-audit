@@ -1,0 +1,20 @@
+{
+  "id": "icml2026-168",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Biological exaptation supplies the opening analogy: ideas need time to acquire unforeseen uses. The abstract identifies benchmark dominance as a selection pressure, raises the stakes through alignment and safety questions with unsettled objectives, and proposes institutional protections for exploratory work.",
+  "introduction_argument": "The introduction first grants benchmarking its coordination and comparability benefits. It then changes the unit of analysis from individual scores to the research ecosystem that determines which ideas survive. The transition from capability tasks to socially negotiated success criteria motivates a sharper concern about prematurely fixing metrics. Subsequent sections develop community composition, research agendas, and evaluation limits before proposing plural review criteria, protected exploration, and revisable selection rules.",
+  "decisive_connection": "Uncompetitive ideas cannot acquire later value if selection eliminates them first. Historical examples illustrate this persistence mechanism, but cannot identify the counterfactual discoveries actually lost to benchmarking. The alternative-views section acknowledges that limitation and proposes time-limited support with retrospective tracking.",
+  "figures": [],
+  "transferable_lesson": "An argument can acknowledge an institution's demonstrated benefits before locating a different question for which those benefits do not establish adequacy. Concrete objections sharpen the proposal's accountability conditions.",
+  "limits": "Complete opening and main argument through page 9 read; actual pages 1 and 6 inspected. No numbered figures or empirical result plots appear. Page 5 was rendered but not viewed. Historical sources were not independently verified; the proposed exploration portfolio is not experimentally validated, and the sharp capability-versus-normative distinction remains an argumentative premise.",
+  "title": "Position: There are futures that benchmark-driven AI cannot see",
+  "pdf_sha256": "01b15d8b8190e8a30a49337e030120ab48157ece225b0c5dcfa6bf117d3659d5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lotfi26a/lotfi26a.pdf",
+  "inventory_title": "Position: There are futures that benchmark-driven AI cannot see",
+  "source_kind": "official proceedings PDF"
+}

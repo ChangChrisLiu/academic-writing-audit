@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-024",
+  "title": "Deep Compositional Phase Diffusion for Long Motion Sequence Generation",
+  "pdf_sha256": "bbc6b20cbedd88a6a333100609b4967980a8f36e98f73c2c0dd4eeafb9dd9084",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Single-semantic success leaves cross-segment dynamics discontinuous. Phase-space diffusion combines semantic and neighboring-motion information, followed by qualitative effectiveness and an inbetweening extension. Acronym density and component naming burden the short argument.",
+  "introduction_argument": "Motion generation narrows to composing multiple instructions. Pose blending can ignore intrinsic dynamics, motivating joint phase-based denoising rather than only smoothing boundaries. A shared latent space supports semantic guidance and adjacent-phase coordination, then longer sequences and constrained inbetweening.",
+  "decisive_connection": "Smooth boundary poses are insufficient if the adjoining segments have incompatible motion dynamics.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What forms of controllable sequence can the framework generate?",
+      "visual_design": "Time-colored pose trails show composition, fixed input segments and a longer instruction sequence.",
+      "text_relationship": "Establishes tasks before the abstract.",
+      "scope_or_issue": "Static poses illustrate capabilities but cannot establish temporal smoothness or frequencies of failures."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are neighboring phases coordinated?",
+      "visual_design": "Three color-matched segment streams exchange dashed phase signals before decoding and blending.",
+      "text_relationship": "Connects semantic and transition modules to the actual denoising schedule.",
+      "scope_or_issue": "Motion time and diffusion-step time are distinct; propagation arrows and previous-step conditioning need careful reading."
+    },
+    {
+      "id": "Figure 5 and Table 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do transition examples agree with aggregate metrics?",
+      "visual_design": "Aligned pose sequences highlight failures above semantic/transition/overall metric columns.",
+      "text_relationship": "Pairs qualitative dynamics with region-specific evaluation.",
+      "scope_or_issue": "Caption attributes poor realism to low FID although the table defines lower FID as better. Panel annotations and caption also differ on which baseline shows foot sliding."
+    }
+  ],
+  "transferable_lesson": "Explain the missing dynamic relation before listing modules. Pair temporal examples with suitable quantitative evidence and verify caption metric direction and panel identity.",
+  "limits": "Complete abstract spanning pp.1–2 and Introduction p.2; selected method/result pages and Figures 1,3,5 viewed. Videos, long-sequence scaling and other visuals not inspected.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e4130450106ffcaf202c928c6c91ceb3-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Deep Compositional Phase Diffusion for Long Motion Sequence Generation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-100",
+  "title": "Realizing Robotic Swimming with Unified Fluid-Robot Multiphysics",
+  "pdf_sha256": "724f246db0626499b2017cc38f48f4c80cd104d599680adc2e92cbc173dd123e",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract begins with fish-like agility, traces it to coupled fluid/body dynamics, presents one variational formulation plus differentiable simulation, and ends with optimized gaits validated on hardware.",
+  "introduction_argument": "The introduction narrows general multiphysics needs to underwater locomotion, where hardware progress has outpaced useful simulation. It makes interface coupling the methodological hinge, then connects joint derivation, discretization, weak boundary constraints, and gradients to two physical swimming tests.",
+  "decisive_connection": "Accurate coupled dynamics must preserve the interactions that generate propulsion; otherwise optimizing an apparently plausible simulated gait cannot support transfer.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does the simulator predict the maneuver realized by hardware?",
+      "visual_design": "Time-aligned rows compare hardware, unified simulation, and a particle baseline with consistent spatial framing.",
+      "text_relationship": "The caption fixes the same control trajectory; Section V-C reports turning success while acknowledging travel-distance undershoot.",
+      "scope_or_issue": "The comparison exposes qualitative dynamics differences, not perfect trajectory agreement."
+    },
+    {
+      "id": "3",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does fluid-robot coupling enter the mathematics?",
+      "visual_design": "A joint least-action box branches into fluid and manipulator equations, with shared purple coupling terms and reciprocal arrows.",
+      "text_relationship": "The introduction identifies no-slip constraints and direct action discretization as the reason to formulate the systems together.",
+      "scope_or_issue": "The diagram summarizes derivation structure; equations and experiments carry accuracy claims."
+    }
+  ],
+  "transferable_lesson": "Use an early matched physical/simulated sequence to make the consequence of a mathematical modeling choice visible.",
+  "limits": "Figure 2 was additionally inspected. Demonstrated gaits are open-loop in a bounded swimming setup; the paper acknowledges unmodeled effects and computational difficulty extending to three dimensions.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p100.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p100.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p100.pdf",
+  "inventory_title": "Realizing Robotic Swimming with Unified Fluid-Robot Multiphysics",
+  "source_kind": "official proceedings PDF"
+}

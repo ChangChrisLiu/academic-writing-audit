@@ -1,0 +1,77 @@
+{
+  "id": "iclr2026-190",
+  "title": "The Art of Scaling Reinforcement Learning Compute for LLMs",
+  "pdf_sha256": "ddb5eb8f43fa3b3dbb0f7fa14cdf16eb170cee919c0713c7e38aabfa7647c441",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Positions unpredictable RL scaling as a methodological gap, introduces saturating compute-performance fits, separates ceilings from efficiency, and presents ScaleRL with extended-run validation.",
+  "introduction_argument": "The introduction argues that small-budget algorithm rankings cannot establish large-budget promise. It introduces an explicit bounded reward model before deriving three empirical lessons, then presents the recipe as a combination supported by ablation rather than a new isolated loss.",
+  "decisive_connection": "The principal figure distinguishes fitted observations from later measurements, while the schematic explains which curve parameters answer the paper’s separate questions about efficiency and attainable reward.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Did the extrapolation predict performance outside its fitted compute range?",
+      "visual_design": "Stars and crosses separate early and extended observations, with solid/dashed fits; a second panel reports downstream AIME performance.",
+      "text_relationship": "The caption specifies fitting horizons and models, and the introduction cites this as validation of prediction.",
+      "scope_or_issue": "Validation predictions concern iid prompts; downstream trends are not equivalent fitted scaling guarantees."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "What does a change in the fitted curve mean?",
+      "visual_design": "A labeled sigmoid marks baseline, midpoint, slope, and asymptote, alongside observed and extended points.",
+      "text_relationship": "The setup links these quantities to held-out reward measurements and the staged experimental design.",
+      "scope_or_issue": "An illustrative parameter interpretation does not establish universal functional form."
+    }
+  ],
+  "transferable_lesson": "For prediction claims, visually distinguish data used for fitting from observations reserved to test extrapolation.",
+  "limits": "Fits exclude the earliest regime, assume fixed model/data, and apply to stable recipes. Scaling here includes repeated training epochs. Figures 2 and 7 were caption/text only. October 2025 author names use shortened/expanded variants; final accepted equivalence remains unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=FMjeC9Msws",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.13786v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.13786v1",
+  "author_version_updated": "2025-10-15T17:43:03Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "7"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.13786v1",
+  "inventory_title": "The Art of Scaling Reinforcement Learning Compute for LLMs",
+  "source_kind": "author version; accepted final text not verified"
+}

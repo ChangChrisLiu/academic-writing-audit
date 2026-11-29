@@ -1,0 +1,75 @@
+{
+  "id": "rss2026-104",
+  "title": "Bellman Value Decomposition for Task Logic in Safe Optimal Control",
+  "pdf_sha256": "cac09575fe0c32db5f4ecb2f6f55d08be1ed9947cb4c305e96ecac386018e68f",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies combined temporal goals and safety as a reward-design problem, proposes value decomposition, names the atomic Bellman equations, and moves from graph-based learning to heterogeneous robot demonstrations.",
+  "introduction_argument": "The combined introduction/related-work section contrasts accumulated reward with temporal extrema, then uses reachability’s dense values as the bridge. Comparisons with constrained, multi-objective, goal-conditioned, and temporal-logic RL clarify why preserving logical composition matters. A separate contributions section distinguishes algebra, decomposition, and learning implementation.",
+  "decisive_connection": "Complex task logic can organize learning through dependencies among value functions rather than through manually balanced reward sums.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does a logical specification become coordinated behavior?",
+      "visual_design": "A colored formula feeds a value graph, node-conditioned policies, and annotated hardware trajectories for two tasks.",
+      "text_relationship": "The opening argument uses the diagram to connect theoretical decomposition with practical learning and execution.",
+      "scope_or_issue": "Hardware images illustrate task realization, not an exact-value certificate."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "What changes between decomposition, training, and execution?",
+      "visual_design": "The same two-goal/wall example persists through a dependency graph, concurrent policy/value blocks, and a switching trajectory.",
+      "text_relationship": "Section VII explains bootstrapping child values during training and changing the active node when predicates become satisfied.",
+      "scope_or_issue": "Concurrent training is distinct from sequential execution; discounted learned values approximate the theoretical objects."
+    }
+  ],
+  "transferable_lesson": "Carry one simple task through mathematical transformation, learning, and execution so the reader can see what each representation contributes.",
+  "limits": "Introduction includes related work through page 2, followed by separately read contributions. The selected visuals do not establish exact neural-policy guarantees; recurrence and discounting require their stated theoretical conditions.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p104.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p104.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p104.pdf",
+  "inventory_title": "Bellman Value Decomposition for Task Logic in Safe Optimal Control",
+  "source_kind": "official proceedings PDF"
+}

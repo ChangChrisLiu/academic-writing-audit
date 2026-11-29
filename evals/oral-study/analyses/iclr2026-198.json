@@ -1,0 +1,79 @@
+{
+  "id": "iclr2026-198",
+  "title": "To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models",
+  "pdf_sha256": "2246a5039d26ccfc65f4e80e2fc8a1cc10216efdd1020dc451a88ef9961c5ff5",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Begins with SSM efficiency, proves a bounded-memory obstruction for growing output-support tasks, then shows how interactive tools and task-specific trajectories enable length generalization, supported by arithmetic, reasoning, and coding experiments.",
+  "introduction_argument": "The introduction turns the architecture’s selling point into a tension: fixed internal memory makes long generation cheap but limits recoverable information. Interactive external memory changes the computational system. The claim therefore concerns architecture plus tools plus appropriate training data, with single-turn access as an explicit negative comparison.",
+  "decisive_connection": "The coding figure contrasts interaction structures under a common task, while the arithmetic figure exposes the memory operations that make extrapolation possible.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Does repeated tool interaction change the architecture comparison?",
+      "visual_design": "Three trajectory styles sit beside pass-rate curves and a vertical training-size boundary.",
+      "text_relationship": "The caption and coding section specify data collection, matched model sizes, and extrapolation evaluation.",
+      "scope_or_issue": "The coding task is a generated variable-passing bug, not an unrestricted repository benchmark."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How can fixed memory execute a much longer algorithm?",
+      "visual_design": "Color-coded pointer commands, observations, intermediate text, and outputs accompany accuracy versus test length.",
+      "text_relationship": "The experiments explain teacher-forced algorithm trajectories and exact trajectory-plus-answer recovery.",
+      "scope_or_issue": "Measurements stop at 1,000 digits; the plot does not empirically establish unbounded generalization."
+    }
+  ],
+  "transferable_lesson": "For system capabilities, draw external information access and compare interaction regimes.",
+  "limits": "The universal result requires a suitable tool and constructed task-dependent data. Distilled coding performance degrades at larger sizes, and Hanoi extrapolation is limited. Figure 3 was caption/text only. The October 2025 author version uses Josh rather than Joshua Susskind; final equivalence is unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=sSfep4udCb",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.14826v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.14826v1",
+  "author_version_updated": "2025-10-16T16:02:45Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      10
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      2,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.14826v1",
+  "inventory_title": "To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models",
+  "source_kind": "author version; accepted final text not verified"
+}

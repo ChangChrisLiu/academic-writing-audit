@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-212",
+  "title": "VibeVoice Technical Report",
+  "pdf_sha256": "842acf5cda74e53080d6bf6f099fa32cdf7571d92c4c9a3e5bfde2eb93a0b35b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The opening summary introduces next-token diffusion, motivates extreme temporal compression, and connects the tokenizer to long conversational synthesis with multiple speakers.",
+  "introduction_argument": "The Introduction moves from short single-speaker progress to conversational continuity and length. A low-rate tokenizer makes long contexts tractable; a pretrained LLM combines scripts and speaker prompts, while token-level diffusion generates continuous acoustic features.",
+  "decisive_connection": "Temporal compression is the bridge between a simple autoregressive interface and a long-duration capability claim; perceptual evaluation must separately establish that compression preserves useful quality.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How do duration and perceived quality compare?",
+      "visual_design": "A chronological duration plot contains a separate grouped-bar inset for three subjective dimensions.",
+      "text_relationship": "The caption combines capacity and quality; Section 3.1 supplies the listening protocol.",
+      "scope_or_issue": "Eight transcripts totaling about an hour underpin ratings, not a controlled 90-minute quality trial."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How are continuous speech and discrete scripts modeled together?",
+      "visual_design": "Speaker prompts and text enter one sequence; diffusion/decoder outputs loop back through acoustic and semantic representations.",
+      "text_relationship": "Introduction and Section 2.2 explain the hybrid context and frozen tokenizers.",
+      "scope_or_issue": "The 90-minute label is a reported capability, not measured evidence supplied by the diagram."
+    }
+  ],
+  "transferable_lesson": "Link a systems bottleneck to a specific representation choice, while keeping maximum capacity and quality evaluation populations explicit.",
+  "limits": "August 2025 earlier author report, titled differently and claiming 90 minutes; accepted metadata specifies 30 minutes. These are not text-equivalent. No audio playback. Gemini uses unmatched default voices; tables do not support universal superiority of both model sizes on every metric.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=FihSkzyxdv",
+  "source_pdf_url": "https://arxiv.org/pdf/2508.19205v1",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2508.19205v1",
+  "author_version_updated": "2025-08-26T17:09:12Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      1,
+      2
+    ],
+    "source_images_redistributed": false
+  },
+  "inventory_title": "VibeVoice: Expressive Podcast Generation with Next-Token Diffusion",
+  "title_discrepancy": "Local author-version PDF title differs from supplied inventory; record preserves both.",
+  "source_identity_note": "Matched work and all 13 authors per identity decision. Earlier report claims 90 minutes versus official accepted metadata 30 minutes; accepted-final equivalence explicitly unverified.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2508.19205v1",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-212",
+    "status": "matched-work-author-version",
+    "basis": "All13 authors and VibeVoice next-token-diffusion identity match. Earlier technical report differs materially in duration90min versus official30min; explicitly author-version reading, not accepted-text equivalence.",
+    "accepted_final_text_verified": false
+  }
+}

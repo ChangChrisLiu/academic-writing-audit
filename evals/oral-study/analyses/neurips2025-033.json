@@ -1,0 +1,48 @@
+{
+  "id": "neurips2025-033",
+  "title": "EvoLM: In Search of Lost Language Model Training Dynamics",
+  "pdf_sha256": "f7a87d77529043f454bfe69f1c933dc7920c44d2b1aac79e0a7dcbe669351407",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Opaque multistage training motivates a controlled suite; scope and evaluation precede several findings and a release statement. Five sentences remain an inventory when a single long insights sentence carries many unrelated conclusions.",
+  "introduction_argument": "Scaling-law success narrows to the mismatch between pretraining loss and downstream reasoning. Unknown training histories and unfinished learning-rate schedules confound off-the-shelf comparisons, motivating completed controlled runs across stages. The contribution list repeats resources and findings rather than selecting one central conclusion.",
+  "decisive_connection": "To attribute downstream behavior to an upstream decision, the intervening training history must be controlled and exposed.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which stages and evaluation domains are varied?",
+      "visual_design": "Colored pretraining/CPT/SFT/RL blocks lead to upstream and ID/OOD evaluations, with bypass routes.",
+      "text_relationship": "Makes the experimental intervention space explicit.",
+      "scope_or_issue": "A workflow is not evidence for the direction of stage interactions."
+    },
+    {
+      "id": "Figures 5–6",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does more stage-specific compute help ID and OOD equally?",
+      "visual_design": "Matched small multiples separate domain rows, metric columns, and SFT versus SFT+RL.",
+      "text_relationship": "Shows why an aggregate improvement conceals generalization and downstream-adaptation tradeoffs.",
+      "scope_or_issue": "Different vertical ranges and metric meanings require care; a chosen epoch optimum is setup-specific."
+    },
+    {
+      "id": "Figures 7–8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do epoch and example scaling behave alike?",
+      "visual_design": "Paired domain rows and separate epoch/dataset-size plots keep compute interventions distinct.",
+      "text_relationship": "Supports the distinction between repeated exposure and additional examples.",
+      "scope_or_issue": "No displayed uncertainty; fluctuations do not establish a universal optimal budget."
+    }
+  ],
+  "transferable_lesson": "Use a controlled experimental question to organize multiple results. A sentence-count rule alone cannot prevent listing; the result sentence must explain what the evidence changes.",
+  "limits": "Complete abstract/introduction pp.1–2 and setup/results passages read; Figures 1,5–8 viewed. Full suite, release contents and every claim were not independently reproduced.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/778cc31583604ebf246726055e9f737f-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "EvoLM: In Search of Lost Language Model Training Dynamics",
+  "source_kind": "official proceedings PDF"
+}

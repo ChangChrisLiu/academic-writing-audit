@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-001",
+  "title": "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)",
+  "pdf_sha256": "fce6a147c5ccd2c6c979c92c429421070db413fccffa3d893419f365207760b7",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Creative-output concern leads to an evaluation gap, a real-query resource and taxonomy, within/cross-model homogeneity findings, then dense preference annotations and judge-calibration findings. The final safety implication is broader than the directly measured behavior.",
+  "introduction_argument": "P1 makes realistic diversity evaluation the missing step after concerns and ensemble proposals. P2 supplies naturally occurring queries and a taxonomy. P3 separates repetition within one model from convergence across models. P4 adds plural human preferences as a second evaluation problem; P5 integrates the resource roles.",
+  "decisive_connection": "Open-endedness admits multiple valid answers, so diversity and disagreement cannot be assessed by a single correct response or assumed consensus.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does cross-model convergence look like?",
+      "visual_design": "Colored PCA points link directly to example outputs.",
+      "text_relationship": "The introductory teaser makes the named phenomenon concrete before the broader study.",
+      "scope_or_issue": "One prompt and a two-dimensional projection are illustrative, not the corpus-wide estimate."
+    },
+    {
+      "id": "4",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How frequent is within-model repetition?",
+      "visual_design": "A shared similarity-bin heatmap aligns model columns.",
+      "text_relationship": "Section3 defines sampling and aggregation before interpreting concentration.",
+      "scope_or_issue": "Caption supplies 100 queries and 50 responses; these differ from resource size."
+    },
+    {
+      "id": "5",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Does changed decoding remove repetition?",
+      "visual_design": "The same heatmap grammar supports a decoding comparison.",
+      "text_relationship": "The next passage interprets remaining concentration.",
+      "scope_or_issue": "Sampling settings change; it is a conditional test."
+    },
+    {
+      "id": "6",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Does convergence persist across models?",
+      "visual_design": "Triangular pairwise matrix and highlighted examples connect scores to readable overlap.",
+      "text_relationship": "The body distinguishes observed similarity from uncertain causes.",
+      "scope_or_issue": "Examples explain a metric; they do not identify training-data causes."
+    }
+  ],
+  "transferable_lesson": "Give the reader an observable instance, then use aligned quantitative displays to test its breadth. Make example-level and aggregate evidence distinguishable.",
+  "limits": "Read complete abstract/Introduction and selected Section3 passages. Preference-calibration figures and appendix were not visually reviewed; no current safety-effect claim validated. Figure functions are source-grounded analyst interpretations.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_principal_figures",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/754d5a526a5ee5a47220664a0eb92751-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "inventory_title": "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-095",
+  "title": "R2-Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after contributions, before 2. Related Works."
+  },
+  "abstract_progression": "Distribution shifts produce fragmented false positives; anatomical planning restricts candidate search; statistical rejection filters candidates while model parameters remain fixed.",
+  "introduction_argument": "Clinical motivation leads to tumor heterogeneity, then the annotation and forgetting costs of adaptation. A precise question—adaptation without weight changes—organizes two complementary stages, location restriction and residual false-positive rejection.",
+  "decisive_connection": "Anatomical anchors both define where to search and supply a normal-tissue comparison, linking reasoning to rejection rather than merely concatenating tools.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why can the same prompt threshold fail under domain shift?",
+      "visual_design": "Matched in/OOD cartoons show overlapping foreground/background embedding distributions crossing a fixed boundary.",
+      "text_relationship": "The diagram translates the introduction's false-positive problem into a representation-level explanation.",
+      "scope_or_issue": "These are illustrative distributions, not measured embeddings or evidence that all OOD errors share this cause."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do anatomy and statistical evidence determine the final mask?",
+      "visual_design": "Three rows connect organ planning and nested crops to candidate masks, permutation MMD testing, BH correction, and empty-mask gates.",
+      "text_relationship": "The visible rejection branch operationalizes the main claim and clarifies that producing no tumor is an allowed output.",
+      "scope_or_issue": "Intensity difference establishes an anomaly, not malignancy; the schematic does not establish clinical false-discovery guarantees."
+    }
+  ],
+  "transferable_lesson": "Give each stage a distinct decision role and show the negative-output path when suppressing false positives is central.",
+  "limits": "Figures 3–5 caption/text only. Pipeline, testing, gating, and dataset protocol read. Evaluation balances positive/negative slices; sensitivity is slice-level. BH/exchangeability assumptions and clinical deployment were not validated. Extraction corrupts mathematical symbols; rendered diagrams checked.",
+  "pdf_sha256": "241c60a7f4b67063dfaa33a5307424b54059fbb5a933c8776a93187a4671ff20",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shen_R2-Seg_Training-Free_OOD_Medical_Tumor_Segmentation_via_Anatomical_Reasoning_and_CVPR_2026_paper.pdf",
+  "inventory_title": "R2-Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection",
+  "source_kind": "official proceedings PDF"
+}

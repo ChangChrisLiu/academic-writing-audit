@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-106",
+  "title": "SAM 3D: 3Dfy Anything in Images",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Before 2. The SAM 3D Model on page 2."
+  },
+  "abstract_progression": "Single-image geometry, texture and layout capability leads to the natural-scene data bottleneck, annotation engine, staged training and preference-based validation.",
+  "introduction_argument": "Recognition supplies missing 3D information, but isolated synthetic training misses clutter and occlusion. Since generalists cannot create meshes yet can select and align candidates, synthetic preparation and iterative human selection offer a scalable supervision route; artists handle difficult residual cases.",
+  "decisive_connection": "Changing the annotation task from mesh creation to candidate judgment makes the proposed data engine credible, while artist triage addresses cases the current model cannot propose.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What is reconstructed beyond an image-shaped surface?",
+      "visual_design": "Room and streetscape inputs accompany composed scenes, geometry views and individually isolated assets connected by yellow callouts.",
+      "text_relationship": "Defines the promised combination of object completeness, texture and placement.",
+      "scope_or_issue": "Completed unseen surfaces are generative hypotheses, not observed truth."
+    },
+    {
+      "id": "5",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can ordinary annotators produce useful 3D supervision?",
+      "visual_design": "One sofa example traverses masking, candidate selection, optional artist repair and point-cloud-relative alignment; separate labels identify human and model roles.",
+      "text_relationship": "Converts the central feasibility argument into an executable annotation sequence.",
+      "scope_or_issue": "The bypass/triage branch matters; selection alone cannot correct absent good candidates."
+    }
+  ],
+  "transferable_lesson": "Explain the human operation that removes a data bottleneck, not merely the resulting dataset size.",
+  "limits": "Figures 2–4 and 6–9 caption/text only; model and training sections through page 6 read. Artist-created benchmark geometry represents expert inference, not scanned hidden surfaces. Preference gains differ from geometric accuracy. Extraction corrupts some symbols; inspected renders clarify counts. Release not independently verified.",
+  "pdf_sha256": "f284446e3f3346f5d11fe2608251c91a5b5c4ec92a130a66dcea7e8013300c6f",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_SAM_3D_3Dfy_Anything_in_Images_CVPR_2026_paper.pdf",
+  "inventory_title": "SAM 3D: 3Dfy Anything in Images",
+  "source_kind": "official proceedings PDF"
+}

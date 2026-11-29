@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-154",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Reward engineering motivates preference learning, whose annotation burden motivates video-based transport pseudo-labeling. Simulation, visual perturbations, and robot demonstrations test feedback efficiency.",
+  "introduction_argument": "After explaining reward misspecification and two-stage preference RL, the opening identifies visual behavioral comparison as underused information. Pretrained video representations bridge a few known preferences and many unlabeled pairs.",
+  "decisive_connection": "Transport aligns individual segments, while a skew-symmetric preference matrix transfers pairwise ordering through relative alignments. Matched policy learning tests whether expanded reward supervision improves downstream behavior.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does visual alignment become a preference label?",
+      "visual_design": "A clip-to-latent pipeline sits beside concrete preference and transport matrices with a resulting score.",
+      "text_relationship": "The worked example makes the pairwise propagation equation interpretable.",
+      "scope_or_issue": "Transport strength is not itself a calibrated probability that a human prefers a behavior."
+    },
+    {
+      "id": "Figures 2–3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Do transport and video representations each contribute?",
+      "visual_design": "Four learning-curve comparisons show uncertainty; grouped encoder bars separate task effects.",
+      "text_relationship": "Ablations connect the proposed components to policy outcomes.",
+      "scope_or_issue": "Video encoders do not dominate equally across tasks; backbone changes bundle multiple differences."
+    },
+    {
+      "id": "Figure 7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the learned reward distinguish a concrete robot failure?",
+      "visual_design": "Successful/failed image sequences align with reward traces over time.",
+      "text_relationship": "The failure shows baseline reward inflation during unsuccessful grasping.",
+      "scope_or_issue": "Illustrative trajectories accompany ten-episode task evaluations, not broad deployment evidence."
+    }
+  ],
+  "transferable_lesson": "Connect a worked mathematical example to component ablations and an interpretable failure case.",
+  "limits": "Complete opening and main text read. Figures 4–6 caption/body only; appendix unverified. Simulation preferences are mostly scripted; visual distractors test pseudo-label transfer while simulated reward/policy learning uses states. Robot data collection remains necessary.",
+  "title": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
+  "pdf_sha256": "9cafb7d25240bca71a4f610b93455c0c1c6fb69be549e23ba3efd3d144707c0b",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/luu26a/luu26a.pdf",
+  "inventory_title": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-109",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract replaces average scaling trends with attainable post-training performance, fits high-quantile boundaries, tests temporal transfer, and reduces evaluation costs through selective sampling.",
+  "introduction_argument": "Deployment exposes heterogeneous outcomes at similar pretraining compute. Public checkpoint collections permit an empirical upper-tail estimate, while chronological validation tests whether that estimate survives changes in recipes and model families.",
+  "decisive_connection": "Quantile regression turns scattered observations into a capability envelope, and next-period coverage diagnoses drift. This is a population-dependent observational boundary, not a recipe guaranteeing that a chosen training run attains it.",
+  "figures": [
+    {
+      "id": "Figures 1–2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which task boundaries transfer across generations?",
+      "visual_design": "Task-by-period scatterplots overlay successive fitted curves; companion line plots show signed coverage error and pinball loss.",
+      "text_relationship": "Stable knowledge-task envelopes contrast with math drift and early instruction-following miscalibration.",
+      "scope_or_issue": "Temporal evaluation restricts compute to overlapping ranges, so this is not unrestricted compute extrapolation."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How do post-training and newly released families change the envelope?",
+      "visual_design": "Pretrained points and fitted boundaries precede four panels of new-model and family comparisons.",
+      "text_relationship": "The larger math gap and high-compute outliers explain why the boundary needs updating.",
+      "scope_or_issue": "The monotonicity panel compares individual pretrained scores with aggregated post-training boundaries, different statistical objects."
+    }
+  ],
+  "transferable_lesson": "Make predictive claims falsifiable with temporal splits and a diagnostic that indicates when the fitted relationship must change.",
+  "limits": "Figures 5–7 were caption/body-read only. Pretraining compute omits post-training cost; weighted evaluation budget is a cost proxy. A nonsignificant contamination shift does not establish absence of contamination.",
+  "title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+  "pdf_sha256": "1b9aebdb4936e2d3cf8694bc0fbcd4f9640e90ba3ec4b06e5893cd6326a417ce",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26by/zhang26by.pdf",
+  "inventory_title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+  "source_kind": "official proceedings PDF"
+}

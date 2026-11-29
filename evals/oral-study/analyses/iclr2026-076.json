@@ -1,0 +1,39 @@
+{
+  "id": "iclr2026-076",
+  "title": "How Reliable is Language Model Micro-Benchmarking?",
+  "pdf_sha256": "8cf15e193ebbdf9335561afa21d31769ba41bcd24ceb45d58b7460bcb02d3bee",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract starts from evaluation cost, asks whether compressed benchmarks preserve rankings and beat random sampling, then answers negatively in important settings. A new pairwise resolution measure leads to concrete sample-size and accuracy-gap results. Its ten-plus sentences and multiple thresholds could be condensed without losing the distinction between aggregate fidelity and resolving close model pairs.",
+  "introduction_argument": "The introduction explains benchmark reduction, identifies two existing evaluation targets, then derives the missing user question: which pairwise comparisons remain reliable? Minimum Detectable Ability Difference makes that question measurable. The simple random baseline is justified by selection costs, and Figure1 shows why a good aggregate correlation can hide unreliable comparisons between similar models. The final paragraph states the practical trade-off rather than adding a separate contribution list.",
+  "decisive_connection": "A summary measure can look satisfactory while failing the decision the user needs; condition evaluation on the difficulty of that decision before claiming reliability.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Why is high aggregate ranking correlation insufficient for choosing between close models?",
+      "visual_design": "A matched two-by-two layout crosses aggregate bars versus pairwise agreement curves with 10 versus 500 examples. A shared vertical guide marks a two-point model gap.",
+      "text_relationship": "The body reads the same model comparison through both metrics, making the measurement gap visible before the formal proposal.",
+      "scope_or_issue": "Full-benchmark agreement is the reference, not proof of deployment validity; the 90% example and later 80% MDAD convention answer different thresholds."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is the proposed summary obtained from agreement curves?",
+      "visual_design": "Three agreement plots mark threshold crossings A–F, then repeat those labels on a sample-count versus MDAD summary.",
+      "text_relationship": "The matched labels explicitly map an operational definition to the plotted statistic.",
+      "scope_or_issue": "MDAD uses bucket centroids and an 80% threshold; 95% bootstrap intervals over 50 trials must not become certainty about every individual model pair."
+    }
+  ],
+  "transferable_lesson": "Use the same concrete comparison to expose a measurement failure and derive the replacement measure. Cross-reference visual operations and mathematical definitions with matching labels.",
+  "limits": "Complete Abstract/Introduction pp1–2 and relevant measurement text pp3–4 read; Figures1–2 inspected. Results are conditional on benchmark, model pool, selected size and agreement threshold. No full experimental or deployment audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.08730v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "How Reliable is Language Model Micro-Benchmarking?",
+  "source_kind": "author version; accepted final text not verified"
+}

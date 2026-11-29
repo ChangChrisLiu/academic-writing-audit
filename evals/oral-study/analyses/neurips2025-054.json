@@ -1,0 +1,49 @@
+{
+  "id": "neurips2025-054",
+  "title": "Learning long range dependencies through time reversal symmetry breaking",
+  "pdf_sha256": "c4159bcb3f8c267e5983396171811c2591749d4d70691c478b77e0a10a868fb5",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Physical sequence models require compatible credit assignment. Reversible trajectories motivate RHEL, followed by continuous/discrete equivalence, hierarchical simulation and long-sequence performance. Ten sentences mix motivation, derivations and future hardware promise; the empirical endpoint should remain distinct from that promise.",
+  "introduction_argument": "Hardware dependence motivates forward-only dynamics without explicit state Jacobians. Existing directional methods face cost or variance, while Hamiltonian echoes offer another route. A single-neuron explanation makes that mechanism understandable before extending it to sequential hierarchical models. This necessary explanation advances the argument.",
+  "decisive_connection": "Time-reversal perturbations can carry adjoint information while following the same physical dynamics, but extension to sequence models needs reversible dynamics and appropriate discretization.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can a forward physical trajectory encode a backward derivative?",
+      "visual_design": "Free, reversed and nudged paths share a starting geometry and show a resulting displacement.",
+      "text_relationship": "Explains the predecessor mechanism that motivates the extension.",
+      "scope_or_issue": "Schematic trajectories illustrate HEB, not measured RHEL performance."
+    },
+    {
+      "id": "Figure 2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does the mechanism extend to hierarchical sequence models?",
+      "visual_design": "Layered trajectories and error arrows accompany an oscillator graph and overlapping gradient traces.",
+      "text_relationship": "Connects the conceptual extension to a toy theorem check.",
+      "scope_or_issue": "Simulation agreement is not a physical-device energy measurement."
+    },
+    {
+      "id": "Figure 4 and Tables 1–2",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "Does gradient agreement preserve training performance?",
+      "visual_design": "Layer-wise cosine/norm comparisons sit beside classification and long-sequence regression results.",
+      "text_relationship": "Separates static gradient checking from actual training outcomes.",
+      "scope_or_issue": "Finite nudging introduces bias; the discussion reports slight underperformance and a significant nonlinear-regression gap. Theoretical equivalence is a small-perturbation limit, not exact finite-nudge equality."
+    }
+  ],
+  "transferable_lesson": "Keep mechanism, numerical verification, task performance and prospective hardware benefits as distinct evidence levels. A matched-performance study can tell a coherent story without claiming new task state of the art.",
+  "limits": "Complete abstract/introduction pp.1–3 and relevant theory/experiments/discussion pp.4–5,8–10 read; Figures 1–2,4 and Tables 1–2 viewed. Full proofs and hardware implementation not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/69449476faa1fabe425e5aefcf7852aa-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Learning long range dependencies through time reversal symmetry breaking",
+  "source_kind": "official proceedings PDF"
+}

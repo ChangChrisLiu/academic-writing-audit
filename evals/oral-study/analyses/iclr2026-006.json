@@ -1,0 +1,45 @@
+{
+  "id": "iclr2026-006",
+  "title": "AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "p2 before Section 2 Related Works"
+  },
+  "abstract_progression": "Value comparison is limited by indistinguishable answers to generic questions. Adaptive controversial-question generation promises more informative differences and continued extension as models change.",
+  "introduction_argument": "The introduction moves from societal risks to values as a holistic diagnostic, then defines distinguishability as the missing measurement property. Diverse model knowledge and inclinations motivate iterative question refinement instead of another fixed questionnaire.",
+  "decisive_connection": "The optimized object is the measurement instrument. Greater between-model separation is its objective, so validity requires evidence beyond increased separation; priming and held-out-question checks address different parts of that burden.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does an uninformative question miss?",
+      "visual_design": "Stacked generic/specific firefighting questions pair two models' highlighted responses with value labels and small radar icons.",
+      "text_relationship": "Makes the abstract informativeness gap concrete before introducing optimization.",
+      "scope_or_issue": "Both models reject the specific proposal; differing value labels concern rationale, not opposing choices. A selected example cannot establish latent-value validity."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How are distinguishing questions produced?",
+      "visual_design": "Generic and refined prompts feed multiple LLM boxes; colored responses return through an objective-labeled refinement loop, ending in benchmark evaluation.",
+      "text_relationship": "Maps alternate response generation and question refinement onto the later equations.",
+      "scope_or_issue": "The diagram compresses topic exploration and separate generation/scoring pools; black-box probabilities use proxies."
+    }
+  ],
+  "transferable_lesson": "Use a concrete before/after item to motivate an adaptive instrument, then explain separately why its optimized score measures the intended construct.",
+  "limits": "Figures 3–21 caption-only; selected validity prose read, appendix not audited. Novelty is not proof of absent contamination. March 2026 conference-marked arXiv version; accepted-final equivalence unverified.",
+  "pdf_sha256": "5ef40b09e8e3d4151c38f642d450a8a5d776898177f625c017e55995d83f0d2c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2505.13531",
+  "inventory_title": "AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference",
+  "source_kind": "author version; accepted final text not verified"
+}

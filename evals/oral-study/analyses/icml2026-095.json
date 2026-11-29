@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-095",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Challenges transferring exact-arithmetic expressivity to computers, then states depth and width bounds and their dependence on the input/output domain.",
+  "introduction_argument": "Classical shallow approximation and narrow memorization rely on transformations that preserve information. Finite arithmetic introduces rounding and overflow, making those arguments unavailable despite the finite domain; existing four-layer constructions leave minimum resources unresolved.",
+  "decisive_connection": "Indicator constructions establish upper bounds, while overflow and input collisions obstruct shallower or narrower networks. Nonnegative inputs need fewer preservation channels, explaining domain-sensitive widths.",
+  "figures": [
+    {
+      "id": "Table 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which classical bounds change, under which domain?",
+      "visual_design": "Separate depth/width blocks align references, domain-to-codomain pairs, and upper/lower bounds.",
+      "text_relationship": "Organizes the introduction's theorem sequence and prevents conflating memorization with full finite-function representation.",
+      "scope_or_issue": "Format restrictions are supplied by theorem statements rather than fully visible in the summary."
+    },
+    {
+      "id": "Figure 1",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How does a narrow network preserve information while accumulating outputs?",
+      "visual_design": "A sequence of state vectors keeps inputs and two output accumulators while recycling two intermediate coordinates.",
+      "text_relationship": "Makes the d+4 nonnegative-domain construction countable and connects wide indicators to sequential computation.",
+      "scope_or_issue": "Algebraic construction illustration, not an empirical architecture benchmark."
+    }
+  ],
+  "transferable_lesson": "Show why a familiar theorem's proof mechanism breaks under a changed computational model; pair resource counts with an explicit state construction.",
+  "limits": "Read definitions, theorem statements, and main constructions through page 7; appendix proofs were not audited. Bounds assume specified rounding and left-associated operations, with stronger format conditions for lower bounds. Width remains a four-unit interval; representation existence implies neither efficient size nor learnability.",
+  "title": "On Minimum Depth and Width of Floating-Point Neural Networks for Representing Floating-Point Functions",
+  "pdf_sha256": "990ed2a53931248d108235e3eec88bc8e193015f5c2dad7303d81af730dbb831",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/park26t/park26t.pdf",
+  "inventory_title": "On Minimum Depth and Width of Floating-Point Neural Networks for Representing Floating-Point Functions",
+  "source_kind": "official proceedings PDF"
+}

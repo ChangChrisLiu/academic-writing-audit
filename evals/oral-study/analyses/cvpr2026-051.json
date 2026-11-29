@@ -1,0 +1,46 @@
+{
+  "id": "cvpr2026-051",
+  "title": "InfiniBench: Infinite Benchmarking for Visual Spatial Reasoning with Customizable Scene Complexity",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3 before Section 2, Related Work and Motivation."
+  },
+  "abstract_progression": "Moves from insufficiently controllable spatial benchmarks to a generator, three complementary construction mechanisms, and diagnostic tasks. Scale follows controllability rather than replacing it.",
+  "introduction_argument": "Separates compositional, relational and observational complexity. Real scenes resist controlled variation; diffusion lacks dependable annotations; language layouts become implausible; procedural systems lack flexibility. Constraint refinement, movable clusters and task-aware camera paths address these distinct bottlenecks.",
+  "decisive_connection": "Controllable geometry is useful only if the camera exposes task-relevant evidence. Generator validity must precede attributing downstream failures to spatial reasoning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What can complexity mean and how is it controlled?",
+      "visual_design": "A prompt-to-video pipeline sits above graded room examples varying counts, types, occupancy, arrangement, occlusion and viewpoint.",
+      "text_relationship": "Turns the introduction's three complexity categories into observable interventions.",
+      "scope_or_issue": "Illustrates controllability; it does not establish benchmark validity or model failure."
+    },
+    {
+      "id": "9",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Do existing generators satisfy demanding scene requests?",
+      "visual_design": "Three prompt rows compare six generators using overhead room views.",
+      "text_relationship": "Makes missing, intersecting and misplaced objects concrete beside quantitative fidelity and plausibility tables.",
+      "scope_or_issue": "Tiny and occluded objects limit exact manual counting; selected examples support interpretation, not population estimates."
+    }
+  ],
+  "transferable_lesson": "Separate a benchmark generator's construction fidelity from the conclusions drawn using it, and explain how observation conditions remain controlled.",
+  "limits": "Figures 2–8 and 10–13 caption starts only. Realism uses a GPT-5 evaluator; fidelity operationalizes count and occupancy. Infinite denotes generative variation, not infinitely validated cases. Videos and appendices not inspected.",
+  "pdf_sha256": "522f8f7d1ef3db23b5bd80456e6a88d412f999b47c915d5a46e6da87d1229b74",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_InfiniBench_Infinite_Benchmarking_for_Visual_Spatial_Reasoning_with_Customizable_Scene_CVPR_2026_paper.pdf",
+  "inventory_title": "InfiniBench: Infinite Benchmarking for Visual Spatial Reasoning with Customizable Scene Complexity",
+  "source_kind": "official proceedings PDF"
+}

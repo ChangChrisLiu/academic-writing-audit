@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-145",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies tokenization as an under-isolated source of model behavior, introduces matched model artifacts and a multilingual perturbation benchmark, then frames them as infrastructure for comparative findings.",
+  "introduction_argument": "Concrete representation failures establish relevance. Comparisons between existing commercial model families are confounded, motivating shared architectures, initialization and training schedules. Vocabulary unification aligns shared-token embeddings. A second question asks whether meaning-preserving linguistic variation changes behavior, motivating native-speaker perturbations across five languages and technical text.",
+  "decisive_connection": "Controlled model training makes tokenizer choice an experimental variable, while paired canonical/perturbed questions measure robustness separately from raw task capability. Off-the-shelf tokenizers still bundle multiple design choices.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can one concept become different model inputs?",
+      "visual_design": "Color-coded token boxes repeat across languages and perturbation types, visibly splitting or preserving the doctor concept.",
+      "text_relationship": "The examples make the tokenizer intervention concrete before the benchmark protocol is explained.",
+      "scope_or_issue": "Illustrative segmentation is not downstream performance evidence; dense small labels require careful reading."
+    },
+    {
+      "id": "Table 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Which perturbations expose different tokenizer weaknesses?",
+      "visual_design": "Rows compare tokenizers; grouped English/non-English columns and selective green/red values highlight robustness patterns.",
+      "text_relationship": "Relative accuracy drops support category-specific conclusions, including Unicode normalization's special behavior.",
+      "scope_or_issue": "Canonical scores and bootstrap intervals are absent here; a smaller relative drop need not imply better absolute accuracy."
+    }
+  ],
+  "transferable_lesson": "Define what is held constant and report robustness alongside the baseline capability it normalizes.",
+  "limits": "Full opening/main text read; Figure 2 caption/body-only, appendix visuals unviewed. Fixed token budgets imply unequal raw-text exposure; algorithm-specific causal explanations remain confounded, and generation tasks are outside the benchmark.",
+  "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+  "pdf_sha256": "058401c1db8554c178153168748ffc78ec53bb6e40c7ee3459317af9103ae1e1",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/altintas26a/altintas26a.pdf",
+  "inventory_title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+  "source_kind": "official proceedings PDF"
+}

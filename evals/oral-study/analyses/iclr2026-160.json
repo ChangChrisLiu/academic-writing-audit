@@ -1,0 +1,54 @@
+{
+  "id": "iclr2026-160",
+  "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents",
+  "pdf_sha256": "5aa2d5630e83291ab489ad291bd1fb9cd763d2a3011adcaaaab0018c503cf1e8",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract defines active reasoning and belief tracking before connecting belief drift to uninformative trajectory tails and distorted training credit. Truncation follows the mechanism and leads to performance/token results. Eight sentences retain a strong causal progression, but the final broad principle could give way to the measured answer and the observable proxy qualification.",
+  "introduction_argument": "The introduction narrows reasoning success to interactive information acquisition, persistent loops and the limits of outcome-reward training. A POMDP distinction between oracle and approximate beliefs supplies the mechanism. Because exact trap entry is unobservable, task-specific progress proxies bridge theory and truncation. The empirical answer follows that bridge rather than simply listing RL modules.",
+  "decisive_connection": "A long uninformative tail can alter credit for earlier useful actions under the specified assumptions; truncation seeks to remove that tail, using observable progress indicators instead of direct access to the ideal belief state.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes in rollout generation and credit assignment?",
+      "visual_design": "Parallel trajectories distinguish repetitive tails from truncation, with separate forward and backward arrows and an illustrative dialogue.",
+      "text_relationship": "Explains the training intervention before formal definitions.",
+      "scope_or_issue": "The illustration does not prove all repeated questions indicate a trap; the caption’s prevention wording is stronger than proxy-based detection warrants."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Do observable diagnostics support the proposed theoretical premises?",
+      "visual_design": "Two scatter/lower-envelope fits and two mean-advantage curves separate update-error trends from credit drift.",
+      "text_relationship": "Connects assumptions and predicted consequences to empirical diagnostics.",
+      "scope_or_issue": "Fitted lower bounds over observed data do not establish universal assumptions; failed-rollout conditioning and proxy definitions matter."
+    },
+    {
+      "id": "Figures 3 and 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does truncation change learning behavior and rollout cost?",
+      "visual_design": "Aligned task panels show reward and response length over training steps.",
+      "text_relationship": "Relates stability and token use without collapsing them into one curve.",
+      "scope_or_issue": "Training steps differ from cumulative tokens and runtime. PE/MR main proxies use ground-truth preferences during training; this is not deployment belief access. Table1 includes a small metric decline and a41-point gain, while the abstract says consistent gains up to30points."
+    }
+  ],
+  "transferable_lesson": "Preserve the theory-to-observation bridge and explain which signal is available at which stage. Compare headline scope with metric-specific tables even when the underlying story is compelling.",
+  "limits": "Complete Abstract/Introduction pp1–2 and definitions/proxy/results pp3–8 read; Figures1–4 inspected. Identity matched to the official work despite registry short-title/author differences, retained in identity decision. Full proofs, code and accepted-final textual equality were not verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2510.12264v2",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents",
+  "source_kind": "author version; accepted final text not verified",
+  "source_identity_decision": {
+    "id": "iclr2026-160",
+    "status": "matched-work-author-version",
+    "basis": "Actual PDF has full official title and ICLR2026 label; matching T3 abstract/results. Registry short title and author differences retained.",
+    "accepted_final_text_verified": false
+  }
+}

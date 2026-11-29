@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-148",
+  "title": "Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching",
+  "pdf_sha256": "8c52f43eed291a7eec949d66839969e8ce13a301e924d42200eabf915342b310",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Contact sensitivity exposes a limitation of one-instance randomization; simultaneous randomized instances motivate a set representation, theoretical rationale, and a flat-plate catching demonstration.",
+  "introduction_argument": "The introduction progresses from uncertain contact dynamics to the distinction between exposure across rollouts and jointly represented possible outcomes. A shared-action instance set addresses that distinction. The flat, low-friction plate removes enclosing mechanical stabilization, making uncertainty compensation central to the case study.",
+  "decisive_connection": "Independent randomized objects evolve under one action during training; a size-agnostic encoder lets the resulting policy accept a single observed object during deployment.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why is this catching task a demanding transfer test?",
+      "visual_design": "A photographic motion composite shows the incoming arc, followed by sequential impact snapshots with yellow trajectory arrows and final stabilization.",
+      "text_relationship": "The introduction uses the plate geometry to explain why timing and orientation errors matter.",
+      "scope_or_issue": "One successful catch demonstrates behavior, not aggregate reliability or equally spaced motion timing."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How does a variable instance set become a policy input?",
+      "visual_design": "An autoencoder reconstruction stage feeds a frozen encoder into an RL loop; plate tilt modulates the latent through FiLM.",
+      "text_relationship": "The body specifies six-dimensional position/velocity sets, shared actions and independent ball dynamics.",
+      "scope_or_issue": "The set is simulated parallel possibilities, not several physically interacting balls or runtime belief estimation."
+    }
+  ],
+  "transferable_lesson": "Choose a task whose physical design exposes the uncertainty the representation is meant to address, then show how training inputs remain usable at deployment.",
+  "limits": "Hardware uses the 200-instance-trained policy, controller gain identification and tracking cameras; zero-shot means no real-data policy fine-tuning. Success requires ten seconds of retention, with 41/60 ramp trials, not unrestricted thrown-object reliability.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p148.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p148.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p148.pdf",
+  "inventory_title": "Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching",
+  "source_kind": "official proceedings PDF"
+}

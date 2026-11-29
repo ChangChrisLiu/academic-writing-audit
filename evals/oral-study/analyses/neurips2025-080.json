@@ -1,0 +1,57 @@
+{
+  "id": "neurips2025-080",
+  "title": "The emergence of sparse attention: impact of data distribution and benefits of repetition",
+  "pdf_sha256": "9aaf420b5608da4b6c47bd91d720b3bb3ba0a786f59f4e548c1371a5e0e18a54",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Emergent capabilities motivate a tractable sparse-attention mechanism. Theory predicts timing, repetition changes it, and controlled Transformers and associative recall test transfer. Seven sentences maintain a mechanism-to-prediction story, although the framework ending is broader than the final task-specific result.",
+  "introduction_argument": "Sudden learning transitions narrow to sparse attention as a plausible mechanism. The motivation connects predictable emergence, weak initial attention and repetition through one question about how data changes learning speed. It creates an informative tension with the usual preference for diverse training data.",
+  "decisive_connection": "Initially diffuse attention weakens task-relevant gradients; repetition can strengthen those gradients and shorten the plateau, while excessive repetition can impair generalization.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What controlled task isolates the proposed mechanism?",
+      "visual_design": "Token diagrams distinguish within-context and across-sample repetition beside loss, attention/weight and scaling curves.",
+      "text_relationship": "Links the manipulated data property to the predicted learning dynamics.",
+      "scope_or_issue": "The simplest model uses fixed relevant positions and input-independent attention, not general semantic selection."
+    },
+    {
+      "id": "Figure 2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Do the predicted repetition effects appear quantitatively?",
+      "visual_design": "Matched plots vary repetition while displaying plateau length against dimension.",
+      "text_relationship": "Tests theory within its simplified setting.",
+      "scope_or_issue": "Toy-model exponents do not transfer unchanged to standard Transformers."
+    },
+    {
+      "id": "Figure 4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the qualitative effect extend to associative recall?",
+      "visual_design": "Accuracy and loss curves accompany an empirical scaling relationship.",
+      "text_relationship": "Moves from a forced sparse mapping toward learned retrieval.",
+      "scope_or_issue": "Emergence is operationalized by a 5% accuracy threshold; caption says pair count larger than vocabulary, inconsistent with plotted examples and no-repeat rationale."
+    },
+    {
+      "id": "Figure 5",
+      "page": 9,
+      "visually_inspected": true,
+      "reader_question": "When does faster learning fail to improve generalization?",
+      "visual_design": "Paired accuracy/loss curves retain repetition colors across two repetition types.",
+      "text_relationship": "Shows the practical limit alongside the benefit.",
+      "scope_or_issue": "Held-out data has no repetition; training speed and generalization are different outcomes, and the theory concerns training dynamics."
+    }
+  ],
+  "transferable_lesson": "Make a mechanism produce a discriminating prediction, then test progressively less restrictive settings. Preserve changed assumptions and adverse regimes rather than turning qualitative transfer into a universal quantitative law.",
+  "limits": "Complete abstract and opening/motivation pp.1–2, task definition pp.2–3 and relevant results/discussion pp.5–9 read; Figures 1,2,4,5 viewed. Full derivations, appendix experiments and large-scale emergence not independently audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/323b34ddc3b1787a685f4664d8dbb76c-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "The emergence of sparse attention: impact of data distribution and benefits of repetition",
+  "source_kind": "official proceedings PDF"
+}

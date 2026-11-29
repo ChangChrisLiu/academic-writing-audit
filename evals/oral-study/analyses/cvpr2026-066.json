@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-066",
+  "title": "Medic-AD: Towards Medical Vision-Language Model's Clinical Intelligence",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related Works."
+  },
+  "abstract_progression": "Names three clinical capabilities, assigns each a training stage and representation, then reports benchmark and hospital-data performance.",
+  "introduction_argument": "Broad medical knowledge does not ensure lesion sensitivity, longitudinal comparison or visible evidence. Three explicit research questions organize anomaly tokens, difference tokens and heatmap decoding into a detect–compare–explain curriculum.",
+  "decisive_connection": "Temporal comparison depends on spatial anomaly features so that disease changes can be separated from appearance changes. The architecture's sequence follows this dependency rather than merely listing tasks.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which capabilities improve together?",
+      "visual_design": "A radar combines four anomaly F1 scores, their average and three temporal classes plus overall accuracy.",
+      "text_relationship": "Previews broad performance across the introduction's first two questions.",
+      "scope_or_issue": "Different endpoints and aggregate/component axes share one polygon. Improved is labeled 73.40, but Table 2 reports MEDIC-AD 71.4 and Lingshu 73.4."
+    },
+    {
+      "id": "4",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does visual evidence localize abnormalities and remain quiet on normal images?",
+      "visual_design": "Matched reference/Citrus-V/MEDIC-AD columns compare four modalities in abnormal and normal groups.",
+      "text_relationship": "Makes false activation and lesion overlap visible beside AUC/mIoU results.",
+      "scope_or_issue": "Mask agreement establishes localization, not causal faithfulness of textual reasoning or clinical trust."
+    }
+  ],
+  "transferable_lesson": "Organize multiple capabilities around their dependency, then use task-specific evidence without collapsing grounding, reasoning and deployment readiness.",
+  "limits": "Figures 2–3 and 5 caption starts only. Hospital study uses 300 patients' paired-X-ray captions with automated/reference scoring, not prospective clinical outcomes. Syntax warnings occurred but pages rendered legibly. Supplement uninspected; inventory title capitalization differs from PDF.",
+  "pdf_sha256": "a442f013560c6b0d30ae82c59872842f5333d60e154e60b8c40f7899adb81f28",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Park_Medic-AD_Towards_Medical_Vision-Language_Models_Clinical_Intelligence_CVPR_2026_paper.pdf",
+  "inventory_title": "Medic-AD: Towards Medical Vision-Language Model's Clinical Intelligence",
+  "source_kind": "official proceedings PDF"
+}

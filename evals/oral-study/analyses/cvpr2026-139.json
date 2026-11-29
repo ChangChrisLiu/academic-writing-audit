@@ -1,0 +1,44 @@
+{
+  "id": "cvpr2026-139",
+  "title": "Wan-Weaver: Interleaved Multi-modal Generation via Decoupled Training",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      2
+    ],
+    "end": "Page 2, before Section 2 Related Work."
+  },
+  "abstract_progression": "Multimodal inputs but unimodal outputs motivate interleaving. Data scarcity and context difficulty lead to planner/visualizer decomposition, proxy/reference datasets, coordinated output, and a dedicated benchmark.",
+  "introduction_argument": "After motivating multimodal interaction, the text identifies sparse interleaved supervision as the bottleneck. It decomposes coherence into textual, visual, and cross-modal requirements, then isolates image placement/content planning as the missing piece. Expert separation follows these learning requirements; context-window tuning addresses information lost by textual prompts.",
+  "decisive_connection": "Training data need not mimic final output format if its component dependencies can be learned separately and coordinated at inference. This depends on synthetic textual-proxy interleaving and reference-conditioned images, rather than absence of interleaving-related supervision.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What does the claimed output capability look like?",
+      "visual_design": "Numbered text/image sequences dominate the top; reference-editing pairs and standalone generation occupy smaller labeled rows.",
+      "text_relationship": "The showcase makes interleaved narrative output concrete before the Abstract explains training.",
+      "scope_or_issue": "Selected examples illustrate capabilities, not frequency, correctness, or comparative superiority."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which expert learns from which data?",
+      "visual_design": "Three stage panels retain planner/visualizer colors, frozen/trainable icons, output tokens, and separate cross-entropy/flow-matching objectives.",
+      "text_relationship": "The body supplies dataset provenance and explains the final context-window adaptation.",
+      "scope_or_issue": "Reading panel order matters: visualizer training, planner tuning, then visualizer context tuning; the Introduction compresses this chronology."
+    }
+  ],
+  "transferable_lesson": "When decomposing a task, align each subproblem with a learnable data source and show exactly where components reconnect.",
+  "limits": "Figures 2 and 4–8 were caption-only. Data curation and benchmark definitions were read. GPT-4o scoring is not direct human validation; model-family comparisons depend on benchmark dimensions. Poppler emitted dictionary warnings, but selected pages rendered legibly.",
+  "pdf_sha256": "dcb773883e2e58f09cbbc5fee631604ab0fec525b19243335b5c2aadeb60c1a9",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Xing_Wan-Weaver_Interleaved_Multi-modal_Generation_via_Decoupled_Training_CVPR_2026_paper.pdf",
+  "inventory_title": "Wan-Weaver: Interleaved Multi-modal Generation via Decoupled Training",
+  "source_kind": "official proceedings PDF"
+}

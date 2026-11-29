@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-110",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Long inputs remain difficult despite larger contexts and efficient attention. MemAgent streams chunks through overwritten token memory, trains the workflow with multi-conversation RL, and reports extrapolation to millions of tokens.",
+  "introduction_argument": "The introduction surveys architectural and compression approaches before proposing fixed-window, question-conditioned memory. Because one task spans separate contexts, final-answer reward must optimize all memory-update conversations rather than one concatenated response.",
+  "decisive_connection": "Fixed memory bounds each call's cost, giving linear scaling in document length. RL assigns the final outcome advantage to preceding updates. The no-RL ablation distinguishes workflow from learned retention, while transfer to denser QA and summarization probes more than synthetic retrieval.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does accuracy survive longer documents?",
+      "visual_design": "Accuracy curves extend to 3.5M tokens; trained-memory models remain comparatively flat while baseline curves terminate earlier.",
+      "text_relationship": "Previews the extrapolation claim and later numerical comparison.",
+      "scope_or_issue": "Baselines are unavailable beyond 896K, not measured as zero; remaining decline is roughly nine percentage points, not no loss."
+    },
+    {
+      "id": "Figure 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What replaces the expanding active context?",
+      "visual_design": "A monolithic document input contrasts with repeated fixed-size calls carrying a question, new chunk, and updated memory.",
+      "text_relationship": "Explains the bounded-window mechanism behind the scaling claim.",
+      "scope_or_issue": "Selective compression can discard information; the diagram does not guarantee lossless retention."
+    }
+  ],
+  "transferable_lesson": "Separate architectural capacity, workflow memory, and training effects when claiming length generalization.",
+  "limits": "Complete opening and body through page 8 read; other figures caption/body-only, appendices uninspected. The 8K figure is per-call context; training documents reach 60K. Finite task results do not establish unlimited accuracy. This is the July 2026 author revision.",
+  "title": "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent",
+  "pdf_sha256": "690330cb239650f620b68b4b286d1ba6866bebb7d9291863bdf807cb94388322",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2507.02259v2",
+    "author_version_url": "https://arxiv.org/abs/2507.02259v2",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2507.02259v2",
+  "inventory_title": "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent",
+  "source_kind": "author version; accepted final text not verified"
+}

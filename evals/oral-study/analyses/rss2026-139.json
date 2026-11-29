@@ -1,0 +1,82 @@
+{
+  "id": "rss2026-139",
+  "title": "Tune to Learn: How Controller Gains Shape Robot Policy Learning",
+  "pdf_sha256": "e73aec3c97d1cd986bf3488f4e2f9e2935bfbd08331eade1c0bb89e84f76f6ea",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "An overlooked gain-selection decision leads to a challenge to task-compliance heuristics, a learnability framing, three experimental paradigms, and distinct recommendations for each.",
+  "introduction_argument": "The opening contrasts established control criteria with missing learning guidance. Separating open-loop tracking from a reactive policy explains why gains shape the learning interface. Three questions then organize action-label fitting, RL optimization, and transfer sensitivity.",
+  "decisive_connection": "Comparing gains requires controlling demonstrated states: torque-to-position retargeting changes action labels while approximately preserving trajectories. Lower cloning error can therefore coexist with worse execution.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which gain regimes suit which learning procedure?",
+      "visual_design": "Controller knobs feed a policy illustration above three aligned stiffness–damping grids.",
+      "text_relationship": "The caption identifies representative preferences, previewing the three empirical investigations.",
+      "scope_or_issue": "These unnumbered schematic heatmaps are not measured success-rate matrices; color has no quantitative legend."
+    },
+    {
+      "id": "7",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Why can higher imitation loss produce better behavior?",
+      "visual_design": "Aligned gain-grid loss and noisy-success heatmaps precede paired trajectory deviations and robot snapshots.",
+      "text_relationship": "Results connect the loss reversal to low-stiffness error attenuation and damping.",
+      "scope_or_issue": "Open-loop perturbation experiments support a mechanism; they are distinct from learned closed-loop success measurements."
+    }
+  ],
+  "transferable_lesson": "First invalidate the intuitive tuning target, then design comparisons that isolate the proposed learning interface and explain the counterintuitive metric reversal.",
+  "limits": "RL success requires compatible hyperparameter tuning, not arbitrary defaults. Teleoperation equivalence uses optimized input mappings. Transfer experiments isolate motor dynamics in reaching, limiting broader contact-task extrapolation.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p139.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p139.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p139.pdf",
+  "inventory_title": "Tune to Learn: How Controller Gains Shape Robot Policy Learning",
+  "source_kind": "official proceedings PDF"
+}

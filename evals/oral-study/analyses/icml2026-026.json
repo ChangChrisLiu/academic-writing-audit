@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-026",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Transformer depth is framed as iterative refinement. An observed transition from large variable updates to small aligned updates motivates a cheap geometric stopping rule, followed by accuracy and compute-retention results.",
+  "introduction_argument": "A fixed depth wastes input-dependent computation; output confidence also adds vocabulary-sized projection cost. The authors reinterpret residual updates through numerical convergence, establish an empirical two-phase pattern, and derive a conjunction of magnitude and directional tests with persistence safeguards.",
+  "decisive_connection": "The proposed stopping signal measures the representation updates themselves, avoiding repeated vocabulary projections. In practice it selects a prompt-level truncation depth that remains fixed during decoding.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Is the motivating transition visible across inputs?",
+      "visual_design": "Matched sample-by-layer heatmaps share saturation ordering; distributions, detector agreement, difficulty correlation, and aggregate trajectories provide complementary views.",
+      "text_relationship": "Connects the qualitative construction/propagation distinction to measured signals.",
+      "scope_or_issue": "Saturation sorting organizes the display; correlation with perplexity does not establish a universal semantic fixed point."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How sensitive is the stopping rule to its two thresholds?",
+      "visual_design": "Paired contour maps show accuracy and exit depth over identical threshold axes, with highlighted regions and default setting.",
+      "text_relationship": "Tests whether the operational criterion requires precise tuning.",
+      "scope_or_issue": "Inspected enlarged. The exit-depth panel shows a diagonal gradient; its plateau claim is less visually clear than the accuracy plateau."
+    }
+  ],
+  "transferable_lesson": "A phenomenon becomes a method through measurable decision variables, safeguards, and an explicit deployment policy.",
+  "limits": "Full Abstract/Introduction and pages 3–8 read; Figure 3 caption/text only, appendix proofs unreviewed. Error guarantees require geometric-decay assumptions; empirical evidence covers two LLaMA-2 sizes and specified tasks/hardware.",
+  "title": "Detecting the Semantic Fixed Point: A Geometric Framework for Efficient Inference",
+  "pdf_sha256": "a732b794bc1e276cdd57960a9ea74382bf3f9131ac4fe6989faa0cd3679a9173",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26k/gu26k.pdf",
+  "inventory_title": "Detecting the Semantic Fixed Point: A Geometric Framework for Efficient Inference",
+  "source_kind": "official proceedings PDF"
+}

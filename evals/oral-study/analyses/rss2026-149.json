@@ -1,0 +1,79 @@
+{
+  "id": "rss2026-149",
+  "title": "Emerging Extrinsic Dexterity in Cluttered Scenes via Dynamics-aware Policy Learning",
+  "pdf_sha256": "05f87ef056faee4e6d16f9da7bddebb7ef35d51e9a970b50653e1791af7776ab",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Coupled contacts make cluttered rearrangement difficult; dynamics representation learning conditions RL, leading to simulation comparisons, qualified hardware success and a grocery application.",
+  "introduction_argument": "The opening argues that grasping and collision avoidance cannot cover cluttered rearrangement. Avoiding, traversing, and exploiting contacts require predicting responses beyond geometry. A learned world-model representation and alternating refinement address that need; Clutter6D makes density and disturbance measurable.",
+  "decisive_connection": "Action-conditioned motion prediction supplies features for policy learning, while policy-generated interactions update the representation; the world model is not a replacement for the simulator.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "When should environmental contact be avoided or exploited?",
+      "visual_design": "Three annotated scene examples contrast routes and contact outcomes, followed by diverse scenes sharing blue-current/green-goal outlines.",
+      "text_relationship": "The introduction reuses all three behaviors to explain why geometry alone is insufficient.",
+      "scope_or_issue": "Arrows and collision symbols communicate intended reasoning; they do not measure comparative disturbance or reveal internal reasoning."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How does predicted dynamics influence control?",
+      "visual_design": "Mass/velocity-enriched point patches feed a transformer; its features branch to a motion decoder and actor-critic, with simulator rollouts returning supervision.",
+      "text_relationship": "The caption distinguishes representation pretraining from policy learning; the body adds alternating curriculum updates.",
+      "scope_or_issue": "Physical attributes are explicit inputs, not inferred solely from static geometry. The decoder predicts motion rather than executing model-based planning."
+    }
+  ],
+  "transferable_lesson": "Let the opening figure define behavior distinctions that the benchmark later measures, and expose the physical information required by the representation.",
+  "limits": "Hardware uses segmentation, pose tracking, estimated mass/velocity, system identification and distillation. Success is 48% versus 52% teleoperation over 50 trials. Grocery deployment adds a planner, grasping and target-shelf digital-twin training; it is a broader system.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p149.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p149.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p149.pdf",
+  "inventory_title": "Emerging Extrinsic Dexterity in Cluttered Scenes via Dynamics-aware Policy Learning",
+  "source_kind": "official proceedings PDF"
+}

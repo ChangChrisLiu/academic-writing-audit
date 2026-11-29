@@ -1,0 +1,72 @@
+{
+  "id": "rss2026-158",
+  "title": "Damage Adaptation in Seconds for Architected Materials",
+  "pdf_sha256": "f04d58bae7459d38e0ecb6389b1bfcd982a13ed9e913798bac7002c87dd86920",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract links damage and repair adaptation to architected material structure, proposes latent ensembles, and demonstrates rapid proprioceptive recovery on a soft wrist.",
+  "introduction_argument": "The Introduction begins with finite actuator lifetimes and variable mechanics. Lattice redundancy and discrete damage coordinates turn a structural weakness into a tractable adaptation opportunity; damage and repair become changes in the same latent state.",
+  "decisive_connection": "Material structure justifies the representation, while fixed learned predictors plus linear ensemble fitting explain the short adaptation time.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can severe physical changes be followed by useful behavior?",
+      "visual_design": "Cuts, burns and repairs frame a damaged wrist; before/after tracing overlays bracket the LEAP block.",
+      "text_relationship": "The caption states recovery, while the task section defines it as restored contour-contact performance.",
+      "scope_or_issue": "The wrist acts as a passive sensor during tracing; restored baseline performance means roughly 85% path contact, not perfect tracing."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Which computations happen before deployment and during adaptation?",
+      "visual_design": "Braces divide damage encoding, latent clustering and wrench prediction from weighted ensemble regression; signal traces illustrate the output.",
+      "text_relationship": "Section IV explains fixed network weights and per-component least-squares fitting with reference wrench data.",
+      "scope_or_issue": "The concise pipeline does not display the reference measurements required to fit weights or the pose sensor needed at runtime."
+    }
+  ],
+  "transferable_lesson": "Ground the representation in a physical property, then visually separate expensive pretraining from the small online update.",
+  "limits": "Adaptation requires known actuator-end transforms and wrench/reference-weight supervision. The conditional sample-complexity argument is not a guarantee for arbitrary damage; only selected figures and associated body sections were reviewed.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p158.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p158.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p158.pdf",
+  "inventory_title": "Damage Adaptation in Seconds for Architected Materials",
+  "source_kind": "official proceedings PDF"
+}

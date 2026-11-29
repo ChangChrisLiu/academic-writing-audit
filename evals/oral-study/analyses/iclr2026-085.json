@@ -1,0 +1,47 @@
+{
+  "id": "iclr2026-085",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "Variable video information density exposes fixed-rate inefficiency. Information theory motivates adaptive lengths, an ELBO router supplies a practical approximation, and compression results quantify the quality–budget tradeoff.",
+  "introduction_argument": "The opening defines tokenization as compression rather than reconstruction alone. Video variability then explains why identical budgets waste capacity or discard detail. The question asks both what allocation is ideal and how to train it. A conditional coding argument motivates likelihood-based lengths; a router and transformer compressor turn that principle into an extension of an existing tokenizer.",
+  "decisive_connection": "Content-dependent allocation is distinct from merely allowing arbitrary lengths. The learned router avoids searching many reconstructions, while token selection preserves high-information regions and records their positions.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where does content determine the token budget?",
+      "visual_design": "A router branch controls the compressor above a symmetric reconstruction path; two video strips contrast motion and allocated rates.",
+      "text_relationship": "The caption instantiates adaptivity; later prose supplies the extra decoder pass and stored mask.",
+      "scope_or_issue": "Examples illustrate allocation, not an optimality guarantee."
+    },
+    {
+      "id": "Figures 3–4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "What quality is retained at lower bit budgets?",
+      "visual_design": "Aligned reconstruction rows complement six rate–quality plots and a separate evaluation-overhead bar chart.",
+      "text_relationship": "Curves compare rates; image rows reveal detail loss concealed by scalar metrics.",
+      "scope_or_issue": "NFE overhead is not wall-clock speed; plotted settings have no uncertainty."
+    }
+  ],
+  "transferable_lesson": "Connect allocation theory to an operational decision, then show both aggregate tradeoffs and visible losses.",
+  "limits": "Complete opening and method/results through page 9 read; Figure 2 caption/body only; appendices unverified. Lossless/global-optimum assumptions do not certify practical lossy optimality. Introduction's roughly 50% saving overstates the approximately 20% Cosmos comparison; generation is unevaluated.",
+  "title": "InfoTok: Adaptive Discrete Video Tokenizer via Information-Theoretic Compression",
+  "pdf_sha256": "7ab6d206c735faf5c3a5718405be04490ca8814707acda1a911b6467643ad740",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2512.16975v3",
+    "author_version_url": "https://arxiv.org/abs/2512.16975v3",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2512.16975v3",
+  "inventory_title": "InfoTok: Adaptive Discrete Video Tokenizer via Information-Theoretic Compression",
+  "source_kind": "author version; accepted final text not verified"
+}

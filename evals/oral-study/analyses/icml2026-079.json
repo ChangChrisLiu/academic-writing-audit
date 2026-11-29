@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-079",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract moves from opaque production practice to interviews and surveys, then bounded autonomy, prompting, human evaluation, and reliability challenges. Its contribution is descriptive access to deployment decisions.",
+  "introduction_argument": "Excitement and disappointing deployments motivate four questions about applications, construction, evaluation, and challenges. Twenty case studies and 86 eligible survey responses provide complementary explanations and distributions, rather than a controlled test of what causes success.",
+  "decisive_connection": "Interviews connect short workflows to predictability and intervention needs. Survey step counts substantiate bounded autonomy, but different headline percentages come from different cohorts and optional-question denominators.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why do practitioners deploy agents?",
+      "visual_design": "Horizontal bars combine percentages, counts, and bootstrap intervals across seven reasons.",
+      "text_relationship": "Productivity and human-hour reduction dominate reported motivations, not independently measured productivity gains.",
+      "scope_or_issue": "Multi-select responses, N=66; intervals do not remove recruitment bias."
+    },
+    {
+      "id": "Figure 7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How bounded and composite are deployed systems?",
+      "visual_design": "Separate histograms show intervention step buckets and distinct model counts, with counts above bars.",
+      "text_relationship": "41/60 report at most ten steps; 13/22 use multiple models. These support constrained architectures.",
+      "scope_or_issue": "The nearby less-than-ten wording is stricter than the inclusive 5–10 bucket."
+    }
+  ],
+  "transferable_lesson": "Combine distribution plots with interviews explaining engineering choices, and retain the denominator beside every synthesis claim.",
+  "limits": "Full abstract/introduction and main pages 1–9 read; other figures caption/text only. Network recruitment, optional answers, production/pilot mixing, and successful-system selection limit representativeness and causal interpretation.",
+  "title": "Measuring Agents in Production",
+  "pdf_sha256": "df6e0a6cbf0de8b7ab277e2c89c65dc4aa1de30eaab59af734fa9436f44c7892",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/pan26a/pan26a.pdf",
+  "inventory_title": "Measuring Agents in Production",
+  "source_kind": "official proceedings PDF"
+}

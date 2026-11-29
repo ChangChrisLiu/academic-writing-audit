@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-013",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The perception–reasoning trade-off is reframed as ambiguous credit assignment. Explicit blocks enable a text-only perception proxy; structured outcome judging and routed rewards produce the proposed training framework.",
+  "introduction_argument": "The human perception loop motivates multimodal synergy, but external tools introduce complexity and uneven gains. The authors identify missing perception feedback, then ask whether externalizing visual evidence makes supervision possible. Two nested questions—perception sufficiency and reliable free-form outcome verification—organize the method before contributions and evaluation.",
+  "decisive_connection": "Withholding the image from a strong reasoner makes the generated visual description the information channel whose task sufficiency can be rewarded.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Where do perception and outcome receive different feedback?",
+      "visual_design": "An internal perception/reasoning cycle is surrounded by two verification loops; arrows route descriptions to a blindfolded proxy.",
+      "text_relationship": "Maps the introduction’s two supervision questions onto distinct paths.",
+      "scope_or_issue": "Conceptual modules represent prompted output categories, not separate neural architectures."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What does externalized perception look like?",
+      "visual_design": "A document-query example alternates labeled, differently bordered evidence and reasoning blocks before an answer.",
+      "text_relationship": "Instantiates the representation used by the reward mechanism.",
+      "scope_or_issue": "The source document is not displayed, so the example alone cannot establish factual grounding."
+    }
+  ],
+  "transferable_lesson": "Derive each method component from a separate supervision obstacle, and show the actual representation that makes the proposed feedback possible.",
+  "limits": "Full Abstract/Introduction and pages 3–7 read. Figures 3–4 prompt text/captions only; appendices unreviewed. Proxy success measures task sufficiency imperfectly, not literal visual fidelity; oracle failures and language-prior shortcuts remain relevant.",
+  "title": "Bad Seeing or Bad Thinking? Rewarding Perception for Multimodal Reasoning",
+  "pdf_sha256": "3ca3f4da00da85419dbcfe570ce8a54a4efe18c2e9a62b511cfe5314162c3914",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ji/wang26ji.pdf",
+  "inventory_title": "Bad Seeing or Bad Thinking? Rewarding Perception for Multimodal Reasoning",
+  "source_kind": "official proceedings PDF"
+}

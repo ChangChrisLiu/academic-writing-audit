@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-154",
+  "title": "Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation",
+  "pdf_sha256": "79bf1d3e0f9105ecd6ec92c417301c46e68a34605f7e6ed1abef9b9e47e55b12",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Sparse rewards, recovery and finite episode limits motivate discounted liveness evaluation. The abstract introduces an operator and contraction analysis before three manipulation case studies.",
+  "introduction_argument": "The Introduction turns policy quality into a task-completion question, then distinguishes genuine failure from truncation. Success-derived anchors bootstrap other states, permitting setbacks and recovery rather than requiring monotonic progress.",
+  "decisive_connection": "The key connection is between terminal labels and intermediate recoverability: overlapping state evidence can correct an otherwise pessimistic timed-out trajectory.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Can an evaluator distinguish setback, recovery and stalled progress?",
+      "visual_design": "Three episode rows align annotated snapshots with value traces; colored event markers connect physical events to rises or falls.",
+      "text_relationship": "Case-study text explains bowl recovery, predictive poor-grasp cues and delayed cloth progress. Lower values mean nearer completion.",
+      "scope_or_issue": "These are qualitative examples, not calibrated success probabilities; cloth images differ from the paired-camera simulation rows."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can a timed-out episode acquire useful values?",
+      "visual_design": "A successful green trajectory intersects a red timed-out trajectory; a separate red trajectory has no shared evidence.",
+      "text_relationship": "Section V-C follows the shared state and backward correction; V-D connects this to truncation bias.",
+      "scope_or_issue": "The drawing shows one goal star despite the caption saying two goal states. Exact intersections become representation similarity in practice."
+    }
+  ],
+  "transferable_lesson": "Use a schematic counterexample to explain why a familiar evaluation assumption fails, then map it to observed recovery.",
+  "limits": "Visual aliasing limits bootstrapping. Success metrics exclude earlier nonmonotonic portions; cloth evidence evaluates human teleoperation, not an autonomous cloth policy.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p154.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p154.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p154.pdf",
+  "inventory_title": "Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation",
+  "source_kind": "official proceedings PDF"
+}

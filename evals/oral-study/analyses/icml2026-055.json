@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-055",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Fragmented latent-action practice motivates a comparison, organized by image-derived planning versus action-derived targets. Findings distinguish task regimes, favor direct discrete supervision, and cautiously extend to mixed-task training.",
+  "introduction_argument": "Heterogeneous robotic data motivate intermediate representations, but prior methods entangle representation choice with architecture. A shared Qwen3-VL backbone and continuous action head make supervision strategies more comparable, shifting the contribution from another policy to evidence about integration choices.",
+  "decisive_connection": "All variants retain continuous action loss; latent targets regularize placeholder representations. Image-derived targets emphasize visual transitions, while action-derived tokens encode control chunks. Direct token supervision differs from implicit feature alignment and from extra conditional placeholders. At inference these remain single-pass policies rather than mandatory autoregressive latent-plan execution.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which choices are being compared?",
+      "visual_design": "A shared VLA block branches into image-transition regularization and action-space unification, with four named supervision diagrams.",
+      "text_relationship": "The taxonomy supplies the experiment's organizing axes.",
+      "scope_or_issue": "Human-video and multiple-embodiment imagery express motivation; reported mixed training chiefly varies robot tasks."
+    },
+    {
+      "id": "Figure 3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does supervision enter the same policy?",
+      "visual_design": "A detailed baseline sits beside four matched VLM panels; colors separate image and action targets, and conditional decoding adds placeholder segments.",
+      "text_relationship": "The repeated layout exposes the intended intervention and shared components.",
+      "scope_or_issue": "Conditional decoding changes token organization; placeholder-length controls address part of that difference."
+    }
+  ],
+  "transferable_lesson": "For a comparative study, let the figure encode controlled and changed factors before presenting rankings.",
+  "limits": "Figure 2 and Figures 4–6 were text/caption-only; appendix unreviewed. Four RoboTwin tasks and ten real rollouts per model-task limit broad correspondence claims. Real manipulation uses completion scores, not uniformly binary success.",
+  "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+  "pdf_sha256": "37461ac4e4227bbfd7010255b1eb4e90182864d67343044e2d9ca5331da529b3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lin26s/lin26s.pdf",
+  "inventory_title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+  "source_kind": "official proceedings PDF"
+}

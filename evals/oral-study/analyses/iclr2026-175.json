@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-175",
+  "title": "SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents",
+  "pdf_sha256": "7d5a54015475a1c896c21cbc3f8e807660e1461934742cf6cf38401c86ced595",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Static smart-home evaluation misses delayed environmental effects and scheduling; SimuHome supplies a Matter-based simulator, validated episodes, and evidence that temporal coordination remains difficult.",
+  "introduction_argument": "The introduction builds difficulty through everyday requests: explicit control, implicit intent, dependencies, scheduled coordination, and gradual environmental change. Multiple valid action sequences motivate state-based interactive evaluation rather than fixed command matching.",
+  "decisive_connection": "The simulator architecture explains executable dependencies, while the evaluation diagram shows why merely registering a future workflow is insufficient evidence of success.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What changes when an agent issues a device command?",
+      "visual_design": "A household request maps through the Matter hierarchy and API calls into explicit washer state transitions.",
+      "text_relationship": "The architecture section grounds the abstraction in device rules and tick-based environmental updates.",
+      "scope_or_issue": "The overview emphasizes immediate transitions; delayed effects require the subsequent simulator explanation."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "How are scheduled outcomes and impossible requests judged?",
+      "visual_design": "A time-accelerated timeline leads to state/prerequisite assertions; a parallel contradictory request leads to repeated language-model judgments.",
+      "text_relationship": "Section 4.3 separates state-change verification from response assessment and explains majority voting.",
+      "scope_or_issue": "The two branches support different endpoints; judge agreement is validation, not deterministic correctness."
+    }
+  ],
+  "transferable_lesson": "Make the evaluation machinery visible when the contribution changes what success means, especially where delayed execution differs from a successful API acknowledgment.",
+  "limits": "March 2026 author version matches identity. Physics uses additive updates and simplified interactions; simulator fidelity does not establish physical transfer. Scheduling returns no later execution error, so missing feedback contributes to the observed difficulty.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=LCS1WsGvha",
+  "source_pdf_url": "https://arxiv.org/pdf/2509.24282v3",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2509.24282v3",
+  "author_version_updated": "2026-03-02T11:33:37Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "visually_inspected_pages": [
+      2,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2509.24282v3",
+  "inventory_title": "SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents",
+  "source_kind": "author version; accepted final text not verified"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cvpr2026-048",
+  "title": "Guiding a Diffusion Model by Swapping Its Tokens",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3
+    ],
+    "end": "Page 3 after CFG-compatibility paragraph, before 2. Related Work"
+  },
+  "abstract_progression": "CFG's conditioning dependency motivates a self-contained negative reference. Swapping dissimilar spatial/channel tokens supplies controlled perturbations, with reported quality, alignment, and guidance-scale robustness gains without retraining.",
+  "introduction_argument": "Sampling guidance is explained as avoidance of a negative reference, then existing condition-free perturbations are criticized for inadequate granularity. Too little disruption gives weak guidance; too much destroys detail. Selective token exchanges are proposed as a controllable middle ground, compatible with CFG.",
+  "decisive_connection": "A useful weakened branch must preserve enough structure to provide an informative difference. The argument concerns the quality and locality of perturbation, not simply making a second prediction worse.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How sensitive is visible quality to guidance strength?",
+      "visual_design": "A fixed snowboarding scene forms a method-by-guidance-scale grid, making saturation, noise, and detail changes directly comparable.",
+      "text_relationship": "The introduction repeatedly uses the grid to motivate a broader useful operating range.",
+      "scope_or_issue": "One selected scene demonstrates the phenomenon, not a distribution-wide robustness guarantee."
+    },
+    {
+      "id": "2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "When and where does the guidance act during denoising?",
+      "visual_design": "Temporal strips show magnitude maps for three methods, final outputs, and SSG's image trajectory for a loft-bed prompt.",
+      "text_relationship": "Later analysis defines channel-averaged absolute prediction differences and interprets concentrated early structural guidance.",
+      "scope_or_issue": "Dark qualitative maps lack a displayed common numerical scale; associations do not establish causality."
+    }
+  ],
+  "transferable_lesson": "Support a robustness claim with a parameter sweep, then use an intermediate-process visualization to explain the proposed mechanism.",
+  "limits": "Complete abstract/Introduction and token-swap/guidance-analysis body read. Figures 3–8 captions or caption starts only; supplement uninspected. Universal plug-in language exceeds the particular diffusion models evaluated here.",
+  "pdf_sha256": "c5a82c18f4e169b00905902892371aeceb80aaf7be5788b76b786d4132b608f3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Guiding_a_Diffusion_Model_by_Swapping_Its_Tokens_CVPR_2026_paper.pdf",
+  "inventory_title": "Guiding a Diffusion Model by Swapping Its Tokens",
+  "source_kind": "official proceedings PDF"
+}

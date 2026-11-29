@@ -1,0 +1,76 @@
+{
+  "id": "rss2026-196",
+  "title": "Computational Design of a Low-Visibility UAV Using a Human-Aligned Perceptual Metric",
+  "pdf_sha256": "3b43295676f777042d26aa4e431bfd9a549b5bfe0e612bc284907eb6e559d091",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract introduces motion-blur-based low visibility, constrained component-placement optimization, and fabricated flight validation.",
+  "introduction_argument": "The Introduction moves from robots disturbing their surroundings through coloration, transparency, mimicry, and motion camouflage to temporal visual integration. The research question is whether physical layout can be optimized for appearance while retaining flight capability.",
+  "decisive_connection": "A perceptual objective must be optimized jointly with the constraints that keep the spinning vehicle controllable.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What physical structure produces the faint appearance?",
+      "visual_design": "A labeled static assembly is paired with blurred flight photographs against plain and foliage backgrounds.",
+      "text_relationship": "The caption identifies components and explicitly states the quarter-second photographic approximation.",
+      "scope_or_issue": "A photograph cannot directly establish human detection probability."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does predicted appearance survive fabrication?",
+      "visual_design": "A matrix pairs simulation and real photographs for three designs at four viewing angles, with LPIPS values.",
+      "text_relationship": "The body attributes residual differences to unmodeled rods, wires, and launch hardware.",
+      "scope_or_issue": "Exposure was adjusted to match background intensity; the matrix tests image correspondence."
+    }
+  ],
+  "transferable_lesson": "Pair simulated predictions with matched physical observations while naming the measurement proxy in the caption.",
+  "limits": "No human detection study is reported in the consulted evidence. Flicker, viewpoint motion, and control drift can undermine the static blur model. Acoustic detectability is outside scope; the launch interface also received a separate physical redesign.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "body_pages_consulted": [
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "7"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "7"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p196.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p196.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p196.pdf",
+  "inventory_title": "Computational Design of a Low-Visibility UAV Using a Human-Aligned Perceptual Metric",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-053",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Distribution-shift failures motivate two representation deficiencies, followed by a matched encoder/decoder solution, simulation results, and reduced-data real-world adaptation.",
+  "introduction_argument": "The introduction casts robust manipulation as abstraction of persistent behavior and instantiation at the current execution phase. Short chunks fragment the first; static latent decoding misaligns the second. This diagnosis gives each proposed component an explicit role.",
+  "decisive_connection": "A demonstration-derived prototype is retrieved once per episode, while a causal visuomotor state updates execution phase online. Phase attention selects structural priors that bias a flow policy. Training combines future prediction, behavior-label clustering, temporal distinctiveness, and action supervision; this operational account is more concrete than the manifold metaphor.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does the proposed representation address transfer?",
+      "visual_design": "A training/inference manifold sketch leads to baseline-versus-proposed architecture boxes and four compact performance bar groups.",
+      "text_relationship": "Motivation, intervention, and headline evidence share one overview.",
+      "scope_or_issue": "The manifold is conceptual, and baseline membership changes between bar groups. Bars lack uncertainty; CALVIN's abstract number is average sequence length, not success rate."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What stays fixed and what adapts during execution?",
+      "visual_design": "Colored token streams expand the encoder, while a memory bank and separate decoder inset distinguish prototype retrieval from phase-conditioned attention.",
+      "text_relationship": "The caption clarifies once-per-episode retrieval despite a multi-observation strip.",
+      "scope_or_issue": "Prior guidance biases a Gaussian-start flow; it is not itself a guaranteed manifold constraint."
+    }
+  ],
+  "transferable_lesson": "Pair each named failure mode with a component and show its inference-time information source.",
+  "limits": "Figures 3–7 were text/caption-only; appendix unreviewed. Real-world transfer includes demonstrations and fine-tuning, not zero-shot deployment. Component ablations support usefulness without proving invariant topology or strict phase synchronization.",
+  "title": "From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model",
+  "pdf_sha256": "16aec8a3e1c414898029074a2fea627c912ae6aae719da03c201269fcdbf26e5",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hu26ad/hu26ad.pdf",
+  "inventory_title": "From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "rss2026-140",
+  "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+  "pdf_sha256": "8c7f4536f1ae800675d0edd3276f80ec1a47699d320a8d0ba4c8a2dc7d94afd9",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Absolute progress labels exclude abundant failures; complementary trajectory preferences motivate a scalable recipe, mixed-quality dataset, and reward/generalization and downstream-learning evidence.",
+  "introduction_argument": "A human-comparison analogy introduces supervision quality. Ambiguous failed-trajectory progress creates the concrete bottleneck. Relative ordering complements absolute anchors, motivates dataset curation and synthetic comparisons, then leads to held-out reward and policy evaluations.",
+  "decisive_connection": "Failures need not receive dense progress labels when known expert–failure or task-mismatch relations supply comparative supervision. This is weaker labeling, not complete absence of outcome information.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How can mixed-quality data become useful rewards?",
+      "visual_design": "Green successful and red failed data groups converge through augmentation into a model, with three outputs and downstream application photos.",
+      "text_relationship": "The overview connects the dataset choice to the training objectives and evaluation breadth.",
+      "scope_or_issue": "The abstract calls the recipe dual, while the figure correctly includes the auxiliary success head."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does reward recognize losing progress rather than merely elapsed time?",
+      "visual_design": "Three quality-coded filmstrips align with six model columns of time-progress traces; terminal highlights mark failure regression and success.",
+      "text_relationship": "The body uses the dropped-marker example to interpret ranking results and reward regressions.",
+      "scope_or_issue": "One qualitative task explains behavior, not aggregate calibration; explicit success prediction is distinct from a high progress curve."
+    }
+  ],
+  "transferable_lesson": "Choose a qualitative failure whose temporal reversal directly tests the limitation motivating the supervision change.",
+  "limits": "Comparisons are curated from existing outcomes and augmentations. Online RL still needs human scene resets. Main-text ranking value 0.66 differs from Table I caption extraction 0.64; no reconciliation inferred.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "4"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p140.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p140.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p140.pdf",
+  "inventory_title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+  "source_kind": "official proceedings PDF"
+}

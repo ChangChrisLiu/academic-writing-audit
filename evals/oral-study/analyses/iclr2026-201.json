@@ -1,0 +1,78 @@
+{
+  "id": "iclr2026-201",
+  "title": "Train-before-Test Harmonizes Language Model Rankings",
+  "pdf_sha256": "206c349930486e8f6c9ae02c968d9dd5347da72949a80cc2591782ffa4436f1c",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "Contradictory benchmark rankings motivate equal task preparation. The abstract moves through cross-task agreement, restored perplexity alignment, and a dominant latent performance factor before recommending adapted evaluation.",
+  "introduction_argument": "The Introduction reframes inconsistent rankings as unequal task exposure rather than necessarily distinct abilities. Model selection for subsequent adaptation supplies the practical target; four empirical contributions progressively test whether that target travels across benchmarks.",
+  "decisive_connection": "Equal preparation changes the quantity being ranked: adaptation potential. The visual contrast therefore supports a benchmarking intervention, not a claim that original capabilities were measured incorrectly.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Do two related tasks rank the same models consistently?",
+      "visual_design": "Paired slope diagrams show many crossing connections before adaptation and fewer afterward.",
+      "text_relationship": "The caption and Appendix C.1 specify greedy alignment within confidence intervals, explaining what a visible crossing means.",
+      "scope_or_issue": "Displayed positions are significance-aware arrangements, not untouched score ranks."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Does the example generalize across benchmarks?",
+      "visual_design": "Paired bars compare mean Kendall agreement for every task on a shared scale.",
+      "text_relationship": "Section 3.2 converts the illustrative crossing pattern into systematic cross-benchmark evidence.",
+      "scope_or_issue": "Averages conceal individual exceptions; 274 of 276 pairs improve."
+    }
+  ],
+  "transferable_lesson": "Introduce a changed evaluation target, demonstrate its consequence concretely, then aggregate across the intended population.",
+  "limits": "October 2025 author version. Selected models stop at 14B; benchmark availability and fine-tuning anomalies affect selection. Equal protocol includes validation-selected learning rates and checkpoints, not identical realized training. Agreement is not universal downstream utility.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=ORv3SAzus1",
+  "source_pdf_url": "https://arxiv.org/pdf/2507.05195v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2507.05195v2",
+  "author_version_updated": "2025-10-13T12:21:52Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      29
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      3,
+      7
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2507.05195v2",
+  "inventory_title": "Train-before-Test Harmonizes Language Model Rankings",
+  "source_kind": "author version; accepted final text not verified"
+}

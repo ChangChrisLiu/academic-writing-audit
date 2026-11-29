@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-130",
+  "title": "Galilean State Estimation for Inertial Navigation Systems with Unknown Time Delay",
+  "pdf_sha256": "f37cd4a9d1f5b90d93b9087381ec327138bfa5594a286d2b245609dbbbe16d30",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Unknown GNSS lag motivates coupled space-time estimation using Galilean symmetry. Physical flights establish online feasibility; randomized simulations test accuracy and consistency at larger delays.",
+  "introduction_argument": "The combined Introduction and Related Work distinguishes handling delayed data from estimating unknown delay. Structural inconsistency in existing recursive estimators motivates changing the state geometry rather than only tuning noise or adding a scalar offset.",
+  "decisive_connection": "The central claim concerns covariance consistency as well as trajectory error, so the decisive experiment must display both across increasing delays.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What real systems and motions ground the estimator?",
+      "visual_design": "Two aircraft photographs sit above three mapped flights and corresponding trajectory projections.",
+      "text_relationship": "The caption identifies platforms and sequences; experiment text explains excitation and reference construction.",
+      "scope_or_issue": "The montage establishes experimental scope, not comparative estimation accuracy."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does delay expose inconsistency that accuracy alone can hide?",
+      "visual_design": "Four delay columns align rotation, velocity, position, delay error, and logarithmic NEES; faint runs surround thick medians.",
+      "text_relationship": "The caption identifies fifty randomized trials; the simulation section ties increasing EKF instability to the proposed geometric distinction.",
+      "scope_or_issue": "Some vertical scales change across columns, so compare labels rather than raw curve height."
+    }
+  ],
+  "transferable_lesson": "Choose metrics that test the stated failure mechanism; consistency requires evidence beyond a lower mean position error.",
+  "limits": "Flight delay references come from offline optimization and trajectories from an additional-sensor calibrated EKF. Excitation is required for observability. Physical results are comparable to compensated baselines, not uniformly best in every metric; larger delays are simulated.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p130.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p130.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p130.pdf",
+  "inventory_title": "Galilean State Estimation for Inertial Navigation Systems with Unknown Time Delay",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "neurips2025-027",
+  "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+  "pdf_sha256": "4e4105170f543b356fabd983539c7f802f6b7f847269da1d020060162e05009f",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "RLVR success raises a mechanism question: new reasoning or better sampling of existing paths. Large-k evaluation, coverage and perplexity analyses support a sampling-efficiency account, contrasted with distillation. The long abstract repeats strong boundary conclusions beyond the direct operational measurements.",
+  "introduction_argument": "An analogy with classical RL creates an expectation of novel strategies. The paper turns this expectation into a measurement problem, replacing single-attempt averages with sampled coverage, then uses several analyses to interpret the resulting reversal.",
+  "decisive_connection": "Improved probability of a correct answer and expanded coverage of solvable questions are different empirical outcomes.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How can average accuracy rise while sampled coverage falls?",
+      "visual_design": "Conceptual branching trees contrast likely paths, alongside pass-at-k curves for successive checkpoints.",
+      "text_relationship": "Visually introduces the distinction that motivates evaluation.",
+      "scope_or_issue": "Trees should be read as explanatory schematics; finite sampling cannot establish that a path has zero probability or exhaust all reasoning capabilities."
+    },
+    {
+      "id": "Figures 6 and 7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do likelihood and distillation comparisons support the interpretation?",
+      "visual_design": "Two response-perplexity boxplots and four pass-at-k curves provide complementary probes.",
+      "text_relationship": "Moves from observed coverage to an explanation and a contrasting training procedure.",
+      "scope_or_issue": "Perplexity uses two sampled problems and length-normalized sequence likelihood; it cannot prove universal containment of reasoning patterns. Table 2 also reports a small RL-only solved fraction."
+    }
+  ],
+  "transferable_lesson": "Operationalize a conceptual research question before choosing a metric, then keep interpretation within the scope of that metric. A compelling story must not convert finite-budget observations into universal impossibility.",
+  "limits": "Complete abstract/introduction pp.1–3; metric, coverage, perplexity and scaling text pp.4,7–8,10 read; Figures 1,6,7 viewed. Full benchmark reproduction and all appendix controls not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/537d5aa768c2d534016a4d06f87bc8fb-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+  "source_kind": "official proceedings PDF"
+}

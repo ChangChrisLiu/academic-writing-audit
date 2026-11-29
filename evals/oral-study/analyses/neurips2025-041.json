@@ -1,0 +1,41 @@
+{
+  "id": "neurips2025-041",
+  "title": "High-Dimensional Calibration from Swap Regret",
+  "pdf_sha256": "2033879ea58ebe1f8faff5b6c843fe4170ee0a87333796d543ded2c746bd52eb",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstract_progression": "A precise calibration setting leads to a regret-based guarantee, an important simplex specialization, a universal algorithm and a necessary exponential lower bound. The abstract advances through mathematical consequences rather than generic motivation, although dense formulas and multiple guarantees need selective compression.",
+  "introduction_argument": "An accessible forecasting example introduces calibration. Binary guarantees narrow to the dimensional bottleneck and a recent simplex-specific advance. Generalizing its analysis through swap regret yields simultaneous norm guarantees, then lower bounds delimit what improvement is possible. Introduction continues through p.4.",
+  "decisive_connection": "A regularizer can certify calibration through swap regret without being an input to the implemented prediction algorithm.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What information is fixed and mixed at the current time?",
+      "visual_design": "Nested interval rows, a vertical time marker and highlighted active intervals show the tree path.",
+      "text_relationship": "Clarifies uniform mixing over already committed predictions and unread future intervals.",
+      "scope_or_issue": "This is the sole numbered main figure; it illustrates implementation, not a measured calibration curve."
+    },
+    {
+      "id": "Theorems 1.3–1.4",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Which upper and lower guarantees coexist?",
+      "visual_design": "Displayed statements retain norm, regularizer range, dimension and epsilon dependence.",
+      "text_relationship": "Makes the algorithmic guarantee and impossibility result inspectable.",
+      "scope_or_issue": "An analysis-only clairvoyant Be-The-Leader construction is not the deployed algorithm; squared-norm and norm error rates differ."
+    }
+  ],
+  "transferable_lesson": "An introduction can build around a sharpened theorem question and end in a necessary limitation without sounding defensive. Keep analysis tools distinct from algorithmic inputs and distinguish efficient per-round updates from the number of rounds required.",
+  "limits": "Complete abstract/introduction pp.1–4 and algorithm description p.7 read; sole main Figure 1 and displayed results p.3 viewed. Full proofs and appendix calibration variants not audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/483f2c65f5209ccbd1bb5bf677e6381a-Paper-Conference.pdf",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "High-Dimensional Calibration from Swap Regret",
+  "source_kind": "official proceedings PDF"
+}

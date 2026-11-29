@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-096",
+  "title": "RAVEN: Erasing Invisible Watermarks via Novel View Synthesis",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 after contributions, before 2. Related Work."
+  },
+  "abstract_progression": "Watermark reliability requires stronger stress tests; perceptually consistent alternative views expose a robustness gap; a frozen-model framework balances suppression and visual preservation across schemes.",
+  "introduction_argument": "The introduction defines a three-way tension among suppression, fidelity, and access/compute. Reframing removal as another observation of the scene motivates geometric change, while correspondence attention answers the resulting structural-preservation problem.",
+  "decisive_connection": "The proposed transformation intentionally changes spatial correspondence, so the fidelity evidence must account for that change rather than imply identical pixels.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can geometry change while scene appearance remains recognizable?",
+      "visual_design": "A latent transformation branch rejoins denoising through an expanded reference-attention inset, followed by color/contrast transfer.",
+      "text_relationship": "The diagram assigns disruption and preservation to different paths and reveals postprocessing beyond the headline transformation.",
+      "scope_or_issue": "View synthesis is an operational analogy here; the figure does not prove recovered 3D geometry or complete watermark absence."
+    },
+    {
+      "id": "2",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What perceptual damage accompanies suppression?",
+      "visual_design": "One cowboy scene is repeated across methods, with red-box enlarged crops exposing blur, noise, and appearance changes.",
+      "text_relationship": "The caption acknowledges shifted crop locations; adjacent tables separate detector outcomes from image-quality measures.",
+      "scope_or_issue": "Invisible watermark suppression cannot be seen in these crops; selected visual fidelity is distinct from detector evasion."
+    }
+  ],
+  "transferable_lesson": "When a method changes the comparison frame, disclose alignment and cropping rules directly beside qualitative and quantitative fidelity evidence.",
+  "limits": "Figures 3–5 caption/text only; threat-model overview and selected evaluation read. PSNR/SSIM cover overlap after bounded translation; CLIP-text and FID do not establish exact source preservation. Policy statements and deployment-wide robustness claims were not independently verified.",
+  "pdf_sha256": "9bc17d1427c172d97ea2e15a5398bbde6ce97d13b168073cc1e9af9023d64e5d",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shamshad_RAVEN_Erasing_Invisible_Watermarks_via_Novel_View_Synthesis_CVPR_2026_paper.pdf",
+  "inventory_title": "RAVEN: Erasing Invisible Watermarks via Novel View Synthesis",
+  "source_kind": "official proceedings PDF"
+}

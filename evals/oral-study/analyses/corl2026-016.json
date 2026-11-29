@@ -1,0 +1,57 @@
+{
+  "id": "corl2026-016",
+  "title": "FACTR 2: Learning External Force Sensing for Commodity Robot Arms Improves Policy Learning",
+  "pdf_sha256": "6bf6e00df93b068787ff4efeec0375a238597ca0fccb3b587394e7aed64e792c",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Six content sentences plus a resource sentence move from unavailable force sensing to a quickly learned torque estimate, teleoperation and contact-focused sampling, then a progress gain. The two contributions have a shared signal, but generic democratization at the end is weaker than a scoped result.",
+  "introduction_argument": "Introduction pp.1–2 starts at contact observability and hardware cost, introduces free-motion residual estimation, then uses the resulting contact phases to explain where behavior cloning needs more emphasis. Sensor-technology detail and repeated contributions interrupt an otherwise clear signal-to-use chain.",
+  "decisive_connection": "Learning nominal motion torque makes contact-related residuals available; using those residuals to emphasize alignment/contact samples tests whether information availability improves policy learning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does estimated contact information help?",
+      "visual_design": "Teleoperation photographs pair with a temporal force/phase schematic and resampling bracket.",
+      "text_relationship": "Connects sensing to a training decision.",
+      "scope_or_issue": "Any-arm label is broader than tested hardware; sensorless still requires current/proprioceptive sensing."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "What exactly is estimated?",
+      "visual_design": "Two branches feed a signed subtraction node, predicted free torque versus current times torque constant.",
+      "text_relationship": "Directly corresponds to the residual equation.",
+      "scope_or_issue": "Joint external torque is not a uniquely localized Cartesian end-effector wrench."
+    },
+    {
+      "id": "5/Table1",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "How close is estimation to a reference?",
+      "visual_design": "Free-motion/contact traces and separate error blocks.",
+      "text_relationship": "Retains reference definitions for two regimes.",
+      "scope_or_issue": "Contact reference is Franka’s estimate, while free-motion truth iszero; beating sensor noise in free motion is not surpassing contact ground truth. Piper contact has no sensor validation."
+    },
+    {
+      "id": "6–7/Table2",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does phase emphasis improve the relevant behavior?",
+      "visual_design": "Task-progress bars, phase-loss curves and resampling ablation.",
+      "text_relationship": "Links data emphasis to lower phase loss and task progress.",
+      "scope_or_issue": "Progress is not binary success; loss association is not proof of recovery mechanism. Pre-contact-only is best on average, combined sampling wins cap screwing. Error bars lack definitions in this caption."
+    }
+  ],
+  "transferable_lesson": "Use a measured signal to connect method contributions, retain physical quantity and reference semantics, and distinguish offline labels from runtime information.",
+  "limits": "August2026 v2 author version, final unverified. Complete abstract/Introduction pp.1–2 and relevant methods/results pp.4–8 read; Figures1,2,5–7/Tables1–2 viewed. Pre-contact labeling uses future contact onset offline for sampling, not an inference-time future feature. Policy results use20 rollouts per task; no hardware calibration or full appendix audit.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2606.12406",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "FACTR 2: Learning External Force Sensing for Commodity Robot Arms Improves Policy Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

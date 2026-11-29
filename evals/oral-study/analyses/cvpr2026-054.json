@@ -1,0 +1,54 @@
+{
+  "id": "cvpr2026-054",
+  "title": "LDP-Slicing: Local Differential Privacy for Images via Randomized Bit-Plane Slicing",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2, Related work."
+  },
+  "abstract_progression": "Recasts poor image-LDP utility as representation mismatch, introduces binary slicing, adds perceptual obfuscation and budget allocation, and reports downstream utility under pixel-level guarantees.",
+  "introduction_argument": "Moves from untrusted image servers through the weaknesses of obfuscation, cryptography and trusted-curator DP. Instead of reducing dimensionality, it changes each pixel's randomization domain and allocates noise according to information importance.",
+  "decisive_connection": "Formal pixel indistinguishability, human unrecognizability and empirical reconstruction resistance are different claims, motivating different stages and evidence.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "Which component protects which information?",
+      "visual_design": "A top-level client-to-server path expands into wavelet pruning and randomized channel bit-planes below.",
+      "text_relationship": "Assigns perceptual concealment and pixel-level randomization distinct mechanisms.",
+      "scope_or_issue": "The lock icon is schematic, not proof of image-level identity privacy."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Why is pruning needed alongside randomized response?",
+      "visual_design": "Two landscape rows compare seven privacy budgets with and without low-frequency removal.",
+      "text_relationship": "Shows recognizability returning at larger budgets without pruning.",
+      "scope_or_issue": "Visual concealment alone cannot establish resistance to learned attacks."
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Can a knowledgeable inversion model recover appearance?",
+      "visual_design": "Three budget rows trace faces through obfuscation, randomization and two reconstruction stages.",
+      "text_relationship": "Tests the mechanism against an explicit attack rather than viewing privatized inputs alone.",
+      "scope_or_issue": "Highest-budget reconstruction retains facial structure; examples change identity across rows."
+    }
+  ],
+  "transferable_lesson": "Keep the mathematical protection unit explicit and pair perceptual examples with the attack that challenges them.",
+  "limits": "Figures 2–3 and 6–8 caption starts only. Pixel-level budgets are not whole-image guarantees; paper acknowledges loose composition. Comparative budget conversions and supplementary proofs unverified.",
+  "pdf_sha256": "3f9736d9f73c247dbec027bf465659997e448dad1bfc47d7ab77f29410d5f68e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.pdf",
+  "inventory_title": "LDP-Slicing: Local Differential Privacy for Images via Randomized Bit-Plane Slicing",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "icml2026-015",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Costly ternary training motivates post-training quantization; coupled distribution modulation and softened discretization lead to calibration-efficiency and model-scale evidence.",
+  "introduction_argument": "Deployment costs motivate quantization, then ultra-low precision exposes the limits of existing post-training methods. Ternary training achieves accuracy at substantial cost. The authors identify distribution mismatch and unstable discrete optimization as separate obstacles, map one component to each, and close with breadth and calibration-cost comparisons.",
+  "decisive_connection": "Making weights easier to quantize is insufficient if the quantization map remains difficult to optimize; distribution modulation and a gradually sharpened map must work together.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is learned, and what remains at inference?",
+      "visual_design": "A weight-to-ternary flow separates colored learnable factors from statistical priors and ends with a simple reconstruction formula.",
+      "text_relationship": "Connects the two introductory obstacles to operations.",
+      "scope_or_issue": "A layer-level overview; sliding-window optimization is explained later."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does modulation reduce reconstruction error?",
+      "visual_design": "Three colored point clouds share weight-group indices and error axes.",
+      "text_relationship": "Motivates modulation beyond direct parameter learning.",
+      "scope_or_issue": "One layer of one model is illustrated."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does soft optimization reach discrete weights?",
+      "visual_design": "Repeated transfer curves progressively sharpen above a calibration-time arrow and hard-stage boundary.",
+      "text_relationship": "Expands the central transition hidden inside Figure 1.",
+      "scope_or_issue": "An explanatory schedule, not measured convergence."
+    }
+  ],
+  "transferable_lesson": "Give each component a distinct obstacle, then distinguish training machinery from the deployed representation.",
+  "limits": "Full Abstract/Introduction and pages 3–6 read; all main figures viewed. Later ablations/appendices unreviewed. Calibration-token savings exclude base-model pretraining, and comparisons across different pretrained families do not isolate quantization alone.",
+  "title": "CAT-Q: Cost-efficient and Accurate Ternary Quantization for LLMs",
+  "pdf_sha256": "c4c14c4a0bf4da64c5bc9b6583738a9bbc3257a06fc8dfa463c79a2b4a29128c",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26dr/wang26dr.pdf",
+  "inventory_title": "CAT-Q: Cost-efficient and Accurate Ternary Quantization for LLMs",
+  "source_kind": "official proceedings PDF"
+}

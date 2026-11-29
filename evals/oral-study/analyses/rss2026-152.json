@@ -1,0 +1,84 @@
+{
+  "id": "rss2026-152",
+  "title": "Latent Policy Steering through One-Step Flow Policies",
+  "pdf_sha256": "e44dea62ecaf9e879c93c8d96e1910daac0239bc7d6a70f0e5abbfe1ea55e257",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Offline RL regularization sensitivity motivates latent steering; inaccurate distilled critics motivate direct action-value gradients through a one-step generator, followed by benchmark and hardware evidence.",
+  "introduction_argument": "The introduction first makes tuning costly in robotics, then introduces structural behavioral constraints. Offline latent critics create a second bottleneck because value distillation can lose useful detail. MeanFlow enables direct gradient propagation, preserving the behavioral model while improving latent actions.",
+  "decisive_connection": "Matching critic values does not ensure matching gradients; optimizing through the original action critic removes that additional approximation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which optimization path changes across policy extraction methods?",
+      "visual_design": "Three aligned pipelines distinguish explicit action regularization, distilled latent criticism and direct gradients through the generative policy.",
+      "text_relationship": "The caption links each path to one of the introduction’s two bottlenecks.",
+      "scope_or_issue": "The schematic isolates policy extraction rather than depicting every training update."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why can a plausible distilled value surface mislead optimization?",
+      "visual_design": "A toy dataset and two corresponding value maps precede a diverging-color gradient-alignment map.",
+      "text_relationship": "The adjacent text interprets direction disagreement near sharp boundaries, making the gradient objection inspectable.",
+      "scope_or_issue": "A toy diagnostic supports possibility, not universal failure; same-page Figure 2 separately illustrates regularization sensitivity."
+    }
+  ],
+  "transferable_lesson": "When the proposed mechanism depends on derivatives, visualize derivative disagreement rather than relying only on similar-looking fitted values.",
+  "limits": "Tuning-free refers to removing the behavior-regularization coefficient, not every hyperparameter. Spherical latent normalization is essential, and generated support remains limited by learned coverage. Algorithm 1 still updates the behavioral model with its own loss; steering does not optimize its weights for reward.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p152.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p152.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p152.pdf",
+  "inventory_title": "Latent Policy Steering through One-Step Flow Policies",
+  "source_kind": "official proceedings PDF"
+}

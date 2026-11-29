@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-074",
+  "title": "Neural Field-Based 3D Surface Reconstruction of Microstructures from Multi-Detector Signals in Scanning Electron Microscopy",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before Section 2 Related Work."
+  },
+  "abstract_progression": "SEM's 2D observations limit scientific characterization. Existing geometric, photometric, and RGB-learning approaches leave complementary gaps; a physics-informed neural field combines them and demonstrates recovered microfeatures.",
+  "introduction_argument": "The authors explain why texture-poor multiview geometry, calibration-dependent photometric stereo, and optical rendering priors each fail. Jointly learning detector response and geometry, with shadow separation, is presented as the missing compatibility layer rather than merely a larger network.",
+  "decisive_connection": "Electron intensity carries useful geometric cues only through the SEM-specific forward model; shadow corruption must be separated rather than fitted as surface shape.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why does recovered microgeometry matter?",
+      "visual_design": "Two rows connect multiview SE/BSE inputs to reconstructed pollen/fracture details and application images, with scale bars and enlarged regions.",
+      "text_relationship": "Grounds the scientific motivation in identifiable structures.",
+      "scope_or_issue": "Feature widths/heights are not reconstruction-error measurements; application panels motivate rather than demonstrate new biological or fracture discoveries."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Does the proposed image-formation model recover its intended factors?",
+      "visual_design": "Real/simulated quadrant images, ground-truth/estimated response curves, and paired shadow maps isolate model and masking behavior.",
+      "text_relationship": "Supports the self-calibration/shadow rationale alongside simulated geometric ablations.",
+      "scope_or_issue": "Simulation supplies ground truth; agreement there does not establish identical accuracy on real specimens. Dark shadow maps require close viewing."
+    }
+  ],
+  "transferable_lesson": "Pair application relevance with a separate controlled test of the physical inference mechanism.",
+  "limits": "Figures 2–5 caption starts only; selected results context read. Real acquisition uses one SEM system and five specimen examples. Charging, material-dependent emission, and fully shadowed geometry remain acknowledged limitations; supplementary protocols not inspected.",
+  "pdf_sha256": "3a95705485e9aa117fd28d9e8537611faae5212d8e05c6f91a1919db163acd6e",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Neural_Field-Based_3D_Surface_Reconstruction_of_Microstructures_from_Multi-Detector_Signals_CVPR_2026_paper.pdf",
+  "inventory_title": "Neural Field-Based 3D Surface Reconstruction of Microstructures from Multi-Detector Signals in Scanning Electron Microscopy",
+  "source_kind": "official proceedings PDF"
+}

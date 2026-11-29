@@ -1,0 +1,57 @@
+{
+  "id": "iclr2026-045",
+  "title": "Energy-Based Transformers are Scalable Learners and Thinkers",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "end": "Before Section 2 Energy-Based Transformers Intuition on page 5."
+  },
+  "abstract_progression": "Restrictions of existing inference-time reasoning motivate unsupervised energy verification, followed by training scaling, inference scaling, and generalization evidence across modalities.",
+  "introduction_argument": "A psychological analogy becomes three design requirements: variable computation, uncertainty, and verification. Energy minimization supplies their proposed common mechanism, while transformer implementation and landscape regularization address historical EBM training difficulties.",
+  "decisive_connection": "The substantive test is whether extra optimization and energy-based selection improve predictions after training. The cognitive terminology names this behavior; it does not establish human-like reasoning.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "What does the architecture predict differently?",
+      "visual_design": "Four aligned diagrams keep context and prediction colors constant while changing recurrent structure and output from token/noise to energy.",
+      "text_relationship": "Prepares the argument for an explicit compatibility score.",
+      "scope_or_issue": "Broad architecture categories require the exceptions acknowledged in footnotes."
+    },
+    {
+      "id": "6",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "Does additional inference compute help?",
+      "visual_design": "Perplexity degradation curves separate longer optimization and self-selection; a neighboring scatter relates verification gain to training tokens.",
+      "text_relationship": "Tests the extra-computation mechanism and its learning dependence.",
+      "scope_or_issue": "Forward-pass counts are not equal runtime; the comparator lacks per-token refinement."
+    },
+    {
+      "id": "7",
+      "page": 11,
+      "visually_inspected": true,
+      "reader_question": "Where are gains largest?",
+      "visual_design": "Five dataset points relate perplexity-defined shift to improvement with a fitted line.",
+      "text_relationship": "Supports the proposed generalization connection.",
+      "scope_or_issue": "Both axes derive from perplexity; five points do not establish universal OOD robustness."
+    }
+  ],
+  "transferable_lesson": "Translate an expansive analogy into operational capabilities, then keep measured scaling ranges separate from extrapolated foundation-model promises.",
+  "limits": "Figures 2–5 and 8–12 caption-only. July 2025 preprint; accepted-final equivalence unverified. Theory and broad scaling extrapolations not independently validated.",
+  "pdf_sha256": "d65ff7e5a0fa59de08e1b1df5c3044f36681b4644c8bcee424978a49ac7336a3",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://arxiv.org/pdf/2507.02092v1",
+  "inventory_title": "Energy-Based Transformers are Scalable Learners and Thinkers",
+  "source_kind": "author version; accepted final text not verified"
+}

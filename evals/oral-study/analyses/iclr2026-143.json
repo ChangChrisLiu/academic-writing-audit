@@ -1,0 +1,48 @@
+{
+  "id": "iclr2026-143",
+  "title": "Partition Generative Modeling: Masked Modeling Without Masks",
+  "pdf_sha256": "330c76a22417c30402d0dae93f4129c23c72463c94fadd130f08c83dab4d2300",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract contrasts flexible masked generation with repeated processing of empty positions, then introduces partitioning and its computational consequence. Quality/throughput results follow, with compatibility appended. Ten sentences repeat some of the contrast; a shorter argument should retain why changing the attention dependencies permits cheaper steps.",
+  "introduction_argument": "The introduction makes the cost concrete, then explains why simply shortening inference inputs creates a training mismatch. Existing accelerations alter step count, quality or ordering, motivating a change in per-step computation. Partitioning and GroupSwap answer this dependency problem. The contribution inventory repeats results and adds denser supervision, which is a distinct training benefit rather than the sole explanation of inference speed.",
+  "decisive_connection": "To omit masked positions safely, the architecture must restrict which token information each prediction can depend on; removing placeholder tokens alone would not establish consistency.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What quality is obtained at each sampling throughput?",
+      "visual_design": "Image FID/throughput bars and a text quality–throughput plot show separate generation domains.",
+      "text_relationship": "Turns the speed claim into a trade-off with explicit settings.",
+      "scope_or_issue": "The image chart uses two axes and different step counts; the strongest FID and largest speedup are different operating points."
+    },
+    {
+      "id": "Figure 2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "What is computed during training and sampling?",
+      "visual_design": "Matched token colors compare masked modeling with separate partition-training and sampling paths.",
+      "text_relationship": "Makes clean-token-only inference visible rather than leaving the claim as a slogan.",
+      "scope_or_issue": "Extra editing notes occur in extracted PDF text but are absent from the viewed page; they were not treated as visible content or instructions."
+    },
+    {
+      "id": "Figure 3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How can each partition predict the other without leaking its target?",
+      "visual_design": "The encoder, swap layer and decoder expand into attention paths with matching token colors and data-independent queries.",
+      "text_relationship": "Resolves the apparent contradiction between no within-layer cross-group attention and prediction from the opposite group.",
+      "scope_or_issue": "Information origin and physical position differ after GroupSwap; a shortened explanation must preserve that distinction."
+    }
+  ],
+  "transferable_lesson": "When efficiency depends on an information restriction, show where the restriction applies and how representations move. Compare operating points rather than combining the best numbers from incompatible settings.",
+  "limits": "Complete Abstract/Introduction pp1–2 and relevant architecture/setup pp3–6 read; Figures1–3 actually viewed. No full sampler, appendix or benchmark replication; accepted-final textual equivalence unverified.",
+  "status": "reading-complete-at-recorded-scope",
+  "source_url": "https://arxiv.org/pdf/2505.18883v3",
+  "recorded_reading_status": "complete-abstract-introduction-selected-visuals",
+  "inventory_title": "Partition Generative Modeling: Masked Modeling Without Masks",
+  "source_kind": "author version; accepted final text not verified"
+}

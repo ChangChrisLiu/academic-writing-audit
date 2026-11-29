@@ -1,0 +1,45 @@
+{
+  "id": "cvpr2026-042",
+  "title": "From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection",
+  "abstract_intro_pages": {
+    "abstract": [
+      1
+    ],
+    "introduction": [
+      1,
+      2
+    ],
+    "end": "Page 2 before 2. Related Work"
+  },
+  "abstract_progression": "Pair-trained keypoints do not explicitly optimize sequence persistence. TraqPoint reframes selection with track-quality rewards combining consistency and distinctiveness, then evaluates matching and reconstruction applications.",
+  "introduction_argument": "Different supervision families converge on the same pairwise definition of quality. The introduction contrasts that objective with sequential applications, explains drift/dropout consequences, then makes the sequence the reward environment while selecting candidates from one reference image.",
+  "decisive_connection": "The central change is the unit over which keypoint quality is judged. Multi-view saliency and descriptor uniqueness jointly shape reference-image selection, aligning training more closely with downstream track formation.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Does changing keypoint selection produce usable reconstruction landmarks?",
+      "visual_design": "Two method rows pair sparse reconstructions with three image overlays, coloring successful versus failed landmark-generating keypoints and displaying counts.",
+      "text_relationship": "The introduction cites this concrete downstream consequence of cross-view consistency.",
+      "scope_or_issue": "One example shows landmark yield, not trajectory-length distributions or isolated reward effects."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How is a sequence converted into a training signal for one selected point?",
+      "visual_design": "Sampling, geometric visibility checks, local-rank/global-distinctiveness rewards, averaging, and policy update occupy three ordered stages.",
+      "text_relationship": "The caption supplies the traversal and body defines projection using known poses/depth.",
+      "scope_or_issue": "Reward averages visible-frame proxies; known geometry is a training dependency, not inferred tracking evidence."
+    }
+  ],
+  "transferable_lesson": "Show the mismatch between the training unit and deployment objective, then make the new aggregation explicit in the method figure.",
+  "limits": "Full abstract/Introduction and reward-definition body read. Figures 2, 4–5 caption starts only; appendix uninspected. Figure 3 text extraction was corrupted, so labels were read from rendering.",
+  "pdf_sha256": "eebb3f7f9eb9bbbfc7e5f690a76e7f893e5150348189eedb340c57463b2fddeb",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_From_Pairs_to_Sequences_Track-Aware_Policy_Gradients_for_Keypoint_Detection_CVPR_2026_paper.pdf",
+  "inventory_title": "From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection",
+  "source_kind": "official proceedings PDF"
+}

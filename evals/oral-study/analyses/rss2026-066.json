@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-066",
+  "title": "Learning When to Jump for Off-road Navigation",
+  "pdf_sha256": "cc5e5adec22cf335ac588023dcb979d8c948140d056e951f10cf95e9c0633fdf",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract opens with a counterexample to slower-is-safer driving, introduces velocity-dependent terrain cost, explains efficient two-stage computation, and reports reduced detours.",
+  "introduction_argument": "The Introduction makes traversability a joint property of terrain and motion. Static costs cannot distinguish jumping from getting stuck, while repeatedly evaluating a velocity-conditioned network is expensive; predicting compact function parameters addresses both issues.",
+  "decisive_connection": "Representing each location by a cost function over speed lets the planner change motion strategy without rerunning perception.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "When can slowing down make the route worse?",
+      "visual_design": "Matched terrain panels contrast fixed-cost avoidance with speed-dependent trajectories; cost insets and hardware sequences connect jumping, crawling, and steering.",
+      "text_relationship": "The caption translates the opening counterexample into several motion choices rather than celebrating aggressive driving alone.",
+      "scope_or_issue": "The examples illustrate behavior and do not establish a universal safe jumping rule."
+    },
+    {
+      "id": "3",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Can one compact function describe different speed–risk relations?",
+      "visual_design": "Five aligned profiles show mid-speed risk, slow-only safety, fast-only safety, and nearly constant high or low costs.",
+      "text_relationship": "The body identifies the truncated Gaussian as an assumption and explains its bounded velocity domain; the caption maps profiles to terrain examples.",
+      "scope_or_issue": "These are representative modeled profiles, not empirical fits. Figure 2 alongside shows one inference followed by repeated planner queries."
+    }
+  ],
+  "transferable_lesson": "Lead with a concrete counterexample that changes the reader’s problem definition, then visualize the new representation’s expressive range and computational consequence.",
+  "limits": "The Gaussian family and vehicle-specific interaction data constrain extrapolation. Real-world result figures were not visually reviewed, and safety claims remain tied to tested terrain and motion conditions.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      1,
+      2,
+      3
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      3
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p066.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p066.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p066.pdf",
+  "inventory_title": "Learning When to Jump for Off-road Navigation",
+  "source_kind": "official proceedings PDF"
+}

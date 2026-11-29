@@ -1,0 +1,75 @@
+{
+  "id": "icml2026-009",
+  "title": "AI Engram: In Search of Memory Traces in Artificial Intelligence",
+  "pdf_sha256": "ab9873150b385aca3f5613c702dabf0024a46b7958784304cc28344af2883605",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A biological-memory question motivates four operational criteria, a closed-form geometric estimator, arithmetic manipulation, cross-architecture tests, and an interpretation of distributed storage.",
+  "introduction_argument": "Memory as representation motivates identifiable traces; parameter entanglement explains difficulty. Neuroscience criteria become inverse-problem constraints, yielding decomposition and a Fisher-metric interpretation. Contributions emphasize efficient manipulation and geometric connection.",
+  "decisive_connection": "The analogy becomes experimentally meaningful through selective ablation and injection, rather than visual resemblance to biological memory.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What qualifies as a memory trace?",
+      "visual_design": "Four criterion panels pair target/reference data with injection/ablation notation.",
+      "text_relationship": "Defines the conceptual test.",
+      "scope_or_issue": "Illustrative, not validation."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How are traces computed?",
+      "visual_design": "Layer-wise statistic collection feeds a color-linked matrix formula.",
+      "text_relationship": "Connects data pass to estimator.",
+      "scope_or_issue": "Practical estimator substitutes trained weights for updates."
+    },
+    {
+      "id": "3",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "How are multiple edits assembled?",
+      "visual_design": "Concept covariances share a common denominator across weight components.",
+      "text_relationship": "Explains amortized arithmetic.",
+      "scope_or_issue": "Algebraic composition need not imply behavioral independence."
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Is impairment selective?",
+      "visual_design": "Class-by-ablation accuracy heatmap includes original-model reference.",
+      "text_relationship": "Tests target removal and collateral effects.",
+      "scope_or_issue": "Off-diagonal accuracy also changes."
+    },
+    {
+      "id": "7",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can edit strength vary continuously?",
+      "visual_design": "Fixed faces across coefficient columns and attributes.",
+      "text_relationship": "Illustrates semantic interpolation.",
+      "scope_or_issue": "Examples do not prove identity invariance."
+    },
+    {
+      "id": "8",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Can two attributes compose?",
+      "visual_design": "Addition/subtraction image rows flank a vector diagram.",
+      "text_relationship": "Illustrates compositional edits.",
+      "scope_or_issue": "Selected reconstructions only."
+    }
+  ],
+  "transferable_lesson": "Translate an analogy into measurable criteria, then retain explicit reference conditions in intervention figures.",
+  "limits": "Complete Abstract/Introduction and main pages 1–9 read. Figures 5–6 and 9 caption/text only; appendices unreviewed. Functional edits do not establish unique historical traces; Fisher interpretation depends on approximations, and hard-specificity/soft-filter correspondence needs scrutiny.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kwon26b/kwon26b.pdf",
+  "inventory_title": "AI Engram: In Search of Memory Traces in Artificial Intelligence",
+  "source_kind": "official proceedings PDF"
+}

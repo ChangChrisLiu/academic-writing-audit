@@ -1,0 +1,46 @@
+{
+  "id": "iclr2026-102",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Long-output degradation and synthetic-supervision limits motivate reinforcement learning, planning, composite rewards, and benchmark comparisons.",
+  "introduction_argument": "SFT is framed as constrained by example quality and weak direct pressure on global writing properties. Three research questions organize the alternative: reward design, planning-time computation, and stronger initialization through continual pretraining.",
+  "decisive_connection": "Length, writing, and format advantages are normalized separately before aggregation, discouraging easy length rewards from dominating quality. Planning and pretraining ablations connect these choices to judged writing performance. However, the absence-of-annotation claim requires qualification: the writing reward uses human preferences, and final continual pretraining includes distilled reasoning traces.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why change the training signal?",
+      "visual_design": "A cartoon contrasts a person pulling a reluctant model's long manuscript with a model following rewards toward completion.",
+      "text_relationship": "It compresses the imitation-versus-incentive premise into an opening metaphor.",
+      "scope_or_issue": "This persuasive illustration is not evidence that SFT inherently cannot learn global coherence."
+    },
+    {
+      "id": "Figure 4",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Do stronger initialization and RL interact?",
+      "visual_design": "Two RL trajectories rise against two horizontal SFT references, with colors tracking initialization.",
+      "text_relationship": "The continually pretrained model's higher start and endpoint support the combined pipeline.",
+      "scope_or_issue": "The horizontal axis counts RL steps; reference lines do not establish equal total training compute or universal superiority over SFT."
+    }
+  ],
+  "transferable_lesson": "Organize a multi-component method around explicit questions, while keeping data dependencies visible behind claims of learning from scratch.",
+  "limits": "Complete opening and main body read; other figures caption/body only, appendices uninspected. Learned judges and limited human comparisons assess preferences; factual reliability is not comprehensively rewarded. Highest average score does not mean winning every reported metric.",
+  "title": "LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning",
+  "pdf_sha256": "d284a9c73f30973973ea54c83887be20e051d5ac4035eb930c681f9a00d4262a",
+  "status": "reading-complete-at-recorded-scope",
+  "source_version_note": {
+    "pdf_url": "https://arxiv.org/pdf/2506.18841v3",
+    "author_version_url": "https://arxiv.org/abs/2506.18841v3",
+    "acquisition_status": "Primary arXiv version title candidate; compare identity to oral record and preserve version difference on reading.",
+    "identity_decision": null,
+    "accepted_final_text_independently_verified": false
+  },
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://arxiv.org/pdf/2506.18841v3",
+  "inventory_title": "LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning",
+  "source_kind": "author version; accepted final text not verified"
+}

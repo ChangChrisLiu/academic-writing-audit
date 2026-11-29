@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-108",
+  "title": "Variance-Reduced Model Predictive Path Integral via Quadratic Model Approximation",
+  "pdf_sha256": "8c98260408e37cb2f970fc0aabb11a127472dbd3308a30bc84ecc7a2dee049b3",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies sampling variance, decomposes the objective into a modeled part and residual, derives quadratic guidance, and broadens its evidence across smooth and contact-rich problems.",
+  "introduction_argument": "The introduction contrasts expensive distributional relaxations with flexible but noisy sampling control. It positions model guidance as a way to retain sampling flexibility while reducing the information demanded from samples, allowing several sources of curvature.",
+  "decisive_connection": "The opening valley illustration explains why sampling the residual under a geometry-aligned distribution can produce the low-budget convergence subsequently plotted.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "How does geometry make samples useful?",
+      "visual_design": "Red isotropic and yellow elongated distributions overlay contours; distinct markers track initial, guided, and sampled updates.",
+      "text_relationship": "The caption decodes each marker; Section IV.A connects the picture to effective sample size under matched sampling parameters.",
+      "scope_or_issue": "Illustrative two-dimensional geometry, not a robot result."
+    },
+    {
+      "id": "3",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Does guidance remain effective with very few samples?",
+      "visual_design": "Aligned log-error curves compare three optimizers; lower boxplots show final error against sample budget.",
+      "text_relationship": "The caption specifies twenty seeds and uncertainty; the body explains that exact curvature isolates guidance from derivative-estimation errors.",
+      "scope_or_issue": "The reference is a Newton-computed local solution; iteration gains do not include curvature-computation cost."
+    }
+  ],
+  "transferable_lesson": "Carry the same explanatory variable from the mechanism illustration into the result axis: here distribution geometry predicts resilience to reduced sample budgets.",
+  "limits": "Analytic-curvature results are one setting; approximate curvature and nonsmooth dynamics receive separate experiments. Global optimality and universal wall-clock speedups do not follow from these selected plots.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "body_pages_consulted": [
+      6,
+      7
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      6
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p108.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p108.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p108.pdf",
+  "inventory_title": "Variance-Reduced Model Predictive Path Integral via Quadratic Model Approximation",
+  "source_kind": "official proceedings PDF"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "iclr2026-203",
+  "title": "Triple-BERT: Do We Really Need MARL for Order Dispatch on Ride-Sharing Platforms?",
+  "pdf_sha256": "c834ad1f959fbaa89b36b2cc82a5f037bde94d707ba3c66f496cae7eeaa43bee",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Large dispatch spaces motivate a centralized alternative to MARL. Action decomposition and shared attention address action and observation scale, followed by Manhattan dispatch improvements.",
+  "introduction_argument": "The Introduction distinguishes weak cooperation under independent learning from scaling difficulties under centralized MARL training. Centralized SARL then creates its own sample scarcity, motivating MARL feature pretraining before joint fine-tuning. The title question thus has a deliberately qualified answer.",
+  "decisive_connection": "Coordination comes from global state representations and constrained assignment, while decentralized experience supplies the initial representation. The method changes where independence is assumed, rather than eliminating multi-agent learning everywhere.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "How do learned preferences become feasible fleet assignments?",
+      "visual_design": "Parallel IDDQN and TD3 branches join worker/order pools to bipartite ILP matching and a state-update loop.",
+      "text_relationship": "The caption distinguishes Q-value maximization from assignment probability; Sections 2 and 3 anchor dynamics and training stages.",
+      "scope_or_issue": "No explicit pretraining-transfer arrow appears; prose supplies that relationship."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Where does global coordination enter the network?",
+      "visual_design": "Shared encoders feed Actor BERT, pair scoring, matched feature fusion, and twin critic stacks; insets unpack modules.",
+      "text_relationship": "Section 3.2 explains missing positional embeddings and actor/critic roles.",
+      "scope_or_issue": "Parameter sharing does not remove attention or pair-matrix scaling costs."
+    }
+  ],
+  "transferable_lesson": "Use a system-level figure to expose the decision constraint, then a network figure to locate the mechanism that addresses it.",
+  "limits": "December 2025 author version. MARL pretraining remains required in the described pipeline. QK scoring still contains a pairwise matrix product; headline complexity language should not imply entirely additive computation. Selected diagrams explain mechanism, not reported empirical superiority.",
+  "status": "reading-complete-at-recorded-scope",
+  "primary_url": "https://openreview.net/forum?id=symgW6FhA6",
+  "source_pdf_url": "https://arxiv.org/pdf/2510.03257v2",
+  "source_version": "Local author-version PDF; accepted-final text equivalence not verified.",
+  "author_version_url": "https://arxiv.org/abs/2510.03257v2",
+  "author_version_updated": "2025-12-31T05:05:23Z",
+  "accepted_final_text_verified": false,
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "visually_inspected_pages": [
+      3,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://arxiv.org/pdf/2510.03257v2",
+  "inventory_title": "Triple-BERT: Do We Really Need MARL for Order Dispatch on Ride-Sharing Platforms?",
+  "source_kind": "author version; accepted final text not verified"
+}

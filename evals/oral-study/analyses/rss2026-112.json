@@ -1,0 +1,73 @@
+{
+  "id": "rss2026-112",
+  "title": "Automated Synthesis of Facial Mechanisms for Conversational Animatronic Robots",
+  "pdf_sha256": "acabc5e0cf771ae85227fc94abd3f6e2875e9dbbebb82debac0a4e7fcfa52a96",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract identifies bespoke mechanical redesign as a scaling bottleneck, proposes parameterized facial mechanisms and hierarchical synthesis, then adds bidirectional conversational motion and separate hardware, animation, and perceptual evaluations.",
+  "introduction_argument": "The introduction begins with diverse conversational identities, reframes face design as computation, and explains why automated hardware alone cannot support interaction. This creates two connected contributions: synthesizable morphology and speaking/listening behavior mapped to physical actuators.",
+  "decisive_connection": "The opening character diversity motivates reusable mechanisms; the design diagram shows how expressive motion remains constrained by anatomy and assembly collisions.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "What kinds of identities and exchanges should the system support?",
+      "visual_design": "A wide character montage combines paired dialogues, a labeled virtual partner, and a central human–robot interaction.",
+      "text_relationship": "The caption identifies five scenarios; the introduction repeatedly uses them to motivate morphological diversity and bidirectional conversation.",
+      "scope_or_issue": "Illustrative demonstrations do not establish scalable manufacturing or perceptual superiority."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How can expressive modules fit inside different heads?",
+      "visual_design": "Three colored stages connect portrait initialization, trajectory-constrained linkage optimization, and a collision-driven refinement loop.",
+      "text_relationship": "Section III.B expands the diagram’s anatomical workspace, amplitude scaling, and pose-versus-amplitude correction decisions.",
+      "scope_or_issue": "Collision checks sample configurations; successful synthesis is not assured for every geometry."
+    }
+  ],
+  "transferable_lesson": "For a system with hardware and behavior contributions, explain why both are necessary before giving each its own mechanism and evaluation.",
+  "limits": "Table I reports incomplete design success; optimization runtime excludes fabrication and assembly. Region-wise actuator mapping also requires per-head calibration data. Conversational and perceptual figures were caption-read, not visually audited.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p112.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p112.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p112.pdf",
+  "inventory_title": "Automated Synthesis of Facial Mechanisms for Conversational Animatronic Robots",
+  "source_kind": "official proceedings PDF"
+}

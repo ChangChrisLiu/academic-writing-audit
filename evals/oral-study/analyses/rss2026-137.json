@@ -1,0 +1,71 @@
+{
+  "id": "rss2026-137",
+  "title": "Learning What Matters: Adaptive Information Theoretic Objectives for Robot Exploration",
+  "pdf_sha256": "07f0e9d595e2b74c0181024c9ed7a4d61edbbc081aa7542d47f123b9b29d9e2b",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Exploration objectives can reward information that data cannot identify reliably. QOED selects observable parameter directions, corrects nuisance influence, and integrates the resulting objective with model-based policy optimization.",
+  "introduction_argument": "The Introduction separates choosing learnable parameters from accounting for omitted ones. Optimizing an apparently informative subset can still exploit correlations with nuisance variables, so selection alone cannot answer the research question.",
+  "decisive_connection": "The two-step argument is carried by a broad information-concentration diagnostic followed by a small geometric counterexample to naive parameter selection.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Is physical information distributed uniformly across robot parameters?",
+      "visual_design": "Twenty-six compact ring charts use parameter colors and central percentages to show concentrated information and a small informative subset.",
+      "text_relationship": "The caption motivates selection; the body distinguishes physical coordinates from observable combinations.",
+      "scope_or_issue": "This is a diagnostic under the sampled models and data, not universal task importance for each parameter."
+    },
+    {
+      "id": "2",
+      "page": 5,
+      "visually_inspected": true,
+      "reader_question": "Why does retaining only selected parameters remain insufficient?",
+      "visual_design": "Three aligned columns pair information landscapes with local trajectory geometry, contrasting full, agnostic, and nuisance-adjusted objectives.",
+      "text_relationship": "The body derives a Schur-complement objective that removes score variation predictable from discarded parameters.",
+      "scope_or_issue": "The caption’s constraints/regularization language is schematic; the displayed implementation modifies information utility."
+    }
+  ],
+  "transferable_lesson": "If a method has two logically necessary steps, show a case where the first succeeds partially yet still fails without the second.",
+  "limits": "The approximation claim assumes bounded nuisance effects and limited coupling. The objective depends on the parameterized dynamics likelihood; stronger performance with ground-truth physics does not establish equal learned-model reliability.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "3",
+      "4",
+      "5"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "2"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "2"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      3,
+      5
+    ],
+    "source_images_redistributed": false
+  },
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p137.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p137.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p137.pdf",
+  "inventory_title": "Learning What Matters: Adaptive Information Theoretic Objectives for Robot Exploration",
+  "source_kind": "official proceedings PDF"
+}

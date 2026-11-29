@@ -1,0 +1,40 @@
+{
+  "id": "icml2026-114",
+  "abstract_intro_pages": [
+    1,
+    2,
+    3
+  ],
+  "abstract_progression": "The abstract presents scale-wise autoregression, its three components, exposure-bias remedies, then conditional flexibility and unconditional quality. The claimed generality rests on changing generation order while retaining a continuous flow decoder.",
+  "introduction_argument": "The Introduction identifies two obstacles: discretization loses geometry, and residue-wise causal ordering conflicts with spatial interactions. Hierarchical scales motivate their paired solution; noisy context and scheduled sampling then address the newly introduced train–generation mismatch.",
+  "decisive_connection": "A coarse representation conditions whole finer structures, enabling prompts and motif replacement without task-specific fine-tuning. This is conditional inference despite the prose saying no conditioning; coordinates are explicitly teacher-forced.",
+  "figures": [
+    {
+      "id": "Figures 1 and 2",
+      "page": 2,
+      "visually_inspected": true,
+      "reader_question": "How does the autoregressive factorization preserve geometric structure?",
+      "visual_design": "Downsampled inputs feed a shared transformer and flow blocks; adjacent length-specific rows evolve across five scales.",
+      "text_relationship": "The schematic specifies information flow and samples illustrate coarse layout followed by detail.",
+      "scope_or_issue": "These examples establish process legibility, not biological functionality."
+    },
+    {
+      "id": "Figures 4 and 5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "What flexibility and scaling behavior follow?",
+      "visual_design": "Yellow motifs persist inside changed scaffolds; separate curves track distribution metrics, diversity, and reconstruction quality.",
+      "text_relationship": "Motif examples substantiate controllability; scaling curves support measured decoder-capacity benefits.",
+      "scope_or_issue": "The last panel varies model size, unlike training-step panels. Selected structures are not wet-lab validation."
+    }
+  ],
+  "transferable_lesson": "Tie each architectural choice to a specific representational obstacle, then evaluate each promised consequence separately.",
+  "limits": "Full opening and relevant main method/results read. Figures 3 and 6 captions/body only. Best PDB fidelity includes PDB fine-tuning; speedups depend on length and sampling schedule.",
+  "title": "Protein Autoregressive Modeling via Multiscale Structure Generation",
+  "pdf_sha256": "efdddec5aeb638e36d258e5e783d1f6d3207d49d5e668fbaa03b57e1aff8ee18",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qu26b/qu26b.pdf",
+  "inventory_title": "Protein Autoregressive Modeling via Multiscale Structure Generation",
+  "source_kind": "official proceedings PDF"
+}

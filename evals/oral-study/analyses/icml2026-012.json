@@ -1,0 +1,39 @@
+{
+  "id": "icml2026-012",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "A one-sided modification addresses the bias of symmetric perturbation; equilibrium invariance enables a linear-rate algorithm, followed by an adaptive variant and game experiments.",
+  "introduction_argument": "Average strategies can converge while actual iterates cycle, making storage and deployment difficult. Optimism and symmetric regularization offer remedies with limitations. Perturbing only the optimized player preserves an original equilibrium strategy for sufficiently small strength, converting a structural result into an algorithmic advantage. Unknown thresholds motivate the parameter-free extension.",
+  "decisive_connection": "The original polyhedral objective grows sharply away from its solution set; a sufficiently weak smooth penalty cannot displace that minimizer. Fixed positive regularization can therefore stabilize learning without asymptotic bias for the selected player.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Does regularization necessarily move the solution?",
+      "visual_design": "Side-by-side strength-versus-gap curves highlight a shaded zero-gap interval only for asymmetric perturbation.",
+      "text_relationship": "Makes the invariance claim concrete before its theorem.",
+      "scope_or_issue": "One specified game; vertical scales differ."
+    },
+    {
+      "id": "2",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "Why can the optimum remain fixed?",
+      "visual_design": "A kinked objective and quadratic penalty combine into a third landscape, retaining colored reference points and inequality annotations.",
+      "text_relationship": "Visualizes the theorem’s growth-versus-perturbation argument.",
+      "scope_or_issue": "Schematic intuition; the formal bound retains game-dependent constants."
+    }
+  ],
+  "transferable_lesson": "Connect a surprising theorem to the geometric property that makes it possible, then derive the algorithmic consequence.",
+  "limits": "Full Abstract/Introduction; pages 3–6 and 8 read. Figures 3–4 caption/text only; appendix proofs unreviewed. Polytope assumptions and instance-dependent constants matter; the dilated extensive-game extension lacks the same convergence proof.",
+  "title": "Asymmetric Perturbation in Solving Bilinear Saddle-Point Optimization",
+  "pdf_sha256": "89b2af17353657cfc5318c3949fd075929023546361fa47e473f34c6862630dd",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "completed_requested_reading",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/abe26a/abe26a.pdf",
+  "inventory_title": "Asymmetric Perturbation in Solving Bilinear Saddle-Point Optimization",
+  "source_kind": "official proceedings PDF"
+}

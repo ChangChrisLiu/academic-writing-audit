@@ -1,0 +1,80 @@
+{
+  "id": "rss2026-174",
+  "title": "Simulation-Ready Cluttered Scene Estimation via Physics-aware Joint Shape and Pose Optimization",
+  "pdf_sha256": "28a78f5f58820a416274624cec434e481e1a7f3cec8a966fe6438b2a752b9101",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "The abstract connects simulation-ready reconstruction to joint shape/pose inference, then identifies differentiable contact and a structured linear solver as the enabling advances before presenting the SPARCS pipeline.",
+  "introduction_argument": "The Introduction traces computational difficulty to auxiliary contact variables and unexploited optimization structure. Eliminating normal-force variables and exploiting Hessian structure makes joint geometry estimation feasible for the evaluated cluttered scenes.",
+  "decisive_connection": "Learning provides initialization and shape priors; constrained optimization reconciles observed points, hidden geometry priors and quasistatic contact, followed by optional texture refinement.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Why does visual reconstruction need another stage?",
+      "visual_design": "One book stack branches into red penetration/simulator failure and green optimization/simulation panels, with geometric and force constraints inset.",
+      "text_relationship": "The caption translates the opening distinction between visual fidelity and simulator usability into an observable failure.",
+      "scope_or_issue": "The pipeline starts from adjusted, penetration-free initialization and depends on useful pretrained shapes."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Are reconstructed scenes stable after import?",
+      "visual_design": "Five scene columns align input photographs, textured convex-hull reconstructions and transparent MuJoCo views with contact-force arrows.",
+      "text_relationship": "The caption identifies forces after settling; Section IV quantifies kinetic energy and one-minute drift, while Table II checks image fidelity.",
+      "scope_or_issue": "Static force illustrations are not evidence of identified real dynamics; mass and friction are manually assigned."
+    }
+  ],
+  "transferable_lesson": "Pair perceptual comparisons with the downstream physical endpoint, and expose the actual computation needed to obtain that endpoint.",
+  "limits": "Additional viewed Figures 7–8 show convergence and cost composition. Linear solves accelerate, but full runs take 46–540 minutes. Optimization is local, frictional torque balance is approximate, and downstream manipulation demonstrations are simulated rather than validated real-world transfer.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "2",
+      "5",
+      "9"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "6",
+      "7",
+      "8"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "6"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      8
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "7",
+    "8"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p174.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p174.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p174.pdf",
+  "inventory_title": "Simulation-Ready Cluttered Scene Estimation via Physics-aware Joint Shape and Pose Optimization",
+  "source_kind": "official proceedings PDF"
+}

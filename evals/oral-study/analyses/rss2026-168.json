@@ -1,0 +1,81 @@
+{
+  "id": "rss2026-168",
+  "title": "AnyAmber: A Generalist for Versatile Anonymous Bearing and Range Based Position Tracking",
+  "pdf_sha256": "97ad21ae90bafaf8406cd6462b5880a9f4162dd2e219ce5d207ae77582911ab6",
+  "abstract_intro_pages": [
+    1,
+    2
+  ],
+  "abstract_progression": "Configuration-specific localization motivates a generalist architecture. The abstract assembles graph geometry, uncertainty-aware optimization, range correction and anonymous matching, then promises adaptation using one target trajectory.",
+  "introduction_argument": "The Introduction contrasts specialist accuracy with flexible but noise-sensitive optimization. It asks whether shared geometric knowledge can improve individual settings, motivating a common formulation before introducing its supporting modules.",
+  "decisive_connection": "Treating a map as a virtual reference robot and anchors as its tags turns global and relative positioning into instances of one graph problem.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Which apparent tasks share one formulation?",
+      "visual_design": "Four configuration columns vary robots, tags, anchors and bearings under one orange universal architecture/data band.",
+      "text_relationship": "The Introduction uses these columns to define fragmentation; Table I and Section III-C explain the mathematical identification.",
+      "scope_or_issue": "Coverage does not resolve unobservable degrees of freedom; training masks underdetermined states."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How do learned measurements and geometry cooperate?",
+      "visual_design": "Colored blocks route filtered ranges and matched bearings through coarse PGO, EGAT and refined PGO, with pose/covariance broadcasts.",
+      "text_relationship": "Section IV traces these arrows; adjacent Figure 4 expands node and edge types.",
+      "scope_or_issue": "PGO blocks are omitted during pretraining and added for scene-specific end-to-end fine-tuning; this diagram depicts the assembled system."
+    }
+  ],
+  "transferable_lesson": "Use the overview to show a shared variable structure, then explain why each corrective module is needed for that structure to work.",
+  "limits": "Figure 2, also viewed, tests trajectory counts in one simulated single-tag setting, not all configurations. Reported deployment results use scene-specific fine-tuning, and specialist baselines receive different training data.",
+  "status": "reading-complete-at-recorded-scope",
+  "reading_coverage": {
+    "complete_abstract": true,
+    "complete_introduction": true,
+    "caption_only_figures": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "body_pages_consulted": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "supplementary_coverage": "Not comprehensively read; no supplementary completeness claim.",
+    "visually_inspected_figure_ids": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "selected_figure_analysis_ids": [
+      "1",
+      "3"
+    ],
+    "other_figures": "Not comprehensively reviewed; only listed IDs support visual claims.",
+    "visually_inspected_pages": [
+      1,
+      4
+    ],
+    "source_images_redistributed": false
+  },
+  "additional_visually_inspected_figures": [
+    "2",
+    "4"
+  ],
+  "primary_url": "https://www.roboticsproceedings.org/rss22/p168.html",
+  "source_pdf_url": "https://www.roboticsproceedings.org/rss22/p168.pdf",
+  "source_version": "Local official proceedings PDF; identified by pdf_sha256.",
+  "recorded_reading_status": "complete_abstract_introduction_and_selected_figures",
+  "source_url": "https://www.roboticsproceedings.org/rss22/p168.pdf",
+  "inventory_title": "AnyAmber: A Generalist for Versatile Anonymous Bearing and Range Based Position Tracking",
+  "source_kind": "official proceedings PDF"
+}

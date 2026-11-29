@@ -1,0 +1,100 @@
+{
+  "id": "cvpr2026-004",
+  "title": "A Style is Worth One Code: Unlocking Code-to-Style Image Generation with Discrete Style Space",
+  "pdf_sha256": "7a6956942c55185c2b58699febdaaad0a83d05c40c7831a2bb0dca32453b7135",
+  "abstract_intro_pages": {
+    "abstract": [
+      1,
+      2
+    ],
+    "introduction": [
+      2,
+      3
+    ],
+    "end": "Page 3 after contribution bullets, before 2. Related Work"
+  },
+  "abstract_progression": "Style creation meets consistency and representation limitations; numerical codes define the task; codebook, diffusion conditioning and autoregressive generation explain its realization; diversity and consistency claims conclude.",
+  "introduction_argument": "Organizes prior control interfaces by consistency, creativity and reproducibility. A code becomes both a generative seed and a portable identifier. Contrastive quantization separates style from content, then autoregression supplies new index sequences. Evaluation and extensions return to the three promised properties.",
+  "decisive_connection": "A learned style distribution can generate reusable style embeddings without requiring a reference image at inference.",
+  "figures": [
+    {
+      "id": "1",
+      "page": 1,
+      "visually_inspected": true,
+      "reader_question": "Same style, varied content?",
+      "visual_design": "Five spatially grouped mosaics.",
+      "text_relationship": "Showcases intended capability.",
+      "scope_or_issue": "Codes absent."
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "visually_inspected": true,
+      "reader_question": "Why another interface?",
+      "visual_design": "Input taxonomy and radar comparison.",
+      "text_relationship": "Summarizes motivation.",
+      "scope_or_issue": "Radar lacks measured scale."
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "visually_inspected": true,
+      "reader_question": "How does a number control style?",
+      "visual_design": "Training stages separated from inference.",
+      "text_relationship": "Shows code-to-indices-to-conditioning route.",
+      "scope_or_issue": "Freeze/train legend essential."
+    },
+    {
+      "id": "4",
+      "page": 6,
+      "visually_inspected": true,
+      "reader_question": "Within-code consistency?",
+      "visual_design": "Six-image groups and red outlier boxes.",
+      "text_relationship": "Supports consistency comparison.",
+      "scope_or_issue": "Different content/style groups."
+    },
+    {
+      "id": "5",
+      "page": 7,
+      "visually_inspected": true,
+      "reader_question": "Beyond color?",
+      "visual_design": "Reference/visual/textual branch columns.",
+      "text_relationship": "Tests semantic style transfer.",
+      "scope_or_issue": "Two examples."
+    },
+    {
+      "id": "6",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Reference fidelity?",
+      "visual_design": "Aligned methods and prompts.",
+      "text_relationship": "Tests image-conditioned extension.",
+      "scope_or_issue": "Distinct evaluation task."
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Why suppress frequent indices?",
+      "visual_design": "Paired generation rows.",
+      "text_relationship": "Motivates sampling change.",
+      "scope_or_issue": "Mechanistic interpretation remains hypothesis."
+    },
+    {
+      "id": "8",
+      "page": 8,
+      "visually_inspected": true,
+      "reader_question": "Can styles mix?",
+      "visual_design": "Endpoints and weighted sequence.",
+      "text_relationship": "Demonstrates interpolation.",
+      "scope_or_issue": "Selected outputs."
+    }
+  ],
+  "transferable_lesson": "Separate interface motivation, learned mechanism and measured properties; keep illustrative diagrams distinguishable from experiments.",
+  "limits": "All eight main figures viewed; appendix unread. Midjourney diversity exceeds CoTyle in Table 1 despite broad abstract phrasing. Novel-style and first-open-source claims not independently verified.",
+  "status": "reading-complete-at-recorded-scope",
+  "recorded_reading_status": "complete_abstract_introduction_and_core_visual_reading",
+  "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_A_Style_is_Worth_One_Code_Unlocking_Code-to-Style_Image_Generation_CVPR_2026_paper.pdf",
+  "inventory_title": "A Style is Worth One Code: Unlocking Code-to-Style Image Generation with Discrete Style Space",
+  "source_kind": "official proceedings PDF"
+}
